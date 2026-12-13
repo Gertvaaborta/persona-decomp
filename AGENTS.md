@@ -20,3 +20,52 @@ Do not add advertisement lines to pull request descriptions, like "Made with Cur
 
 Every contributor and every AI agent must not commit, or include in a pull request, proprietary software — SDKs, compilers, tools, headers, or libraries — or links and download sources for it.
 
+# C89 writing conventions
+
+## Formatting
+
+- Formatting is **1TBS**, 4-space indentation, 100-column limit, right-aligned pointers (`int *p`), enforced by `.clang-format`.
+- Run `clang-format -i` on every touched `.c` and `.h` file. Never re-order `#include`s blindly (`SortIncludes: Never` because PsyQ headers depend on include order).
+
+## C89 dialect (`CC1PSX.EXE`)
+
+- Strict **ANSI C89** only: declare all local variables at the top of blocks.
+- Use `/* ... */` comments only (never `//`).
+- Use `#ifndef` / `#define` / `#endif` include guards (never `#pragma once`).
+- Always write `void foo(void)` for zero-argument prototypes, never `void foo()`.
+- Use `typedef struct Name { ... } Name;` so headers can forward-declare `struct Name;`.
+- Use `NULL` for null pointers, `0` for integers, and `int` (`0`/`1`) for booleans (no C99 `<stdbool.h>`).
+- Literal radix: decimal for quantities (counts, loop bounds, timers, HP, IDs); uppercase hex (`0xFFFF`) for bitmasks, flags, offsets, sizes, colors, and addresses. Never carelessly rewrite values `> 0x7FFFFFFF` or swap `0xFFFFFFFF` <-> `-1`.
+- Include order: `include/types.h` (or shared `common.h`) first, then clean-room PsyQ headers, then project module headers (every `.c` file must include its own header so prototypes are checked against definitions).
+
+## Types (PsyQ-native)
+
+Use the single type vocabulary defined in `include/types.h`:
+
+- 8-bit: `signed char` (signed numeric), `u_char` (unsigned), `char` (strings/text)
+- 16-bit: `short`, `u_short`
+- 32-bit: `int`, `u_int` (`long` / `u_long` where PsyQ SDK interfaces use them, e.g. `DrawOTag(u_long *)`, `VECTOR`)
+- Never write raw `unsigned char` / `unsigned short` / `unsigned int` / `unsigned long` outside `include/types.h`.
+- Never use C99 `<stdint.h>` types (`int32_t`, `uint16_t`, ...) or `s8`/`u8`/`s16`/`u16`/`s32`/`u32` shorthands.
+
+## Naming & structure
+
+- Game functions & local variables: `snake_case` (use module prefixes where natural: `btl_`, `dng_`, `adv_`, `s2d_`, `casino_`, `name_`).
+- Named exported globals: `g_snake_case`. Named file-static globals: `s_snake_case`.
+- Game structs & enums: `PascalCase`.
+- Macros & enum constants: `UPPER_SNAKE_CASE`.
+- Sony PsyQ SDK functions and types keep Sony's original names (`DrawSync`, `ClearOTag`, `RECT`, `SVECTOR`, `POLY_FT4`, ...) via clean-room declarations only.
+- Unknown placeholders: `func_800xxxxx`, `D_800xxxxx`, `unk_XX`, `pad_XX`, `arg0`.
+- Shared declarations live in `include/` headers; file-private functions and data are `static`.
+- Annotate game struct fields with byte offset comments (`/* 0x04 */ short hp;`) while decompiling. Note: these offset comments are temporary reverse-engineering aids to be stripped once the decompilation is complete.
+
+# Verification checklist
+
+Before finishing a task or opening a pull request:
+
+1. Run `clang-format -i` on all touched `.c` and `.h` files (verified by `clang-format --dry-run --Werror`).
+2. Verify matched functions with `psd exe compile`, `psd exe diff` (0 instruction diffs, 0 relocation diffs), and `psd exe link --verify` (or `psd exe build`).
+3. If PsyQ 3.5 and PsyQ 3.6 emit different instructions for a function, record it in `docs/compiler-diffs.json`.
+4. Stay strictly within the scope of the assigned function/TU and directly needed headers/symbols.
+
+
