@@ -1,0 +1,16 @@
+{
+  "output": "build",
+  "optimize": "O2",
+  "small_data": "G8",
+  "includes": ["include"],
+  "modules": [
+    {
+      "name": "slus",
+      "object": "extracted/files/SLUS_003.39",
+      "delinks": "config/slus_003.39.delinks.txt",
+      "symbols": "config/slus_003.39.symbols.txt",
+      "relocs": "config/slus_003.39.relocs.txt",
+      "sources": []
+    }
+  ]
+}
