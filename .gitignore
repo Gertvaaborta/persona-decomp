@@ -12,6 +12,9 @@ disk/
 # Files extracted from the disc
 extracted/
 
+# Local Lagoon atlas (to be published on the lagoon-data branch)
+data/lagoon-db.json
+
 # Editors
 .vscode/
 .idea/

@@ -76,9 +76,11 @@ Run `tools/bin/psd exe check -a asm extracted/files/SLUS_003.39 extracted/files/
 
 When one function compiles to different instructions under PsyQ 3.5 and PsyQ 3.6 `CC1PSX.EXE`, add it to `docs/compiler-diffs.json`. `name` is the function name. `changes` says what differs between the two programs.
 
-## Progress atlas (`data/lagoon-db.json`)
+## Progress atlas (`lagoon-db.json`)
 
-Regenerate `data/lagoon-db.json` after updating disassembly lists in `asm/`:
+The progress atlas will be published on a `lagoon-data` branch (`lagoon-db.json`) once the remote repository is set up, so atlas updates will not inflate history or diffs on `main`. Once it is published, both `lagoon-web` and `tools/bin/lagoon --repo https://github.com/lunavyqo/persona-decomp` will load `lagoon-data/lagoon-db.json` automatically.
+
+To generate a local (gitignored) copy at `data/lagoon-db.json` for offline `tools/bin/lagoon` use after updating `asm/`:
 
 ```sh
 tools/bin/lagoon generate --asm asm \
@@ -88,4 +90,4 @@ tools/bin/lagoon generate --asm asm \
   --rules "The original disc stays local."
 ```
 
-Run `tools/bin/lagoon` from the repository root to browse modules, functions, and prompts in the terminal. `lagoon-web` loads `data/lagoon-db.json` automatically from the repository.
+Once the remote repository is set up, publish updated atlases as `lagoon-db.json` on a `lagoon-data` branch.
