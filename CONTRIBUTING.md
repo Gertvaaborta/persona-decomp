@@ -18,7 +18,9 @@ For now the decompilation needs the North American copy.
 
 Run `tools/bin/psd disc extract disk/game.cue -o extracted --verify-ecc --strict`.
 
-Run `tools/bin/psd exe disasm -o asm extracted/files/SLUS_003.39 extracted/files/EXE/OPEN.EXE extracted/files/EXE/END.EXE extracted/files/EXE/MOVIE.EXE extracted/files/EXE/ATLUS.EXE`.
+Run `tools/bin/psd exe disasm -o asm --base 0x80065A84 extracted/files/SLUS_003.39 extracted/files/EXE/OPEN.EXE extracted/files/EXE/END.EXE extracted/files/EXE/MOVIE.EXE extracted/files/EXE/ATLUS.EXE extracted/files/BTLP.BIN extracted/files/ADV.BIN extracted/files/CASINO.BIN extracted/files/S2D.BIN extracted/files/DNG.BIN extracted/files/NAME.BIN`.
+
+`--base` is the load address of `BTLP.BIN`, `ADV.BIN`, `CASINO.BIN`, `S2D.BIN`, `DNG.BIN`, and `NAME.BIN`. Those six are overlays, and they all load at that address. The executables still use the address in their header.
 
 That writes `functions.txt` and `data.txt` in each directory. A line is the address, the size, and the name.
 
@@ -34,7 +36,7 @@ Put `psd.json` in `tools/bin`, next to the psd executable. Set `psyq` to the Psy
 }
 ```
 
-Run `tools/bin/psd exe check -a asm extracted/files/SLUS_003.39 extracted/files/EXE/OPEN.EXE extracted/files/EXE/END.EXE extracted/files/EXE/MOVIE.EXE extracted/files/EXE/ATLUS.EXE`.
+Run `tools/bin/psd exe check -a asm extracted/files/SLUS_003.39 extracted/files/EXE/OPEN.EXE extracted/files/EXE/END.EXE extracted/files/EXE/MOVIE.EXE extracted/files/EXE/ATLUS.EXE extracted/files/BTLP.BIN extracted/files/ADV.BIN extracted/files/CASINO.BIN extracted/files/S2D.BIN extracted/files/DNG.BIN extracted/files/NAME.BIN`.
 
 The C compiler is `CC1PSX.EXE`, the assembler is `ASPSX.EXE`, and the linker is `PSYLINK.EXE`, all from the PsyQ 3.5 SDK or from the PsyQ 3.6 SDK.
 
