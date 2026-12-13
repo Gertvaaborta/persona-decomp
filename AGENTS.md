@@ -10,6 +10,8 @@ Every contributor and every AI agent must follow this rule while working on this
 
 Every contributor and every AI agent must not commit, include, or distribute the original game disc, ISO, or extracted original assets. An existing copy of the game is required, and that copy stays local, outside this repository.
 
+`config/do-not-touch-ranges.txt` lists ranges inside the overlays. Each line is the overlay name, the start address, and the size. Do not disassemble, decompile, dump, or define these ranges. Do not add them to `symbols.txt`, `delinks.txt`, or `src/`. A function may pass a start address as an unresolved external. Defining the bytes puts those ranges in the repository.
+
 When an AI agent opens a pull request, the description must mention the actual model, reasoning level, and harness that were used:
 
 Made with assistance of `<model>` `<reasoning level>`, `<harness>`
