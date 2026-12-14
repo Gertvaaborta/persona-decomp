@@ -1,6 +1,17 @@
 #include "types.h"
 #include "name.h"
 
+void func_80067C74(int x, int y, int w, int h, void *data) {
+    RECT rect;
+
+    rect.x = x;
+    rect.y = y;
+    rect.w = w;
+    rect.h = h;
+    func_8002D2E4(&rect, data);
+    func_8002D0BC(0);
+}
+
 void func_80067CB0(u_long *image, int arg1) {
     RECT rect;
     ImageInfo info;

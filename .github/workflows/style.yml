@@ -2,6 +2,7 @@ name: Style Check
 
 on:
   push:
+    branches: [main]
   pull_request:
 
 jobs:
@@ -9,16 +10,42 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Check clang-format
         run: |
-          dirs=()
-          for d in src include; do
-            [ -d "$d" ] && dirs+=("$d")
-          done
-          if [ "${#dirs[@]}" -gt 0 ]; then
-            mapfile -t files < <(find "${dirs[@]}" -type f \( -name '*.c' -o -name '*.h' \) | sort)
-            if [ "${#files[@]}" -gt 0 ]; then
-              clang-format --dry-run --Werror "${files[@]}"
+          files=()
+          full_scan=1
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            base="origin/${{ github.base_ref }}"
+            if ! git diff --name-only "$base...HEAD" | grep -Eq '^\.clang-format$'; then
+              full_scan=0
+              mapfile -t files < <(
+                git diff --name-only --diff-filter=ACMR "$base...HEAD" -- src include \
+                  | grep -E '\.(c|h)$' || true
+              )
+              if [ "${#files[@]}" -gt 0 ]; then
+                mapfile -t files < <(printf '%s\n' "${files[@]}" | sort)
+              fi
             fi
           fi
+
+          if [ "$full_scan" -eq 1 ]; then
+            dirs=()
+            for d in src include; do
+              [ -d "$d" ] && dirs+=("$d")
+            done
+            if [ "${#dirs[@]}" -gt 0 ]; then
+              mapfile -t files < <(find "${dirs[@]}" -type f \( -name '*.c' -o -name '*.h' \) | sort)
+            fi
+          fi
+
+          if [ "${#files[@]}" -eq 0 ]; then
+            echo "No C/H files to check."
+            exit 0
+          fi
+
+          echo "Checking ${#files[@]} file(s):"
+          printf '  %s\n' "${files[@]}"
+          clang-format --dry-run --Werror "${files[@]}"

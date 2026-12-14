@@ -21,11 +21,10 @@
       "base": "0x80065A84",
       "small_data": "G0",
       "sources": [
-        "src/func_800665B0.c",
-        "src/func_80066A24.c",
-        "src/func_80067340.c",
-        "src/func_80067420.c",
-        "src/func_80067CB0.c"
+        "src/name/name_8006657C.c",
+        "src/name/name_80066A24.c",
+        "src/name/name_80067340.c",
+        "src/name/name_gfx.c"
       ]
     }
   ]
