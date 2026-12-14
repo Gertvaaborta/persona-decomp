@@ -29,6 +29,8 @@ typedef struct ImageInfo {
     /* 0x18 */ u_long *clut;
 } ImageInfo;
 
+extern u_char D_800683AC;
+extern u_char D_800683AD;
 extern u_char D_800683AE;
 extern u_char D_800683AF;
 extern u_char D_800683B0;
@@ -37,6 +39,8 @@ extern u_short D_800683D4[];
 extern signed char D_800683E4[];
 extern u_char D_800683F0[];
 extern u_char D_800683F4[];
+extern u_long D_8006A00C;
+extern u_long D_8006A010;
 extern u_int D_8007A130;
 extern u_int D_8007A134;
 extern u_int D_8007A1B8[];
@@ -46,10 +50,13 @@ extern u_char D_8007A215[];
 extern u_char D_8007A24C[];
 extern NameSlot D_8007A7F8[];
 extern NameSlot D_8007A7FA[];
+extern u_long D_8007AEF8;
+extern u_long D_8007AEFC;
 extern short D_8007AEE4;
 extern u_short D_8007AF00;
 
 void func_8001D374(short arg0, short arg1, short arg2);
+int func_80025600(int arg0);
 void func_8002D0BC(int arg0);
 void func_8002D2E4(RECT *rect, void *data);
 void func_80034C50(u_long *src, ImageInfo *info);
@@ -62,7 +69,9 @@ void func_80066A24(void);
 void func_80066AD8(void);
 void func_80067340(u_char arg0);
 void func_80067420(void);
+void func_80067B54(void);
 void func_80067C74(int x, int y, int w, int h, void *data);
 void func_80067CB0(u_long *image, int arg1);
+void func_80067DB8(u_long *tim, short x, short y, short count);
 
 #endif /* INCLUDE_NAME_H */

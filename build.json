@@ -24,7 +24,9 @@
         "src/name/name_8006657C.c",
         "src/name/name_80066A24.c",
         "src/name/name_80067340.c",
-        "src/name/name_gfx.c"
+        "src/name/name_80067B54.c",
+        "src/name/name_gfx.c",
+        "src/name/name_80067DB8.c"
       ]
     }
   ]
