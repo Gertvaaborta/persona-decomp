@@ -9,7 +9,7 @@
 [atlas-badge]: https://img.shields.io/badge/atlas-lunavyqo.com-1460EE
 
 Byte-matching decompilation of *Revelations: Persona* / *Megami Ibunroku Persona* (PS1).
-Live progress atlas here[https://lunavyqo.com]
+
 > [!IMPORTANT]
 > **INDEPENDENT / NO-GPL CLEAN-ROOM PROJECT**
 >
