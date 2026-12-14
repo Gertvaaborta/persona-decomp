@@ -10,7 +10,40 @@
       "delinks": "config/slus_003.39.delinks.txt",
       "symbols": "config/slus_003.39.symbols.txt",
       "relocs": "config/slus_003.39.relocs.txt",
-      "sources": []
+      "sources": [
+        "src/slus/slus_800119AC.c",
+        "src/slus/slus_80021844.c",
+        "src/slus/slus_80023788.c"
+      ]
+    },
+    {
+      "name": "btlp",
+      "object": "extracted/files/BTLP.BIN",
+      "delinks": "config/btlp.delinks.txt",
+      "symbols": "config/btlp.symbols.txt",
+      "relocs": "config/btlp.relocs.txt",
+      "base": "0x80065A84",
+      "small_data": "G0",
+      "sources": [
+        "src/btlp/btlp_80067414.c",
+        "src/btlp/btlp_80067588.c",
+        "src/btlp/btlp_800676D0.c",
+        "src/btlp/btlp_80067864.c",
+        "src/btlp/btlp_80067968.c"
+      ]
+    },
+    {
+      "name": "casino",
+      "object": "extracted/files/CASINO.BIN",
+      "delinks": "config/casino.delinks.txt",
+      "symbols": "config/casino.symbols.txt",
+      "relocs": "config/casino.relocs.txt",
+      "base": "0x80065A84",
+      "small_data": "G0",
+      "sources": [
+        "src/casino/casino_800685B4.c",
+        "src/casino/casino_80068698.c"
+      ]
     },
     {
       "name": "name",

@@ -1,0 +1,12 @@
+#ifndef INCLUDE_CASINO_H
+#define INCLUDE_CASINO_H
+
+#include "types.h"
+
+void func_800685B4(void);
+void func_800685BC(void);
+void func_800685C4(void);
+void func_800685CC(void);
+void func_80068698(void);
+
+#endif /* INCLUDE_CASINO_H */

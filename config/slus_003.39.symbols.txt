@@ -1,4 +1,8 @@
+func_800119AC kind:function(size=0x8) addr:0x800119AC
 func_8001D374 kind:function(size=0xC4) addr:0x8001D374
+func_80021844 kind:function(size=0x8) addr:0x80021844
+func_8002184C kind:function(size=0x8) addr:0x8002184C
+func_80023788 kind:function(size=0x8) addr:0x80023788
 func_80025600 kind:function(size=0x30) addr:0x80025600
 func_8002D0BC kind:function(size=0x6C) addr:0x8002D0BC
 func_8002D2E4 kind:function(size=0x64) addr:0x8002D2E4

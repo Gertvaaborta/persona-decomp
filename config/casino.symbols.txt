@@ -1,0 +1,5 @@
+func_800685B4 kind:function(size=0x8) addr:0x800685B4
+func_800685BC kind:function(size=0x8) addr:0x800685BC
+func_800685C4 kind:function(size=0x8) addr:0x800685C4
+func_800685CC kind:function(size=0x8) addr:0x800685CC
+func_80068698 kind:function(size=0x8) addr:0x80068698
