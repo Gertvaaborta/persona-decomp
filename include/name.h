@@ -1,0 +1,59 @@
+#ifndef INCLUDE_NAME_H
+#define INCLUDE_NAME_H
+
+#include "types.h"
+
+typedef struct RECT {
+    /* 0x00 */ short x;
+    /* 0x02 */ short y;
+    /* 0x04 */ short w;
+    /* 0x06 */ short h;
+} RECT;
+
+typedef struct NameSlot {
+    /* 0x00 */ short value;
+    /* 0x02 */ u_char pad_02[34];
+} NameSlot;
+
+typedef struct ImageInfo {
+    /* 0x00 */ u_long flags;
+    /* 0x04 */ u_short x;
+    /* 0x06 */ u_short y;
+    /* 0x08 */ u_short w;
+    /* 0x0A */ u_short h;
+    /* 0x0C */ u_long *pixels;
+    /* 0x10 */ u_short clut_x;
+    /* 0x12 */ u_short clut_y;
+    /* 0x14 */ u_short clut_w;
+    /* 0x16 */ u_short clut_h;
+    /* 0x18 */ u_long *clut;
+} ImageInfo;
+
+extern u_char D_800683AF;
+extern u_char D_800683B0;
+extern u_short D_800683B4[][8];
+extern u_short D_800683D4[];
+extern signed char D_800683E4[];
+extern u_char D_800683F0[];
+extern u_char D_800683F4[];
+extern u_int D_8007A1CC;
+extern u_char D_8007A215[];
+extern u_char D_8007A24C[];
+extern NameSlot D_8007A7F8[];
+extern NameSlot D_8007A7FA[];
+extern short D_8007AEE4;
+extern u_short D_8007AF00;
+
+void func_8002D2E4(RECT *rect, void *data);
+void func_80034C50(u_long *src, ImageInfo *info);
+void func_800681A8(int arg0, void *arg1, int arg2);
+void func_800682AC(int arg0);
+
+int func_800665B0(void);
+void func_80066A24(void);
+void func_80067340(u_char arg0);
+void func_80067420(void);
+void func_80067C74(short x, short y, short w, short h, void *data);
+void func_80067CB0(u_long *image, int arg1);
+
+#endif /* INCLUDE_NAME_H */

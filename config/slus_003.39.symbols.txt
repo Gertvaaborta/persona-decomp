@@ -1,0 +1,2 @@
+func_8002D2E4 kind:function(size=0x64) addr:0x8002D2E4
+func_80034C50 kind:function(size=0xE4) addr:0x80034C50
