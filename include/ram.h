@@ -99,5 +99,20 @@ typedef struct UnkRec44 {
 /* Fixed non-linked high-RAM address outside DNG.BIN sections; func_8008CEA8 indexes
  * bytes at 0x801F256C via lui+lbu (compile-time constant, not a linker reloc). */
 #define D_801F256C ((u_char *)0x801F256C)
+/* Fixed non-linked 0x801F256C byte table. func_8007D45C indexes it with lui 0x801F
+ * plus lbu offset 0x256C (compile-time constant, not a linker reloc). */
+#define D_801F256C ((u_char *)0x801F256C)
+
+/* Fixed non-linked word at 0x801F2670. func_8008B264 loads it with lui 0x801F and
+ * lw offset 0x2670 (compile-time constant, not a linker reloc). */
+#define D_801F2670 ((int *)0x801F2670)
+
+/* Fixed non-linked bit table at 0x801F29C8. func_8009D00C and func_8009CFDC address
+ * it with lui 0x801F and a byte offset of 0x29C8 (compile-time constant, not a linker reloc). */
+#define D_801F29C8 ((u_char *)0x801F29C8)
+
+/* Fixed staging buffer at 0x800E0000, outside S2D.BIN's linked image. func_8009B860
+ * passes it as a file destination via lui 0x800E with no low half (not a linker reloc). */
+#define D_800E0000 ((void *)0x800E0000)
 
 #endif /* INCLUDE_RAM_H */

@@ -7,6 +7,7 @@ extern short D_8005FC80;
 extern int D_8004F6E0;
 extern char str_80010258[];
 extern int D_80057048;
+extern int D_80057050;
 
 void func_800119AC(void);
 int func_80011C38(char *arg0, void *arg1);
@@ -27,5 +28,7 @@ void func_800347FC(int arg0);
 void func_80034870(int arg0);
 void func_8003487C(int arg0);
 void func_80034888(int arg0);
+void func_80011C38(char *path, void *dest);
+void func_80015470(void);
 
 #endif /* INCLUDE_SLUS_H */
