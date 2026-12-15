@@ -270,6 +270,10 @@
         "src/btlp/btlp_8007B660.c",
         "src/btlp/btlp_800936E0.c",
         "src/btlp/btlp_800B7200.c"
+        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_80096620.c",
+        "src/btlp/btlp_800A985C.c",
+        "src/btlp/btlp_800AB8F8.c"
       ]
     },
     {

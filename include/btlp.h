@@ -755,4 +755,23 @@ void func_8007B660(u_char *arg0, u_char *arg1, int arg2);
 void func_800936E0(void *arg0, int arg1, int arg2);
 void func_800B7200(void *arg0);
 
+typedef struct BtlUnkEC {
+    /* 0x00 */ u_char pad_00[0x3E];
+    /* 0x3E */ u_char unk_3E;
+    /* 0x3F */ u_char pad_3F[0x0A];
+    /* 0x49 */ signed char unk_49;
+    /* 0x4A */ u_char pad_4A[0xA2];
+} BtlUnkEC;
+
+extern BtlUnkEC *D_800CEDC8;
+extern void *D_800D2398[];
+
+int func_80096620(void);
+void func_800C5D20(void *arg0, int arg1);
+void func_800C5DD0(void *arg0, int arg1);
+void func_800C5E08(void *arg0, int arg1);
+void func_800C5E38(void *arg0, int arg1);
+void func_800A985C(void *arg0);
+void func_800AB8F8(void);
+
 #endif /* INCLUDE_BTLP_H */

@@ -558,3 +558,12 @@ D_800EB9A0 kind:data(short[1]) addr:0x800EB9A0
 D_800EB9A4 kind:data(short[1]) addr:0x800EB9A4
 D_800EB9A8 kind:data(short[1]) addr:0x800EB9A8
 D_800F7218 kind:data(short[1]) addr:0x800F7218
+func_80096620 kind:function(size=0x50) addr:0x80096620
+func_800A985C kind:function(size=0x50) addr:0x800A985C
+func_800AB8F8 kind:function(size=0x50) addr:0x800AB8F8
+func_800C5D20 kind:function(size=0x44) addr:0x800C5D20
+func_800C5DD0 kind:function(size=0x38) addr:0x800C5DD0
+func_800C5E08 kind:function(size=0x30) addr:0x800C5E08
+func_800C5E38 kind:function(size=0x34) addr:0x800C5E38
+D_800CEDC8 kind:data(word[1]) addr:0x800CEDC8
+D_800D2398 kind:data(word[5]) addr:0x800D2398
