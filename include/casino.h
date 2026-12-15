@@ -34,4 +34,14 @@ void func_8008ED44(void);
 void func_80095158(void);
 int func_80092BD0(u_char arg0, int *arg1);
 
+extern u_char D_800AA264;
+extern u_char D_800AA278;
+extern int D_800AAC78;
+extern u_char D_800B1288;
+
+u_char func_800900A8(void);
+void func_8007EAE8(void);
+void func_8008DD4C(u_short *arg0, int arg1);
+void func_8008ED04(void);
+
 #endif /* INCLUDE_CASINO_H */

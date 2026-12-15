@@ -6,3 +6,17 @@ from:0x800686D8 kind:lo to:0x800AC4EC module:casino
 from:0x800686DC kind:jump to:0x800686FC module:casino
 from:0x800686E4 kind:jump to:0x80069850 module:casino
 from:0x8008369C kind:jump to:0x80083690 add:0x20 module:casino
+from:0x8007EAE8 kind:hi to:0x800AAC78 module:casino
+from:0x8007EAEC kind:lo to:0x800AAC78 module:casino
+from:0x8007EAFC kind:hi to:0x800B1288 module:casino
+from:0x8007EB00 kind:lo to:0x800B1288 module:casino
+from:0x8007EB08 kind:hi to:0x800AAC78 module:casino
+from:0x8007EB0C kind:lo to:0x800AAC78 module:casino
+from:0x8007EB14 kind:hi to:0x800AA264 module:casino
+from:0x8007EB18 kind:lo to:0x800AA264 module:casino
+from:0x8008DD78 kind:jump to:0x8008DD4C add:0x38 module:casino
+from:0x8008ED0C kind:jump to:0x800900A8 module:casino
+from:0x8008ED20 kind:hi to:0x800AAC78 module:casino
+from:0x8008ED24 kind:lo to:0x800AAC78 module:casino
+from:0x8008ED2C kind:hi to:0x800AA278 module:casino
+from:0x8008ED30 kind:lo to:0x800AA278 module:casino
