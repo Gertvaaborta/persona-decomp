@@ -199,7 +199,10 @@
       "sources": [
         "src/s2d/s2d_80068BEC.c",
         "src/s2d/s2d_80068F78.c",
+        "src/s2d/s2d_800672FC.c",
         "src/s2d/s2d_800692C8.c",
+        "src/s2d/s2d_80077624.c",
+        "src/s2d/s2d_8007D248.c",
         "src/s2d/s2d_800810CC.c",
         "src/s2d/s2d_80081E1C.c",
         "src/s2d/s2d_8009C8A0.c",
@@ -216,6 +219,10 @@
         "src/s2d/s2d_8008B188.c",
         "src/s2d/s2d_80099310.c",
         "src/s2d/s2d_8009AF14.c"
+        "src/s2d/s2d_8008B160.c",
+        "src/s2d/s2d_8008B240.c",
+        "src/s2d/s2d_800976E8.c",
+        "src/s2d/s2d_80098358.c"
       ]
     },
     {

@@ -45,10 +45,22 @@ extern S2dUnk14 D_800BACE4[16];
 
 void func_80068BEC(S2dUnk10 *arg0, int arg1, int arg2, int arg3, int arg4);
 void func_80068F78(int arg0);
+extern int D_800A6188;
+extern int D_800A6190;
+extern short D_800A619A;
+extern int D_800BB1B8;
+extern int D_800BB1EC;
+
+void func_800672FC(u_char arg0, u_char arg1);
 void func_800692C8(void);
 void func_800692D0(void);
 void func_800692D8(void);
+void func_80077624(short *arg0);
+void func_8007764C(short *arg0);
+void func_8007D248(void);
+void func_8007D270(void);
 void func_800810CC(void);
+void func_80081138(void);
 void func_80081E1C(void);
 void func_8009C8A0(void);
 u_short func_8009C9CC(void);
@@ -66,5 +78,9 @@ void func_8008B188(void);
 void func_80099310(int arg0, short arg1);
 void func_80099328(int arg0);
 void func_8009AF14(int arg0);
+void func_8008B160(void);
+void func_8008B240(void);
+void func_800976E8(void);
+void func_80098358(int *arg0, int *arg1, int arg2);
 
 #endif /* INCLUDE_S2D_H */

@@ -52,5 +52,25 @@
 /* Fixed non-linked bit table in the 0x801F0000 work region. BTLP func_80068BE0 loads
  * it with lui 0x801F / lbu lo 0x2A68 (absolute immediate, no reloc). */
 #define D_801F2A68 ((u_char *)0x801F2A68)
+/*
+ * 0x44-byte records at 0x800FC114. Past every linked overlay image (BTLP data ends
+ * at 0x800F85D0). func_800672FC stores a halfword at byte 0x24; the caller at
+ * 0x80081D68 uses the same stride for the halfword at byte 0x10.
+ */
+typedef struct UnkRec44 {
+    /* 0x00 */ u_char unk_00[0x24];
+    /* 0x24 */ short unk_24;
+    /* 0x26 */ u_char unk_26[0x1E];
+} UnkRec44;
+
+/* Fixed non-linked address. func_800672FC addresses element 0's halfword as
+ * lui 0x8010 / sh -0x3EC8 (0x800FC138), with no linker reloc. */
+#define D_800FC114 ((UnkRec44 *)0x800FC114)
+
+/* Fixed non-linked high-RAM byte. func_8008B160 loads it with lui 0x801F / lbu 0x2668. */
+#define D_801F2668 (*(u_char *)0x801F2668)
+
+/* Fixed non-linked high-RAM word. func_8008B240 builds 0x801F266C with lui/ori. */
+#define D_801F266C ((int *)0x801F266C)
 
 #endif /* INCLUDE_RAM_H */
