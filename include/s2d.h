@@ -192,5 +192,20 @@ void func_80081FB8(int arg0);
 void func_800949A4(int *arg0, int *arg1, int arg2);
 u_char *func_8009BDF8(u_char *arg0, u_short *arg1);
 void func_80084720(void);
+void func_800814A4(short arg0);
+void func_80081E1C(void);
+int func_800825CC(u_char arg0);
+void func_8009029C(short arg0, short arg1, int arg2);
+void func_80099D70(u_char *arg0, u_char *arg1);
+void func_80099DA0(u_char *arg0, u_char *arg1);
+
+extern int D_800A64A4;
+extern int D_800B2710;
+extern int D_800B2714;
+extern short D_800B4B24;
+extern short D_800B4B26;
+extern short D_800B4B28;
+extern short D_800B4B2A;
+extern int D_800B4B2C;
 
 #endif /* INCLUDE_S2D_H */

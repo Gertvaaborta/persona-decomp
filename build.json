@@ -493,6 +493,11 @@
         "src/s2d/s2d_800810CC.c",
         "src/s2d/s2d_80081E1C.c",
         "src/s2d/s2d_80084720.c"
+        "src/s2d/s2d_800814A4.c",
+        "src/s2d/s2d_80081E1C.c",
+        "src/s2d/s2d_800825CC.c",
+        "src/s2d/s2d_8009029C.c",
+        "src/s2d/s2d_80099DA0.c"
       ]
     },
     {

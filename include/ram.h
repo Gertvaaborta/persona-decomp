@@ -245,5 +245,8 @@ struct AdvUnk44;
 /* Fixed non-linked ADV work RAM. ADV.BIN materializes 0x801F297C with lui+ori and
  * indexes it as bytes (compile-time constant, not a linker reloc). */
 #define D_801F297C ((u_char *)0x801F297C)
+/* Fixed non-linked address outside S2D.BIN (linked image ends at 0x800BB244).
+ * func_800825CC loads 0x8010B34C via lui+ori (compile-time constant, not a linker reloc). */
+#define D_8010B34C ((u_char *)0x8010B34C)
 
 #endif /* INCLUDE_RAM_H */
