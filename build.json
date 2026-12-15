@@ -124,7 +124,9 @@
       "sources": [
         "src/s2d/s2d_800692C8.c",
         "src/s2d/s2d_800810CC.c",
-        "src/s2d/s2d_80081E1C.c"
+        "src/s2d/s2d_80081E1C.c",
+        "src/s2d/s2d_8009C8A0.c",
+        "src/s2d/s2d_8009C9CC.c"
       ]
     },
     {
