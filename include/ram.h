@@ -451,5 +451,10 @@ struct AdvUnk60;
 
 /* Fixed non-linked 0x801F2584 work RAM. func_80082614 loads it with lui+ori. */
 #define D_801F2584 ((u_char *)0x801F2584)
+/* Fixed non-linked work RAM above DNG.BIN's linked image (.data ends at 0x800A1F30).
+ * func_80090E8C materializes 0x800DC000 and 0x800DC008 with lui+ori, not a HI16/LO16 reloc. */
+#define D_800DC000 (*(u_long *)0x800DC000)
+#define D_800DC004 (*(u_long *)0x800DC004)
+#define D_800DC008 (*(u_long *)0x800DC008)
 
 #endif /* INCLUDE_RAM_H */

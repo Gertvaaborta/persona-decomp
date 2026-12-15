@@ -67,3 +67,12 @@ from:0x80092E44 kind:jump to:0x80092E84 module:dng
 from:0x80092E50 kind:jump to:0x80092E84 module:dng
 from:0x80092E5C kind:jump to:0x80092E84 module:dng
 from:0x80092E68 kind:jump to:0x80092E84 module:dng
+from:0x8007A678 kind:jump to:0x80086A74 module:dng
+from:0x8007A6A0 kind:jump to:0x800772D4 module:dng
+from:0x8007A6AC kind:jump to:0x800880EC module:dng
+from:0x8007A6B8 kind:jump to:0x8008A7CC module:dng
+from:0x8007D170 kind:jump to:0x80086A74 module:dng
+from:0x8007D198 kind:jump to:0x800772D4 module:dng
+from:0x8007D1A4 kind:jump to:0x800880EC module:dng
+from:0x8007D1B0 kind:jump to:0x8008A7CC module:dng
+from:0x80090EB4 kind:jump to:0x80025600 module:slus

@@ -516,6 +516,10 @@
         "src/dng/dng_80079204.c",
         "src/dng/dng_80092A9C.c",
         "src/dng/dng_80092E28.c"
+        "src/dng/dng_80079204.c",
+        "src/dng/dng_8007A670.c",
+        "src/dng/dng_8007D168.c",
+        "src/dng/dng_80090E8C.c"
       ]
     },
     {

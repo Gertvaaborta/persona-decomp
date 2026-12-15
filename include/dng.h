@@ -183,5 +183,18 @@ void func_80079214(void);
 int func_80091EA8(u_char arg0, u_char arg1);
 u_char func_80092008(void);
 u_char func_80092060(u_char arg0);
+int func_80025600(int arg0);
+
+void func_800772D4(short arg0, int arg1, int arg2, int arg3, u_char arg4, u_char arg5, u_short arg6,
+                   u_short arg7);
+void func_80079204(void);
+void func_8007920C(void);
+void func_80079214(void);
+void func_8007A670(void);
+void func_8007D168(void);
+void func_80086A74(void);
+void func_800880EC(int arg0, int arg1);
+void func_8008A7CC(u_char arg0, u_char arg1);
+void func_80090E8C(void);
 
 #endif /* INCLUDE_DNG_H */
