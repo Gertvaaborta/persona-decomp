@@ -19,3 +19,9 @@ src/btlp/btlp_800973A0.c:
     .text start:0x800973A0 end:0x800973D8
 src/btlp/btlp_80097ABC.c:
     .text start:0x80097ABC end:0x80097AC4
+src/btlp/btlp_8006CEE0.c:
+    .text start:0x8006CEE0 end:0x8006CEE8
+src/btlp/btlp_8006DBD0.c:
+    .text start:0x8006DBD0 end:0x8006DBD8
+src/btlp/btlp_80078FF8.c:
+    .text start:0x80078FF8 end:0x80079000

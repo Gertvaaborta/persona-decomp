@@ -19,3 +19,6 @@ func_800973C0 kind:function(size=0x8) addr:0x800973C0
 func_800973C8 kind:function(size=0x8) addr:0x800973C8
 func_800973D0 kind:function(size=0x8) addr:0x800973D0
 func_80097ABC kind:function(size=0x8) addr:0x80097ABC
+func_8006CEE0 kind:function(size=0x8) addr:0x8006CEE0
+func_8006DBD0 kind:function(size=0x8) addr:0x8006DBD0
+func_80078FF8 kind:function(size=0x8) addr:0x80078FF8

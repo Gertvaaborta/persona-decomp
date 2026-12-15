@@ -1,0 +1,5 @@
+.rodata start:0x80065A84 end:0x80066798 kind:rodata align:4
+.text start:0x80066798 end:0x8009DB24 kind:code align:4
+.data start:0x8009DB24 end:0x800BB244 kind:data align:4
+src/s2d/s2d_800692C8.c:
+    .text start:0x800692C8 end:0x800692E0

@@ -1,0 +1,3 @@
+func_80069B38 kind:function(size=0x8) addr:0x80069B38
+func_80069B40 kind:function(size=0x8) addr:0x80069B40
+func_80069B48 kind:function(size=0x8) addr:0x80069B48

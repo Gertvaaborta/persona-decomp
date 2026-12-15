@@ -4,6 +4,12 @@
 src/casino/casino_800685B4.c:
     .text start:0x800685B4 end:0x800685D4
 src/casino/casino_80068698.c:
-    .text start:0x80068698 end:0x800686A0
+    .text start:0x80068698 end:0x800686A8
+src/casino/casino_800686BC.c:
+    .text start:0x800686BC end:0x800686C4
+src/casino/casino_80069B04.c:
+    .text start:0x80069B04 end:0x80069B0C
+src/casino/casino_80073340.c:
+    .text start:0x80073340 end:0x80073348
 src/casino/casino_8007F074.c:
     .text start:0x8007F074 end:0x8007F080

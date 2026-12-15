@@ -37,6 +37,9 @@
         "src/btlp/btlp_800676D0.c",
         "src/btlp/btlp_80067864.c",
         "src/btlp/btlp_80067968.c",
+        "src/btlp/btlp_8006CEE0.c",
+        "src/btlp/btlp_8006DBD0.c",
+        "src/btlp/btlp_80078FF8.c",
         "src/btlp/btlp_800B8514.c",
         "src/btlp/btlp_80097284.c",
         "src/btlp/btlp_800973A0.c",
@@ -54,7 +57,46 @@
       "sources": [
         "src/casino/casino_800685B4.c",
         "src/casino/casino_80068698.c",
+        "src/casino/casino_800686BC.c",
+        "src/casino/casino_80069B04.c",
+        "src/casino/casino_80073340.c",
         "src/casino/casino_8007F074.c"
+      ]
+    },
+    {
+      "name": "adv",
+      "object": "extracted/files/ADV.BIN",
+      "delinks": "config/adv.delinks.txt",
+      "symbols": "config/adv.symbols.txt",
+      "relocs": "config/adv.relocs.txt",
+      "base": "0x80065A84",
+      "small_data": "G0",
+      "sources": [
+        "src/adv/adv_80069B38.c"
+      ]
+    },
+    {
+      "name": "dng",
+      "object": "extracted/files/DNG.BIN",
+      "delinks": "config/dng.delinks.txt",
+      "symbols": "config/dng.symbols.txt",
+      "relocs": "config/dng.relocs.txt",
+      "base": "0x80065A84",
+      "small_data": "G0",
+      "sources": [
+        "src/dng/dng_80079204.c"
+      ]
+    },
+    {
+      "name": "s2d",
+      "object": "extracted/files/S2D.BIN",
+      "delinks": "config/s2d.delinks.txt",
+      "symbols": "config/s2d.symbols.txt",
+      "relocs": "config/s2d.relocs.txt",
+      "base": "0x80065A84",
+      "small_data": "G0",
+      "sources": [
+        "src/s2d/s2d_800692C8.c"
       ]
     },
     {
