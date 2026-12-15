@@ -463,5 +463,14 @@ struct AdvUnk60;
 /* Fixed buffer outside every linked overlay section (past BTLP.BIN end 0x800F85D0).
  * S2D func_80084578 addresses 0x8010AE4C with lui+ori. Callers index it as u_short[0x17F]. */
 #define D_8010AE4C ((u_short *)0x8010AE4C)
+/* Fixed non-linked 0x801F2584 byte table. ADV.BIN loads it with lui+ori, not a reloc. */
+#define D_801F2584 ((u_char(*)[25])0x801F2584)
+
+/* Fixed non-linked 0x801F267C halfword table. ADV.BIN loads it with lui+ori, not a reloc. */
+#define D_801F267C ((u_short *)0x801F267C)
+
+/* Fixed 0x800EAE4C halfword table outside ADV.BIN's linked sections. ADV.BIN loads it
+ * with lui+ori (not a linker reloc). */
+#define D_800EAE4C ((u_short *)0x800EAE4C)
 
 #endif /* INCLUDE_RAM_H */

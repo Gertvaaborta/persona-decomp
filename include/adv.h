@@ -272,5 +272,14 @@ int func_800A3420(short arg0, short arg1);
 u_char func_800B19D4(u_char arg0, u_char arg1);
 u_char func_800B1A74(u_char arg0);
 void func_8008CDA0(void);
+void func_800678E4(short arg0, short arg1, short arg2, u_char arg3, u_char arg4, u_char arg5,
+                   u_short arg6, u_short arg7);
+void func_80077F88(void);
+void func_80079FE0(int arg0, int arg1);
+void func_8007BDEC(u_char arg0, u_char arg1);
+int func_8008DF94(u_char arg0, u_char arg1);
+int func_8008FF24(u_short arg0);
+int func_8008FF84(u_short arg0);
+void func_800A7CD0(void);
 
 #endif /* INCLUDE_ADV_H */
