@@ -76,3 +76,11 @@ from:0x800AC594 kind:jump to:0x800AC5D0 module:adv
 from:0x800AC5A0 kind:hi to:0x800BD018 module:adv
 from:0x800AC5A4 kind:lo to:0x800BD018 module:adv
 from:0x800AC5B8 kind:jump to:0x800693F4 module:adv
+from:0x80067988 kind:jump to:0x8001D964 module:slus
+from:0x80067998 kind:jump to:0x8001D304 module:slus
+from:0x800A6430 kind:hi to:0x800BD8A0 module:adv
+from:0x800A6434 kind:lo to:0x800BD8A0 module:adv
+from:0x800A6450 kind:jump to:0x800A6430 add:0x40 module:adv
+from:0x800A6458 kind:jump to:0x800A6480 module:adv
+from:0x800A6460 kind:jump to:0x800A6430 add:0x40 module:adv
+from:0x800A6468 kind:jump to:0x800A68DC module:adv

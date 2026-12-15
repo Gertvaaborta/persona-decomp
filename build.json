@@ -330,6 +330,7 @@
         "src/adv/adv_8006737C.c",
         "src/adv/adv_800676C4.c",
         "src/adv/adv_8006776C.c",
+        "src/adv/adv_80067964.c",
         "src/adv/adv_80069B38.c",
         "src/adv/adv_8007C2F4.c",
         "src/adv/adv_8007FCEC.c",
@@ -379,6 +380,7 @@
         "src/adv/adv_800AC588.c",
         "src/adv/adv_800B0DA0.c"
         "src/adv/adv_800B0FC8.c"
+        "src/adv/adv_800A6430.c"
       ]
     },
     {

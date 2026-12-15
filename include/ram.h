@@ -308,5 +308,8 @@ struct AdvUnk60;
 /* Fixed high-RAM records at 0x801F1C00. func_800B0FC8 addresses them with
  * lui 0x801F plus offset 0x1C0A, with no relocation. */
 #define D_801F1C00 ((struct AdvUnk60 *)0x801F1C00)
+/* Fixed non-linked high-RAM address outside SLUS_003.39 and ADV.BIN. ADV.BIN at
+ * 0x80067964 indexes shorts from 0x801F537C (two bytes before D_801F537E) via lui+ori. */
+#define D_801F537C ((short *)0x801F537C)
 
 #endif /* INCLUDE_RAM_H */

@@ -148,6 +148,12 @@ typedef struct AdvUnk60 {
 
 void func_8006776C(u_char arg0, u_char arg1);
 void func_800677BC(u_char arg0, u_char arg1);
+extern short D_800BD8A0;
+
+void func_8001D304(short arg0, u_char arg1, short arg2);
+void func_8001D964(short arg0);
+
+void func_80067964(u_short arg0);
 void func_80069B38(void);
 void func_80069B40(void);
 void func_80069B48(void);
@@ -203,5 +209,8 @@ short func_800AC5D0(short arg0);
 void func_800AC588(short arg0);
 int func_800B0DA0(u_char arg0);
 int func_800B0FC8(void);
+void func_800A6430(void);
+void func_800A6480(void);
+void func_800A68DC(void);
 
 #endif /* INCLUDE_ADV_H */
