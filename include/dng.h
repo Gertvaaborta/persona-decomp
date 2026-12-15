@@ -26,7 +26,6 @@ typedef struct DngUnk44 {
     /* 0x26 */ u_char unk_26[30];
 } DngUnk44;
 
-
 void func_800771FC(u_char arg0, u_char arg1);
 void func_80078B28(DngUnk10 *arg0, int arg1, int arg2, int arg3, int arg4);
 typedef struct DngPair8 {

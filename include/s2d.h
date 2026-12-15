@@ -3,7 +3,6 @@
 
 #include "types.h"
 
-
 typedef struct S2dHalfwords {
     /* 0x00 */ u_short unk_00;
     /* 0x02 */ u_short unk_02;
@@ -119,7 +118,6 @@ typedef struct S2dShort4 {
 
 extern S2dShort4 D_80066664;
 extern short D_800B2B1C;
-
 
 void func_8006725C(u_char arg0, int arg1);
 void func_800672AC(u_char arg0, int arg1);

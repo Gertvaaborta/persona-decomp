@@ -20,7 +20,6 @@ void func_800673D4(int arg0);
 void func_800673F4(int arg0);
 extern int D_800CE9F4;
 
-
 void func_800C1DE0(int arg0, int arg1);
 
 typedef struct BtlpUnk04 {
@@ -39,7 +38,6 @@ extern u_int D_800CF6EC[];
 extern short D_800EB928;
 extern short D_800EB92A;
 extern short D_800EB92C;
-
 
 extern u_char D_800EB280;
 extern u_char D_800EB284;
@@ -64,7 +62,6 @@ extern int D_800F7888[4];
 
 void func_8007DACC(void *arg0, int arg1);
 
-
 extern u_char D_800F6E68;
 
 void func_800C19BC(int arg0, int arg1);
@@ -75,13 +72,11 @@ typedef struct BtlpSlot {
     /* 0x3F */ u_char unk_3F[0xAD];
 } BtlpSlot;
 
-
 extern BtlpSlot D_8005F1D4[];
 extern int D_800EB5A8;
 extern u_char D_800CEA10;
 extern int D_800CEBB4;
 extern int D_800CEBB8;
-
 
 typedef struct Unk48 {
     /* 0x00 */ u_char pad_00[0x1C];
@@ -114,7 +109,6 @@ extern int D_800E20D0;
 extern int D_800E2230;
 extern void *D_800F6DFC;
 extern void *D_800F6E00;
-
 
 typedef struct UnkEC {
     /* 0x00 */ u_char unk_00;
@@ -207,7 +201,6 @@ typedef struct BtlSlot {
     /* 0xB7 */ u_char unk_B7;
     /* 0xB8 */ u_char pad_B8[0x34];
 } BtlSlot;
-
 
 typedef struct BtlFileEnt {
     /* 0x00 */ char name[24];
@@ -405,7 +398,6 @@ void func_8008CA2C(UnkBtlp *arg0);
 void func_80081CF4(void);
 void func_80097274(int arg0, u_char *arg1);
 void func_8009727C(int arg0, u_char *arg1);
-
 
 void func_800AD090(void);
 UnkBtlp827EC *func_800827EC(UnkBtlp827EC *arg0);
@@ -652,7 +644,6 @@ extern void *D_800F6DEC;
 extern void *D_800F6E20;
 extern void *D_800F6E2C;
 
-
 void func_8007F240(void);
 void func_800AAD3C(void);
 void func_800AAD9C(void);
@@ -661,7 +652,6 @@ void func_800AB160(void);
 void func_800ABA84(void);
 void func_800ABAEC(void);
 void func_800ABB4C(void);
-
 
 void func_800BB5EC(int arg0);
 
@@ -673,7 +663,6 @@ void func_800BC300(void);
 void func_800BD3E0(void);
 void func_800BDF34(void);
 void func_800BE4EC(void);
-
 
 void func_800BE514(void);
 void func_800BE53C(void);
@@ -708,7 +697,6 @@ extern int D_800F6E1C;
 extern int D_800F6E24;
 extern int D_800F6E28;
 extern int D_800F6E34;
-
 
 void func_800AAD64(void);
 void func_800AAE58(void);
@@ -754,7 +742,6 @@ typedef struct BtlRoster {
     /* 0x00 */ u_char id;
     /* 0x01 */ u_char pad_01[0xEB];
 } BtlRoster;
-
 
 extern BtlSlot D_8005ED98[];
 

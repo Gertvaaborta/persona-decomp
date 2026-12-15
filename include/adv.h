@@ -3,7 +3,6 @@
 
 #include "types.h"
 
-
 typedef struct AdvUnk20 {
     /* 0x00 */ int unk_00;
     /* 0x04 */ int unk_04;
@@ -13,7 +12,6 @@ typedef struct AdvUnk20 {
     /* 0x10 */ short unk_10;
     /* 0x12 */ short unk_12;
 } AdvUnk20;
-
 
 void func_800697F0(int arg0);
 typedef struct AdvActor {
@@ -72,7 +70,6 @@ typedef struct AdvUnk10 {
     /* 0x0E */ short unk_0E;
 } AdvUnk10;
 
-
 extern AdvUnk44 *D_800BD0F0;
 
 u_char func_800AC3A8(u_char arg0);
@@ -90,7 +87,6 @@ extern u_short D_800EB680;
 extern u_short D_800EB684;
 
 void func_800693F4(int *arg0, int arg1, int arg2, int arg3, int arg4);
-
 
 void func_8006776C(u_char arg0, u_char arg1);
 void func_800677BC(u_char arg0, u_char arg1);
