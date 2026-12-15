@@ -290,5 +290,23 @@ struct S2dSlot;
 /* Fixed work RAM past every linked section (S2D data ends 0x800BB244, BTLP data ends
  * 0x800F85D0). S2D at 0x80066EA4 and 0x8006725C fold 0x800FC10C with lui/addu and no reloc. */
 #define D_800FC10C ((struct S2dSlot *)0x800FC10C)
+ * Fixed work RAM outside every linked module image. Overlays address it with
+ * absolute lui immediates (compile-time constants, not linker relocations).
+ */
+
+struct AdvUnk44;
+struct AdvUnk60;
+
+/* Fixed non-linked high-RAM address outside SLUS_003.39 and NAME.BIN; SLUS_003.39
+ * at 0x80015A0C loads 0x801F537E via lui+ori (compile-time constant, not a linker reloc). */
+#define D_801F537E ((short *)0x801F537E)
+
+/* 0x800DC10C sits past ADV.BIN's linked image (ends 0x800BDE74). func_8006776C
+ * addresses its fields with lui 0x800E plus a negative offset, with no relocation. */
+#define D_800DC10C ((struct AdvUnk44 *)0x800DC10C)
+
+/* Fixed high-RAM records at 0x801F1C00. func_800B0FC8 addresses them with
+ * lui 0x801F plus offset 0x1C0A, with no relocation. */
+#define D_801F1C00 ((struct AdvUnk60 *)0x801F1C00)
 
 #endif /* INCLUDE_RAM_H */
