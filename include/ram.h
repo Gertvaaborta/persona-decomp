@@ -173,5 +173,20 @@ typedef struct UnkRec44 {
 /* Fixed non-linked ADV.BIN work RAM. func_800B0DE8 stores a byte into 0x801F297C
  * with lui+sb (compile-time constant, not a linker reloc). */
 #define D_801F297C ((u_char *)0x801F297C)
+/* Fixed non-linked high-RAM byte table. S2D func_80080F28 indexes it by a u_char
+ * (lui 0x801F + lbu 0x256C, not a linker reloc). */
+#define D_801F256C ((u_char *)0x801F256C)
+
+/* Fixed non-linked high-RAM bytes, stride 0x60. S2D func_80080F28 reads
+ * 0x801F1C15 + id * 0x60 (lui 0x801F + lbu 0x1C15). */
+#define D_801F1C15 ((u_char *)0x801F1C15)
+
+/* Fixed non-linked high-RAM digit. S2D func_8009B48C and func_8009B524 add 0x30
+ * (lui 0x801F + lbu 0x5350). */
+#define D_801F5350 (*(u_char *)0x801F5350)
+
+/* Fixed file-load buffer outside the S2D image, which ends at 0x800BB244.
+ * func_8009B48C and func_8009B524 pass it as lui 0x800D with no %lo addiu. */
+#define D_800D0000 ((void *)0x800D0000)
 
 #endif /* INCLUDE_RAM_H */

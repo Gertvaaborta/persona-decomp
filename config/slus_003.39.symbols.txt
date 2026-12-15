@@ -27,6 +27,7 @@ func_8003404C kind:function(size=0x78) addr:0x8003404C
 D_8005F1D4 kind:bss(size=2124) addr:0x8005F1D4
 func_80025600 kind:function(size=0x30) addr:0x80025600
 func_8002D0BC kind:function(size=0x6C) addr:0x8002D0BC
+func_80011C38 kind:function(size=0xB8) addr:0x80011C38
 func_8002D2E4 kind:function(size=0x64) addr:0x8002D2E4
 func_80034C50 kind:function(size=0xE4) addr:0x80034C50
 func_80011C38 kind:function(size=0xB8) addr:0x80011C38

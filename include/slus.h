@@ -35,4 +35,6 @@ void func_80016044(void);
 int func_80025650(int arg0);
 void func_8004185C(int arg0);
 
+void func_80011C38(char *path, void *dest);
+
 #endif /* INCLUDE_SLUS_H */
