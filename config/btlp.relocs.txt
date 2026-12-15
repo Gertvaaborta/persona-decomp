@@ -109,3 +109,11 @@ from:0x800C072C kind:jump to:0x800C0428 module:btlp
 from:0x800C074C kind:jump to:0x800C0560 module:btlp
 from:0x800C076C kind:jump to:0x800C0428 module:btlp
 from:0x800C078C kind:jump to:0x800C0560 module:btlp
+from:0x800C07AC kind:jump to:0x800C0428 module:btlp
+from:0x800C07CC kind:jump to:0x800C0560 module:btlp
+from:0x800C085C kind:jump to:0x800C0428 module:btlp
+from:0x800C087C kind:jump to:0x800C0560 module:btlp
+from:0x800C0EB0 kind:jump to:0x800C1C0C module:btlp
+from:0x800C0ED0 kind:jump to:0x800C1C0C module:btlp
+from:0x800C0F18 kind:jump to:0x800C1C0C module:btlp
+from:0x800C0F38 kind:jump to:0x800C1C0C module:btlp
