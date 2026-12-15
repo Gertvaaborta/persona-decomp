@@ -137,5 +137,12 @@ typedef struct UnkRec44 {
 /* Fixed non-linked high-RAM address outside BTLP.BIN; func_80075610 at 0x80075610
  * loads 0x801F297C via lui+ori (3C04801F / 3484297C), not a HI/LO linker reloc. */
 #define D_801F297C ((u_char *)0x801F297C)
+/* Fixed non-linked work RAM outside S2D.BIN (linked image ends at 0x800BB244).
+ * func_800671B4 / func_800671EC / func_80067224 load 0x800FC00C via lui+ori, no reloc. */
+#define D_800FC00C (*(u_char *)0x800FC00C)
+
+/* Fixed non-linked 0x800FD650 table. Records are 0x24 bytes; func_800671B4 clears
+ * the three bytes at offset 0x10. 0x800FD660 in other code is that field, not the base. */
+#define D_800FD650 ((u_char *)0x800FD650)
 
 #endif /* INCLUDE_RAM_H */

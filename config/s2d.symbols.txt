@@ -93,3 +93,15 @@ D_800B2144 kind:data(word[1]) addr:0x800B2144
 D_800B7B68 kind:data(word[1]) addr:0x800B7B68
 D_800B7B6C kind:data(word[1]) addr:0x800B7B6C
 D_800B7B70 kind:data(word[1]) addr:0x800B7B70
+func_800671B4 kind:function(size=0x38) addr:0x800671B4
+func_800671EC kind:function(size=0x38) addr:0x800671EC
+func_80067224 kind:function(size=0x38) addr:0x80067224
+func_80068F78 kind:function(size=0x24) addr:0x80068F78
+func_80068F9C kind:function(size=0x38) addr:0x80068F9C
+func_8007B360 kind:function(size=0x38) addr:0x8007B360
+func_80082374 kind:function(size=0xEC) addr:0x80082374
+func_80082460 kind:function(size=0x38) addr:0x80082460
+func_80082568 kind:function(size=0x64) addr:0x80082568
+func_80082824 kind:function(size=0x110) addr:0x80082824
+func_80082D5C kind:function(size=0x90) addr:0x80082D5C
+func_800846C4 kind:function(size=0x38) addr:0x800846C4
