@@ -335,5 +335,9 @@ typedef struct Unk801F1C00 {
  * neighbors address 5 slots of 0x60 with lui 0x801F / lbu 0x1C0A (compile-time
  * constant, not a linker reloc). */
 #define D_801F1C00 ((Unk801F1C00 *)0x801F1C00)
+/* 0x17F-entry u_short table outside ADV.BIN (data ends 0x800BDE74). Callers load
+ * 0x800EAE4C with lui+ori, and indexed loads add the index first, so the address is a
+ * compile-time constant rather than a linker symbol. */
+#define D_800EAE4C ((u_short *)0x800EAE4C)
 
 #endif /* INCLUDE_RAM_H */

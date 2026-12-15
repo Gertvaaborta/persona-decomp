@@ -97,3 +97,9 @@ from:0x800AC810 kind:jump to:0x800673B4 module:adv
 from:0x800AC818 kind:jump to:0x800673B4 module:adv
 from:0x800AC820 kind:jump to:0x800673B4 module:adv
 from:0x800AC828 kind:jump to:0x800673B4 module:adv
+from:0x8006C2B4 kind:jump to:0x8007ECA4 module:adv
+from:0x8007C5C0 kind:jump to:0x8007C590 add:0x3C module:adv
+from:0x8007C614 kind:jump to:0x8007C5E4 add:0x3C module:adv
+from:0x8008C518 kind:jump to:0x800340C4 module:slus
+from:0x8008C544 kind:jump to:0x80034D54 module:slus
+from:0x8008C54C kind:jump to:0x80033F24 module:slus

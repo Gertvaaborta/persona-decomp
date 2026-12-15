@@ -46,6 +46,8 @@ void func_8002A468(int arg0);
 int func_8003300C(void);
 void func_80033F34(int arg0, int arg1, int arg2, int arg3);
 void func_800347FC(int arg0);
+void func_80033F24(int arg0);
+void func_800340C4(int arg0);
 void func_80034870(int arg0);
 void func_8003487C(int arg0);
 void func_80034888(int arg0);
@@ -57,5 +59,6 @@ int func_80025650(int arg0);
 void func_8004185C(int arg0);
 
 void func_80011C38(char *path, void *dest);
+void func_80034D54(int *arg0);
 
 #endif /* INCLUDE_SLUS_H */
