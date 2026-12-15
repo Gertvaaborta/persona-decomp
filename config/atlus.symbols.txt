@@ -1,1 +1,2 @@
+func_80081888 kind:function(size=0x8) addr:0x80081888
 func_80081A00 kind:function(size=0xC) addr:0x80081A00

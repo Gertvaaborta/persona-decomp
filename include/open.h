@@ -3,6 +3,7 @@
 
 #include "types.h"
 
+void func_800898BC(void);
 u_short func_80089C80(u_short *arg0);
 void func_8009C27C(void);
 void func_8009A338(void);

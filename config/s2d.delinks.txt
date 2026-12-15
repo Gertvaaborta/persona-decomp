@@ -3,3 +3,7 @@
 .data start:0x8009DB24 end:0x800BB244 kind:data align:4
 src/s2d/s2d_800692C8.c:
     .text start:0x800692C8 end:0x800692E0
+src/s2d/s2d_800810CC.c:
+    .text start:0x800810CC end:0x800810D4
+src/s2d/s2d_80081E1C.c:
+    .text start:0x80081E1C end:0x80081E24

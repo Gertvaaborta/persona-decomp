@@ -1,6 +1,8 @@
 .rodata start:0x80080000 end:0x80080EB0 kind:rodata align:4
 .text start:0x80080EB0 end:0x800A0B20 kind:code align:4
 .data start:0x800A0B20 end:0x800B4800 kind:data align:4
+src/exe/open/open_800898BC.c:
+    .text start:0x800898BC end:0x800898C4
 src/exe/open/open_80089C80.c:
     .text start:0x80089C80 end:0x80089C8C
 src/exe/open/open_8009C27C.c:

@@ -8,10 +8,15 @@ void func_800685BC(void);
 void func_800685C4(void);
 void func_800685CC(void);
 void func_80068698(void);
+void func_8007F074(u_char *arg0);
 void func_800686A0(void);
 void func_800686BC(void);
 void func_80069B04(void);
 void func_80073340(void);
-void func_8007F074(u_char *arg0);
+void func_80079834(void);
+void func_8007983C(void);
+void func_800798C0(void);
+void func_80085134(void);
+void func_8008A81C(void);
 
 #endif /* INCLUDE_CASINO_H */

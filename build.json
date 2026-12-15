@@ -37,10 +37,11 @@
         "src/btlp/btlp_800676D0.c",
         "src/btlp/btlp_80067864.c",
         "src/btlp/btlp_80067968.c",
+        "src/btlp/btlp_800B8514.c",
         "src/btlp/btlp_8006CEE0.c",
         "src/btlp/btlp_8006DBD0.c",
         "src/btlp/btlp_80078FF8.c",
-        "src/btlp/btlp_800B8514.c",
+        "src/btlp/btlp_80081CF4.c",
         "src/btlp/btlp_80097284.c",
         "src/btlp/btlp_800973A0.c",
         "src/btlp/btlp_80097ABC.c"
@@ -57,10 +58,14 @@
       "sources": [
         "src/casino/casino_800685B4.c",
         "src/casino/casino_80068698.c",
+        "src/casino/casino_8007F074.c",
         "src/casino/casino_800686BC.c",
         "src/casino/casino_80069B04.c",
         "src/casino/casino_80073340.c",
-        "src/casino/casino_8007F074.c"
+        "src/casino/casino_80079834.c",
+        "src/casino/casino_800798C0.c",
+        "src/casino/casino_80085134.c",
+        "src/casino/casino_8008A81C.c"
       ]
     },
     {
@@ -72,7 +77,11 @@
       "base": "0x80065A84",
       "small_data": "G0",
       "sources": [
-        "src/adv/adv_80069B38.c"
+        "src/adv/adv_80069B38.c",
+        "src/adv/adv_80084BE8.c",
+        "src/adv/adv_80087F00.c",
+        "src/adv/adv_8008A354.c",
+        "src/adv/adv_8008C988.c"
       ]
     },
     {
@@ -96,7 +105,9 @@
       "base": "0x80065A84",
       "small_data": "G0",
       "sources": [
-        "src/s2d/s2d_800692C8.c"
+        "src/s2d/s2d_800692C8.c",
+        "src/s2d/s2d_800810CC.c",
+        "src/s2d/s2d_80081E1C.c"
       ]
     },
     {
@@ -123,6 +134,7 @@
       "symbols": "config/atlus.symbols.txt",
       "relocs": "config/atlus.relocs.txt",
       "sources": [
+        "src/exe/atlus/atlus_80081888.c",
         "src/exe/atlus/atlus_80081A00.c"
       ]
     },
@@ -133,6 +145,7 @@
       "symbols": "config/end.symbols.txt",
       "relocs": "config/end.relocs.txt",
       "sources": [
+        "src/exe/end/end_80083130.c",
         "src/exe/end/end_800832A8.c",
         "src/exe/end/end_8009588C.c"
       ]
@@ -144,6 +157,7 @@
       "symbols": "config/movie.symbols.txt",
       "relocs": "config/movie.relocs.txt",
       "sources": [
+        "src/exe/movie/movie_80081764.c",
         "src/exe/movie/movie_800818DC.c"
       ]
     },
@@ -154,6 +168,7 @@
       "symbols": "config/open.symbols.txt",
       "relocs": "config/open.relocs.txt",
       "sources": [
+        "src/exe/open/open_800898BC.c",
         "src/exe/open/open_80089C80.c",
         "src/exe/open/open_8009C27C.c",
         "src/exe/open/open_8009A338.c"
