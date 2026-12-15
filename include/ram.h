@@ -420,5 +420,11 @@ typedef struct S2dUnk44 {
 
 /* Fixed non-linked 0x801F15FA byte. ADV stores 1 here with lui+sb. */
 #define D_801F15FA (*(u_char *)0x801F15FA)
+struct AdvUnk60;
+
+/* Fixed non-linked high-RAM address outside every linked section. ADV.BIN
+ * func_800B19D4 and func_800B1A74 materialize 0x801F1BCC with lui+ori, and callers
+ * step the same table by 0x60. Compile-time constant, not a linker reloc. */
+#define D_801F1BCC ((struct AdvUnk60 *)0x801F1BCC)
 
 #endif /* INCLUDE_RAM_H */

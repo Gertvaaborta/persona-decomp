@@ -113,3 +113,10 @@ from:0x8008EB40 kind:jump to:0x8008EB80 module:adv
 from:0x8008EB4C kind:jump to:0x8008EB80 module:adv
 from:0x8008EB58 kind:jump to:0x8008EB80 module:adv
 from:0x8008EB64 kind:jump to:0x8008EB80 module:adv
+from:0x8008EEC0 kind:jump to:0x8008EF0C module:adv
+from:0x8008EECC kind:jump to:0x8008EF0C module:adv
+from:0x8008EED8 kind:jump to:0x8008EF0C module:adv
+from:0x8008EEE4 kind:jump to:0x8008EF0C module:adv
+from:0x8008EEF0 kind:jump to:0x8008EF0C module:adv
+from:0x800A3444 kind:hi to:0x8004B6D4 module:slus
+from:0x800A3448 kind:lo to:0x8004B6D4 module:slus

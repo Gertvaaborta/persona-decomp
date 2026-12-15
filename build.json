@@ -431,6 +431,10 @@
         "src/adv/adv_8008DE94.c",
         "src/adv/adv_8008DFF4.c"
         "src/adv/adv_8008EB24.c"
+        "src/adv/adv_8008EEB0.c",
+        "src/adv/adv_800A3420.c",
+        "src/adv/adv_800B19D4.c",
+        "src/adv/adv_800B1A74.c"
       ]
     },
     {

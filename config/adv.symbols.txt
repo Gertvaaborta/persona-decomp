@@ -133,3 +133,8 @@ func_8008E04C kind:function(size=0x158) addr:0x8008E04C
 func_8008EB24 kind:function(size=0x5C) addr:0x8008EB24
 func_8008EB80 kind:function(size=0x330) addr:0x8008EB80
 D_800BD134 kind:data(short[1]) addr:0x800BD134
+func_8008EEB0 kind:function(size=0x5C) addr:0x8008EEB0
+func_8008EF0C kind:function(size=0x120) addr:0x8008EF0C
+func_800A3420 kind:function(size=0x5C) addr:0x800A3420
+func_800B19D4 kind:function(size=0x5C) addr:0x800B19D4
+func_800B1A74 kind:function(size=0x5C) addr:0x800B1A74
