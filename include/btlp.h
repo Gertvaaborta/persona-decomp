@@ -16,6 +16,16 @@ extern int D_800CEBA0;
 extern int D_800CEBB8;
 extern u_char D_800CEC3E;
 extern short D_800CEDBA;
+extern int D_800CD8A0;
+extern u_char D_800CD8A6;
+extern u_char D_800CD8A7;
+extern int D_800CD90C;
+extern int D_800CE9AC;
+extern int D_800CE9B0;
+extern short D_800CEDBA;
+extern int D_800EB888;
+extern short D_800EB9AE;
+extern int D_800EB9C0;
 
 void func_80067414(void);
 void func_80067588(void);
@@ -58,5 +68,13 @@ int func_8007CDA0(void);
 int func_8007D734(void);
 int func_8007DD88(void);
 int func_8007E2B0(void);
+void func_800774B8(void);
+void func_800774CC(void);
+void func_800774E0(int arg0, int arg1);
+void func_8007761C(void);
+void func_80078244(void);
+void func_80078F48(void);
+void func_8007D71C(int arg0, int arg1);
+void func_800807D8(void);
 
 #endif /* INCLUDE_BTLP_H */
