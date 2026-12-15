@@ -138,6 +138,13 @@
         "src/s2d/s2d_80081E1C.c",
         "src/s2d/s2d_8009C8A0.c",
         "src/s2d/s2d_8009C9CC.c"
+        "src/s2d/s2d_80084A1C.c",
+        "src/s2d/s2d_8008B064.c",
+        "src/s2d/s2d_8008B148.c",
+        "src/s2d/s2d_8008B290.c",
+        "src/s2d/s2d_80094CF8.c",
+        "src/s2d/s2d_8009C13C.c",
+        "src/s2d/s2d_8009C88C.c"
       ]
     },
     {
