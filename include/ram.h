@@ -366,5 +366,25 @@ typedef struct DngRecord {
 #define D_80152400 (*(int *)0x80152400)
 #define D_80152404 (*(int *)0x80152404)
 #define D_80152408 (*(int *)0x80152408)
+/*
+ * ADV.BIN's linked image ends at 0x800BDE74. These addresses are work RAM past that image.
+ * The retail instructions are lui/ori or lui/addu immediates, not linker relocs.
+ */
+typedef struct AdvUnk44 {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ int unk_04;
+    /* 0x08 */ u_int unk_08;
+    /* 0x0C */ int unk_0C;
+    /* 0x10 */ int unk_10;
+    /* 0x14 */ short unk_14;
+    /* 0x16 */ short unk_16;
+    /* 0x18 */ u_char pad_18[0x2C];
+} AdvUnk44;
+
+/* Fixed non-linked work RAM. func_8006766C folds field addresses to 0x800DC114. */
+#define D_800DC10C ((AdvUnk44 *)0x800DC10C)
+
+/* Fixed non-linked work RAM. func_8008DE94 materializes 0x800EB380 with lui+ori. */
+#define D_800EB380 ((u_char *)0x800EB380)
 
 #endif /* INCLUDE_RAM_H */
