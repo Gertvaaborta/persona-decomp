@@ -172,6 +172,17 @@ extern u_char D_800CCFA6;
 extern u_char D_800EB294;
 extern Unk48 D_800EB358[3];
 extern u_short D_800F732E;
+typedef struct UnkEC {
+    /* 0x00 */ u_char unk_00;
+    /* 0x01 */ u_char unk_01[0xEB];
+} UnkEC;
+
+typedef struct UnkECBytes {
+    /* 0x00 */ u_char unk_00[0xEC];
+} UnkECBytes;
+
+extern UnkEC D_8005ED8F[];
+extern UnkECBytes D_8005ED90[];
 
 void func_80067414(void);
 void func_8006744C(int arg0, int arg1, int arg2);
@@ -684,5 +695,29 @@ void func_800B9C78(void);
 extern u_short D_800CEA68;
 extern u_char D_800CEA6A;
 extern u_char D_800CEE20;
+
+extern void *D_800F6EA8;
+extern void *D_800F8480;
+extern void *D_800F6F0C;
+extern void *D_800F7D5C;
+extern void *D_800F71C8;
+extern u_char D_800E2190[4];
+extern u_char D_800D256C[16];
+extern short D_800D1F04;
+extern u_char D_800CEE3B;
+extern u_char D_800CEE3C;
+extern u_char D_800CEE3D;
+
+void func_80082670(void *arg0);
+void *func_800A96D4(void *arg0, void *arg1);
+void func_800ACBF4(void *arg0);
+void func_800C18B4(int arg0, int arg1, int arg2, int arg3);
+void func_800C1C0C(int arg0);
+void func_800C5D20(void *arg0, int arg1);
+
+void func_800AC220(void);
+void func_800ACB84(void);
+int func_800AE3C0(int arg0);
+void func_800B8A50(void);
 
 #endif /* INCLUDE_BTLP_H */
