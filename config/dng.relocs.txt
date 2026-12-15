@@ -76,3 +76,5 @@ from:0x8007D198 kind:jump to:0x800772D4 module:dng
 from:0x8007D1A4 kind:jump to:0x800880EC module:dng
 from:0x8007D1B0 kind:jump to:0x8008A7CC module:dng
 from:0x80090EB4 kind:jump to:0x80025600 module:slus
+from:0x80093ED0 kind:jump to:0x80093E9C add:0x58 module:dng
+from:0x80093F30 kind:jump to:0x80093EFC add:0x58 module:dng

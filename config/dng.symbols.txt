@@ -125,3 +125,6 @@ func_80086A74 kind:function(size=0xF8) addr:0x80086A74
 func_800880EC kind:function(size=0x330) addr:0x800880EC
 func_8008A7CC kind:function(size=0x10C) addr:0x8008A7CC
 func_80090E8C kind:function(size=0x60) addr:0x80090E8C
+func_80091FA8 kind:function(size=0x60) addr:0x80091FA8
+func_80093E9C kind:function(size=0x60) addr:0x80093E9C
+func_80093EFC kind:function(size=0x60) addr:0x80093EFC

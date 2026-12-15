@@ -12,6 +12,8 @@
  *
  * 0x801F0000-0x801FFFFF is shared by SLUS_003.39 and the overlays.
  * 0x800C0000-0x800EFFFF sits past ADV.BIN's linked image (data ends at 0x800BDE74).
+ * Fixed work RAM outside every linked module section. Overlays materialize these
+ * with lui+ori. They are not linker symbols.
  */
 
 #define D_801F537E ((short *)0x801F537E)
@@ -471,6 +473,14 @@ struct AdvUnk60;
 
 /* Fixed 0x800EAE4C halfword table outside ADV.BIN's linked sections. ADV.BIN loads it
  * with lui+ori (not a linker reloc). */
+/* DNG.BIN func_80091FA8 materializes 0x801F2584 with lui+ori. 25-byte rows. */
+#define D_801F2584 ((u_char *)0x801F2584)
+
+/* DNG.BIN func_80093E9C materializes 0x801F267C with lui+ori. 383 u_shorts. */
+#define D_801F267C ((u_short *)0x801F267C)
+
+/* DNG.BIN func_80093EFC materializes 0x800EAE4C with lui+ori. Past the DNG image
+ * (data ends at 0x800A1F30); same 383-entry u_short table shape as D_801F267C. */
 #define D_800EAE4C ((u_short *)0x800EAE4C)
 
 #endif /* INCLUDE_RAM_H */

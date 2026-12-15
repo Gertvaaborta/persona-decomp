@@ -196,5 +196,8 @@ void func_80086A74(void);
 void func_800880EC(int arg0, int arg1);
 void func_8008A7CC(u_char arg0, u_char arg1);
 void func_80090E8C(void);
+int func_80091FA8(u_char arg0, u_char arg1);
+int func_80093E9C(u_short arg0);
+int func_80093EFC(u_short arg0);
 
 #endif /* INCLUDE_DNG_H */
