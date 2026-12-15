@@ -539,7 +539,10 @@
       "symbols": "config/end.symbols.txt",
       "relocs": "config/end.relocs.txt",
       "sources": [
+        "src/exe/end/end_80082CBC.c",
+        "src/exe/end/end_800830B0.c",
         "src/exe/end/end_80083130.c",
+        "src/exe/end/end_80083148.c",
         "src/exe/end/end_800832A8.c",
         "src/exe/end/end_80083330.c",
         "src/exe/end/end_8009588C.c"

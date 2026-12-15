@@ -6,6 +6,41 @@
 void func_80083568(u_long *arg0, int arg1);
 void func_800835F8(void);
 
+typedef struct Unk80082CBC {
+    /* 0x00 */ u_char *unk_00;
+    /* 0x04 */ u_char *unk_04;
+    /* 0x08 */ int unk_08;
+    /* 0x0C */ u_char *unk_0C;
+    /* 0x10 */ short unk_10;
+    /* 0x12 */ short unk_12;
+    /* 0x14 */ short unk_14;
+    /* 0x16 */ short unk_16;
+    /* 0x18 */ short unk_18;
+    /* 0x1A */ short unk_1A;
+    /* 0x1C */ short unk_1C;
+    /* 0x1E */ short unk_1E;
+    /* 0x20 */ int unk_20;
+    /* 0x24 */ short unk_24;
+    /* 0x26 */ short unk_26;
+    /* 0x28 */ short unk_28;
+    /* 0x2A */ short unk_2A;
+    /* 0x2C */ int unk_2C;
+} Unk80082CBC;
+
+extern u_char D_800ADF6C[];
+extern u_char D_800D5F6C[];
+extern u_char D_800FDF6C[];
+
+int func_80088DDC(int arg0, u_char *arg1, u_char *arg2);
+int func_8008B72C(int arg0, u_char *arg1, int arg2);
+int func_8008B918(int arg0);
+void func_8008CBB8(void);
+void func_800833D8(int arg0);
+
+void func_80082CBC(Unk80082CBC *arg0, short arg1, short arg2, short arg3, int arg4);
+void func_80082D30(u_char *arg0);
+void func_800830B0(int arg0, u_char *arg1);
+void func_80083148(int arg0);
 void func_80083130(void);
 u_short func_800832A8(u_short *arg0);
 void func_80083330(u_long *arg0, int arg1);
