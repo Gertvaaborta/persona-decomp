@@ -331,6 +331,9 @@
         "src/adv/adv_800AC2EC.c",
         "src/adv/adv_800AF19C.c",
         "src/adv/adv_800B2018.c"
+        "src/adv/adv_800A19A0.c",
+        "src/adv/adv_800ABC38.c",
+        "src/adv/adv_800AC328.c"
       ]
     },
     {

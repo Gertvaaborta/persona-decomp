@@ -213,5 +213,13 @@ typedef struct UnkRec44 {
  * via lui+sh/sb (compile-time constants, not linker relocs). */
 #define D_801F5350 (*(short *)0x801F5350)
 #define D_801F5355 (*(u_char *)0x801F5355)
+/* Fixed non-linked high-RAM address outside ADV.BIN; 0x800A19A0 loads bytes at
+ * 0x801F2574 via lui 0x801F + lbu offset 0x2574 (compile-time constant, not a linker reloc). */
+#define D_801F2574 ((u_char *)0x801F2574)
+
+/* 0x800DC10C is past ADV.BIN .data (ends 0x800BDE74). Retail materializes it with
+ * lui 0x800D + ori 0xC10C, raw halves of an integer constant, not a signed HI/LO reloc. */
+struct AdvUnk44;
+#define D_800DC10C ((struct AdvUnk44 *)0x800DC10C)
 
 #endif /* INCLUDE_RAM_H */

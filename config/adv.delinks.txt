@@ -91,3 +91,9 @@ src/adv/adv_800AF19C.c:
     .text start:0x800AF19C end:0x800AF1D8
 src/adv/adv_800B2018.c:
     .text start:0x800B2018 end:0x800B2054
+src/adv/adv_800A19A0.c:
+    .text start:0x800A19A0 end:0x800A19E0
+src/adv/adv_800ABC38.c:
+    .text start:0x800ABC38 end:0x800ABC78
+src/adv/adv_800AC328.c:
+    .text start:0x800AC328 end:0x800AC3A8
