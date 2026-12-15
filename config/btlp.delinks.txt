@@ -84,3 +84,11 @@ src/btlp/btlp_80080C7C.c:
     .text start:0x80080C7C end:0x80080CBC
 src/btlp/btlp_800B9684.c:
     .text start:0x800B9684 end:0x800B96C4
+src/btlp/btlp_800B99E0.c:
+    .text start:0x800B99E0 end:0x800B9A00
+src/btlp/btlp_800B9D44.c:
+    .text start:0x800B9D44 end:0x800B9D64
+src/btlp/btlp_800B9F90.c:
+    .text start:0x800B9F90 end:0x800B9FB0
+src/btlp/btlp_800BA318.c:
+    .text start:0x800BA318 end:0x800BA3B8

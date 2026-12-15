@@ -106,6 +106,17 @@ void func_80080C7C(void);
 void func_80080C9C(void);
 void func_800B9684(void);
 void func_800B96A4(void);
+void func_800B9820(void);
+void func_800B99E0(void);
+void func_800B9CBC(void);
+void func_800B9D44(void);
+void func_800B9DF8(void);
+void func_800B9F90(void);
+void func_800BA318(void);
+void func_800BA338(void);
+void func_800BA358(void);
+void func_800BA378(void);
+void func_800BA398(void);
 void func_800C1C0C(int arg0);
 
 #endif /* INCLUDE_BTLP_H */
