@@ -203,4 +203,25 @@ void func_8007DE88(void);
 void func_8007E2C0(int arg0, int arg1);
 void func_8007FAB4(void);
 
+extern int D_800CEBB8;
+extern void *D_800F6DEC;
+extern void *D_800F6DF0;
+extern void *D_800F6DF4;
+extern void *D_800F6E1C;
+extern void *D_800F6E20;
+extern void *D_800F6E28;
+extern void *D_800F6E2C;
+
+void func_8007BAD0(int arg0);
+void func_800A985C(void *arg0);
+
+void func_8007F240(void);
+void func_800AAD3C(void);
+void func_800AAD9C(void);
+void func_800AAE90(void);
+void func_800AB160(void);
+void func_800ABA84(void);
+void func_800ABAEC(void);
+void func_800ABB4C(void);
+
 #endif /* INCLUDE_BTLP_H */
