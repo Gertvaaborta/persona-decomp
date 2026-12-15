@@ -219,6 +219,7 @@
       "sources": [
         "src/exe/end/end_80083130.c",
         "src/exe/end/end_800832A8.c",
+        "src/exe/end/end_80083330.c",
         "src/exe/end/end_8009588C.c"
       ]
     },

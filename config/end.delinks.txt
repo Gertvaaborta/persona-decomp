@@ -5,5 +5,7 @@ src/exe/end/end_80083130.c:
     .text start:0x80083130 end:0x80083138
 src/exe/end/end_800832A8.c:
     .text start:0x800832A8 end:0x800832B4
+src/exe/end/end_80083330.c:
+    .text start:0x80083330 end:0x80083370
 src/exe/end/end_8009588C.c:
     .text start:0x8009588C end:0x80095894
