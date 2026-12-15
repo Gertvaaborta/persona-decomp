@@ -196,5 +196,8 @@ typedef struct UnkRec44 {
 /* Fixed non-linked high-RAM byte table, stride 96. DNG.BIN func_800908C8 indexes it
  * with lui 0x801F + lbu 0x1C15 (compile-time constant, not a linker reloc). */
 #define D_801F1C15 ((u_char *)0x801F1C15)
+/* Fixed non-linked high-RAM address outside BTLP.BIN; BTLP.BIN loads 0x801F297C
+ * via lui+ori (compile-time constant, not a linker reloc). */
+#define D_801F297C ((u_char *)0x801F297C)
 
 #endif /* INCLUDE_RAM_H */

@@ -139,6 +139,18 @@ void func_8007D640(void);
 void func_8007D71C(int arg0, int arg1);
 void func_8007DACC(void *arg0, int arg1);
 void func_800A985C(void *arg0);
+typedef struct Unk48 {
+    /* 0x00 */ u_char pad_00[0x1C];
+    /* 0x1C */ u_short unk_1C;
+    /* 0x1E */ u_char pad_1E[0x12];
+    /* 0x30 */ u_char unk_30;
+    /* 0x31 */ u_char pad_31[0x17];
+} Unk48;
+
+extern u_char D_800CCFA6;
+extern u_char D_800EB294;
+extern Unk48 D_800EB358[3];
+extern u_short D_800F732E;
 
 void func_80067414(void);
 void func_8006744C(int arg0, int arg1, int arg2);
@@ -518,5 +530,14 @@ void func_800C0428(void);
 void func_800C18B4(int arg0, int arg1, int arg2, int arg3);
 void func_800C1A78(int arg0, int arg1, int arg2, int arg3);
 void func_800C1C0C(int arg0);
+void func_8006A84C(void);
+int func_8006B000(u_char arg0);
+int func_8006B03C(void);
+void func_8006B078(void);
+void func_80071854(int arg0);
+int func_80075648(Unk48 *arg0);
+void func_8007629C(void);
+void func_800C0560(void);
+void func_800C081C(void);
 
 #endif /* INCLUDE_BTLP_H */
