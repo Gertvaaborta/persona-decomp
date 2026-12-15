@@ -3,6 +3,10 @@
 .data start:0x800951FC end:0x800B5D9C kind:data align:4
 src/casino/casino_800684D4.c:
     .text start:0x800684D4 end:0x80068510
+src/casino/casino_8006DFA4.c:
+    .text start:0x8006DFA4 end:0x8006E00C
+src/casino/casino_8006E6D8.c:
+    .text start:0x8006E6D8 end:0x8006E740
 src/casino/casino_800685B4.c:
     .text start:0x800685B4 end:0x800685D4
 src/casino/casino_80068670.c:

@@ -74,6 +74,13 @@ extern u_char D_800A9D7C;
 extern u_char D_800A9D7D;
 extern u_char D_800A9D7E;
 extern u_char D_800A9D7F;
+extern u_short D_800A9C82;
+extern u_char D_800AA934;
+extern u_short D_800B1248;
+extern u_char D_800B1CA0;
+
+void func_8006DFA4(void);
+short func_8006E6D8(int arg0, short arg1, short arg2, short arg3);
 
 void func_800685B4(void);
 void func_800685BC(void);

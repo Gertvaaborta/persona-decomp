@@ -1,4 +1,10 @@
 func_800684D4 kind:function(size=0x3C) addr:0x800684D4
+func_8006DFA4 kind:function(size=0x68) addr:0x8006DFA4
+func_8006E6D8 kind:function(size=0x68) addr:0x8006E6D8
+D_800A9C82 kind:data(short[1]) addr:0x800A9C82
+D_800AA934 kind:data(byte[1]) addr:0x800AA934
+D_800B1248 kind:data(short[1]) addr:0x800B1248
+D_800B1CA0 kind:data(byte[1]) addr:0x800B1CA0
 func_800685B4 kind:function(size=0x8) addr:0x800685B4
 func_800685BC kind:function(size=0x8) addr:0x800685BC
 func_800685C4 kind:function(size=0x8) addr:0x800685C4

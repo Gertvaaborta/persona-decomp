@@ -530,5 +530,10 @@ typedef struct DngActor {
 #define D_801F256C ((u_char *)0x801F256C)
 #define D_801F1C00 ((DngPartySlot *)0x801F1C00)
 #define D_800DC10C ((DngActor *)0x800DC10C)
+/* Fixed non-linked high-RAM shorts. CASINO.BIN func_8006DFA4 loads 0x801F535C and
+ * 0x801F537C with lhu and stores 0x801F5358 with sh (compile-time constants, not linker relocs). */
+#define D_801F5358 ((u_short *)0x801F5358)
+#define D_801F535C ((u_short *)0x801F535C)
+#define D_801F537C ((u_short *)0x801F537C)
 
 #endif /* INCLUDE_RAM_H */
