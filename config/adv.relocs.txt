@@ -32,3 +32,9 @@ from:0x800AF768 kind:hi to:0x800BD0FC module:adv
 from:0x800AF76C kind:lo to:0x800BD0FC module:adv
 from:0x80067390 kind:jump to:0x800673B4 module:adv
 from:0x8007FD0C kind:jump to:0x8001DF4C module:slus
+from:0x800A3CB4 kind:hi to:0x800BB96C module:adv
+from:0x800A3CBC kind:lo to:0x800BB96C module:adv
+from:0x800A9828 kind:jump to:0x80077F88 module:adv
+from:0x800A9834 kind:jump to:0x80079600 module:adv
+from:0x800A9840 kind:jump to:0x8007BCE0 module:adv
+from:0x800B0DF4 kind:jump to:0x800B0EA8 module:adv

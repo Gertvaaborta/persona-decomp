@@ -159,5 +159,19 @@ typedef struct UnkRec44 {
  * half has its sign bit set, so this is not a %hi/%lo linker reloc). */
 #define D_800DC00C ((u_char *)0x800DC00C)
 #define D_800DD662 ((u_char *)0x800DD662)
+/* Fixed non-linked ADV.BIN work RAM. func_800960F4 indexes 0x801F256C via lui+addu. */
+#define D_801F256C ((u_char *)0x801F256C)
+
+/* Fixed non-linked ADV.BIN work RAM. func_800960F4 reads one byte from the 0x60-byte
+ * records at 0x801F1BCC (field at +0x49) via lui+lbu, not a linker reloc. */
+#define D_801F1BCC ((u_char *)0x801F1BCC)
+
+/* Fixed non-linked ADV.BIN work RAM. func_800AC2B0 loads the word at 0x801F2674
+ * with lui+lw (compile-time constant, not a linker reloc). */
+#define D_801F2674 (*(u_int *)0x801F2674)
+
+/* Fixed non-linked ADV.BIN work RAM. func_800B0DE8 stores a byte into 0x801F297C
+ * with lui+sb (compile-time constant, not a linker reloc). */
+#define D_801F297C ((u_char *)0x801F297C)
 
 #endif /* INCLUDE_RAM_H */

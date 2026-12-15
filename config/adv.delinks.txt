@@ -69,3 +69,15 @@ src/adv/adv_800AF748.c:
     .text start:0x800AF748 end:0x800AF778
 src/adv/adv_800B1FE8.c:
     .text start:0x800B1FE8 end:0x800B2018
+src/adv/adv_800900FC.c:
+    .text start:0x800900FC end:0x80090134
+src/adv/adv_800960F4.c:
+    .text start:0x800960F4 end:0x80096130
+src/adv/adv_800A3CA8.c:
+    .text start:0x800A3CA8 end:0x800A3CE4
+src/adv/adv_800A9820.c:
+    .text start:0x800A9820 end:0x800A9858
+src/adv/adv_800AC2B0.c:
+    .text start:0x800AC2B0 end:0x800AC2EC
+src/adv/adv_800B0DE8.c:
+    .text start:0x800B0DE8 end:0x800B0E20
