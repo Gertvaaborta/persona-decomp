@@ -221,5 +221,12 @@ typedef struct UnkRec44 {
  * lui 0x800D + ori 0xC10C, raw halves of an integer constant, not a signed HI/LO reloc. */
 struct AdvUnk44;
 #define D_800DC10C ((struct AdvUnk44 *)0x800DC10C)
+/* Fixed non-linked high-RAM. S2D.BIN func_80077568 materializes 0x801F1DAC with
+ * lui+ori (compile-time constant, not a linker reloc). */
+#define D_801F1DAC ((struct S2dUnk1DAC *)0x801F1DAC)
+
+/* Fixed non-linked high-RAM. S2D.BIN func_80084720 materializes 0x801F267C with
+ * lui+ori (compile-time constant, not a linker reloc). */
+#define D_801F267C ((u_short *)0x801F267C)
 
 #endif /* INCLUDE_RAM_H */

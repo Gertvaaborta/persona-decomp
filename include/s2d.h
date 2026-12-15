@@ -120,6 +120,20 @@ void func_800692D0(void);
 void func_800692D8(void);
 u_char *func_8007D9A0(u_char *dst, u_char *src);
 int func_80080F28(u_char arg0, u_char arg1);
+typedef struct S2dUnk1DAC {
+    /* 0x00 */ u_char unk_00[45];
+    /* 0x2D */ u_char unk_2D[7];
+    /* 0x34 */ u_char unk_34[12];
+} S2dUnk1DAC;
+
+extern u_short D_800BAB48[];
+
+void func_800678B4(u_short arg0);
+void func_80068A80(u_char *arg0, u_short *arg1, int arg2, int arg3, u_short arg4);
+void func_800692C8(void);
+void func_800692D0(void);
+void func_800692D8(void);
+u_char func_80077568(short arg0);
 void func_800810CC(void);
 void func_80081138(void);
 void func_80081E1C(void);
@@ -177,5 +191,6 @@ void func_80081F78(void);
 void func_80081FB8(int arg0);
 void func_800949A4(int *arg0, int *arg1, int arg2);
 u_char *func_8009BDF8(u_char *arg0, u_short *arg1);
+void func_80084720(void);
 
 #endif /* INCLUDE_S2D_H */
