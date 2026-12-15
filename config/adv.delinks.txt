@@ -11,3 +11,5 @@ src/adv/adv_8008A354.c:
     .text start:0x8008A354 end:0x8008A35C
 src/adv/adv_8008C988.c:
     .text start:0x8008C988 end:0x8008C990
+src/adv/adv_8008D6D0.c:
+    .text start:0x8008D6D0 end:0x8008D6D8
