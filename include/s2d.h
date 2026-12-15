@@ -176,6 +176,8 @@ extern int D_800A97B4;
 
 void func_800159AC(int arg0, int arg1, short arg2);
 void func_8001BCB4(short arg0, short arg1, void (*fn)(int, int, short));
+void func_8006715C(u_char arg0, int arg1, int arg2, int arg3);
+void func_80067378(u_char arg0, u_char arg1);
 void func_800692C8(void);
 void func_800692D0(void);
 void func_800692D8(void);
@@ -270,5 +272,7 @@ void func_800999C0(int arg0);
 void func_80099A10(void);
 u_char func_80082514(u_char arg0, u_char arg1);
 int func_8008D220(void);
+int func_80082674(void);
+u_char func_800826CC(u_char arg0);
 
 #endif /* INCLUDE_S2D_H */

@@ -392,5 +392,22 @@ typedef struct AdvUnk44 {
 /* Fixed RAM outside DNG.BIN. DNG.BIN at 0x80091EAC loads 0x800EB380 with lui+ori,
  * a compile-time constant (a linker %lo would be addiu -0x4C80). */
 #define D_800EB380 ((u_char *)0x800EB380)
+/*
+ * 68-byte records at 0x800FC110, outside S2D.BIN (image ends at 0x800BB244).
+ * Field +4 is 0x800FC114. S2D addresses it with lui 0x8010 and a negative
+ * offset, and config/s2d.relocs.txt has no hi/lo entry for it.
+ */
+
+typedef struct S2dUnk44 {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ int unk_04;
+    /* 0x08 */ u_char pad_08[8];
+    /* 0x10 */ short unk_10;
+    /* 0x12 */ short unk_12;
+    /* 0x14 */ u_char pad_14[0x30];
+} S2dUnk44;
+
+/* Fixed non-linked 0x800FC110. See the note above. */
+#define D_800FC110 ((S2dUnk44 *)0x800FC110)
 
 #endif /* INCLUDE_RAM_H */
