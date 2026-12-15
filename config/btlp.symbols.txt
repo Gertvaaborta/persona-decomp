@@ -649,3 +649,12 @@ D_800CE9B0 kind:data(word[1]) addr:0x800CE9B0
 D_800EB9AE kind:data(short[1]) addr:0x800EB9AE
 D_800EB9B4 kind:data(word[2]) addr:0x800EB9B4
 D_800F7D0C kind:data(word[6]) addr:0x800F7D0C
+func_800688C4 kind:function(size=0x64) addr:0x800688C4
+func_80082828 kind:function(size=0x34) addr:0x80082828
+func_80083090 kind:function(size=0x60) addr:0x80083090
+func_800AE408 kind:function(size=0x60) addr:0x800AE408
+func_800C6280 kind:function(size=0x60) addr:0x800C6280
+D_800CD120 kind:data(word[4]) addr:0x800CD120
+D_800CEDC8 kind:data(word[1]) addr:0x800CEDC8
+D_800F6F1C kind:data(word[6]) addr:0x800F6F1C
+D_800F7F10 kind:data(short[6]) addr:0x800F7F10
