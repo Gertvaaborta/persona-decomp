@@ -260,4 +260,18 @@ void func_800AD3DC(void);
 void func_800AD43C(void);
 void func_800BA2F0(void);
 
+extern u_char D_800F6E68;
+
+void func_800BB5EC(int arg0);
+void func_800C19BC(int arg0, int arg1);
+
+void func_800BA3B8(void);
+void func_800BA3E0(void);
+void func_800BB49C(void);
+void func_800BBAE4(void);
+void func_800BC300(void);
+void func_800BD3E0(void);
+void func_800BDF34(void);
+void func_800BE4EC(void);
+
 #endif /* INCLUDE_BTLP_H */

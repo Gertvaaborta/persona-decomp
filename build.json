@@ -139,6 +139,14 @@
         "src/btlp/btlp_800AC7E0.c",
         "src/btlp/btlp_800ACB5C.c",
         "src/btlp/btlp_800ACBCC.c"
+        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_800BA3B8.c",
+        "src/btlp/btlp_800BB49C.c",
+        "src/btlp/btlp_800BBAE4.c",
+        "src/btlp/btlp_800BC300.c",
+        "src/btlp/btlp_800BD3E0.c",
+        "src/btlp/btlp_800BDF34.c",
+        "src/btlp/btlp_800BE4EC.c"
       ]
     },
     {
