@@ -16,5 +16,14 @@
 #define D_801F266A (*(u_char *)0x801F266A)
 #define D_801F266B (*(u_char *)0x801F266B)
 #define D_801F2670 (*(int *)0x801F2670)
+/* Fixed non-linked counters. ADV.BIN loads 0x801F2674 and 0x801F2678 with lui+ori. */
+#define D_801F2674 ((int *)0x801F2674)
+#define D_801F2678 ((int *)0x801F2678)
+
+/*
+ * Fixed buffer above ADV.BIN .data (ends 0x800BDE74). Callers materialize 0x800EAE4C
+ * with lui 0x800E / ori 0xAE4C, which is an absolute constant rather than a HI16/LO16 reloc.
+ */
+#define D_800EAE4C ((u_short *)0x800EAE4C)
 
 #endif /* INCLUDE_RAM_H */

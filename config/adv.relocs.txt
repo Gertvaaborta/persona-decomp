@@ -1,0 +1,7 @@
+from:0x80069800 kind:hi to:0x800BD8B8 module:adv
+from:0x80069808 kind:lo to:0x800BD8B8 module:adv
+from:0x800837CC kind:jump to:0x800878E4 module:adv
+from:0x80090454 kind:hi to:0x800B9A9C module:adv
+from:0x80090458 kind:lo to:0x800B9A9C module:adv
+from:0x8009045C kind:hi to:0x800B9A9E module:adv
+from:0x80090460 kind:lo to:0x800B9A9E module:adv
