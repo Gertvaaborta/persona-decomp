@@ -43,6 +43,7 @@ D_8004F6E0 kind:data(word[1]) addr:0x8004F6E0
 D_80057048 kind:data(word[1]) addr:0x80057048
 D_8005ED76 kind:bss(size=1) addr:0x8005ED76
 D_8005ED98 kind:bss(size=4) addr:0x8005ED98
+D_8004F4F0 kind:data(byte[228]) addr:0x8004F4F0
 D_8005FC80 kind:bss(size=2) addr:0x8005FC80
 func_8003404C kind:function(size=0x78) addr:0x8003404C
 D_8005F1D4 kind:bss(size=2124) addr:0x8005F1D4

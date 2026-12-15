@@ -135,6 +135,20 @@ extern void *D_800F6E00;
 void *func_800A96D4(void *arg0, int *arg1);
 void func_800C18B4(int arg0, int arg1, int arg2, int arg3);
 void func_800C1C0C(int arg0);
+typedef struct BtlpBytes {
+    /* 0x00 */ u_char pad_00[0xC];
+    /* 0x0C */ u_char unk_0C;
+} BtlpBytes;
+
+extern short D_800EB5AC[4];
+extern short D_800EB5B4[4][5];
+extern u_short D_800EB99C;
+extern u_short D_800EB9A0;
+extern u_short D_800EB9A4;
+extern u_short D_800EB9A8;
+extern short D_800F7218;
+
+void func_80079280(u_char *arg0, int arg1);
 
 void func_80067414(void);
 void func_8006741C(int arg0);
@@ -315,6 +329,9 @@ void func_8007B7B4(int arg0);
 void func_8007C23C(void);
 void func_8007D640(void);
 int func_8007DD88(void);
+void func_80069B08(void);
+void func_8007A8F4(BtlpBytes *arg0);
+int func_800C756C(int arg0);
 void func_80081CF4(void);
 void func_80081CFC(void);
 void func_80097284(int arg0, u_char *arg1);
