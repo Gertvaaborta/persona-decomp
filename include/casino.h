@@ -3,22 +3,35 @@
 
 #include "types.h"
 
+extern u_char D_800AA934;
+extern int D_800AC4EC;
+
+void func_800684D4(u_char *arg0);
 void func_800685B4(void);
 void func_800685BC(void);
 void func_800685C4(void);
 void func_800685CC(void);
+void func_80068670(int *arg0);
 void func_80068698(void);
 void func_8007F074(u_char *arg0);
 void func_800686A0(void);
 void func_800686BC(void);
+void func_800686C4(void);
+void func_800686FC(int *arg0);
+void func_800697D0(void);
+void func_80069850(void);
 void func_80069B04(void);
 void func_80073340(void);
+void func_80073D38(u_char *arg0);
 void func_80079834(void);
 void func_8007983C(void);
 void func_800798C0(void);
 void func_80085134(void);
+int func_80083690(int arg0);
+int func_8008394C(u_char *arg0);
 void func_8008A81C(void);
 void func_8008ED44(void);
 void func_80095158(void);
+int func_80092BD0(u_char arg0, int *arg1);
 
 #endif /* INCLUDE_CASINO_H */

@@ -67,18 +67,23 @@
       "base": "0x80065A84",
       "small_data": "G0",
       "sources": [
+        "src/casino/casino_800684D4.c",
         "src/casino/casino_800685B4.c",
-        "src/casino/casino_80068698.c",
+        "src/casino/casino_80068670.c",
         "src/casino/casino_8007F074.c",
         "src/casino/casino_800686BC.c",
         "src/casino/casino_80069B04.c",
         "src/casino/casino_80073340.c",
+        "src/casino/casino_80073D38.c",
         "src/casino/casino_80079834.c",
         "src/casino/casino_800798C0.c",
+        "src/casino/casino_80083690.c",
+        "src/casino/casino_8008394C.c",
         "src/casino/casino_80085134.c",
         "src/casino/casino_8008A81C.c",
         "src/casino/casino_8008ED44.c",
         "src/casino/casino_80095158.c"
+        "src/casino/casino_80092BD0.c"
       ]
     },
     {
