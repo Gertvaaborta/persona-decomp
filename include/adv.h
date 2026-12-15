@@ -86,6 +86,7 @@ void func_8006780C(u_char arg0, u_char arg1);
 } AdvSlot;
 
 typedef struct AdvPair8 {
+typedef struct AdvUnk8 {
     /* 0x00 */ u_char unk_00;
     /* 0x01 */ u_char unk_01;
     /* 0x02 */ u_short unk_02;
@@ -116,6 +117,13 @@ typedef struct AdvUnk60 {
 } AdvUnk60;
 
 extern AdvUnk44 D_8004B6D4[];
+} AdvUnk8;
+
+extern u_char D_800BA8AC[];
+
+void func_80069228(u_char *arg0, u_short *arg1, int arg2, int arg3);
+short func_8008FF24(u_short arg0);
+short func_8008FF84(u_short arg0);
 
 void func_80069B38(void);
 void func_80069B40(void);
@@ -332,5 +340,9 @@ int func_8008DF4C(int arg0);
 void func_8008F14C(short arg0);
 void func_8008F1B0(short arg0, u_char arg1);
 void func_8009064C(AdvUnk8 *arg0, u_char *arg1, u_short arg2);
+void func_80090734(AdvUnk8 *arg0, u_char *arg1, int arg2);
+void func_800911CC(int arg0, u_short *arg1, int arg2, int arg3);
+int func_800AC1E8(int arg0);
+int func_800AC24C(int arg0);
 
 #endif /* INCLUDE_ADV_H */

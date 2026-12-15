@@ -539,5 +539,12 @@ typedef struct DngActor {
  * func_8008DEE8 loads it with lui+ori and no relocation. The OR keeps the low
  * half unsigned so CC1PSX emits ori rather than a sign-adjusted addiu. */
 #define D_800EB380 ((u_char *)(0x800E0000 | 0xB380))
+/* Fixed non-linked high-RAM table. ADV.BIN loads 0x801F267C with lui+ori
+ * (compile-time constant, not a HI/LO reloc). func_8008FF24 scans 0x17F halfwords. */
+#define D_801F267C ((u_short *)0x801F267C)
+
+/* Fixed buffer past ADV.BIN's linked image. Loaded with lui+ori, not a linker
+ * reloc. func_8008FF84 scans 0x17F halfwords at this address. */
+#define D_800EAE4C ((u_short *)0x800EAE4C)
 
 #endif /* INCLUDE_RAM_H */

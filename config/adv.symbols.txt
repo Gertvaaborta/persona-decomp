@@ -166,3 +166,11 @@ func_8008DF4C kind:function(size=0x48) addr:0x8008DF4C
 func_8008F14C kind:function(size=0x64) addr:0x8008F14C
 func_8008F1B0 kind:function(size=0x13C) addr:0x8008F1B0
 func_8009064C kind:function(size=0x64) addr:0x8009064C
+func_80069228 kind:function(size=0x60) addr:0x80069228
+func_8008FF24 kind:function(size=0x60) addr:0x8008FF24
+func_8008FF84 kind:function(size=0x60) addr:0x8008FF84
+func_80090734 kind:function(size=0x64) addr:0x80090734
+func_800911CC kind:function(size=0x64) addr:0x800911CC
+func_800AC1E8 kind:function(size=0x64) addr:0x800AC1E8
+func_800AC24C kind:function(size=0x64) addr:0x800AC24C
+D_800BA8AC kind:data(byte[24]) addr:0x800BA8AC

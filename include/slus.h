@@ -13,6 +13,7 @@ extern u_char D_800448CC[];
 
 short func_80019AC4(int arg0, short arg1);
 void func_8001D75C(short arg0, short arg1, short arg2);
+extern u_char D_800448CC[][0x20];
 
 void func_800119AC(void);
 int func_80011C38(char *arg0, void *arg1);
