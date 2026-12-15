@@ -12,6 +12,7 @@ void func_80089B10(int arg0);
 void func_80089B20(int arg0);
 void func_80089DB0(int arg0);
 void func_80093934(void);
+char *func_80089A44(char *dst, char *src);
 u_short func_80089C80(u_short *arg0);
 void func_8009C27C(void);
 void func_8009A338(void);
