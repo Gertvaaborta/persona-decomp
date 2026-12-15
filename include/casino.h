@@ -135,5 +135,21 @@ void func_8006E614(int arg0, int arg1, short *arg2);
 void func_8006E740(u_short *arg0);
 void func_80075A4C(void);
 int func_80083A44(u_char arg0, u_char arg1, u_char arg2, u_char arg3);
+void func_8006E668(short *arg0, int arg1, short arg2);
+void func_80072F4C(void);
+void func_8008E5CC(u_short arg0, u_short arg1);
+void func_8008E624(u_short arg0);
+void func_800914B0(void);
+
+extern short D_800A9C64;
+extern u_char D_800A9CF0;
+extern u_char D_800A9E68;
+extern u_char D_800AA278;
+extern int D_800AAC78;
+extern short D_800B124A;
+extern u_short D_800B1D0C;
+extern u_short D_800B1D0E;
+extern u_short D_800B1DFC;
+extern u_short D_800B1DFE;
 
 #endif /* INCLUDE_CASINO_H */
