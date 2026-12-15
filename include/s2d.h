@@ -316,6 +316,35 @@ extern int D_800B2724;
 extern int D_800B2728;
 extern int D_800B4B30;
 
+typedef struct S2dMapSlot {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ int unk_04;
+    /* 0x08 */ u_char pad_08[0x2C];
+    /* 0x34 */ int unk_34;
+    /* 0x38 */ int unk_38;
+    /* 0x3C */ int unk_3C;
+    /* 0x40 */ int unk_40;
+} S2dMapSlot;
+
+typedef struct S2dSeqWord {
+    /* 0x00 */ int value;
+    /* 0x04 */ u_char pad_04[0x10];
+} S2dSeqWord;
+
+typedef struct S2dSeqHalf {
+    /* 0x00 */ short value;
+    /* 0x02 */ u_char pad_02[0x12];
+} S2dSeqHalf;
+
+extern S2dSeqWord D_800BACE4[];
+extern S2dSeqWord D_800BACEC[];
+extern S2dSeqHalf D_800BACF0[];
+extern S2dSeqHalf D_800BACF2[];
+extern S2dSeqHalf D_800BACF4[];
+extern S2dSeqHalf D_800BACF6[];
+
+void func_80066EA4(u_char index);
+void func_80068FD4(int index, int arg1, int arg2, int arg3, u_short arg4, u_short arg5);
 void func_800692C8(void);
 void func_800692D0(void);
 void func_800692D8(void);
@@ -332,5 +361,7 @@ int func_80025600(int arg0);
 int func_80084518(u_short arg0);
 int func_80084578(u_short arg0);
 void func_800902E4(int arg0, int arg1, int arg2, int arg3);
+void func_80082568(void);
+int func_800825CC(u_char arg0);
 
 #endif /* INCLUDE_S2D_H */

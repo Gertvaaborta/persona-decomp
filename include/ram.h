@@ -499,4 +499,14 @@ struct AdvEntry60;
  * and adv.relocs.txt has no HI16/LO16 for that access. */
 #define D_801F1BE8 ((struct AdvEntry60 *)0x801F1BE8)
 
+struct S2dMapSlot;
+
+/* Fixed work RAM outside S2D.BIN's linked image. 0x80066954 materializes 0x800FC10C
+ * with lui+ori, an integer constant, not a HI16/LO16 symbol. */
+#define D_800FC10C ((struct S2dMapSlot *)0x800FC10C)
+
+/* Fixed work RAM outside S2D.BIN's linked image. func_80082568 materializes 0x8010B380
+ * with lui+ori, an integer constant, not a HI16/LO16 symbol. */
+#define D_8010B380 ((u_char *)0x8010B380)
+
 #endif /* INCLUDE_RAM_H */
