@@ -56,3 +56,4 @@ from:0x80077248 kind:jump to:0x80077224 add:0x40 module:dng
 from:0x8007B784 kind:jump to:0x8008D1A8 module:dng
 from:0x8008B0AC kind:jump to:0x8008B07C add:0x3C module:dng
 from:0x8008B100 kind:jump to:0x8008B0D0 add:0x3C module:dng
+from:0x80092020 kind:jump to:0x80092060 module:dng

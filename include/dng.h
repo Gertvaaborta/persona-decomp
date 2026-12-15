@@ -160,5 +160,23 @@ void func_8007B748(short arg0);
 void func_8008B07C(u_short *arg0, u_char arg1);
 void func_8008B0D0(u_short *arg0, u_char arg1);
 void func_8008D1A8(int arg0, int arg1, int arg2);
+typedef struct DngSlot {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ int unk_04;
+    /* 0x08 */ int unk_08;
+    /* 0x0C */ int unk_0C;
+    /* 0x10 */ int unk_10;
+    /* 0x14 */ short unk_14;
+    /* 0x16 */ short unk_16;
+    /* 0x18 */ u_char unk_18[0x2C];
+} DngSlot;
+
+void func_8007705C(u_char arg0, int arg1, short arg2, short arg3);
+void func_80079204(void);
+void func_8007920C(void);
+void func_80079214(void);
+int func_80091EA8(u_char arg0, u_char arg1);
+u_char func_80092008(void);
+u_char func_80092060(u_char arg0);
 
 #endif /* INCLUDE_DNG_H */

@@ -385,6 +385,12 @@ typedef struct AdvUnk44 {
 #define D_800DC10C ((AdvUnk44 *)0x800DC10C)
 
 /* Fixed non-linked work RAM. func_8008DE94 materializes 0x800EB380 with lui+ori. */
+/* Fixed RAM outside DNG.BIN's linked image (ends 0x800A1F30). DNG.BIN at 0x8007705C
+ * addresses 0x800DC10C with lui %hi + mem-op %lo, the same shape as a folded constant base. */
+#define D_800DC10C ((DngSlot *)0x800DC10C)
+
+/* Fixed RAM outside DNG.BIN. DNG.BIN at 0x80091EAC loads 0x800EB380 with lui+ori,
+ * a compile-time constant (a linker %lo would be addiu -0x4C80). */
 #define D_800EB380 ((u_char *)0x800EB380)
 
 #endif /* INCLUDE_RAM_H */
