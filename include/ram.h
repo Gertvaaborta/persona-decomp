@@ -118,5 +118,8 @@ typedef struct UnkRec44 {
 /* Fixed non-linked high-RAM bit array. S2D.BIN func_8009CFDC builds 0x801F29C8 via
  * lui+ori, and func_8009D00C reads it via lui+lbu (compile-time constant, not a linker reloc). */
 #define D_801F29C8 ((u_char *)0x801F29C8)
+/* Fixed non-linked bitset. BTLP 0x80068BB0 materializes 0x801F2A68 with lui+ori
+ * (compile-time constant, not a linker reloc). */
+#define D_801F2A68 ((u_char *)0x801F2A68)
 
 #endif /* INCLUDE_RAM_H */

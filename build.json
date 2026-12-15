@@ -41,6 +41,10 @@
         "src/btlp/btlp_800676D0.c",
         "src/btlp/btlp_80067864.c",
         "src/btlp/btlp_80067968.c",
+        "src/btlp/btlp_80067AB8.c",
+        "src/btlp/btlp_80067B30.c",
+        "src/btlp/btlp_80068928.c",
+        "src/btlp/btlp_80068BB0.c",
         "src/btlp/btlp_800B8514.c",
         "src/btlp/btlp_800AD1F8.c",
         "src/btlp/btlp_800AD260.c",
@@ -54,6 +58,7 @@
         "src/btlp/btlp_800BDF5C.c",
         "src/btlp/btlp_8006CEE0.c",
         "src/btlp/btlp_8006DBD0.c",
+        "src/btlp/btlp_8007472C.c",
         "src/btlp/btlp_80078FF8.c",
         "src/btlp/btlp_8006A83C.c",
         "src/btlp/btlp_80078258.c",
@@ -181,6 +186,8 @@
         "src/btlp/btlp_800BE468.c"
         "src/btlp/btlp_80097ABC.c",
         "src/btlp/btlp_800BF66C.c"
+        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_800C1584.c"
       ]
     },
     {
