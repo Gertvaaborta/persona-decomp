@@ -84,3 +84,16 @@ from:0x800A6450 kind:jump to:0x800A6430 add:0x40 module:adv
 from:0x800A6458 kind:jump to:0x800A6480 module:adv
 from:0x800A6460 kind:jump to:0x800A6430 add:0x40 module:adv
 from:0x800A6468 kind:jump to:0x800A68DC module:adv
+from:0x800A7158 kind:hi to:0x800BD8A0 module:adv
+from:0x800A715C kind:lo to:0x800BD8A0 module:adv
+from:0x800A7178 kind:jump to:0x800A7158 add:0x40 module:adv
+from:0x800A7180 kind:jump to:0x800A71A8 module:adv
+from:0x800A7188 kind:jump to:0x800A7158 add:0x40 module:adv
+from:0x800A7190 kind:jump to:0x800A78D0 module:adv
+from:0x800AC7F8 kind:jump to:0x800673B4 module:adv
+from:0x800AC800 kind:jump to:0x800673B4 module:adv
+from:0x800AC808 kind:jump to:0x800673B4 module:adv
+from:0x800AC810 kind:jump to:0x800673B4 module:adv
+from:0x800AC818 kind:jump to:0x800673B4 module:adv
+from:0x800AC820 kind:jump to:0x800673B4 module:adv
+from:0x800AC828 kind:jump to:0x800673B4 module:adv

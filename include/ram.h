@@ -324,5 +324,16 @@ struct AdvUnk60;
 /* Fixed non-linked u_short table. S2D.BIN addresses 0x8010AE4C as
  * lui 0x8011 plus signed offset -0x51B4. */
 #define D_8010AE4C ((u_short *)0x8010AE4C)
+/* Five 0x60-byte slots. Byte 0x0A is an id searched by func_800B1014. */
+typedef struct Unk801F1C00 {
+    /* 0x00 */ u_char pad_00[0x0A];
+    /* 0x0A */ u_char unk_0A;
+    /* 0x0B */ u_char pad_0B[0x55];
+} Unk801F1C00;
+
+/* Fixed non-linked 0x801F1C00 work RAM. ADV.BIN func_800B1014 and its
+ * neighbors address 5 slots of 0x60 with lui 0x801F / lbu 0x1C0A (compile-time
+ * constant, not a linker reloc). */
+#define D_801F1C00 ((Unk801F1C00 *)0x801F1C00)
 
 #endif /* INCLUDE_RAM_H */
