@@ -598,3 +598,7 @@ D_800D23AC kind:data(byte[1]) addr:0x800D23AC
 D_800D257C kind:data(word[4]) addr:0x800D257C
 D_800E2190 kind:data(word[1]) addr:0x800E2190
 D_800F71C8 kind:data(word[1]) addr:0x800F71C8
+func_80082670 kind:function(size=0x58) addr:0x80082670
+func_80096534 kind:function(size=0x58) addr:0x80096534
+D_800CEDC8 kind:data(word[1]) addr:0x800CEDC8
+D_800F7D0C kind:data(word[6]) addr:0x800F7D0C

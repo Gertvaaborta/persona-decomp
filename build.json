@@ -284,6 +284,9 @@
         "src/btlp/btlp_800AB8F8.c"
         "src/btlp/btlp_80097ABC.c",
         "src/btlp/btlp_80078C9C.c"
+        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_80082670.c",
+        "src/btlp/btlp_80096534.c"
       ]
     },
     {

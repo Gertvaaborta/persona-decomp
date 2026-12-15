@@ -720,3 +720,8 @@ from:0x800BAE90 kind:lo to:0x800CEE16 module:btlp
 from:0x800BAEA8 kind:hi to:0x800CEE10 module:btlp
 from:0x800BAEAC kind:lo to:0x800CEE10 module:btlp
 from:0x800BAEB0 kind:jump to:0x800C1A78 module:btlp
+from:0x8008269C kind:jump to:0x80082670 add:0x4C module:btlp
+from:0x800826B0 kind:hi to:0x800F7D0C module:btlp
+from:0x800826B8 kind:lo to:0x800F7D0C module:btlp
+from:0x80096540 kind:hi to:0x800CEDC8 module:btlp
+from:0x80096544 kind:lo to:0x800CEDC8 module:btlp

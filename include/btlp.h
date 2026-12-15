@@ -171,6 +171,26 @@ typedef struct BtlUnk10 {
     /* 0x08 */ int unk_08;
     /* 0x0C */ short unk_0C;
 } BtlUnk10;
+typedef struct BtlLink {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ u_char pad_04[0x40];
+    /* 0x44 */ struct BtlLink *prev;
+    /* 0x48 */ struct BtlLink *next;
+    /* 0x4C */ u_char pad_4C[0x83];
+    /* 0xCF */ u_char unk_CF;
+} BtlLink;
+
+typedef struct BtlSlot {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ u_char pad_04[0x3A];
+    /* 0x3E */ u_char unk_3E;
+    /* 0x3F */ u_char pad_3F[0x78];
+    /* 0xB7 */ u_char unk_B7;
+    /* 0xB8 */ u_char pad_B8[0x34];
+} BtlSlot;
+
+extern BtlLink *D_800F7D0C[6];
+extern BtlSlot *D_800CEDC8;
 
 void func_80067414(void);
 void func_8006741C(int arg0);
@@ -828,5 +848,7 @@ void func_800AB8F8(void);
 void func_80078C9C(void);
 void func_80078EB4(int arg0);
 void func_80078F48(void);
+int func_80082670(BtlLink *node);
+int func_80096534(void);
 
 #endif /* INCLUDE_BTLP_H */
