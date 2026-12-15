@@ -167,5 +167,18 @@ void func_800C0EA8(void);
 void func_800C0EC8(void);
 void func_800C0F10(void);
 void func_800C0F30(void);
+void func_800673B0(void);
+int func_80068BE0(short arg0);
+void func_800C0F78(void);
+void func_800C0F98(void);
+void func_800C0FB8(void);
+void func_800C1238(void);
+void func_800C14EC(void);
+void func_800C1894(void *arg0);
+void func_800C1C0C(int arg0);
+void func_800C0FD8(void);
+void func_800C26C0(void *arg0);
+
+extern short D_800C794C;
 
 #endif /* INCLUDE_BTLP_H */

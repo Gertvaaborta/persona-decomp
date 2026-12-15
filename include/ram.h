@@ -43,5 +43,14 @@
  * func_800846FC clears it from 0x8010B148 downward, and func_8007FA6C passes 0x8010AE4C via
  * lui+ori. Compile-time constant, not a linker reloc. */
 #define D_8010AE4C ((short *)0x8010AE4C)
+/* Fixed non-linked work RAM outside SLUS_003.39 (image ends 0x80057800) and BTLP.BIN
+ * (image ends 0x800F85D0). BTLP func_800673B0 writes these with lui 0x8018 / sh lo 0x801E
+ * and lo 0x8020 (absolute immediates, no reloc). */
+#define D_8017801E ((short *)0x8017801E)
+#define D_80178020 ((short *)0x80178020)
+
+/* Fixed non-linked bit table in the 0x801F0000 work region. BTLP func_80068BE0 loads
+ * it with lui 0x801F / lbu lo 0x2A68 (absolute immediate, no reloc). */
+#define D_801F2A68 ((u_char *)0x801F2A68)
 
 #endif /* INCLUDE_RAM_H */
