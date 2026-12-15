@@ -357,5 +357,14 @@ typedef struct DngRecord {
 /* Fixed non-linked S2D work RAM. 0x8008D220 materializes 0x80122000 with lui+ori.
  * The word at that address is an offset from the same base. */
 #define D_80122000 ((int *)0x80122000)
+/* Fixed non-linked work RAM above BTLP .data (ends 0x800F85D0).
+ * func_80093990 loads 0x801A1200/0x801A1204/0x801A1208 and func_80094718 loads
+ * 0x80152400/0x80152404/0x80152408 with lui+lw. Compile-time constants, not linker relocs. */
+#define D_801A1200 (*(int *)0x801A1200)
+#define D_801A1204 (*(int *)0x801A1204)
+#define D_801A1208 (*(int *)0x801A1208)
+#define D_80152400 (*(int *)0x80152400)
+#define D_80152404 (*(int *)0x80152404)
+#define D_80152408 (*(int *)0x80152408)
 
 #endif /* INCLUDE_RAM_H */

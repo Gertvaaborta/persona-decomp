@@ -150,6 +150,27 @@ extern short D_800F7218;
 
 void func_80079280(u_char *arg0, int arg1);
 extern int D_800CE974;
+typedef struct BtlUnk8 {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ u_short unk_04;
+    /* 0x06 */ u_short unk_06;
+} BtlUnk8;
+
+typedef struct BtlUnkB8 {
+    /* 0x00 */ u_int unk_00;
+    /* 0x04 */ u_char unk_04[0x60];
+    /* 0x64 */ BtlUnk8 *unk_64;
+    /* 0x68 */ int unk_68;
+    /* 0x6C */ u_char unk_6C[0x4A];
+    /* 0xB6 */ short unk_B6;
+} BtlUnkB8;
+
+typedef struct BtlUnk10 {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ int unk_04;
+    /* 0x08 */ int unk_08;
+    /* 0x0C */ short unk_0C;
+} BtlUnk10;
 
 void func_80067414(void);
 void func_8006741C(int arg0);
@@ -335,6 +356,10 @@ void func_8007A8F4(BtlpBytes *arg0);
 int func_800C756C(int arg0);
 void func_80081CF4(void);
 void func_80081CFC(void);
+int func_80082798(BtlUnkB8 *arg0, BtlUnk8 *arg1);
+void func_80082E5C(BtlUnk10 *arg0, int arg1, int arg2);
+void func_80093990(void);
+void func_80094718(void);
 void func_80097284(int arg0, u_char *arg1);
 void func_8009728C(int arg0, u_char *arg1);
 void func_80097294(int arg0, u_char *arg1);

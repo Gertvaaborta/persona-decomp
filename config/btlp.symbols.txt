@@ -571,3 +571,7 @@ func_80078C9C kind:function(size=0x54) addr:0x80078C9C
 func_80078EB4 kind:function(size=0x34) addr:0x80078EB4
 func_80078F48 kind:function(size=0x18) addr:0x80078F48
 D_800CE974 kind:data(word[1]) addr:0x800CE974
+func_80082798 kind:function(size=0x54) addr:0x80082798
+func_80082E5C kind:function(size=0x134) addr:0x80082E5C
+func_80093990 kind:function(size=0x54) addr:0x80093990
+func_80094718 kind:function(size=0x54) addr:0x80094718

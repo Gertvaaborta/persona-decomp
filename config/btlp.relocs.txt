@@ -686,3 +686,5 @@ from:0x80078CA4 kind:hi to:0x800CE974 module:btlp
 from:0x80078CA8 kind:lo to:0x800CE974 module:btlp
 from:0x80078CC4 kind:jump to:0x80078EB4 module:btlp
 from:0x80078CCC kind:jump to:0x80078F48 module:btlp
+from:0x800939CC kind:jump to:0x80082E5C module:btlp
+from:0x80094754 kind:jump to:0x80082E5C module:btlp
