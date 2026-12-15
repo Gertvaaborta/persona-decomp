@@ -75,6 +75,31 @@ extern int D_80178028;
 
 void func_80067414(void);
 void func_8006741C(int arg0);
+typedef struct Unk6744C {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ int unk_04;
+    /* 0x08 */ u_char pad_08[0xE4];
+} Unk6744C;
+
+typedef struct Unk78EB4 {
+    /* 0x00 */ u_char pad_00[8];
+    /* 0x08 */ u_short flags;
+} Unk78EB4;
+
+extern Unk78EB4 *D_800CE998[4];
+extern u_char D_800D23AC;
+extern u_char D_800EBB48[2];
+extern int D_800EBCE4;
+extern void *D_800F71C8;
+extern int D_800F7888[4];
+
+void func_8007D640(void);
+void func_8007D71C(int arg0, int arg1);
+void func_8007DACC(void *arg0, int arg1);
+void func_800A985C(void *arg0);
+
+void func_80067414(void);
+void func_8006744C(int arg0, int arg1, int arg2);
 void func_80067588(void);
 int func_800676D0(void);
 void func_800676D8(int arg0);
@@ -106,6 +131,8 @@ void func_800BDF5C(void);
 void func_800C1A78(int arg0, int arg1, int arg2, int arg3);
 void func_8006CEE0(void *arg0);
 void func_8006DBD0(void);
+void func_80078C6C(u_short *arg0);
+void func_80078EB4(int arg0);
 int func_80078FF8(void *arg0);
 int func_8007F220(void);
 int func_8007F230(void);
@@ -120,6 +147,10 @@ extern u_char D_800F6E68;
 extern short D_800D1F04;
 
 void func_800C19BC(int arg0, int arg1);
+void func_8007D6C4(void);
+void func_8007E4A4(void);
+void func_80081CF4(void);
+void func_800AD090(void);
 void func_80097284(int arg0, u_char *arg1);
 void func_8009728C(int arg0, u_char *arg1);
 void func_80097294(int arg0, u_char *arg1);

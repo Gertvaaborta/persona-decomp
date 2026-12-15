@@ -127,5 +127,9 @@ typedef struct UnkRec44 {
 #define D_801F2674 (*(u_int *)0x801F2674)
 #define D_801F2678 (*(u_int *)0x801F2678)
 #define D_801F2A68 ((u_char *)0x801F2A68)
+/* Fixed non-linked BTLP work RAM. The BTLP.BIN image ends at 0x800F85D0; func_8006744C
+ * addresses 0x80178010 with lui 0x8018 / sw -0x7FF0 (compile-time constant, not a linker reloc).
+ * Entries are stride 0xEC. struct Unk6744C is defined in include/btlp.h. */
+#define D_80178010 ((struct Unk6744C *)0x80178010)
 
 #endif /* INCLUDE_RAM_H */
