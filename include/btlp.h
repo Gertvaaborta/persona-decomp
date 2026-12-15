@@ -183,6 +183,12 @@ typedef struct UnkECBytes {
 
 extern UnkEC D_8005ED8F[];
 extern UnkECBytes D_8005ED90[];
+extern short D_800D1EE8;
+
+void func_80026A34(int arg0, u_char *arg1);
+void func_8001203C(u_char *arg0, int arg1, void *arg2);
+void func_800B724C(void *arg0);
+void func_800B7348(void *arg0);
 
 void func_80067414(void);
 void func_8006744C(int arg0, int arg1, int arg2);
@@ -728,5 +734,8 @@ typedef struct BtlpArchive {
 extern BtlpArchive *D_800EB460;
 
 int func_800759E4(int arg0, int arg1);
+void func_8007B660(u_char *arg0, u_char *arg1, int arg2);
+void func_800936E0(void *arg0, int arg1, int arg2);
+void func_800B7200(void *arg0);
 
 #endif /* INCLUDE_BTLP_H */
