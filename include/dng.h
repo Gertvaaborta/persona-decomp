@@ -70,6 +70,13 @@ void func_8006E998(void);
 u_long *func_80071168(u_long *arg0);
 void func_800767D8(u_int arg0);
 void func_80076D6C(void);
+void func_800770B4(void);
+int func_800770EC(u_char arg0, u_char arg1);
+int func_80077124(u_char arg0, u_char arg1);
+
+void func_80078EB4(int arg0);
+void func_80078ED8(void);
+
 void func_80079204(void);
 void func_8007920C(void);
 void func_80079214(void);
@@ -77,5 +84,15 @@ void func_8008CC94(void);
 int func_8008CEA8(void);
 void func_8009436C(void);
 void func_80094568(DngPair8 *arg0, u_char arg1);
+
+void func_8008ADE0(short *dst, u_char count);
+
+void func_80091D08(void);
+void func_80091DF4(void);
+void func_80091EFC(void);
+void func_800921B8(void);
+void func_800926EC(void);
+
+void func_80094048(u_short *src, u_short *dst, u_short count);
 
 #endif /* INCLUDE_DNG_H */

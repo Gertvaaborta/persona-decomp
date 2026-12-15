@@ -155,6 +155,8 @@ typedef struct UnkRec44 {
 
 /* ADV work bytes past the linked image. func_800676C4 loads 0x800DC00C and
  * 0x800DD662 with lui+ori, not a linker reloc. */
+/* Fixed non-linked work RAM. DNG.BIN materializes these with lui+ori (the low
+ * half has its sign bit set, so this is not a %hi/%lo linker reloc). */
 #define D_800DC00C ((u_char *)0x800DC00C)
 #define D_800DD662 ((u_char *)0x800DD662)
 
