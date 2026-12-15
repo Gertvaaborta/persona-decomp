@@ -38,3 +38,10 @@ from:0x80077818 kind:hi to:0x800A1808 module:dng
 from:0x8007781C kind:lo to:0x800A1808 module:dng
 from:0x80072AE0 kind:jump to:0x80072B10 module:dng
 from:0x80090E5C kind:jump to:0x80090AD8 module:dng
+from:0x800700DC kind:jump to:0x8001CE48 module:slus
+from:0x800700E4 kind:jump to:0x8001BFD8 module:slus
+from:0x800700EC kind:jump to:0x8001BF88 module:slus
+from:0x8007378C kind:jump to:0x80033F34 module:slus
+from:0x80073798 kind:jump to:0x800737C0 module:dng
+from:0x80086A40 kind:jump to:0x80086A28 add:0x44 module:dng
+from:0x80086A50 kind:jump to:0x80086A28 add:0x3C module:dng

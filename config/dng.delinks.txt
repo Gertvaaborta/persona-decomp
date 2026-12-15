@@ -77,3 +77,13 @@ src/dng/dng_80079204.c:
     .text start:0x80079204 end:0x8007921C
 src/dng/dng_80090E44.c:
     .text start:0x80090E44 end:0x80090E8C
+src/dng/dng_800700D4.c:
+    .text start:0x800700D4 end:0x80070124
+src/dng/dng_80073774.c:
+    .text start:0x80073774 end:0x800737C0
+src/dng/dng_80079204.c:
+    .text start:0x80079204 end:0x8007921C
+src/dng/dng_80086A28.c:
+    .text start:0x80086A28 end:0x80086A74
+src/dng/dng_80091F60.c:
+    .text start:0x80091F60 end:0x80091FA8

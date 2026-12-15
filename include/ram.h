@@ -258,6 +258,17 @@ struct AdvUnk44;
 
 /* Fixed work RAM past the ADV.BIN image. ADV.BIN materializes 0x800EB34C with
  * lui+ori (unadjusted high half), which is a compile-time constant, not a linker reloc. */
+/* 32-short table at 0x801F537C. DNG func_800700D4 fills it with -1. The end address
+ * 0x801F53BA is lui+ori, not a linker reloc. D_801F537E is element 1 of this table. */
+#define D_801F537C ((short *)0x801F537C)
+
+/* Halfwords outside DNG.BIN (data ends 0x800A1F30) and ADV.BIN. func_80086A28 and
+ * ADV func_80077F3C store here with lui+sh. Same numeric address as BTLP data_800EB680. */
+#define D_800EB680 (*(short *)0x800EB680)
+#define D_800EB684 (*(short *)0x800EB684)
+
+/* 25-byte table outside DNG.BIN. func_80091F60 materializes 0x800EB34C with lui+ori,
+ * not a %hi/%lo symbol reloc. */
 #define D_800EB34C ((u_char *)0x800EB34C)
 
 #endif /* INCLUDE_RAM_H */
