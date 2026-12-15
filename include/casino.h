@@ -21,6 +21,60 @@ void func_80082FA0(int arg0);
 void func_80067FC4(void);
 void func_8006AD38(short arg0, short arg1, int arg2);
 void func_8007D0A4(void);
+typedef struct SVECTOR {
+    /* 0x00 */ short vx;
+    /* 0x02 */ short vy;
+    /* 0x04 */ short vz;
+    /* 0x06 */ short pad;
+} SVECTOR;
+
+typedef struct VECTOR {
+    /* 0x00 */ long vx;
+    /* 0x04 */ long vy;
+    /* 0x08 */ long vz;
+    /* 0x0C */ long pad;
+} VECTOR;
+
+typedef struct MATRIX {
+    /* 0x00 */ short m[3][3];
+    /* 0x14 */ long t[3];
+} MATRIX;
+
+typedef struct CasinoEntry {
+    /* 0x00 */ u_char unk_00[0x22];
+    /* 0x22 */ u_char unk_22;
+    /* 0x23 */ u_char unk_23;
+} CasinoEntry;
+
+typedef struct CasinoGroup {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ short unk_04;
+    /* 0x06 */ short unk_06;
+    /* 0x08 */ CasinoEntry *unk_08;
+} CasinoGroup;
+
+typedef struct CasinoTransform {
+    /* 0x00 */ SVECTOR rot;
+    /* 0x08 */ VECTOR trans;
+    /* 0x18 */ VECTOR scale;
+} CasinoTransform;
+
+void func_8002A258(MATRIX *arg0, VECTOR *arg1);
+void func_8002A288(MATRIX *arg0, VECTOR *arg1);
+void func_8002A3B8(MATRIX *arg0);
+void func_8002A3E8(MATRIX *arg0);
+void func_8002A9A8(SVECTOR *arg0, MATRIX *arg1);
+
+extern u_short *D_800B1750;
+extern u_char D_800A9D78;
+extern u_char D_800A9D79;
+extern u_char D_800A9D7A;
+extern u_char D_800A9D7B;
+extern u_char D_800A9D7C;
+extern u_char D_800A9D7D;
+extern u_char D_800A9D7E;
+extern u_char D_800A9D7F;
+
 void func_800685B4(void);
 void func_800685BC(void);
 void func_800685C4(void);
@@ -57,5 +111,9 @@ u_char func_800900A8(void);
 void func_8007EAE8(void);
 void func_8008DD4C(u_short *arg0, int arg1);
 void func_8008ED04(void);
+void func_8006ACE4(short arg0, short arg1, u_short *arg2);
+void func_8006BBA0(CasinoGroup *arg0, short arg1, short arg2, u_char arg3);
+void func_8006C16C(CasinoTransform *arg0);
+void func_80092488(void);
 
 #endif /* INCLUDE_CASINO_H */

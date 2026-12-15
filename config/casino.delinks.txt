@@ -47,3 +47,11 @@ src/casino/casino_8006AD38.c:
     .text start:0x8006AD38 end:0x8006AD80
 src/casino/casino_8007D0A4.c:
     .text start:0x8007D0A4 end:0x8007D0F0
+src/casino/casino_8006ACE4.c:
+    .text start:0x8006ACE4 end:0x8006AD38
+src/casino/casino_8006BBA0.c:
+    .text start:0x8006BBA0 end:0x8006BBF4
+src/casino/casino_8006C16C.c:
+    .text start:0x8006C16C end:0x8006C1C0
+src/casino/casino_80092488.c:
+    .text start:0x80092488 end:0x800924D8
