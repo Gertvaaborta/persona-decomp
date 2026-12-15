@@ -92,3 +92,11 @@ func_80079204 kind:function(size=0x8) addr:0x80079204
 func_8007920C kind:function(size=0x8) addr:0x8007920C
 func_80079214 kind:function(size=0x8) addr:0x80079214
 D_800A1EE4 kind:data(word[1]) addr:0x800A1EE4
+func_80077224 kind:function(size=0x54) addr:0x80077224
+func_80079204 kind:function(size=0x8) addr:0x80079204
+func_8007920C kind:function(size=0x8) addr:0x8007920C
+func_80079214 kind:function(size=0x8) addr:0x80079214
+func_8007B748 kind:function(size=0x54) addr:0x8007B748
+func_8008D1A8 kind:function(size=0x244) addr:0x8008D1A8
+func_8008B07C kind:function(size=0x54) addr:0x8008B07C
+func_8008B0D0 kind:function(size=0x54) addr:0x8008B0D0

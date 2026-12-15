@@ -152,5 +152,13 @@ void func_8007920C(void);
 void func_80079214(void);
 void func_80086A28(u_char arg0);
 int func_80091F60(u_char arg0);
+void func_80077224(u_char arg0, u_char arg1);
+void func_80079204(void);
+void func_8007920C(void);
+void func_80079214(void);
+void func_8007B748(short arg0);
+void func_8008B07C(u_short *arg0, u_char arg1);
+void func_8008B0D0(u_short *arg0, u_char arg1);
+void func_8008D1A8(int arg0, int arg1, int arg2);
 
 #endif /* INCLUDE_DNG_H */

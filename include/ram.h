@@ -338,6 +338,17 @@ typedef struct Unk801F1C00 {
 /* 0x17F-entry u_short table outside ADV.BIN (data ends 0x800BDE74). Callers load
  * 0x800EAE4C with lui+ori, and indexed loads add the index first, so the address is a
  * compile-time constant rather than a linker symbol. */
+/* 0x44-byte records in dungeon work RAM. flags is the word at 0x800DC114. */
+typedef struct DngRecord {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ int unk_04;
+    /* 0x08 */ u_int flags;
+    /* 0x0C */ u_char unk_0C[0x38];
+} DngRecord;
+
+/* Fixed non-linked work RAM past DNG.BIN's linked image (data ends at 0x800A1F30).
+ * DNG.BIN addresses these with lui+addu and has no HI/LO relocation. */
+#define D_800DC10C ((DngRecord *)0x800DC10C)
 #define D_800EAE4C ((u_short *)0x800EAE4C)
 
 #endif /* INCLUDE_RAM_H */
