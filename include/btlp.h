@@ -125,6 +125,16 @@ extern int D_800E2130;
 extern int D_800E2210;
 extern void *D_800F6DF0;
 extern void *D_800F6E08;
+extern u_char D_800CEE29;
+extern short D_800D1F04;
+extern int D_800E20D0;
+extern int D_800E2230;
+extern void *D_800F6DFC;
+extern void *D_800F6E00;
+
+void *func_800A96D4(void *arg0, int *arg1);
+void func_800C18B4(int arg0, int arg1, int arg2, int arg3);
+void func_800C1C0C(int arg0);
 
 void func_80067414(void);
 void func_8006741C(int arg0);
@@ -658,5 +668,8 @@ int func_80079240(BtlTimer *arg0);
 int func_800A5014(void);
 void func_800AF1B4(BtlActor *arg0);
 int func_800C780C(int arg0);
+void func_800ABC58(void);
+void func_800ABCC4(void);
+void func_800B9C78(void);
 
 #endif /* INCLUDE_BTLP_H */

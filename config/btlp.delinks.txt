@@ -386,3 +386,9 @@ src/btlp/btlp_8008C888.c:
     .text start:0x8008C888 end:0x8008C8CC
 src/btlp/btlp_800ABBEC.c:
     .text start:0x800ABBEC end:0x800ABC30
+src/btlp/btlp_800ABC58.c:
+    .text start:0x800ABC58 end:0x800ABC9C
+src/btlp/btlp_800ABCC4.c:
+    .text start:0x800ABCC4 end:0x800ABD08
+src/btlp/btlp_800B9C78.c:
+    .text start:0x800B9C78 end:0x800B9CBC
