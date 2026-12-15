@@ -456,5 +456,12 @@ struct AdvUnk60;
 #define D_800DC000 (*(u_long *)0x800DC000)
 #define D_800DC004 (*(u_long *)0x800DC004)
 #define D_800DC008 (*(u_long *)0x800DC008)
+/* Fixed non-linked work RAM. S2D func_80084518 addresses 0x801F267C with lui+ori
+ * (compile-time constant, not a linker reloc). Callers index it as u_short[0x17F]. */
+#define D_801F267C ((u_short *)0x801F267C)
+
+/* Fixed buffer outside every linked overlay section (past BTLP.BIN end 0x800F85D0).
+ * S2D func_80084578 addresses 0x8010AE4C with lui+ori. Callers index it as u_short[0x17F]. */
+#define D_8010AE4C ((u_short *)0x8010AE4C)
 
 #endif /* INCLUDE_RAM_H */

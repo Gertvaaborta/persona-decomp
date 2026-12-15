@@ -304,6 +304,18 @@ int func_80096504(u_short arg0, u_short arg1);
 void func_8009B4C8(void);
 void func_800673D4(short arg0, short arg1, short arg2, u_char arg3, u_char arg4, u_char arg5,
                    u_short arg6, u_short arg7);
+extern int D_800A64A8;
+extern int D_800A64AC;
+extern int D_800A64B0;
+extern int D_800A64B8;
+extern int D_800A64BC;
+extern int D_800A64C0;
+extern int D_800A64C8;
+extern int D_800B2720;
+extern int D_800B2724;
+extern int D_800B2728;
+extern int D_800B4B30;
+
 void func_800692C8(void);
 void func_800692D0(void);
 void func_800692D8(void);
@@ -317,5 +329,8 @@ void func_800814EC(void);
 void func_80081E1C(void);
 int func_80082614(u_char arg0, u_char arg1);
 int func_80025600(int arg0);
+int func_80084518(u_short arg0);
+int func_80084578(u_short arg0);
+void func_800902E4(int arg0, int arg1, int arg2, int arg3);
 
 #endif /* INCLUDE_S2D_H */
