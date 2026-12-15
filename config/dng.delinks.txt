@@ -59,3 +59,13 @@ src/dng/dng_800908C8.c:
     .text start:0x800908C8 end:0x80090904
 src/dng/dng_80091918.c:
     .text start:0x80091918 end:0x80091958
+src/dng/dng_80071518.c:
+    .text start:0x80071518 end:0x8007155C
+src/dng/dng_80077804.c:
+    .text start:0x80077804 end:0x80077848
+src/dng/dng_80079204.c:
+    .text start:0x80079204 end:0x8007921C
+src/dng/dng_80086FE8.c:
+    .text start:0x80086FE8 end:0x8008702C
+src/dng/dng_800940A4.c:
+    .text start:0x800940A4 end:0x800940E8

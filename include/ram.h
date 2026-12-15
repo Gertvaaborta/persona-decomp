@@ -231,6 +231,12 @@ struct AdvUnk44;
 #define D_801F1DAC ((u_char *)0x801F1DAC)
 
 /* Fixed non-linked high-RAM address; ADV.BIN loads 0x801F267C via lui+ori. */
+/* Fixed non-linked high-RAM address outside DNG.BIN; 0x80086FE8 loads 0x801F1DAC
+ * via lui+ori (compile-time constant, not a linker reloc). 0x40-byte records. */
+#define D_801F1DAC ((u_char *)0x801F1DAC)
+
+/* Fixed non-linked high-RAM address outside DNG.BIN; 0x800940A4 loads 0x801F267C
+ * via lui+ori (compile-time constant, not a linker reloc). 0x17F halfwords. */
 #define D_801F267C ((u_short *)0x801F267C)
 
 #endif /* INCLUDE_RAM_H */

@@ -97,5 +97,14 @@ void func_80094048(u_short *src, u_short *dst, u_short count);
 int func_800908C8(u_char arg0, u_char arg1);
 void func_80091918(void);
 void func_80091958(u_char arg0);
+extern u_short D_800A1808[];
+
+void func_80071518(u_short *arg0, u_short arg1);
+void func_80077804(u_short arg0);
+void func_80079204(void);
+void func_8007920C(void);
+void func_80079214(void);
+u_char func_80086FE8(short arg0);
+void func_800940A4(void);
 
 #endif /* INCLUDE_DNG_H */

@@ -59,3 +59,11 @@ func_80094048 kind:function(size=0x38) addr:0x80094048
 func_800908C8 kind:function(size=0x3C) addr:0x800908C8
 func_80091918 kind:function(size=0x40) addr:0x80091918
 func_80091958 kind:function(size=0xB0) addr:0x80091958
+func_80071518 kind:function(size=0x44) addr:0x80071518
+func_80077804 kind:function(size=0x44) addr:0x80077804
+func_80079204 kind:function(size=0x8) addr:0x80079204
+func_8007920C kind:function(size=0x8) addr:0x8007920C
+func_80079214 kind:function(size=0x8) addr:0x80079214
+func_80086FE8 kind:function(size=0x44) addr:0x80086FE8
+func_800940A4 kind:function(size=0x44) addr:0x800940A4
+D_800A1808 kind:data(short[130]) addr:0x800A1808
