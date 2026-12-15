@@ -201,5 +201,13 @@ typedef struct UnkRec44 {
 /* Fixed non-linked high-RAM address outside BTLP.BIN; func_80071890 builds
  * 0x801F297C with lui+ori (compile-time constant, not a linker reloc). */
 #define D_801F297C ((u_char *)0x801F297C)
+/* Fixed non-linked 0x801F256C byte table. ADV.BIN func_800AF19C stores with lui+sb. */
+#define D_801F256C ((u_char *)0x801F256C)
+
+/* Fixed non-linked 0x801F2574 byte table. ADV.BIN func_800B2018 reads with lui+lbu. */
+#define D_801F2574 ((u_char *)0x801F2574)
+
+/* Fixed non-linked 0x801F2678 word. ADV.BIN func_800AC2EC loads it with lui+lw. */
+#define D_801F2678 (*(u_int *)0x801F2678)
 
 #endif /* INCLUDE_RAM_H */
