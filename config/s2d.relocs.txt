@@ -20,3 +20,13 @@ from:0x80094D00 kind:hi to:0x800A618C module:s2d
 from:0x80094D04 kind:lo to:0x800A618C module:s2d
 from:0x8009C890 kind:hi to:0x800ABB0E module:s2d
 from:0x8009C894 kind:lo to:0x800ABB0E module:s2d
+from:0x80068F88 kind:hi to:0x800BACE4 module:s2d
+from:0x80068F90 kind:lo to:0x800BACE4 module:s2d
+from:0x8008B188 kind:hi to:0x800A619A module:s2d
+from:0x8008B18C kind:lo to:0x800A619A module:s2d
+from:0x80099314 kind:hi to:0x800B7334 module:s2d
+from:0x8009931C kind:lo to:0x800B7334 module:s2d
+from:0x80099330 kind:hi to:0x800B7334 module:s2d
+from:0x80099338 kind:lo to:0x800B7334 module:s2d
+from:0x8009AF20 kind:hi to:0x800A9A74 module:s2d
+from:0x8009AF24 kind:lo to:0x800A9A74 module:s2d

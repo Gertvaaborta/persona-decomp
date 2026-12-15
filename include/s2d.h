@@ -20,6 +20,31 @@ extern short D_800B2A50;
 extern u_char D_800B2CE0;
 extern short D_800BAECA;
 
+typedef struct S2dUnk10 {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ int unk_04;
+    /* 0x08 */ int unk_08;
+    /* 0x0C */ short unk_0C;
+    /* 0x0E */ u_short unk_0E;
+} S2dUnk10;
+
+typedef struct S2dUnk14 {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ int unk_04;
+    /* 0x08 */ int unk_08;
+    /* 0x0C */ short unk_0C;
+    /* 0x0E */ short unk_0E;
+    /* 0x10 */ short unk_10;
+    /* 0x12 */ short unk_12;
+} S2dUnk14;
+
+extern short D_800A619A;
+extern u_short D_800A9A74;
+extern short D_800B7334[16];
+extern S2dUnk14 D_800BACE4[16];
+
+void func_80068BEC(S2dUnk10 *arg0, int arg1, int arg2, int arg3, int arg4);
+void func_80068F78(int arg0);
 void func_800692C8(void);
 void func_800692D0(void);
 void func_800692D8(void);
@@ -35,5 +60,11 @@ void func_8008B290(void);
 void func_80094CF8(void);
 u_int func_8009C13C(S2dHalfwords *arg0);
 void func_8009C88C(void);
+void func_800838E0(u_char *arg0, u_char arg1);
+void func_800846FC(void);
+void func_8008B188(void);
+void func_80099310(int arg0, short arg1);
+void func_80099328(int arg0);
+void func_8009AF14(int arg0);
 
 #endif /* INCLUDE_S2D_H */

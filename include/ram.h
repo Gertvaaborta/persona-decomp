@@ -35,5 +35,13 @@
 /* Pointer global in the gap between SLUS_003.39's image end (0x80057800) and its
  * linked BSS (0x8005FC80). func_800A1270 loads it as lui 0x8006 + lo -0x1268. */
 #define D_8005ED98 (*(u_char **)0x8005ED98)
+/* Fixed byte in the shared 0x801F work region. S2D.BIN func_8008B188 stores it with
+ * lui+sb, and func_8008B160 loads it with lbu. Compile-time constant, not a linker reloc. */
+#define D_801F2668 (*(u_char *)0x801F2668)
+
+/* Fixed 0x17F-short buffer outside S2D.BIN linked sections (data ends at 0x800BB244).
+ * func_800846FC clears it from 0x8010B148 downward, and func_8007FA6C passes 0x8010AE4C via
+ * lui+ori. Compile-time constant, not a linker reloc. */
+#define D_8010AE4C ((short *)0x8010AE4C)
 
 #endif /* INCLUDE_RAM_H */
