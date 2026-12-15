@@ -502,4 +502,21 @@ void func_800AD344(void);
 void func_800AD3A4(void);
 void func_800AD404(void);
 
+extern int D_800F6E8C[];
+extern short D_800D1F04;
+extern u_char D_800CEE29;
+extern u_short D_800F732E;
+
+int func_800AE468(void);
+void func_800B8FE0(void);
+void func_800B9018(void);
+void func_800B9C08(void);
+void func_800B9C40(void);
+void func_800C07E4(void);
+
+void func_800C0428(void);
+void func_800C18B4(int arg0, int arg1, int arg2, int arg3);
+void func_800C1A78(int arg0, int arg1, int arg2, int arg3);
+void func_800C1C0C(int arg0);
+
 #endif /* INCLUDE_BTLP_H */
