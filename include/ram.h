@@ -5,7 +5,8 @@
 
 /*
  * Fixed high-RAM work region (0x801F0000-0x801FFFFF) shared between SLUS_003.39
- * and overlays outside all linked module sections.
+ * and overlays outside all linked module sections. ADV.BIN also uses fixed
+ * buffers past the end of its linked image.
  */
 
 #define D_801F537E ((short *)0x801F537E)
@@ -72,5 +73,20 @@ typedef struct UnkRec44 {
 
 /* Fixed non-linked high-RAM word. func_8008B240 builds 0x801F266C with lui/ori. */
 #define D_801F266C ((int *)0x801F266C)
+/* Fixed non-linked high-RAM address. ADV.BIN func_8007E9A4 indexes 0x801F256C via
+ * lui+offset (compile-time constant, not a linker reloc). */
+#define D_801F256C ((u_char *)0x801F256C)
+
+/* Fixed non-linked high-RAM address. ADV.BIN func_800A5D58 indexes 0x801F1DD8 via
+ * lui+offset (compile-time constant, not a linker reloc). */
+#define D_801F1DD8 ((u_char *)0x801F1DD8)
+
+/* Fixed buffer outside ADV.BIN linked sections (image ends at 0x800BDE74).
+ * func_80090134 and its callers address 0x800EAE4C via lui+ori, not a linker reloc. */
+#define D_800EAE4C ((short *)0x800EAE4C)
+
+/* Fixed actor table outside ADV.BIN linked sections. func_8006780C stores through
+ * 0x800DC10C via lui+signed offset with no linker reloc; a symbol reference swaps addu operands. */
+#define D_800DC10C ((u_char *)0x800DC10C)
 
 #endif /* INCLUDE_RAM_H */

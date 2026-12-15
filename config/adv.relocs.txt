@@ -5,3 +5,7 @@ from:0x80090454 kind:hi to:0x800B9A9C module:adv
 from:0x80090458 kind:lo to:0x800B9A9C module:adv
 from:0x8009045C kind:hi to:0x800B9A9E module:adv
 from:0x80090460 kind:lo to:0x800B9A9E module:adv
+from:0x8007E798 kind:jump to:0x8007E7B8 module:adv
+from:0x8007E7A0 kind:jump to:0x8008C9F4 module:adv
+from:0x800845FC kind:hi to:0x800BD2E8 module:adv
+from:0x80084600 kind:lo to:0x800BD2E8 module:adv
