@@ -223,5 +223,23 @@ void func_800AB160(void);
 void func_800ABA84(void);
 void func_800ABAEC(void);
 void func_800ABB4C(void);
+void func_800A985C(void *arg0);
+void func_800ABBC4(void);
+void func_800ABC30(void);
+void func_800ABC9C(void);
+void func_800ABD08(void);
+void func_800ABD68(void);
+void func_800AC7E0(void);
+void func_800ACB5C(void);
+void func_800ACBCC(void);
+
+extern void *D_800F6DF8;
+extern void *D_800F6DFC;
+extern void *D_800F6E00;
+extern void *D_800F6E0C;
+extern void *D_800F6E24;
+extern void *D_800F6E88;
+extern void *D_800F710C;
+extern void *D_800F71C8;
 
 #endif /* INCLUDE_BTLP_H */
