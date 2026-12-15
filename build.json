@@ -206,7 +206,8 @@
       "relocs": "config/atlus.relocs.txt",
       "sources": [
         "src/exe/atlus/atlus_80081888.c",
-        "src/exe/atlus/atlus_80081A00.c"
+        "src/exe/atlus/atlus_80081A00.c",
+        "src/exe/atlus/atlus_80081A88.c"
       ]
     },
     {
