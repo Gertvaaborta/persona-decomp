@@ -173,5 +173,9 @@ void func_8009093C(void);
 void func_80090A20(void);
 void func_8009B48C(void);
 void func_8009B524(void);
+void func_80081F78(void);
+void func_80081FB8(int arg0);
+void func_800949A4(int *arg0, int *arg1, int arg2);
+u_char *func_8009BDF8(u_char *arg0, u_short *arg1);
 
 #endif /* INCLUDE_S2D_H */

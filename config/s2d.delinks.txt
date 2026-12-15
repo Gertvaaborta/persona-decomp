@@ -117,3 +117,9 @@ src/s2d/s2d_8009B48C.c:
     .text start:0x8009B48C end:0x8009B4C8
 src/s2d/s2d_8009B524.c:
     .text start:0x8009B524 end:0x8009B560
+src/s2d/s2d_80081F78.c:
+    .text start:0x80081F78 end:0x80081FB8
+src/s2d/s2d_800949A4.c:
+    .text start:0x800949A4 end:0x800949E4
+src/s2d/s2d_8009BDF8.c:
+    .text start:0x8009BDF8 end:0x8009BE38
