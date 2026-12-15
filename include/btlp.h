@@ -799,7 +799,9 @@ typedef struct BtlUnkEC {
     /* 0x3E */ u_char unk_3E;
     /* 0x3F */ u_char pad_3F[0x0A];
     /* 0x49 */ signed char unk_49;
-    /* 0x4A */ u_char pad_4A[0xA2];
+    /* 0x4A */ u_char pad_4A[0x6D];
+    /* 0xB7 */ u_char unk_B7;
+    /* 0xB8 */ u_char pad_B8[0x34];
 } BtlUnkEC;
 
 extern void *D_800D2398[];
@@ -837,7 +839,7 @@ typedef struct BtlpUnkEC {
 } BtlpUnkEC;
 
 extern int D_800CD120[];
-extern BtlpUnkEC *D_800CEDC8;
+extern BtlpUnkEC D_800CEDC8[];
 extern void *D_800F6F1C[];
 extern short D_800F7F10[];
 
