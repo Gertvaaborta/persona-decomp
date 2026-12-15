@@ -682,3 +682,7 @@ from:0x800A9890 kind:jump to:0x800C5D20 module:btlp
 from:0x800AB908 kind:hi to:0x800D2398 module:btlp
 from:0x800AB90C kind:lo to:0x800D2398 module:btlp
 from:0x800AB91C kind:jump to:0x800A985C module:btlp
+from:0x80078CA4 kind:hi to:0x800CE974 module:btlp
+from:0x80078CA8 kind:lo to:0x800CE974 module:btlp
+from:0x80078CC4 kind:jump to:0x80078EB4 module:btlp
+from:0x80078CCC kind:jump to:0x80078F48 module:btlp

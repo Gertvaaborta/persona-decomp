@@ -149,6 +149,7 @@ extern u_short D_800EB9A8;
 extern short D_800F7218;
 
 void func_80079280(u_char *arg0, int arg1);
+extern int D_800CE974;
 
 void func_80067414(void);
 void func_8006741C(int arg0);
@@ -773,5 +774,8 @@ void func_800C5E08(void *arg0, int arg1);
 void func_800C5E38(void *arg0, int arg1);
 void func_800A985C(void *arg0);
 void func_800AB8F8(void);
+void func_80078C9C(void);
+void func_80078EB4(int arg0);
+void func_80078F48(void);
 
 #endif /* INCLUDE_BTLP_H */
