@@ -667,3 +667,7 @@ D_800EB278 kind:data(short[1]) addr:0x800EB278
 D_800EB298 kind:data(byte[192]) addr:0x800EB298
 D_800EB358 kind:data(byte[72]) addr:0x800EB358
 D_800CD5C8 kind:data(word[1]) addr:0x800CD5C8
+func_8008C9C8 kind:function(size=0x64) addr:0x8008C9C8
+func_8008CA2C kind:function(size=0x64) addr:0x8008CA2C
+D_800CF3EC kind:data(word[2]) addr:0x800CF3EC
+D_800CF43C kind:data(word[1]) addr:0x800CF43C

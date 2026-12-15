@@ -848,3 +848,9 @@ from:0x8006DF38 kind:hi to:0x800EB278 module:btlp
 from:0x8006DF3C kind:lo to:0x800EB278 module:btlp
 from:0x8006DF40 kind:hi to:0x800CD5C8 module:btlp
 from:0x8006DF44 kind:lo to:0x800CD5C8 module:btlp
+from:0x8008C9DC kind:hi to:0x800CF3EC module:btlp
+from:0x8008C9E4 kind:lo to:0x800CF3EC module:btlp
+from:0x8008CA10 kind:jump to:0x8008C9C8 add:0x54 module:btlp
+from:0x8008CA40 kind:hi to:0x800CF43C module:btlp
+from:0x8008CA48 kind:lo to:0x800CF43C module:btlp
+from:0x8008CA74 kind:jump to:0x8008CA2C add:0x54 module:btlp

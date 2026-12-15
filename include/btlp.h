@@ -443,6 +443,20 @@ int func_800790E8(UnkBtlp790AC *arg0);
 void func_800796B4(UnkBtlp796B4 *arg0);
 void func_8007CDB0(int arg0);
 void func_8007D688(void);
+
+typedef struct UnkBtlp {
+    /* 0x00 */ u_int unk_00;
+    /* 0x04 */ u_char pad_04[0xCD];
+    /* 0xD1 */ u_char unk_D1;
+    /* 0xD2 */ u_char pad_D2[2];
+    /* 0xD4 */ u_char unk_D4;
+} UnkBtlp;
+
+extern void (*D_800CF3EC[])(UnkBtlp *arg0);
+extern void (*D_800CF43C[])(UnkBtlp *arg0);
+
+void func_8008C9C8(UnkBtlp *arg0);
+void func_8008CA2C(UnkBtlp *arg0);
 void func_80081CF4(void);
 void func_80081CFC(void);
 UnkBtlp827EC *func_800827EC(UnkBtlp827EC *arg0);
