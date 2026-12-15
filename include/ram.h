@@ -310,6 +310,8 @@ struct AdvUnk60;
 #define D_801F1C00 ((struct AdvUnk60 *)0x801F1C00)
 /* Fixed non-linked high-RAM address outside SLUS_003.39 and ADV.BIN. ADV.BIN at
  * 0x80067964 indexes shorts from 0x801F537C (two bytes before D_801F537E) via lui+ori. */
+/* Fixed non-linked high-RAM address; DNG func_80077354 indexes shorts here.
+ * The retail load is a compile-time constant, not a linker reloc. */
 #define D_801F537C ((short *)0x801F537C)
 
 #endif /* INCLUDE_RAM_H */

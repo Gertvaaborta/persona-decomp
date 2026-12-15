@@ -117,6 +117,36 @@ void func_80090E44(short arg0);
 void func_800700D4(void);
 void func_80073774(void);
 void func_800737C0(void);
+typedef struct DngStride24 {
+    /* 0x00 */ u_char pad_00[0x14];
+    /* 0x14 */ u_char unk_14;
+    /* 0x15 */ u_char unk_15;
+    /* 0x16 */ u_char unk_16;
+    /* 0x17 */ u_char pad_17[0xD];
+} DngStride24;
+
+typedef struct DngStride44 {
+    /* 0x00 */ u_char pad_00[0x08];
+    /* 0x08 */ u_int flags;
+    /* 0x0C */ u_char pad_0C[0x27];
+    /* 0x33 */ u_char unk_33;
+    /* 0x34 */ u_char pad_34[0x10];
+} DngStride44;
+
+extern DngStride24 *D_800A1EE4;
+
+/* 0x800DC10C sits outside DNG's linked sections. The retail lui/lo pair has no
+ * relocation, and a symbol reference swaps the addu operands. */
+#define D_800DC10C ((DngStride44 *)0x800DC10C)
+
+void func_8001D304(short arg0, u_char arg1, short arg2);
+void func_8001D964(short arg0);
+
+void func_80073358(void);
+void func_800733AC(void);
+void func_8007715C(u_char arg0, int arg1);
+void func_800771AC(u_char arg0, int arg1);
+void func_80077354(u_short arg0);
 void func_80079204(void);
 void func_8007920C(void);
 void func_80079214(void);
