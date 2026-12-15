@@ -271,6 +271,16 @@ void *func_800A96D4(void *arg0, void *arg1);
 void func_800ABAAC(void);
 void func_800AD220(void);
 void func_800AD288(void);
+void func_800B8450(u_int *arg0);
+void func_800C166C(u_int *arg0);
+void *func_800A96D4(int *arg0, int *arg1);
+
+extern int D_800E20B0;
+extern void *D_800F6DF8;
+
+void func_8007B7B4(int arg0);
+void func_8008C888(u_int *arg0);
+void func_800ABBEC(void);
 void func_80097284(int arg0, u_char *arg1);
 void func_8009728C(int arg0, u_char *arg1);
 void func_80097294(int arg0, u_char *arg1);

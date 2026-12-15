@@ -589,3 +589,12 @@ from:0x800AD23C kind:lo to:0x800D259C module:btlp
 from:0x800AD240 kind:jump to:0x800A96D4 module:btlp
 from:0x800AD248 kind:hi to:0x800F6E08 module:btlp
 from:0x800AD24C kind:lo to:0x800F6E08 module:btlp
+from:0x8007B7D0 kind:jump to:0x80081CFC module:btlp
+from:0x8008C8A4 kind:jump to:0x800C166C module:btlp
+from:0x8008C8AC kind:jump to:0x8008C888 add:0x34 module:btlp
+from:0x8008C8B4 kind:jump to:0x800B8450 module:btlp
+from:0x800ABBFC kind:hi to:0x800E20B0 module:btlp
+from:0x800ABC00 kind:lo to:0x800E20B0 module:btlp
+from:0x800ABC10 kind:jump to:0x800A96D4 module:btlp
+from:0x800ABC18 kind:hi to:0x800F6DF8 module:btlp
+from:0x800ABC1C kind:lo to:0x800F6DF8 module:btlp
