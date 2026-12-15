@@ -5,3 +5,5 @@ src/exe/movie/movie_80081764.c:
     .text start:0x80081764 end:0x8008176C
 src/exe/movie/movie_800818DC.c:
     .text start:0x800818DC end:0x800818E8
+src/exe/movie/movie_80081964.c:
+    .text start:0x80081964 end:0x80081984

@@ -229,7 +229,8 @@
       "relocs": "config/movie.relocs.txt",
       "sources": [
         "src/exe/movie/movie_80081764.c",
-        "src/exe/movie/movie_800818DC.c"
+        "src/exe/movie/movie_800818DC.c",
+        "src/exe/movie/movie_80081964.c"
       ]
     },
     {
