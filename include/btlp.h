@@ -339,5 +339,14 @@ int func_800953A4(BtlpUnk49 *arg0);
 void func_800C1534(void);
 void func_800C155C(void);
 void func_800C15DC(void);
+void func_800BE028(void);
+void func_800BE054(void);
+void func_800BE080(void);
+void func_800BE140(void);
+void func_800BE16C(void);
+void func_800BE198(void);
+void func_800BE1C4(void);
+void func_800BE468(void);
+void func_800C1A78(int arg0, int arg1, int arg2, int arg3);
 
 #endif /* INCLUDE_BTLP_H */
