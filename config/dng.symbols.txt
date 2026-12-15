@@ -1,3 +1,7 @@
+func_80074730 kind:function(size=0x10) addr:0x80074730
 func_80079204 kind:function(size=0x8) addr:0x80079204
 func_8007920C kind:function(size=0x8) addr:0x8007920C
 func_80079214 kind:function(size=0x8) addr:0x80079214
+func_80090A6C kind:function(size=0x8) addr:0x80090A6C
+func_800917BC kind:function(size=0x8) addr:0x800917BC
+D_8009A938 kind:data(byte[1]) addr:0x8009A938
