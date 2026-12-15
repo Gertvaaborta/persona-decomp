@@ -20,6 +20,7 @@
         "src/slus/slus_80012EA0.c",
         "src/slus/slus_80016B00.c",
         "src/slus/slus_80017628.c",
+        "src/slus/slus_800122A4.c",
         "src/slus/slus_8001DFC8.c",
         "src/slus/slus_8001EBC8.c",
         "src/slus/slus_80021844.c",

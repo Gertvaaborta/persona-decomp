@@ -40,3 +40,5 @@ src/slus/slus_800347FC.c:
     .text start:0x800347FC end:0x80034808
 src/slus/slus_80034870.c:
     .text start:0x80034870 end:0x80034894
+src/slus/slus_800122A4.c:
+    .text start:0x800122A4 end:0x800122FC

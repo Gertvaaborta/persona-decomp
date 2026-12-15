@@ -36,6 +36,7 @@ int func_80029254(int arg0);
 void func_8001BF88(void);
 void func_8001BFD8(void);
 void func_8001CE48(void);
+void func_800122A4(int size, void *buf);
 void func_8001DFC8(void);
 int func_8001EBC8(void);
 void func_80021844(void);
@@ -60,5 +61,6 @@ void func_8004185C(int arg0);
 
 void func_80011C38(char *path, void *dest);
 void func_80034D54(int *arg0);
+int func_80029080(int sectors, void *buf, int mode);
 
 #endif /* INCLUDE_SLUS_H */
