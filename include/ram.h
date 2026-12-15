@@ -350,5 +350,12 @@ typedef struct DngRecord {
  * DNG.BIN addresses these with lui+addu and has no HI/LO relocation. */
 #define D_800DC10C ((DngRecord *)0x800DC10C)
 #define D_800EAE4C ((u_short *)0x800EAE4C)
+/* Fixed non-linked S2D work RAM. 0x80082514 and its callers materialize 0x8010B380
+ * with lui+ori (compile-time constant, not a HI/LO reloc). Callers scan five bytes. */
+#define D_8010B380 ((u_char *)0x8010B380)
+
+/* Fixed non-linked S2D work RAM. 0x8008D220 materializes 0x80122000 with lui+ori.
+ * The word at that address is an offset from the same base. */
+#define D_80122000 ((int *)0x80122000)
 
 #endif /* INCLUDE_RAM_H */
