@@ -248,5 +248,16 @@ struct AdvUnk44;
 /* Fixed non-linked address outside S2D.BIN (linked image ends at 0x800BB244).
  * func_800825CC loads 0x8010B34C via lui+ori (compile-time constant, not a linker reloc). */
 #define D_8010B34C ((u_char *)0x8010B34C)
+/* Fixed non-linked high-RAM address outside ADV.BIN; ADV.BIN at 0x80089DA0 loads
+ * 0x801F539E via lui+ori (compile-time constant, not a linker reloc). */
+#define D_801F539E ((short *)0x801F539E)
+
+/* Fixed work RAM past the ADV.BIN image. 0x800DC000 and 0x800DC008 are lui+ori
+ * constants in func_8008CDA0, and 0x800DC004 is the word between them. */
+#define D_800DC004 (*(int *)0x800DC004)
+
+/* Fixed work RAM past the ADV.BIN image. ADV.BIN materializes 0x800EB34C with
+ * lui+ori (unadjusted high half), which is a compile-time constant, not a linker reloc. */
+#define D_800EB34C ((u_char *)0x800EB34C)
 
 #endif /* INCLUDE_RAM_H */
