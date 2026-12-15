@@ -346,3 +346,15 @@ src/btlp/btlp_80075648.c:
     .text start:0x80075648 end:0x80075684
 src/btlp/btlp_800C081C.c:
     .text start:0x800C081C end:0x800C0854
+src/btlp/btlp_800790AC.c:
+    .text start:0x800790AC end:0x80079124
+src/btlp/btlp_800796B4.c:
+    .text start:0x800796B4 end:0x800796F0
+src/btlp/btlp_8007CDB0.c:
+    .text start:0x8007CDB0 end:0x8007CDEC
+src/btlp/btlp_8007D688.c:
+    .text start:0x8007D688 end:0x8007D6C4
+src/btlp/btlp_800827EC.c:
+    .text start:0x800827EC end:0x80082828
+src/btlp/btlp_800939E4.c:
+    .text start:0x800939E4 end:0x80093A20
