@@ -79,6 +79,7 @@ typedef struct BtlpNode {
     /* 0xD1 */ u_char unk_D1;
 } BtlpNode;
 
+extern short D_800CEC3C;
 extern u_char D_800CEC3E;
 extern int D_800CEC6C;
 extern int D_800CEC70;
@@ -114,6 +115,16 @@ extern int D_800CEBB8;
 
 void func_80078FA0(int arg0, int arg1);
 void func_80081CFC(void);
+extern u_short D_800D1848[];
+extern u_short D_800D184A[];
+extern short D_800D1EE8;
+extern short D_800D1EEE;
+extern int D_800D23BC[];
+extern int D_800D259C[];
+extern int D_800E2130;
+extern int D_800E2210;
+extern void *D_800F6DF0;
+extern void *D_800F6E08;
 
 void func_80067414(void);
 void func_8006741C(int arg0);
@@ -249,6 +260,17 @@ void func_80081CF4(void);
 void func_80081CFC(void);
 UnkBtlp827EC *func_800827EC(UnkBtlp827EC *arg0);
 void func_800939E4(void);
+void func_8007B7B4(int arg0);
+int func_8007E2B0(void);
+void func_8007EC64(void);
+void func_8007FA40(void);
+void func_80081CF4(void);
+void func_80081CFC(void);
+void func_8009ACFC(void);
+void *func_800A96D4(void *arg0, void *arg1);
+void func_800ABAAC(void);
+void func_800AD220(void);
+void func_800AD288(void);
 void func_80097284(int arg0, u_char *arg1);
 void func_8009728C(int arg0, u_char *arg1);
 void func_80097294(int arg0, u_char *arg1);

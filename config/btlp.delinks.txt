@@ -370,3 +370,13 @@ src/btlp/btlp_800AF1B4.c:
     .text start:0x800AF1B4 end:0x800AF1F0
 src/btlp/btlp_800C780C.c:
     .text start:0x800C780C end:0x800C7848
+src/btlp/btlp_8007EC64.c:
+    .text start:0x8007EC64 end:0x8007ECA4
+src/btlp/btlp_8007FA40.c:
+    .text start:0x8007FA40 end:0x8007FA80
+src/btlp/btlp_8009ACFC.c:
+    .text start:0x8009ACFC end:0x8009AD3C
+src/btlp/btlp_800ABAAC.c:
+    .text start:0x800ABAAC end:0x800ABAEC
+src/btlp/btlp_800AD220.c:
+    .text start:0x800AD220 end:0x800AD260

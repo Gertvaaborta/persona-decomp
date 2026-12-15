@@ -209,5 +209,9 @@ typedef struct UnkRec44 {
 
 /* Fixed non-linked 0x801F2678 word. ADV.BIN func_800AC2EC loads it with lui+lw. */
 #define D_801F2678 (*(u_int *)0x801F2678)
+/* Fixed non-linked high-RAM. BTLP.BIN func_8009ACFC writes 0x801F5350 and 0x801F5355
+ * via lui+sh/sb (compile-time constants, not linker relocs). */
+#define D_801F5350 (*(short *)0x801F5350)
+#define D_801F5355 (*(u_char *)0x801F5355)
 
 #endif /* INCLUDE_RAM_H */
