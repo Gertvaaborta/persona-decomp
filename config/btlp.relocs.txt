@@ -85,3 +85,11 @@ from:0x800BA340 kind:jump to:0x800C1C0C module:btlp
 from:0x800BA360 kind:jump to:0x800C1C0C module:btlp
 from:0x800BA380 kind:jump to:0x800B9DF8 module:btlp
 from:0x800BA3A0 kind:jump to:0x800C1C0C module:btlp
+from:0x800BA728 kind:jump to:0x800B9820 module:btlp
+from:0x800BA748 kind:jump to:0x800C1C0C module:btlp
+from:0x800BAB24 kind:jump to:0x800BAAAC module:btlp
+from:0x800BAFEC kind:jump to:0x800B9FB0 module:btlp
+from:0x800BD3A8 kind:jump to:0x800BD408 module:btlp
+from:0x800BD3C8 kind:jump to:0x800BD408 module:btlp
+from:0x800BD530 kind:jump to:0x800BD408 module:btlp
+from:0x800BD550 kind:jump to:0x800BD408 module:btlp
