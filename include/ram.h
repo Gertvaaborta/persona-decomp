@@ -32,5 +32,8 @@
 /* Fixed non-linked RAM. 0x800EAE4C is outside every linked section. func_80094080
  * clears 383 halfwords, ending at 0x800EB148, with lui+ori and no relocation. */
 #define D_800EAE4C ((short *)0x800EAE4C)
+/* Pointer global in the gap between SLUS_003.39's image end (0x80057800) and its
+ * linked BSS (0x8005FC80). func_800A1270 loads it as lui 0x8006 + lo -0x1268. */
+#define D_8005ED98 (*(u_char **)0x8005ED98)
 
 #endif /* INCLUDE_RAM_H */

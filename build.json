@@ -32,7 +32,7 @@
       "base": "0x80065A84",
       "small_data": "G0",
       "sources": [
-        "src/btlp/btlp_80067414.c",
+        "src/btlp/btlp_800673D4.c",
         "src/btlp/btlp_80067588.c",
         "src/btlp/btlp_800676D0.c",
         "src/btlp/btlp_80067864.c",
@@ -61,6 +61,12 @@
         "src/btlp/btlp_80081CF4.c",
         "src/btlp/btlp_80097274.c",
         "src/btlp/btlp_800973A0.c",
+        "src/btlp/btlp_80097284.c",
+        "src/btlp/btlp_80097384.c",
+        "src/btlp/btlp_80069228.c",
+        "src/btlp/btlp_800807BC.c",
+        "src/btlp/btlp_80098F98.c",
+        "src/btlp/btlp_800A1270.c",
         "src/btlp/btlp_80097ABC.c"
       ]
     },

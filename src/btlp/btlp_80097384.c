@@ -1,6 +1,12 @@
 #include "types.h"
 #include "btlp.h"
 
+void func_80097384(signed char *arg0, u_char *arg1) {
+    if (arg0[0x4A] == 2) {
+        *arg1 = 0;
+    }
+}
+
 void func_800973A0(int arg0, u_char *arg1) {
 }
 

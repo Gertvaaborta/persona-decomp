@@ -1,3 +1,5 @@
+func_800673D4 kind:function(size=0x20) addr:0x800673D4
+func_800673F4 kind:function(size=0x20) addr:0x800673F4
 func_80067414 kind:function(size=0x8) addr:0x80067414
 func_80067588 kind:function(size=0x8) addr:0x80067588
 func_800676D0 kind:function(size=0x8) addr:0x800676D0
@@ -5,12 +7,16 @@ func_800676D8 kind:function(size=0x8) addr:0x800676D8
 func_80067864 kind:function(size=0x8) addr:0x80067864
 func_8006786C kind:function(size=0x8) addr:0x8006786C
 func_80067968 kind:function(size=0x8) addr:0x80067968
+func_80069228 kind:function(size=0x20) addr:0x80069228
+func_80069248 kind:function(size=0x20) addr:0x80069248
 func_800B8514 kind:function(size=0x8) addr:0x800B8514
 func_80097284 kind:function(size=0x8) addr:0x80097284
 func_8009728C kind:function(size=0x8) addr:0x8009728C
 func_80097294 kind:function(size=0x8) addr:0x80097294
 func_8009729C kind:function(size=0x8) addr:0x8009729C
 func_800972A4 kind:function(size=0x8) addr:0x800972A4
+func_800807BC kind:function(size=0x1C) addr:0x800807BC
+func_80097384 kind:function(size=0x1C) addr:0x80097384
 func_800973A0 kind:function(size=0x8) addr:0x800973A0
 func_800973A8 kind:function(size=0x8) addr:0x800973A8
 func_800973B0 kind:function(size=0x8) addr:0x800973B0
@@ -19,6 +25,14 @@ func_800973C0 kind:function(size=0x8) addr:0x800973C0
 func_800973C8 kind:function(size=0x8) addr:0x800973C8
 func_800973D0 kind:function(size=0x8) addr:0x800973D0
 func_80097ABC kind:function(size=0x8) addr:0x80097ABC
+func_80098F98 kind:function(size=0x18) addr:0x80098F98
+func_800A1270 kind:function(size=0x18) addr:0x800A1270
+func_800C6418 kind:function(size=0x2D4) addr:0x800C6418
+func_800C66EC kind:function(size=0x400) addr:0x800C66EC
+D_8017801E kind:bss(size=2) addr:0x8017801E
+D_800CEDBA kind:data(short[1]) addr:0x800CEDBA
+D_800CEDBC kind:data(short[1]) addr:0x800CEDBC
+D_800D0778 kind:data(byte[256]) addr:0x800D0778
 func_80081CF4 kind:function(size=0x8) addr:0x80081CF4
 func_8006CEE0 kind:function(size=0x8) addr:0x8006CEE0
 func_8006DBD0 kind:function(size=0x8) addr:0x8006DBD0
