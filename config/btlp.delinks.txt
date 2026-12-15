@@ -11,3 +11,5 @@ src/btlp/btlp_80067864.c:
     .text start:0x80067864 end:0x80067874
 src/btlp/btlp_80067968.c:
     .text start:0x80067968 end:0x80067970
+src/btlp/btlp_800B8514.c:
+    .text start:0x800B8514 end:0x800B851C

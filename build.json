@@ -12,8 +12,15 @@
       "relocs": "config/slus_003.39.relocs.txt",
       "sources": [
         "src/slus/slus_800119AC.c",
+        "src/slus/slus_8001DFC8.c",
+        "src/slus/slus_8001EBC8.c",
         "src/slus/slus_80021844.c",
-        "src/slus/slus_80023788.c"
+        "src/slus/slus_80023788.c",
+        "src/slus/slus_800254CC.c",
+        "src/slus/slus_8002A468.c",
+        "src/slus/slus_8003300C.c",
+        "src/slus/slus_800347FC.c",
+        "src/slus/slus_80034870.c"
       ]
     },
     {
@@ -29,7 +36,8 @@
         "src/btlp/btlp_80067588.c",
         "src/btlp/btlp_800676D0.c",
         "src/btlp/btlp_80067864.c",
-        "src/btlp/btlp_80067968.c"
+        "src/btlp/btlp_80067968.c",
+        "src/btlp/btlp_800B8514.c"
       ]
     },
     {
@@ -42,7 +50,8 @@
       "small_data": "G0",
       "sources": [
         "src/casino/casino_800685B4.c",
-        "src/casino/casino_80068698.c"
+        "src/casino/casino_80068698.c",
+        "src/casino/casino_8007F074.c"
       ]
     },
     {
@@ -60,6 +69,47 @@
         "src/name/name_80067B54.c",
         "src/name/name_gfx.c",
         "src/name/name_80067DB8.c"
+      ]
+    },
+    {
+      "name": "atlus",
+      "object": "extracted/files/EXE/ATLUS.EXE",
+      "delinks": "config/atlus.delinks.txt",
+      "symbols": "config/atlus.symbols.txt",
+      "relocs": "config/atlus.relocs.txt",
+      "sources": [
+        "src/exe/atlus/atlus_80081A00.c"
+      ]
+    },
+    {
+      "name": "end",
+      "object": "extracted/files/EXE/END.EXE",
+      "delinks": "config/end.delinks.txt",
+      "symbols": "config/end.symbols.txt",
+      "relocs": "config/end.relocs.txt",
+      "sources": [
+        "src/exe/end/end_800832A8.c"
+      ]
+    },
+    {
+      "name": "movie",
+      "object": "extracted/files/EXE/MOVIE.EXE",
+      "delinks": "config/movie.delinks.txt",
+      "symbols": "config/movie.symbols.txt",
+      "relocs": "config/movie.relocs.txt",
+      "sources": [
+        "src/exe/movie/movie_800818DC.c"
+      ]
+    },
+    {
+      "name": "open",
+      "object": "extracted/files/EXE/OPEN.EXE",
+      "delinks": "config/open.delinks.txt",
+      "symbols": "config/open.symbols.txt",
+      "relocs": "config/open.relocs.txt",
+      "sources": [
+        "src/exe/open/open_80089C80.c",
+        "src/exe/open/open_8009C27C.c"
       ]
     }
   ]

@@ -1,0 +1,1 @@
+func_800832A8 kind:function(size=0xC) addr:0x800832A8

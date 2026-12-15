@@ -5,3 +5,5 @@ src/casino/casino_800685B4.c:
     .text start:0x800685B4 end:0x800685D4
 src/casino/casino_80068698.c:
     .text start:0x80068698 end:0x800686A0
+src/casino/casino_8007F074.c:
+    .text start:0x8007F074 end:0x8007F080

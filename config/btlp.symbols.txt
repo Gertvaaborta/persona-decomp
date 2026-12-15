@@ -5,3 +5,4 @@ func_800676D8 kind:function(size=0x8) addr:0x800676D8
 func_80067864 kind:function(size=0x8) addr:0x80067864
 func_8006786C kind:function(size=0x8) addr:0x8006786C
 func_80067968 kind:function(size=0x8) addr:0x80067968
+func_800B8514 kind:function(size=0x8) addr:0x800B8514
