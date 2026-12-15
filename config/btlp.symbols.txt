@@ -44,3 +44,11 @@ D_800EB9B0 kind:data(word[1]) addr:0x800EB9B0
 D_800EBB4A kind:data(short[1]) addr:0x800EBB4A
 D_800EBDAC kind:data(word[1]) addr:0x800EBDAC
 D_800F79D4 kind:data(word[1]) addr:0x800F79D4
+func_8007F220 kind:function(size=0x10) addr:0x8007F220
+func_8007F230 kind:function(size=0x10) addr:0x8007F230
+func_8007FAD8 kind:function(size=0x10) addr:0x8007FAD8
+func_800807EC kind:function(size=0x10) addr:0x800807EC
+D_800CEBA0 kind:data(word[1]) addr:0x800CEBA0
+D_800CEBB8 kind:data(word[1]) addr:0x800CEBB8
+D_800CEC3E kind:data(byte[1]) addr:0x800CEC3E
+D_800CEDBA kind:data(short[1]) addr:0x800CEDBA

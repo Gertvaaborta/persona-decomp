@@ -43,3 +43,9 @@ src/btlp/btlp_8007DD88.c:
     .text start:0x8007DD88 end:0x8007DD98
 src/btlp/btlp_8007E2B0.c:
     .text start:0x8007E2B0 end:0x8007E2C0
+src/btlp/btlp_8007F220.c:
+    .text start:0x8007F220 end:0x8007F240
+src/btlp/btlp_8007FAD8.c:
+    .text start:0x8007FAD8 end:0x8007FAE8
+src/btlp/btlp_800807EC.c:
+    .text start:0x800807EC end:0x800807FC
