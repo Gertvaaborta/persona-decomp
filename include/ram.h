@@ -281,5 +281,14 @@ struct AdvUnk44;
 /* Fixed non-linked work RAM. BTLP.BIN at 0x800691F8 passes 0x801C0000 with a bare lui
  * (page-aligned, no linker reloc) and func_800759E4 reads the archive header stored there. */
 #define D_801C0000 ((u_char *)0x801C0000)
+/* Same fixed high-RAM table as D_801F537E, two bytes earlier. S2D at 0x80067454
+ * materializes 0x801F537C with lui+ori (compile-time constant, not a linker reloc). */
+#define D_801F537C ((short *)0x801F537C)
+
+struct S2dSlot;
+
+/* Fixed work RAM past every linked section (S2D data ends 0x800BB244, BTLP data ends
+ * 0x800F85D0). S2D at 0x80066EA4 and 0x8006725C fold 0x800FC10C with lui/addu and no reloc. */
+#define D_800FC10C ((struct S2dSlot *)0x800FC10C)
 
 #endif /* INCLUDE_RAM_H */

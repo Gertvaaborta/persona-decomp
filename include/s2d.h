@@ -107,6 +107,28 @@ int func_800671EC(int arg0, int arg1);
 int func_80067224(int arg0, int arg1);
 void func_80068F78(int arg0);
 void func_80068F9C(void);
+typedef struct S2dSlot {
+    /* 0x00 */ u_int unk_00;
+    /* 0x04 */ u_int unk_04;
+    /* 0x08 */ u_int flags;
+    /* 0x0C */ u_char pad_0C[0x27];
+    /* 0x33 */ u_char unk_33;
+    /* 0x34 */ u_char pad_34[0x10];
+} S2dSlot;
+
+typedef struct S2dShort4 {
+    short values[4];
+} S2dShort4;
+
+extern S2dShort4 D_80066664;
+extern short D_800B2B1C;
+
+void func_8001D304(short arg0, u_char arg1, short arg2);
+void func_8001D964(short arg0);
+
+void func_8006725C(u_char arg0, int arg1);
+void func_800672AC(u_char arg0, int arg1);
+void func_80067454(u_short arg0);
 void func_800692C8(void);
 void func_800692D0(void);
 void func_800692D8(void);
@@ -225,5 +247,6 @@ extern int D_800B4B2C;
 void func_8009B444(void);
 void func_8009B818(void);
 void func_8009BE38(u_char *src, u_short *dst);
+short func_80095B04(void);
 
 #endif /* INCLUDE_S2D_H */
