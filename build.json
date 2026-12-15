@@ -305,6 +305,13 @@
         "src/s2d/s2d_8009B560.c",
         "src/s2d/s2d_8009B860.c",
         "src/s2d/s2d_8009D00C.c"
+        "src/s2d/s2d_80084BE4.c",
+        "src/s2d/s2d_80099D70.c",
+        "src/s2d/s2d_80099DE8.c",
+        "src/s2d/s2d_8009AFB4.c",
+        "src/s2d/s2d_8009B588.c",
+        "src/s2d/s2d_8009CA10.c",
+        "src/s2d/s2d_8009CFDC.c"
       ]
     },
     {

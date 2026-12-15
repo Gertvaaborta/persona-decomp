@@ -115,4 +115,8 @@ typedef struct UnkRec44 {
  * passes it as a file destination via lui 0x800E with no low half (not a linker reloc). */
 #define D_800E0000 ((void *)0x800E0000)
 
+/* Fixed non-linked high-RAM bit array. S2D.BIN func_8009CFDC builds 0x801F29C8 via
+ * lui+ori, and func_8009D00C reads it via lui+lbu (compile-time constant, not a linker reloc). */
+#define D_801F29C8 ((u_char *)0x801F29C8)
+
 #endif /* INCLUDE_RAM_H */

@@ -63,6 +63,22 @@ extern short D_800B2A50;
 extern short D_800B2ADC;
 extern char D_800A9AC4[];
 extern short D_800B7352;
+typedef struct S2dUnk7A64 {
+    /* 0x00 */ short unk_00;
+    /* 0x02 */ u_char unk_02[38];
+} S2dUnk7A64;
+
+typedef struct S2dUnk7A88 {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ u_char unk_04[36];
+} S2dUnk7A88;
+
+extern S2dUnk7A64 D_800B7A64[];
+extern S2dUnk7A88 D_800B7A88[];
+extern short D_800ABB14;
+extern int D_800ABB30;
+extern int D_800ABB34;
+extern int D_800ABB38;
 
 void func_800692C8(void);
 void func_800692D0(void);
@@ -97,5 +113,13 @@ void func_80099228(void);
 void func_8009B560(void);
 void func_8009B860(void);
 int func_8009D00C(u_short *arg0);
+void func_80084BE4(u_char *arg0, u_char arg1);
+void func_80099D70(u_char *arg0, u_char *arg1);
+int func_80099DE8(u_char *arg0);
+void func_8009AFB4(int arg0, int arg1);
+void func_8009B588(void);
+void func_8009B5B4(void);
+void func_8009CA10(void);
+void func_8009CFDC(u_short arg0);
 
 #endif /* INCLUDE_S2D_H */

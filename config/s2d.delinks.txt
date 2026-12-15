@@ -67,3 +67,17 @@ src/s2d/s2d_8009B860.c:
     .text start:0x8009B860 end:0x8009B888
 src/s2d/s2d_8009D00C.c:
     .text start:0x8009D00C end:0x8009D034
+src/s2d/s2d_80084BE4.c:
+    .text start:0x80084BE4 end:0x80084C14
+src/s2d/s2d_80099D70.c:
+    .text start:0x80099D70 end:0x80099DA0
+src/s2d/s2d_80099DE8.c:
+    .text start:0x80099DE8 end:0x80099E18
+src/s2d/s2d_8009AFB4.c:
+    .text start:0x8009AFB4 end:0x8009AFE4
+src/s2d/s2d_8009B588.c:
+    .text start:0x8009B588 end:0x8009B5E0
+src/s2d/s2d_8009CA10.c:
+    .text start:0x8009CA10 end:0x8009CA40
+src/s2d/s2d_8009CFDC.c:
+    .text start:0x8009CFDC end:0x8009D00C

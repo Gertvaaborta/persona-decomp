@@ -30,5 +30,7 @@ void func_8003487C(int arg0);
 void func_80034888(int arg0);
 void func_80011C38(char *path, void *dest);
 void func_80015470(void);
+void func_80015CE0(void);
+void func_80016044(void);
 
 #endif /* INCLUDE_SLUS_H */
