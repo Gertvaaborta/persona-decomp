@@ -275,5 +275,8 @@ struct AdvUnk44;
 
 /* Fixed non-linked file-load buffer. S2D.BIN passes 0x80122000 with lui+ori. */
 #define D_80122000 ((void *)0x80122000)
+/* Fixed non-linked high-RAM byte table. ADV, DNG, and S2D all form 0x801F297C
+ * with lui+ori (compile-time constant, not a linker reloc). */
+#define D_801F297C ((u_char *)0x801F297C)
 
 #endif /* INCLUDE_RAM_H */
