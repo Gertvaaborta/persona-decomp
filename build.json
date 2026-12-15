@@ -129,6 +129,14 @@
         "src/dng/dng_80079204.c",
         "src/dng/dng_80090A6C.c",
         "src/dng/dng_800917BC.c"
+        "src/dng/dng_800771FC.c",
+        "src/dng/dng_80078B28.c",
+        "src/dng/dng_80078EB4.c",
+        "src/dng/dng_80079204.c",
+        "src/dng/dng_800870A4.c",
+        "src/dng/dng_80093264.c",
+        "src/dng/dng_80094080.c",
+        "src/dng/dng_800943A0.c"
       ]
     },
     {

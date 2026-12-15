@@ -5,3 +5,17 @@ func_80079214 kind:function(size=0x8) addr:0x80079214
 func_80090A6C kind:function(size=0x8) addr:0x80090A6C
 func_800917BC kind:function(size=0x8) addr:0x800917BC
 D_8009A938 kind:data(byte[1]) addr:0x8009A938
+func_800771FC kind:function(size=0x28) addr:0x800771FC
+func_80078B28 kind:function(size=0x20) addr:0x80078B28
+func_80078EB4 kind:function(size=0x24) addr:0x80078EB4
+func_80079204 kind:function(size=0x8) addr:0x80079204
+func_8007920C kind:function(size=0x8) addr:0x8007920C
+func_80079214 kind:function(size=0x8) addr:0x80079214
+func_800870A4 kind:function(size=0x28) addr:0x800870A4
+func_800870CC kind:function(size=0x28) addr:0x800870CC
+func_80093264 kind:function(size=0x20) addr:0x80093264
+func_80094080 kind:function(size=0x24) addr:0x80094080
+func_800943A0 kind:function(size=0x18) addr:0x800943A0
+D_8009CF4C kind:data(short[1]) addr:0x8009CF4C
+D_8009CF4E kind:data(short[1]) addr:0x8009CF4E
+D_800A1994 kind:data(byte[320]) addr:0x800A1994

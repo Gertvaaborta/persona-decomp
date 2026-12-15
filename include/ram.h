@@ -25,5 +25,12 @@
  * with lui 0x800E / ori 0xAE4C, which is an absolute constant rather than a HI16/LO16 reloc.
  */
 #define D_800EAE4C ((u_short *)0x800EAE4C)
+/* Fixed non-linked RAM. DNG.BIN's linked image ends at 0x800A1F30, so 0x800DC114 is
+ * outside every linked section. func_800771FC addresses it with lui+sh and no relocation. */
+#define D_800DC114 ((struct DngUnk44 *)0x800DC114)
+
+/* Fixed non-linked RAM. 0x800EAE4C is outside every linked section. func_80094080
+ * clears 383 halfwords, ending at 0x800EB148, with lui+ori and no relocation. */
+#define D_800EAE4C ((short *)0x800EAE4C)
 
 #endif /* INCLUDE_RAM_H */
