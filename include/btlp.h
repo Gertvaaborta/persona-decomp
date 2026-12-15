@@ -466,4 +466,40 @@ void func_800C5F68(BtlpNode *arg0, u_char arg1);
 void func_800C5F9C(BtlpNode *arg0, u_char arg1);
 void func_800C5FD0(BtlpNode *arg0, int arg1, int arg2, int arg3);
 
+extern int D_800D247C[4];
+extern int D_800D248C[4];
+extern int D_800D253C[4];
+extern int D_800D254C[4];
+extern int D_800D258C[4];
+extern int D_800D25AC[4];
+extern int D_800D25BC[4];
+extern int D_800D25CC[4];
+extern int D_800E2070;
+extern int D_800E2150;
+extern int D_800E21D0;
+extern int D_800E21F0;
+extern int D_800E2250;
+extern int D_800E2298;
+extern int D_800E22B8;
+extern int D_800E2318;
+extern int D_800F6DF4;
+extern int D_800F6E04;
+extern int D_800F6E10;
+extern int D_800F6E14;
+extern int D_800F6E1C;
+extern int D_800F6E24;
+extern int D_800F6E28;
+extern int D_800F6E34;
+
+int func_800A96D4(void *arg0, void *arg1);
+
+void func_800AAD64(void);
+void func_800AAE58(void);
+void func_800ABB14(void);
+void func_800ABD30(void);
+void func_800AD1C0(void);
+void func_800AD344(void);
+void func_800AD3A4(void);
+void func_800AD404(void);
+
 #endif /* INCLUDE_BTLP_H */
