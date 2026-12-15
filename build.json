@@ -527,6 +527,7 @@
         "src/s2d/s2d_8006725C.c",
         "src/s2d/s2d_80067454.c",
         "src/s2d/s2d_80068B08.c",
+        "src/s2d/s2d_800674A4.c",
         "src/s2d/s2d_800692C8.c",
         "src/s2d/s2d_80077624.c",
         "src/s2d/s2d_8007D248.c",
@@ -624,6 +625,8 @@
         "src/s2d/s2d_80083118.c",
         "src/s2d/s2d_800834A4.c",
         "src/s2d/s2d_8009117C.c"
+        "src/s2d/s2d_80096504.c",
+        "src/s2d/s2d_8009B4C8.c"
       ]
     },
     {

@@ -52,6 +52,23 @@ extern int D_800BB1B8;
 extern int D_800BB1EC;
 
 void func_800672FC(u_char arg0, u_char arg1);
+typedef struct S2dMapEntry {
+    /* 0x00 */ u_char unk_00;
+    /* 0x01 */ u_char unk_01[35];
+} S2dMapEntry;
+
+extern S2dMapEntry D_800B2D9C[];
+extern S2dMapEntry D_800B2D9D[];
+extern char D_800A9A9E[];
+extern char D_800B7B04[];
+
+void func_8001D304(short arg0, int arg1, int arg2);
+void func_8001D75C(short arg0, int arg1, int arg2);
+void func_8001D964(short arg0);
+void func_80012C8C(char *dst, char *src);
+void func_80026600(int arg0, char *arg1, int arg2);
+
+void func_800674A4(int arg0, u_short arg1, int arg2);
 void func_800692C8(void);
 void func_800692D0(void);
 void func_800692D8(void);
@@ -283,5 +300,7 @@ void func_80083174(void *arg0, int arg1);
 void func_800834A4(void *arg0);
 void func_80083500(void *arg0, int arg1);
 int func_8009117C(void);
+int func_80096504(u_short arg0, u_short arg1);
+void func_8009B4C8(void);
 
 #endif /* INCLUDE_S2D_H */
