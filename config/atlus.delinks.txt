@@ -1,9 +1,14 @@
 .rodata start:0x80080000 end:0x80080DF8 kind:rodata align:4
-.text start:0x80080DF8 end:0x80096C54 kind:code align:4
-.data start:0x80096C54 end:0x800AA000 kind:data align:4
+.text start:0x80080DF8 end:0x80096C44 kind:code align:4
+.data start:0x80096C44 end:0x800AA000 kind:data align:4
 src/exe/atlus/atlus_80081888.c:
     .text start:0x80081888 end:0x80081890
+src/exe/atlus/atlus_800818A0.c:
+    .text start:0x800818A0 end:0x800818D8
+src/exe/atlus/atlus_800818D8.c:
+    .text start:0x800818D8 end:0x80081964
 src/exe/atlus/atlus_80081A00.c:
     .text start:0x80081A00 end:0x80081A0C
 src/exe/atlus/atlus_80081A88.c:
     .text start:0x80081A88 end:0x80081AA8
+    .text start:0x80081A00 end:0x80081A88
