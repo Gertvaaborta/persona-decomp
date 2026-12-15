@@ -6,6 +6,7 @@
 extern short D_8005FC80;
 extern int D_8004F6E0;
 extern char str_80010258[];
+extern int D_80057048;
 
 void func_800119AC(void);
 int func_80011C38(char *arg0, void *arg1);

@@ -96,4 +96,8 @@ typedef struct UnkRec44 {
  * (compile-time constant, not a linker reloc). */
 #define D_80140000 ((void *)0x80140000)
 
+/* Fixed non-linked high-RAM address outside DNG.BIN sections; func_8008CEA8 indexes
+ * bytes at 0x801F256C via lui+lbu (compile-time constant, not a linker reloc). */
+#define D_801F256C ((u_char *)0x801F256C)
+
 #endif /* INCLUDE_RAM_H */

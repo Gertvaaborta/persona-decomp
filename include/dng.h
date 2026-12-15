@@ -46,5 +46,36 @@ void func_800870CC(short *arg0);
 void func_80093264(short *arg0, u_char arg1);
 void func_80094080(void);
 void func_800943A0(void);
+typedef struct DngPair8 {
+    /* 0x00 */ u_char unk_00;
+    /* 0x01 */ u_char unk_01;
+    /* 0x02 */ u_char pad_02[6];
+} DngPair8;
+
+extern u_char *D_800A1B7C;
+extern u_int D_8009AF58[];
+extern u_char D_800A10E0;
+extern u_int D_800A10E4;
+extern short D_8009CF48;
+extern short D_8009CF4A;
+extern short D_8009CF4C;
+extern short D_8009CF4E;
+
+void func_8003404C(u_long *arg0);
+void func_80076DA4(u_char arg0);
+void func_8008CCBC(void);
+void func_80090AD8(void);
+
+void func_8006E998(void);
+u_long *func_80071168(u_long *arg0);
+void func_800767D8(u_int arg0);
+void func_80076D6C(void);
+void func_80079204(void);
+void func_8007920C(void);
+void func_80079214(void);
+void func_8008CC94(void);
+int func_8008CEA8(void);
+void func_8009436C(void);
+void func_80094568(DngPair8 *arg0, u_char arg1);
 
 #endif /* INCLUDE_DNG_H */
