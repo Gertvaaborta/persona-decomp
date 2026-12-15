@@ -187,6 +187,31 @@ int func_80025600(int arg0);
 
 void func_800772D4(short arg0, int arg1, int arg2, int arg3, u_char arg4, u_char arg5, u_short arg6,
                    u_short arg7);
+typedef struct DngEffectPtr {
+    /* 0x00 */ void *unk_00;
+    /* 0x04 */ u_char pad_04[16];
+} DngEffectPtr;
+
+typedef struct DngEffectWord {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ u_char pad_04[16];
+} DngEffectWord;
+
+typedef struct DngEffectHalf {
+    /* 0x00 */ u_short unk_00;
+    /* 0x02 */ u_char pad_02[18];
+} DngEffectHalf;
+
+extern DngEffectPtr D_800A1994[16];
+extern DngEffectWord D_800A199C[16];
+extern DngEffectHalf D_800A19A0[16];
+extern DngEffectHalf D_800A19A2[16];
+extern DngEffectHalf D_800A19A4[16];
+extern DngEffectHalf D_800A19A6[16];
+
+int func_800766A8(u_char arg0);
+void func_80076DA4(u_char arg0);
+void func_80078F10(int arg0, void *arg1, u_short arg2, u_short arg3, u_short arg4, u_short arg5);
 void func_80079204(void);
 void func_8007920C(void);
 void func_80079214(void);

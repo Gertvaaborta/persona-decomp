@@ -508,5 +508,27 @@ struct S2dMapSlot;
 /* Fixed work RAM outside S2D.BIN's linked image. func_80082568 materializes 0x8010B380
  * with lui+ori, an integer constant, not a HI16/LO16 symbol. */
 #define D_8010B380 ((u_char *)0x8010B380)
+/* Fixed non-linked RAM. DNG.BIN materializes these with lui+ori / lui+offset,
+ * not linker relocations. 0x801F1C00 is a 0x60-byte slot array; 0x801F256C is 5 id bytes.
+ * 0x800DC10C is outside DNG.BIN's linked image (data ends at 0x800A1F30). */
+typedef struct DngPartySlot {
+    /* 0x00 */ u_char unk_00[10];
+    /* 0x0A */ u_char unk_0A;
+    /* 0x0B */ u_char unk_0B[85];
+} DngPartySlot;
+
+typedef struct DngActor {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ int unk_04;
+    /* 0x08 */ u_char unk_08[0x2C];
+    /* 0x34 */ int unk_34;
+    /* 0x38 */ int unk_38;
+    /* 0x3C */ int unk_3C;
+    /* 0x40 */ int unk_40;
+} DngActor;
+
+#define D_801F256C ((u_char *)0x801F256C)
+#define D_801F1C00 ((DngPartySlot *)0x801F1C00)
+#define D_800DC10C ((DngActor *)0x800DC10C)
 
 #endif /* INCLUDE_RAM_H */
