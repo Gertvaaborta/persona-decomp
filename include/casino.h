@@ -170,4 +170,21 @@ extern int D_800B0CD4;
 extern int D_800B21B0;
 extern u_char D_800B5C7C[];
 
+extern u_char D_80097B00[];
+extern u_char D_800A9988;
+extern u_char D_800A9C5C;
+extern u_char D_800A9CF4;
+extern u_char D_800A9D50[];
+extern int D_800AAC78;
+extern u_int D_800B175C;
+extern u_char D_800B1D04[];
+
+void func_8006C1C0(u_char *arg0, int arg1, int arg2, int arg3, int arg4, int arg5);
+void func_80076A78(void);
+void func_80077F8C(void);
+void func_80078190(void);
+void func_80079774(int arg0);
+void func_8007D710(void);
+void func_8008124C(int arg0);
+
 #endif /* INCLUDE_CASINO_H */
