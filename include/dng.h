@@ -94,5 +94,8 @@ void func_800921B8(void);
 void func_800926EC(void);
 
 void func_80094048(u_short *src, u_short *dst, u_short count);
+int func_800908C8(u_char arg0, u_char arg1);
+void func_80091918(void);
+void func_80091958(u_char arg0);
 
 #endif /* INCLUDE_DNG_H */

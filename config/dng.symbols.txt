@@ -56,3 +56,6 @@ func_80091EFC kind:function(size=0x64) addr:0x80091EFC
 func_800921B8 kind:function(size=0x10C) addr:0x800921B8
 func_800926EC kind:function(size=0x90) addr:0x800926EC
 func_80094048 kind:function(size=0x38) addr:0x80094048
+func_800908C8 kind:function(size=0x3C) addr:0x800908C8
+func_80091918 kind:function(size=0x40) addr:0x80091918
+func_80091958 kind:function(size=0xB0) addr:0x80091958

@@ -189,4 +189,12 @@ typedef struct UnkRec44 {
  * func_8009B48C and func_8009B524 pass it as lui 0x800D with no %lo addiu. */
 #define D_800D0000 ((void *)0x800D0000)
 
+/* Fixed non-linked high-RAM byte table. DNG.BIN func_800908C8 indexes it with
+ * lui 0x801F + lbu 0x256C (compile-time constant, not a linker reloc). */
+#define D_801F256C ((u_char *)0x801F256C)
+
+/* Fixed non-linked high-RAM byte table, stride 96. DNG.BIN func_800908C8 indexes it
+ * with lui 0x801F + lbu 0x1C15 (compile-time constant, not a linker reloc). */
+#define D_801F1C15 ((u_char *)0x801F1C15)
+
 #endif /* INCLUDE_RAM_H */
