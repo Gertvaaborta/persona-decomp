@@ -55,3 +55,5 @@ from:0x800ABC54 kind:hi to:0x800BD0F0 module:adv
 from:0x800ABC58 kind:lo to:0x800BD0F0 module:adv
 from:0x800ABC68 kind:hi to:0x800BD0F0 module:adv
 from:0x800ABC6C kind:lo to:0x800BD0F0 module:adv
+from:0x80067E30 kind:hi to:0x800BD738 module:adv
+from:0x80067E34 kind:lo to:0x800BD738 module:adv

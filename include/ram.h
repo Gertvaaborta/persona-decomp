@@ -227,6 +227,10 @@ struct AdvUnk44;
 
 /* Fixed non-linked high-RAM. S2D.BIN func_80084720 materializes 0x801F267C with
  * lui+ori (compile-time constant, not a linker reloc). */
+/* Fixed non-linked high-RAM address; ADV.BIN loads 0x801F1DAC via lui+ori. */
+#define D_801F1DAC ((u_char *)0x801F1DAC)
+
+/* Fixed non-linked high-RAM address; ADV.BIN loads 0x801F267C via lui+ori. */
 #define D_801F267C ((u_short *)0x801F267C)
 
 #endif /* INCLUDE_RAM_H */
