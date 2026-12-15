@@ -720,4 +720,13 @@ void func_800ACB84(void);
 int func_800AE3C0(int arg0);
 void func_800B8A50(void);
 
+typedef struct BtlpArchive {
+    /* 0x000 */ u_char unk_00[0x3B4];
+    /* 0x3B4 */ u_short unk_3B4[112];
+} BtlpArchive;
+
+extern BtlpArchive *D_800EB460;
+
+int func_800759E4(int arg0, int arg1);
+
 #endif /* INCLUDE_BTLP_H */

@@ -278,5 +278,8 @@ struct AdvUnk44;
 /* Fixed non-linked high-RAM byte table. ADV, DNG, and S2D all form 0x801F297C
  * with lui+ori (compile-time constant, not a linker reloc). */
 #define D_801F297C ((u_char *)0x801F297C)
+/* Fixed non-linked work RAM. BTLP.BIN at 0x800691F8 passes 0x801C0000 with a bare lui
+ * (page-aligned, no linker reloc) and func_800759E4 reads the archive header stored there. */
+#define D_801C0000 ((u_char *)0x801C0000)
 
 #endif /* INCLUDE_RAM_H */
