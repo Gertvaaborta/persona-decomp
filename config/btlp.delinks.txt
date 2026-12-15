@@ -257,3 +257,11 @@ src/btlp/btlp_800BE140.c:
     .text start:0x800BE140 end:0x800BE1F0
 src/btlp/btlp_800BE468.c:
     .text start:0x800BE468 end:0x800BE494
+src/btlp/btlp_800BE494.c:
+    .text start:0x800BE494 end:0x800BE4EC
+src/btlp/btlp_800BE564.c:
+    .text start:0x800BE564 end:0x800BE5E8
+src/btlp/btlp_800BE610.c:
+    .text start:0x800BE610 end:0x800BE63C
+src/btlp/btlp_800BF614.c:
+    .text start:0x800BF614 end:0x800BF66C

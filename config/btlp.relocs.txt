@@ -337,3 +337,11 @@ from:0x800BE180 kind:jump to:0x800C1A78 module:btlp
 from:0x800BE1AC kind:jump to:0x800C1A78 module:btlp
 from:0x800BE1D8 kind:jump to:0x800C1A78 module:btlp
 from:0x800BE47C kind:jump to:0x800C1A78 module:btlp
+from:0x800BE4A8 kind:jump to:0x800C1A78 module:btlp
+from:0x800BE4D4 kind:jump to:0x800C1A78 module:btlp
+from:0x800BE578 kind:jump to:0x800C1A78 module:btlp
+from:0x800BE5A4 kind:jump to:0x800C1A78 module:btlp
+from:0x800BE5D0 kind:jump to:0x800C1A78 module:btlp
+from:0x800BE624 kind:jump to:0x800C1A78 module:btlp
+from:0x800BF628 kind:jump to:0x800C1A78 module:btlp
+from:0x800BF654 kind:jump to:0x800C1A78 module:btlp
