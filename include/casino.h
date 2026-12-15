@@ -18,5 +18,7 @@ void func_8007983C(void);
 void func_800798C0(void);
 void func_80085134(void);
 void func_8008A81C(void);
+void func_8008ED44(void);
+void func_80095158(void);
 
 #endif /* INCLUDE_CASINO_H */
