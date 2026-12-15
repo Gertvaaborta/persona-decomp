@@ -438,5 +438,10 @@ struct AdvUnk60;
 /* Fixed non-linked high-RAM short table. S2D.BIN func_800674A4 indexes 0x801F538A
  * via lui+ori (compile-time constant, not a linker reloc). */
 #define D_801F538A ((short *)0x801F538A)
+/* Fixed words past ADV.BIN .data (ends 0x800BDE74). Retail loads 0x800DC000 and
+ * 0x800DC008 with lui+ori, not a linked %hi/%lo pair. */
+#define D_800DC000 ((u_long *)0x800DC000)
+#define D_800DC004 ((u_long *)0x800DC004)
+#define D_800DC008 ((u_long *)0x800DC008)
 
 #endif /* INCLUDE_RAM_H */
