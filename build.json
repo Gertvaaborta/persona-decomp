@@ -507,6 +507,12 @@
         "src/s2d/s2d_800825CC.c",
         "src/s2d/s2d_8009029C.c",
         "src/s2d/s2d_80099DA0.c"
+        "src/s2d/s2d_80076FA8.c",
+        "src/s2d/s2d_800810CC.c",
+        "src/s2d/s2d_80081E1C.c",
+        "src/s2d/s2d_8009B444.c",
+        "src/s2d/s2d_8009B818.c",
+        "src/s2d/s2d_8009BE38.c"
       ]
     },
     {

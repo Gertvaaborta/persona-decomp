@@ -270,5 +270,10 @@ struct AdvUnk44;
 /* 25-byte table outside DNG.BIN. func_80091F60 materializes 0x800EB34C with lui+ori,
  * not a %hi/%lo symbol reloc. */
 #define D_800EB34C ((u_char *)0x800EB34C)
+/* Fixed non-linked high-RAM byte. S2D.BIN loads 0x801F5350 with lui+lbu. */
+#define D_801F5350 (*(u_char *)0x801F5350)
+
+/* Fixed non-linked file-load buffer. S2D.BIN passes 0x80122000 with lui+ori. */
+#define D_80122000 ((void *)0x80122000)
 
 #endif /* INCLUDE_RAM_H */
