@@ -89,11 +89,16 @@ void func_800686FC(int *arg0);
 void func_800697D0(void);
 void func_80069850(void);
 void func_80069B04(void);
+void func_8006C1C0(void *arg0, int arg1, int arg2, int arg3, int arg4, int arg5);
+void func_8007184C(int arg0, u_char *arg1, int arg2);
 void func_80073340(void);
 void func_80073D38(u_char *arg0);
+void func_800752FC(void);
+void func_80078C4C(void);
 void func_80079834(void);
 void func_8007983C(void);
 void func_800798C0(void);
+void func_80083334(u_char *arg0, u_char *arg1);
 void func_80085134(void);
 int func_80083690(int arg0);
 int func_8008394C(u_char *arg0);
@@ -151,5 +156,18 @@ extern u_short D_800B1D0C;
 extern u_short D_800B1D0E;
 extern u_short D_800B1DFC;
 extern u_short D_800B1DFE;
+
+extern int D_80097B00[];
+extern u_char D_80097478[];
+extern u_char D_800975A0[];
+extern u_char D_800976C8[];
+extern u_char D_800A9CF4;
+extern u_char D_800A9D54;
+extern int D_800AA938;
+extern u_char D_800AAA1C;
+extern int D_800AAC78;
+extern int D_800B0CD4;
+extern int D_800B21B0;
+extern u_char D_800B5C7C[];
 
 #endif /* INCLUDE_CASINO_H */
