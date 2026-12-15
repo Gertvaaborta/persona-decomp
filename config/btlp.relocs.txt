@@ -64,3 +64,16 @@ from:0x800807C8 kind:hi to:0x800CEDBC module:btlp
 from:0x800807CC kind:lo to:0x800CEDBC module:btlp
 from:0x80098F9C kind:hi to:0x800D0778 module:btlp
 from:0x80098FA4 kind:lo to:0x800D0778 module:btlp
+from:0x8007DE70 kind:jump to:0x8007DD98 module:btlp
+from:0x8007E48C kind:jump to:0x8007E2E4 module:btlp
+from:0x8007F1CC kind:hi to:0x800CEBB8 module:btlp
+from:0x8007F1D0 kind:lo to:0x800CEBB8 module:btlp
+from:0x8007F1D8 kind:hi to:0x800CEBB4 module:btlp
+from:0x8007F1DC kind:lo to:0x800CEBB4 module:btlp
+from:0x80080C84 kind:jump to:0x8007C23C module:btlp
+from:0x80080CA0 kind:hi to:0x800CEA6A module:btlp
+from:0x80080CA4 kind:lo to:0x800CEA6A module:btlp
+from:0x80080CAC kind:hi to:0x800CE9F4 module:btlp
+from:0x80080CB0 kind:lo to:0x800CE9F4 module:btlp
+from:0x800B968C kind:jump to:0x800C1C0C module:btlp
+from:0x800B96AC kind:jump to:0x800C1C0C module:btlp
