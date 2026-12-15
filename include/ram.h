@@ -7,6 +7,11 @@
  * Fixed high-RAM work region (0x801F0000-0x801FFFFF) shared between SLUS_003.39
  * and overlays outside all linked module sections. ADV.BIN also uses fixed
  * buffers past the end of its linked image.
+ * Fixed work RAM outside every linked module section. Overlays address these with
+ * lui+ori (compile-time constants, not linker relocs).
+ *
+ * 0x801F0000-0x801FFFFF is shared by SLUS_003.39 and the overlays.
+ * 0x800C0000-0x800EFFFF sits past ADV.BIN's linked image (data ends at 0x800BDE74).
  */
 
 #define D_801F537E ((short *)0x801F537E)
@@ -144,5 +149,13 @@ typedef struct UnkRec44 {
 /* Fixed non-linked 0x800FD650 table. Records are 0x24 bytes; func_800671B4 clears
  * the three bytes at offset 0x10. 0x800FD660 in other code is that field, not the base. */
 #define D_800FD650 ((u_char *)0x800FD650)
+/* ADV.BIN lui+ori to 0x801F5358 / 0x801F537C. Not a linker reloc. */
+#define D_801F5358 (*(short *)0x801F5358)
+#define D_801F537C (*(short *)0x801F537C)
+
+/* ADV work bytes past the linked image. func_800676C4 loads 0x800DC00C and
+ * 0x800DD662 with lui+ori, not a linker reloc. */
+#define D_800DC00C ((u_char *)0x800DC00C)
+#define D_800DD662 ((u_char *)0x800DD662)
 
 #endif /* INCLUDE_RAM_H */

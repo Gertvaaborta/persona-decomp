@@ -30,3 +30,5 @@ from:0x800AF760 kind:hi to:0x800BD104 module:adv
 from:0x800AF764 kind:lo to:0x800BD104 module:adv
 from:0x800AF768 kind:hi to:0x800BD0FC module:adv
 from:0x800AF76C kind:lo to:0x800BD0FC module:adv
+from:0x80067390 kind:jump to:0x800673B4 module:adv
+from:0x8007FD0C kind:jump to:0x8001DF4C module:slus
