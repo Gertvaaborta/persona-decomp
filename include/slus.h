@@ -16,6 +16,22 @@ int func_80015AFC(u_short *arg0);
 void func_80016304(void);
 double func_80017678(double arg0);
 int func_80026864(int arg0, int arg1, int arg2);
+extern int D_80057028;
+
+typedef struct UintPair {
+    /* 0x00 */ u_int lo;
+    /* 0x04 */ u_int hi;
+} UintPair;
+
+void func_800119AC(void);
+void func_80012748(u_char arg0);
+int func_80012EA0(int arg0, void *arg1, int arg2);
+int func_80016B00(UintPair arg0, UintPair arg1);
+int func_80017628(u_int arg0, u_int arg1, u_int arg2, u_int arg3);
+int func_80025650(int arg0);
+int func_80029080(int arg0, void *arg1, int arg2);
+int func_80029188(int arg0, void *arg1);
+int func_80029254(int arg0);
 void func_8001DFC8(void);
 int func_8001EBC8(void);
 void func_80021844(void);
