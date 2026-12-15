@@ -456,3 +456,12 @@ D_800CEB84 kind:data(word[5]) addr:0x800CEB84
 D_800CEB98 kind:data(word[1]) addr:0x800CEB98
 D_800F7218 kind:data(short[5]) addr:0x800F7218
 D_800F7E1C kind:data(word[1]) addr:0x800F7E1C
+func_80071890 kind:function(size=0x40) addr:0x80071890
+func_80078F60 kind:function(size=0x40) addr:0x80078F60
+func_80079240 kind:function(size=0x40) addr:0x80079240
+func_800A5014 kind:function(size=0x3C) addr:0x800A5014
+func_800AF1B4 kind:function(size=0x3C) addr:0x800AF1B4
+func_800C780C kind:function(size=0x3C) addr:0x800C780C
+D_800CE9AC kind:data(word[1]) addr:0x800CE9AC
+D_800CE9B0 kind:data(word[1]) addr:0x800CE9B0
+D_800D1F04 kind:data(short[1]) addr:0x800D1F04

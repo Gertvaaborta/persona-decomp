@@ -584,4 +584,47 @@ void func_8007629C(void);
 void func_800C0560(void);
 void func_800C081C(void);
 
+typedef struct BtlTimer {
+    /* 0x00 */ u_char pad_00[0x0A];
+    /* 0x0A */ u_char unk_0A;
+    /* 0x0B */ u_char pad_0B[0x2D];
+    /* 0x38 */ int unk_38;
+    /* 0x3C */ int unk_3C;
+    /* 0x40 */ int unk_40;
+} BtlTimer;
+
+typedef struct BtlActor {
+    /* 0x00 */ u_int flags;
+    /* 0x04 */ u_char pad_04[0xBA];
+    /* 0xBE */ short unk_BE;
+    /* 0xC0 */ u_char pad_C0[0x11];
+    /* 0xD1 */ u_char unk_D1;
+    /* 0xD2 */ u_char pad_D2[2];
+    /* 0xD4 */ u_char unk_D4;
+} BtlActor;
+
+/* Id byte of one 0xEC-stride roster record. The actor pointer is 0x22 bytes later. */
+typedef struct BtlRoster {
+    /* 0x00 */ u_char id;
+    /* 0x01 */ u_char pad_01[0xEB];
+} BtlRoster;
+
+typedef struct BtlSlot {
+    /* 0x00 */ BtlActor *actor;
+    /* 0x04 */ u_char pad_04[0xE8];
+} BtlSlot;
+
+extern int D_800CE9AC;
+extern int D_800CE9B0;
+extern short D_800D1F04;
+extern BtlRoster D_8005ED76[];
+extern BtlSlot D_8005ED98[];
+
+void func_80071890(u_char arg0);
+void func_80078F60(void);
+int func_80079240(BtlTimer *arg0);
+int func_800A5014(void);
+void func_800AF1B4(BtlActor *arg0);
+int func_800C780C(int arg0);
+
 #endif /* INCLUDE_BTLP_H */
