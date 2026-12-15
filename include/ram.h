@@ -314,4 +314,15 @@ struct AdvUnk60;
  * The retail load is a compile-time constant, not a linker reloc. */
 #define D_801F537C ((short *)0x801F537C)
 
+/* Fixed non-linked short immediately before D_801F537E. S2D.BIN loads it with
+ * lui 0x801F / lh 0x537C (compile-time constant, not a linker reloc). */
+#define D_801F537C ((short *)0x801F537C)
+
+/* Fixed non-linked byte flag. S2D.BIN stores it with lui 0x801F / sb 0x15D4. */
+#define D_801F15D4 ((u_char *)0x801F15D4)
+
+/* Fixed non-linked u_short table. S2D.BIN addresses 0x8010AE4C as
+ * lui 0x8011 plus signed offset -0x51B4. */
+#define D_8010AE4C ((u_short *)0x8010AE4C)
+
 #endif /* INCLUDE_RAM_H */

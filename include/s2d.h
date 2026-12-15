@@ -171,6 +171,16 @@ void func_800692C8(void);
 void func_800692D0(void);
 void func_800692D8(void);
 void func_80076FA8(u_char arg0);
+extern int D_800A9794[8];
+extern int D_800A97B4;
+
+void func_800159AC(int arg0, int arg1, short arg2);
+void func_8001BCB4(short arg0, short arg1, void (*fn)(int, int, short));
+void func_800692C8(void);
+void func_800692D0(void);
+void func_800692D8(void);
+void func_8006B80C(short index);
+void func_8007D75C(int arg0, int arg1, int arg2);
 void func_800810CC(void);
 void func_80081138(void);
 void func_80081E1C(void);
@@ -248,5 +258,7 @@ void func_8009B444(void);
 void func_8009B818(void);
 void func_8009BE38(u_char *src, u_short *dst);
 short func_80095B04(void);
+void func_800999C0(int arg0);
+void func_80099A10(void);
 
 #endif /* INCLUDE_S2D_H */
