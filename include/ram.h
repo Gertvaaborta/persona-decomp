@@ -426,5 +426,10 @@ struct AdvUnk60;
  * func_800B19D4 and func_800B1A74 materialize 0x801F1BCC with lui+ori, and callers
  * step the same table by 0x60. Compile-time constant, not a linker reloc. */
 #define D_801F1BCC ((struct AdvUnk60 *)0x801F1BCC)
+/* Fixed non-linked high-RAM table. BTLP walks 383 packed u_shorts from 0x801F267C
+ * (preceding function counts 0x17F). func_800968E8 compares the cursor with 0x801F2979
+ * via lui+ori, a compile-time constant outside every linked section. */
+#define D_801F267C ((u_short *)0x801F267C)
+#define D_801F2979 ((u_short *)0x801F2979)
 
 #endif /* INCLUDE_RAM_H */

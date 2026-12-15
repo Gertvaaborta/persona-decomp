@@ -191,6 +191,27 @@ typedef struct BtlSlot {
 
 extern BtlLink *D_800F7D0C[6];
 extern BtlSlot *D_800CEDC8;
+typedef struct BtlFileEnt {
+    /* 0x00 */ char name[24];
+} BtlFileEnt;
+
+typedef struct BtlEnt48 {
+    /* 0x00 */ u_short unk_00;
+    /* 0x02 */ u_char unk_02[0x46];
+} BtlEnt48;
+
+extern BtlFileEnt D_800CD134[];
+extern int D_800CD3EC;
+extern short D_800CD5AC;
+extern short D_800CD5AE;
+extern short D_800CD5B0;
+extern short D_800CD5B2;
+extern short D_800EB278;
+extern BtlEnt48 D_800EB374[];
+extern int D_800EB470;
+
+void func_80012C8C(void *arg0, char *arg1);
+void func_80026600(int arg0, void *arg1, int arg2);
 
 void func_80067414(void);
 void func_8006741C(int arg0);
@@ -317,6 +338,8 @@ void func_8006DBD0(void);
 void func_80078C6C(u_short *arg0);
 void func_80078EB4(int arg0);
 void func_80078FA0(int arg0, int arg1);
+void func_800690CC(int arg0);
+void func_8006D800(int arg0, int arg1);
 int func_80078FF8(void *arg0);
 int func_8007F220(void);
 int func_8007F230(void);
@@ -420,6 +443,7 @@ void func_800AD0C0(int arg0);
 void func_800BAE74(void);
 int func_800C1A78(int arg0, int arg1, int arg2, int arg3);
 int func_800C7778(void);
+int func_800968E8(int arg0);
 void func_80097284(int arg0, u_char *arg1);
 void func_8009728C(int arg0, u_char *arg1);
 void func_80097294(int arg0, u_char *arg1);
