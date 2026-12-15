@@ -116,4 +116,24 @@ void func_8006BBA0(CasinoGroup *arg0, short arg1, short arg2, u_char arg3);
 void func_8006C16C(CasinoTransform *arg0);
 void func_80092488(void);
 
+extern u_char D_800A9D78;
+extern u_char D_800A9D79;
+extern u_char D_800A9D7A;
+extern u_char D_800A9D7B;
+extern u_char D_800A9D7C;
+extern u_char D_800A9D7D;
+extern u_char D_800A9D7E;
+extern u_char D_800A9D7F;
+
+short func_8001E430(int arg0, short arg1);
+void func_8001EBD8(int arg0, short arg1);
+short func_8001EF18(short arg0);
+void func_8001D964(short arg0);
+void func_8001BE58(short arg0);
+
+void func_8006E614(int arg0, int arg1, short *arg2);
+void func_8006E740(u_short *arg0);
+void func_80075A4C(void);
+int func_80083A44(u_char arg0, u_char arg1, u_char arg2, u_char arg3);
+
 #endif /* INCLUDE_CASINO_H */
