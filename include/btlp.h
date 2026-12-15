@@ -232,11 +232,21 @@ typedef struct BtlpEntry {
 } BtlpEntry;
 
 typedef struct BtlpNode {
-    /* 0x00 */ u_char unk_00[0x44];
+    /* 0x00 */ u_char unk_00[8];
+    /* 0x08 */ int unk_08;
+    /* 0x0C */ int unk_0C;
+    /* 0x10 */ int unk_10;
+    /* 0x14 */ u_char pad_14[0x30];
     /* 0x44 */ struct BtlpNode *unk_44;
     /* 0x48 */ struct BtlpNode *unk_48;
-    /* 0x4C */ u_char unk_4C[0x83];
+    /* 0x4C */ struct BtlpNode *unk_4C;
+    /* 0x50 */ u_char pad_50[0x62];
+    /* 0xB2 */ u_char unk_B2;
+    /* 0xB3 */ u_char pad_B3[0x1C];
     /* 0xCF */ u_char unk_CF;
+    /* 0xD0 */ u_char unk_D0;
+    /* 0xD1 */ u_char unk_D1;
+    /* 0xD2 */ u_char unk_D2;
 } BtlpNode;
 
 extern u_char D_80065FA0[];
@@ -835,7 +845,7 @@ int func_800688C4(int arg0);
 void func_8001D98C(short arg0, short arg1);
 void func_8001D33C(short arg0, short arg1, u_char arg2, short arg3);
 void func_80083090(int arg0, short arg1);
-int func_80082828(void *arg0, int arg1);
+int func_80082828(BtlpNode *arg0, u_char arg1);
 int func_800AE408(void);
 int func_800C6280(int arg0);
 
