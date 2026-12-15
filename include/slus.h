@@ -9,6 +9,7 @@ extern char str_80010258[];
 extern int D_80057048;
 extern int D_80057050;
 extern u_char D_8004F4F0[][25];
+extern u_char D_800448CC[];
 
 void func_800119AC(void);
 int func_80011C38(char *arg0, void *arg1);

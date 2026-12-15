@@ -210,3 +210,11 @@ src/s2d/s2d_800902E4.c:
     .text start:0x800902E4 end:0x80090344
 src/s2d/s2d_80082568.c:
     .text start:0x80082568 end:0x800825CC
+src/s2d/s2d_80083740.c:
+    .text start:0x80083740 end:0x800837A4
+src/s2d/s2d_80084C14.c:
+    .text start:0x80084C14 end:0x80084C78
+src/s2d/s2d_80084CFC.c:
+    .text start:0x80084CFC end:0x80084D60
+src/s2d/s2d_80085794.c:
+    .text start:0x80085794 end:0x800857F8

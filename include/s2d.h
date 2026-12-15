@@ -345,6 +345,17 @@ extern S2dSeqHalf D_800BACF6[];
 
 void func_80066EA4(u_char index);
 void func_80068FD4(int index, int arg1, int arg2, int arg3, u_short arg4, u_short arg5);
+typedef struct S2dCell {
+    /* 0x00 */ u_char unk_00;
+    /* 0x01 */ u_char unk_01;
+    /* 0x02 */ u_short unk_02;
+    /* 0x04 */ u_short unk_04;
+    /* 0x06 */ u_short unk_06;
+} S2dCell;
+
+extern u_char D_800A090C[];
+
+void func_80068A20(u_char *arg0, u_short *arg1, u_short arg2, u_short arg3);
 void func_800692C8(void);
 void func_800692D0(void);
 void func_800692D8(void);
@@ -363,5 +374,10 @@ int func_80084578(u_short arg0);
 void func_800902E4(int arg0, int arg1, int arg2, int arg3);
 void func_80082568(void);
 int func_800825CC(u_char arg0);
+void func_800837A4(short arg0, int arg1);
+void func_80083740(short arg0);
+void func_80084C14(S2dCell *arg0, u_char *arg1, u_short arg2);
+void func_80084CFC(S2dCell *arg0, u_char *arg1, u_short arg2);
+void func_80085794(short arg0, u_short *arg1, u_short arg2, short arg3);
 
 #endif /* INCLUDE_S2D_H */
