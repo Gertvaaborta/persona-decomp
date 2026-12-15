@@ -865,4 +865,24 @@ void func_80078F48(void);
 int func_80082670(BtlLink *node);
 int func_80096534(void);
 
+typedef struct BtlpBytes4 {
+    /* 0x00 */ u_char bytes[4];
+} BtlpBytes4;
+
+extern BtlpBytes4 D_80065EE0;
+extern int D_800EB888;
+extern int D_800EB88C;
+extern int D_800EB890;
+extern int D_800EB894;
+extern short D_800CEE18;
+extern short D_800CEE1A;
+extern short D_800CEE1C;
+
+void func_80082F90(int arg0);
+void func_800C5D20(void *arg0, int arg1);
+void func_800C5E38(void *arg0, int arg1);
+
+void func_800775C0(int arg0);
+void func_80087020(void *arg0);
+
 #endif /* INCLUDE_BTLP_H */
