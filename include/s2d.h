@@ -302,5 +302,20 @@ void func_80083500(void *arg0, int arg1);
 int func_8009117C(void);
 int func_80096504(u_short arg0, u_short arg1);
 void func_8009B4C8(void);
+void func_800673D4(short arg0, short arg1, short arg2, u_char arg3, u_char arg4, u_char arg5,
+                   u_short arg6, u_short arg7);
+void func_800692C8(void);
+void func_800692D0(void);
+void func_800692D8(void);
+void func_8006A6CC(void);
+void func_8006D368(void);
+void func_80076FF4(void);
+void func_8007866C(int arg0, int arg1);
+void func_8007AD4C(u_char arg0, u_char arg1);
+void func_800810CC(void);
+void func_800814EC(void);
+void func_80081E1C(void);
+int func_80082614(u_char arg0, u_char arg1);
+int func_80025600(int arg0);
 
 #endif /* INCLUDE_S2D_H */

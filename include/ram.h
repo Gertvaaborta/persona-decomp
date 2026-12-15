@@ -443,5 +443,13 @@ struct AdvUnk60;
 #define D_800DC000 ((u_long *)0x800DC000)
 #define D_800DC004 ((u_long *)0x800DC004)
 #define D_800DC008 ((u_long *)0x800DC008)
+/* Fixed non-linked RAM outside S2D.BIN (.data ends 0x800BB244). func_800814EC
+ * materializes 0x800FC000 and 0x800FC008 with lui+ori, not %hi/%lo relocations. */
+#define D_800FC000 (*(u_long *)0x800FC000)
+#define D_800FC004 (*(u_long *)0x800FC004)
+#define D_800FC008 (*(u_long *)0x800FC008)
+
+/* Fixed non-linked 0x801F2584 work RAM. func_80082614 loads it with lui+ori. */
+#define D_801F2584 ((u_char *)0x801F2584)
 
 #endif /* INCLUDE_RAM_H */
