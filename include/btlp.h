@@ -303,6 +303,30 @@ extern u_char D_800D23AC;
 extern u_int D_800D257C[];
 extern u_int D_800E2190;
 extern int D_800F71C8;
+typedef struct {
+    /* 0x00 */ short unk_00[3];
+    /* 0x06 */ short unk_06[4];
+    /* 0x0E */ short unk_0E[4][3];
+} BtlpRec26;
+
+typedef struct {
+    /* 0x00 */ u_int unk_00;
+    /* 0x04 */ u_char pad_04[0x18];
+    /* 0x1C */ u_short unk_1C;
+    /* 0x1E */ u_char pad_1E[0x2A];
+} BtlpRec48;
+
+typedef struct {
+    /* 0x00 */ u_char unk_00;
+    /* 0x01 */ u_char pad_01[0xEB];
+} BtlpByteEC;
+
+extern BtlpRec26 D_800EB298[];
+extern BtlpRec48 D_800EB358[];
+extern short D_800EB278;
+extern int D_800CD5C8;
+extern BtlpByteEC D_8005ED76[];
+extern BtlpByteEC D_8005ED77[];
 
 void func_80067414(void);
 void func_8006744C(int arg0, int arg1, int arg2);
@@ -958,5 +982,10 @@ void func_80083090(int arg0, short arg1);
 int func_80082828(void *arg0, int arg1);
 int func_800AE408(void);
 int func_800C6280(int arg0);
+void func_8006A7D8(void);
+void func_8006AAA4(void);
+void func_8006DEF4(void);
+void func_800774E0(int arg0, int arg1);
+void func_8007B6AC(int arg0, u_char *arg1);
 
 #endif /* INCLUDE_BTLP_H */
