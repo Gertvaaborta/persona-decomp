@@ -41,8 +41,16 @@
         "src/btlp/btlp_8006CEE0.c",
         "src/btlp/btlp_8006DBD0.c",
         "src/btlp/btlp_80078FF8.c",
+        "src/btlp/btlp_8006A83C.c",
+        "src/btlp/btlp_80078258.c",
+        "src/btlp/btlp_8007BAA0.c",
+        "src/btlp/btlp_8007C284.c",
+        "src/btlp/btlp_8007CDA0.c",
+        "src/btlp/btlp_8007D734.c",
+        "src/btlp/btlp_8007DD88.c",
+        "src/btlp/btlp_8007E2B0.c",
         "src/btlp/btlp_80081CF4.c",
-        "src/btlp/btlp_80097284.c",
+        "src/btlp/btlp_80097274.c",
         "src/btlp/btlp_800973A0.c",
         "src/btlp/btlp_80097ABC.c"
       ]

@@ -3,6 +3,16 @@
 
 #include "types.h"
 
+extern int D_800CE978;
+extern u_char D_800CEA10;
+extern u_char D_800CEA6A;
+extern int D_800CEB80;
+extern short D_800EB9AE;
+extern int D_800EB9B0;
+extern short D_800EBB4A;
+extern int D_800EBDAC;
+extern int D_800F79D4;
+
 void func_80067414(void);
 void func_80067588(void);
 int func_800676D0(void);
@@ -15,6 +25,8 @@ void func_8006CEE0(void *arg0);
 void func_8006DBD0(void);
 int func_80078FF8(void *arg0);
 void func_80081CF4(void);
+void func_80097274(int arg0, u_char *arg1);
+void func_8009727C(int arg0, u_char *arg1);
 void func_80097284(int arg0, u_char *arg1);
 void func_8009728C(int arg0, u_char *arg1);
 void func_80097294(int arg0, u_char *arg1);
@@ -28,5 +40,15 @@ void func_800973C0(int arg0, u_char *arg1);
 void func_800973C8(int arg0, u_char *arg1);
 void func_800973D0(int arg0, u_char *arg1);
 void func_80097ABC(int arg0, u_char *arg1);
+int func_8006A83C(void);
+int func_80078258(void);
+int func_8007BAA0(void);
+void func_8007BAB0(void);
+int func_8007BAC0(void);
+int func_8007C284(void);
+int func_8007CDA0(void);
+int func_8007D734(void);
+int func_8007DD88(void);
+int func_8007E2B0(void);
 
 #endif /* INCLUDE_BTLP_H */
