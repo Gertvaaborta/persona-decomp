@@ -12,6 +12,10 @@
       "relocs": "config/slus_003.39.relocs.txt",
       "sources": [
         "src/slus/slus_800119AC.c",
+        "src/slus/slus_800125D0.c",
+        "src/slus/slus_80015AFC.c",
+        "src/slus/slus_80016304.c",
+        "src/slus/slus_80017678.c",
         "src/slus/slus_8001DFC8.c",
         "src/slus/slus_8001EBC8.c",
         "src/slus/slus_80021844.c",

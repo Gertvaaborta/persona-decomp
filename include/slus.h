@@ -5,8 +5,15 @@
 
 extern short D_8005FC80;
 extern int D_8004F6E0;
+extern char str_80010258[];
 
 void func_800119AC(void);
+int func_80011C38(char *arg0, void *arg1);
+void func_800125D0(void);
+int func_80015AFC(u_short *arg0);
+void func_80016304(void);
+double func_80017678(double arg0);
+int func_80026864(int arg0, int arg1, int arg2);
 void func_8001DFC8(void);
 int func_8001EBC8(void);
 void func_80021844(void);

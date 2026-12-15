@@ -88,5 +88,12 @@ typedef struct UnkRec44 {
 /* Fixed actor table outside ADV.BIN linked sections. func_8006780C stores through
  * 0x800DC10C via lui+signed offset with no linker reloc; a symbol reference swaps addu operands. */
 #define D_800DC10C ((u_char *)0x800DC10C)
+/* Fixed non-linked high-RAM bitset. SLUS_003.39 at 0x80015B08 addresses it with
+ * lui 0x801F plus lbu offset 0x29C8 (compile-time constant, not a linker reloc). */
+#define D_801F29C8 ((u_char *)0x801F29C8)
+
+/* Fixed non-linked staging buffer. SLUS_003.39 at 0x80016318 passes it as lui 0x8014
+ * (compile-time constant, not a linker reloc). */
+#define D_80140000 ((void *)0x80140000)
 
 #endif /* INCLUDE_RAM_H */

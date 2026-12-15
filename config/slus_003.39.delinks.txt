@@ -4,6 +4,14 @@
 .bss start:0x8005FC80 end:0x8005FC84 kind:bss align:4
 src/slus/slus_800119AC.c:
     .text start:0x800119AC end:0x800119B4
+src/slus/slus_800125D0.c:
+    .text start:0x800125D0 end:0x80012600
+src/slus/slus_80015AFC.c:
+    .text start:0x80015AFC end:0x80015B24
+src/slus/slus_80016304.c:
+    .text start:0x80016304 end:0x8001632C
+src/slus/slus_80017678.c:
+    .text start:0x80017678 end:0x800176B0
 src/slus/slus_80021844.c:
     .text start:0x80021844 end:0x80021854
 src/slus/slus_8001DFC8.c:
