@@ -7,6 +7,20 @@ extern u_char D_800AA934;
 extern int D_800AC4EC;
 
 void func_800684D4(u_char *arg0);
+extern u_char D_800A9C5C;
+extern u_char D_800A9E68;
+extern u_int D_800AA938;
+extern u_char *D_800B1754;
+extern u_long D_800B175C;
+extern u_long D_800B5A50;
+
+int func_80025600(int arg0);
+void func_80082DB8(int arg0);
+void func_80082FA0(int arg0);
+
+void func_80067FC4(void);
+void func_8006AD38(short arg0, short arg1, int arg2);
+void func_8007D0A4(void);
 void func_800685B4(void);
 void func_800685BC(void);
 void func_800685C4(void);
