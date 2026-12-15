@@ -109,3 +109,11 @@ src/dng/dng_80091EA8.c:
     .text start:0x80091EA8 end:0x80091EFC
 src/dng/dng_80092008.c:
     .text start:0x80092008 end:0x80092060
+src/dng/dng_80078A44.c:
+    .text start:0x80078A44 end:0x80078AA0
+src/dng/dng_80079204.c:
+    .text start:0x80079204 end:0x8007921C
+src/dng/dng_80092A9C.c:
+    .text start:0x80092A9C end:0x80092AF8
+src/dng/dng_80092E28.c:
+    .text start:0x80092E28 end:0x80092E84

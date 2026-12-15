@@ -172,6 +172,11 @@ typedef struct DngSlot {
 } DngSlot;
 
 void func_8007705C(u_char arg0, int arg1, short arg2, short arg3);
+void func_80078A44(u_short *dst, u_short value, u_short width, u_short height, u_short stride);
+void func_80092AF8(void *arg0, int arg1);
+void func_80092A9C(void *arg0);
+void func_80092E84(void *arg0, int arg1);
+void func_80092E28(void *arg0);
 void func_80079204(void);
 void func_8007920C(void);
 void func_80079214(void);
