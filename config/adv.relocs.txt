@@ -142,3 +142,9 @@ from:0x80069890 kind:lo to:0x800BD8C8 module:adv
 from:0x80069894 kind:hi to:0x800BD8CA module:adv
 from:0x8006989C kind:lo to:0x800BD8CA module:adv
 from:0x800B0F9C kind:jump to:0x800B0F68 add:0x58 module:adv
+from:0x8008DF0C kind:jump to:0x8008DF4C module:adv
+from:0x8008F164 kind:jump to:0x8008F1B0 module:adv
+from:0x8008F170 kind:jump to:0x8008F1B0 module:adv
+from:0x8008F17C kind:jump to:0x8008F1B0 module:adv
+from:0x8008F188 kind:jump to:0x8008F1B0 module:adv
+from:0x8008F194 kind:jump to:0x8008F1B0 module:adv

@@ -535,5 +535,9 @@ typedef struct DngActor {
 #define D_801F5358 ((u_short *)0x801F5358)
 #define D_801F535C ((u_short *)0x801F535C)
 #define D_801F537C ((u_short *)0x801F537C)
+/* Fixed address outside ADV.BIN. The linked image ends at 0x800BDE74.
+ * func_8008DEE8 loads it with lui+ori and no relocation. The OR keeps the low
+ * half unsigned so CC1PSX emits ori rather than a sign-adjusted addiu. */
+#define D_800EB380 ((u_char *)(0x800E0000 | 0xB380))
 
 #endif /* INCLUDE_RAM_H */
