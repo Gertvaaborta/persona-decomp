@@ -131,5 +131,8 @@ typedef struct UnkRec44 {
  * addresses 0x80178010 with lui 0x8018 / sw -0x7FF0 (compile-time constant, not a linker reloc).
  * Entries are stride 0xEC. struct Unk6744C is defined in include/btlp.h. */
 #define D_80178010 ((struct Unk6744C *)0x80178010)
+/* Fixed non-linked high-RAM byte. S2D.BIN func_8008B114 builds 0x801F266A with
+ * lui+ori (compile-time constant, not a linker reloc) and reads it as an unsigned byte. */
+#define D_801F266A ((u_char *)0x801F266A)
 
 #endif /* INCLUDE_RAM_H */

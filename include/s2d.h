@@ -80,6 +80,24 @@ extern int D_800ABB30;
 extern int D_800ABB34;
 extern int D_800ABB38;
 
+extern short D_8009FAF8;
+extern short D_8009FAFA;
+extern short D_8009FAFC;
+extern short D_8009FAFE;
+extern int D_800A6188;
+extern u_short D_800ABB12;
+extern u_short D_800ABB14;
+extern int D_800ABB30;
+extern int D_800ABB34;
+extern int D_800ABB38;
+extern int D_800B2140;
+extern int D_800B2144;
+extern int D_800B7B68;
+extern int D_800B7B6C;
+extern int D_800B7B70;
+
+void func_80066E6C(void);
+void func_80066EA4(u_char arg0);
 void func_800692C8(void);
 void func_800692D0(void);
 void func_800692D8(void);
@@ -121,5 +139,10 @@ void func_8009B588(void);
 void func_8009B5B4(void);
 void func_8009CA10(void);
 void func_8009CFDC(u_short arg0);
+void func_800849E8(void);
+void func_8008B114(void);
+void func_8009C9DC(void);
+void func_8009D6F0(int arg0);
+void func_8009D724(void);
 
 #endif /* INCLUDE_S2D_H */

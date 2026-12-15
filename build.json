@@ -308,6 +308,7 @@
         "src/s2d/s2d_80068BEC.c",
         "src/s2d/s2d_80068F78.c",
         "src/s2d/s2d_800672FC.c",
+        "src/s2d/s2d_80066E6C.c",
         "src/s2d/s2d_800692C8.c",
         "src/s2d/s2d_80077624.c",
         "src/s2d/s2d_8007D248.c",
@@ -347,6 +348,10 @@
         "src/s2d/s2d_8009B588.c",
         "src/s2d/s2d_8009CA10.c",
         "src/s2d/s2d_8009CFDC.c"
+        "src/s2d/s2d_800849E8.c",
+        "src/s2d/s2d_8008B114.c",
+        "src/s2d/s2d_8009C9DC.c",
+        "src/s2d/s2d_8009D6F0.c"
       ]
     },
     {
