@@ -134,5 +134,8 @@ typedef struct UnkRec44 {
 /* Fixed non-linked high-RAM byte. S2D.BIN func_8008B114 builds 0x801F266A with
  * lui+ori (compile-time constant, not a linker reloc) and reads it as an unsigned byte. */
 #define D_801F266A ((u_char *)0x801F266A)
+/* Fixed non-linked high-RAM address outside BTLP.BIN; func_80075610 at 0x80075610
+ * loads 0x801F297C via lui+ori (3C04801F / 3484297C), not a HI/LO linker reloc. */
+#define D_801F297C ((u_char *)0x801F297C)
 
 #endif /* INCLUDE_RAM_H */

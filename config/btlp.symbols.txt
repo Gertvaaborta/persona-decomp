@@ -365,3 +365,17 @@ D_800CEC70 kind:data(word[1]) addr:0x800CEC70
 D_800CEE20 kind:data(byte[1]) addr:0x800CEE20
 D_800CEE29 kind:data(byte[1]) addr:0x800CEE29
 D_800F6E68 kind:data(byte[1]) addr:0x800F6E68
+func_800695A8 kind:function(size=0x38) addr:0x800695A8
+func_80070944 kind:function(size=0x38) addr:0x80070944
+func_80075610 kind:function(size=0x38) addr:0x80075610
+func_8007BAD0 kind:function(size=0x38) addr:0x8007BAD0
+func_8007F1E8 kind:function(size=0x38) addr:0x8007F1E8
+func_800C5F68 kind:function(size=0x34) addr:0x800C5F68
+func_800C5F9C kind:function(size=0x34) addr:0x800C5F9C
+func_800C5FD0 kind:function(size=0x34) addr:0x800C5FD0
+func_80078FA0 kind:function(size=0x58) addr:0x80078FA0
+func_80081CFC kind:function(size=0x440) addr:0x80081CFC
+D_800EB5A8 kind:data(word[1]) addr:0x800EB5A8
+D_800CEA10 kind:data(byte[1]) addr:0x800CEA10
+D_800CEBB4 kind:data(word[1]) addr:0x800CEBB4
+D_800CEBB8 kind:data(word[1]) addr:0x800CEBB8
