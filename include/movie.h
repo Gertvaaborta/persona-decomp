@@ -3,7 +3,41 @@
 
 #include "types.h"
 
+typedef struct MovieUnk {
+    /* 0x00 */ u_char *unk_00;
+    /* 0x04 */ u_char *unk_04;
+    /* 0x08 */ int unk_08;
+    /* 0x0C */ u_char *unk_0C;
+    /* 0x10 */ short unk_10;
+    /* 0x12 */ short unk_12;
+    /* 0x14 */ short unk_14;
+    /* 0x16 */ short unk_16;
+    /* 0x18 */ short unk_18;
+    /* 0x1A */ short unk_1A;
+    /* 0x1C */ short unk_1C;
+    /* 0x1E */ short unk_1E;
+    /* 0x20 */ int unk_20;
+    /* 0x24 */ short unk_24;
+    /* 0x26 */ short unk_26;
+    /* 0x28 */ short unk_28;
+    /* 0x2A */ short unk_2A;
+    /* 0x2C */ int unk_2C;
+} MovieUnk;
+
+extern u_char D_800A9EA0[];
+extern u_char D_800D1EA0[];
+extern u_char D_800F9EA0[];
+
+int func_80087124(int arg0, u_char *arg1, int arg2);
+int func_80089C60(int arg0);
+void func_8008AF00(void);
+void func_80081A0C(int arg0);
+
+void func_80081630(MovieUnk *arg0, int arg1, int arg2, int arg3, int arg4);
+void func_800816A4(u_char *arg0);
+void func_800816F0(short arg0, char *arg1, short arg2);
 void func_80081764(void);
+void func_8008177C(int arg0);
 u_short func_800818DC(u_short *arg0);
 void func_80081964(u_long *arg0, int arg1);
 void func_80081B9C(u_long *arg0, int arg1);
