@@ -4,5 +4,6 @@
 #include "types.h"
 
 u_short func_800832A8(u_short *arg0);
+void func_8009588C(void);
 
 #endif /* INCLUDE_END_H */

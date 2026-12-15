@@ -37,7 +37,10 @@
         "src/btlp/btlp_800676D0.c",
         "src/btlp/btlp_80067864.c",
         "src/btlp/btlp_80067968.c",
-        "src/btlp/btlp_800B8514.c"
+        "src/btlp/btlp_800B8514.c",
+        "src/btlp/btlp_80097284.c",
+        "src/btlp/btlp_800973A0.c",
+        "src/btlp/btlp_80097ABC.c"
       ]
     },
     {
@@ -88,7 +91,8 @@
       "symbols": "config/end.symbols.txt",
       "relocs": "config/end.relocs.txt",
       "sources": [
-        "src/exe/end/end_800832A8.c"
+        "src/exe/end/end_800832A8.c",
+        "src/exe/end/end_8009588C.c"
       ]
     },
     {
@@ -109,7 +113,8 @@
       "relocs": "config/open.relocs.txt",
       "sources": [
         "src/exe/open/open_80089C80.c",
-        "src/exe/open/open_8009C27C.c"
+        "src/exe/open/open_8009C27C.c",
+        "src/exe/open/open_8009A338.c"
       ]
     }
   ]

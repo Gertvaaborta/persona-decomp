@@ -1,2 +1,4 @@
 func_80089C80 kind:function(size=0xC) addr:0x80089C80
 func_8009C27C kind:function(size=0x8) addr:0x8009C27C
+func_8009A338 kind:function(size=0x8) addr:0x8009A338
+func_8009A340 kind:function(size=0x8) addr:0x8009A340
