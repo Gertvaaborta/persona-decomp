@@ -464,3 +464,11 @@ src/btlp/btlp_8006D800.c:
     .text start:0x8006D800 end:0x8006D860
 src/btlp/btlp_800968E8.c:
     .text start:0x800968E8 end:0x80096944
+src/btlp/btlp_80075490.c:
+    .text start:0x80075490 end:0x800754F0
+src/btlp/btlp_80078EE8.c:
+    .text start:0x80078EE8 end:0x80078F48
+src/btlp/btlp_8007DE08.c:
+    .text start:0x8007DE08 end:0x8007DE68
+src/btlp/btlp_800826C8.c:
+    .text start:0x800826C8 end:0x80082728
