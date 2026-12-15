@@ -238,5 +238,12 @@ struct AdvUnk44;
 /* Fixed non-linked high-RAM address outside DNG.BIN; 0x800940A4 loads 0x801F267C
  * via lui+ori (compile-time constant, not a linker reloc). 0x17F halfwords. */
 #define D_801F267C ((u_short *)0x801F267C)
+/* Fixed non-linked ADV work RAM. ADV.BIN addresses 0x801F256C as lui 0x801F plus
+ * lbu offset 0x256C (compile-time constant, not a linker reloc). */
+#define D_801F256C ((u_char *)0x801F256C)
+
+/* Fixed non-linked ADV work RAM. ADV.BIN materializes 0x801F297C with lui+ori and
+ * indexes it as bytes (compile-time constant, not a linker reloc). */
+#define D_801F297C ((u_char *)0x801F297C)
 
 #endif /* INCLUDE_RAM_H */

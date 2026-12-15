@@ -114,6 +114,7 @@ u_char *func_8007EEE8(u_char *arg0, u_char *arg1);
 extern short D_800BD738[];
 
 void func_80067E1C(u_short arg0);
+void func_80069288(u_char *arg0, u_short *arg1, int arg2, int arg3, u_short arg4);
 void func_80069B38(void);
 void func_80069B40(void);
 void func_80069B48(void);
@@ -158,5 +159,7 @@ void func_800ABC38(u_char arg0, u_char arg1, u_char arg2);
 void func_800AC328(u_char arg0);
 void func_800AC368(u_char arg0);
 void func_80090158(void);
+int func_800AF288(u_char arg0);
+int func_800B0EA8(void);
 
 #endif /* INCLUDE_ADV_H */
