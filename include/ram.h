@@ -409,5 +409,16 @@ typedef struct S2dUnk44 {
 
 /* Fixed non-linked 0x800FC110. See the note above. */
 #define D_800FC110 ((S2dUnk44 *)0x800FC110)
+/* Fixed non-linked 0x801F5390 halfword. ADV func_800810D4 loads it with lui+lh. */
+#define D_801F5390 (*(short *)0x801F5390)
+
+/* Fixed non-linked 0x801F15EF byte. ADV stores a byte here with lui+sb. */
+#define D_801F15EF (*(u_char *)0x801F15EF)
+
+/* Fixed non-linked 0x801F15F2 byte. ADV func_800810D4 stores 1 here with lui+sb. */
+#define D_801F15F2 (*(u_char *)0x801F15F2)
+
+/* Fixed non-linked 0x801F15FA byte. ADV stores 1 here with lui+sb. */
+#define D_801F15FA (*(u_char *)0x801F15FA)
 
 #endif /* INCLUDE_RAM_H */

@@ -169,6 +169,13 @@ void func_80069B48(void);
 void func_8007C590(u_short *arg0, u_char arg1);
 void func_8007C5E4(u_short *arg0, u_char arg1);
 void func_8007ECA4(int arg0, int arg1, int arg2);
+void func_8001D964(int arg0);
+void func_80069310(u_short *dst, u_short value, u_short width, u_short height, u_short stride);
+void func_80069B38(void);
+void func_80069B40(void);
+void func_80069B48(void);
+void func_800810D4(void);
+void func_80083954(int arg0);
 void func_80084BE8(void *arg0, void *arg1, int arg2, int arg3, int arg4, int arg5);
 void func_800878E4(void);
 void func_80087F00(void);
@@ -232,5 +239,9 @@ int func_800B1014(u_char arg0);
 int func_8008DE94(u_char arg0, u_char arg1);
 int func_8008DFF4(void);
 u_char func_8008E04C(u_char arg0);
+void func_8008EB24(void *arg0);
+void func_8008EB80(void *arg0, int arg1);
+
+extern u_short D_800BD134;
 
 #endif /* INCLUDE_ADV_H */
