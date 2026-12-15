@@ -482,5 +482,21 @@ struct AdvUnk60;
 /* DNG.BIN func_80093EFC materializes 0x800EAE4C with lui+ori. Past the DNG image
  * (data ends at 0x800A1F30); same 383-entry u_short table shape as D_801F267C. */
 #define D_800EAE4C ((u_short *)0x800EAE4C)
+struct AdvEntry44;
+struct AdvEntry60;
+
+/* Fixed non-linked high-RAM address outside SLUS_003.39 and NAME.BIN; SLUS_003.39
+ * at 0x80015A0C loads 0x801F537E via lui+ori (compile-time constant, not a linker reloc). */
+#define D_801F537E ((short *)0x801F537E)
+
+/* 0x800DC10C is outside ADV.BIN (.data ends 0x800BDE74) and SLUS_003.39 (image ends
+ * 0x80057800, BSS size 0). Nearby 0x800DC00C is materialized with lui 0x800D / ori 0xC00C,
+ * which is not a HI16/LO16 pair (that address would use lui 0x800E). */
+#define D_800DC10C ((struct AdvEntry44 *)0x800DC10C)
+
+/* 0x801F1BE8 is the same non-linked high-RAM region as D_801F537E. The id byte
+ * checked by func_800B0F68 is at +0x22 (0x801F1C0A), reached with lui 0x801F / lbu,
+ * and adv.relocs.txt has no HI16/LO16 for that access. */
+#define D_801F1BE8 ((struct AdvEntry60 *)0x801F1BE8)
 
 #endif /* INCLUDE_RAM_H */

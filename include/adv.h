@@ -28,6 +28,43 @@ extern short D_800B9A9E;
 
 void func_800693F4(AdvUnk10 *arg0, int arg1, int arg2, int arg3, int arg4);
 void func_800697F0(int arg0);
+typedef struct AdvEntry44 {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ int unk_04;
+    /* 0x08 */ int unk_08[11];
+    /* 0x34 */ int unk_34;
+    /* 0x38 */ int unk_38;
+    /* 0x3C */ int unk_3C;
+    /* 0x40 */ int unk_40;
+} AdvEntry44;
+
+/* Field views of one 0x14-byte slot. Separate symbols keep HI/LO addends at 0. */
+typedef struct AdvWord20 {
+    /* 0x00 */ int val;
+    /* 0x04 */ u_char pad_04[16];
+} AdvWord20;
+
+typedef struct AdvShort20 {
+    /* 0x00 */ short val;
+    /* 0x02 */ u_char pad_02[18];
+} AdvShort20;
+
+typedef struct AdvEntry60 {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ u_char pad_04[30];
+    /* 0x22 */ u_char unk_22;
+    /* 0x23 */ u_char pad_23[61];
+} AdvEntry60;
+
+extern AdvWord20 D_800BD8B8[];
+extern AdvWord20 D_800BD8C0[];
+extern AdvShort20 D_800BD8C4[];
+extern AdvShort20 D_800BD8C6[];
+extern AdvShort20 D_800BD8C8[];
+extern AdvShort20 D_800BD8CA[];
+
+void func_800673B4(u_char arg0);
+void func_80069844(int arg0, int arg1, short arg2, short arg3, u_short arg4, u_short arg5);
 void func_80069B38(void);
 void func_80069B40(void);
 void func_80069B48(void);
@@ -281,5 +318,6 @@ int func_8008DF94(u_char arg0, u_char arg1);
 int func_8008FF24(u_short arg0);
 int func_8008FF84(u_short arg0);
 void func_800A7CD0(void);
+u_char func_800B0F68(u_char arg0);
 
 #endif /* INCLUDE_ADV_H */
