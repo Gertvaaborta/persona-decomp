@@ -36,3 +36,5 @@ from:0x80091E14 kind:jump to:0x800926EC module:dng
 from:0x80091928 kind:jump to:0x80091958 module:dng
 from:0x80077818 kind:hi to:0x800A1808 module:dng
 from:0x8007781C kind:lo to:0x800A1808 module:dng
+from:0x80072AE0 kind:jump to:0x80072B10 module:dng
+from:0x80090E5C kind:jump to:0x80090AD8 module:dng
