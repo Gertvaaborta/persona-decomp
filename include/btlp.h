@@ -146,5 +146,15 @@ void func_800BDBFC(void);
 void func_800BF500(void);
 void func_800BF584(void);
 void func_800BF5A4(void);
+void func_800C0428(void);
+void func_800C0560(void);
+void func_800C06A4(void);
+void func_800C06C4(void);
+void func_800C06E4(void);
+void func_800C0704(void);
+void func_800C0724(void);
+void func_800C0744(void);
+void func_800C0764(void);
+void func_800C0784(void);
 
 #endif /* INCLUDE_BTLP_H */
