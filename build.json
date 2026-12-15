@@ -2,7 +2,9 @@
   "output": "build",
   "optimize": "O2",
   "small_data": "G8",
-  "includes": ["include"],
+  "includes": [
+    "include"
+  ],
   "modules": [
     {
       "name": "slus",
@@ -65,7 +67,6 @@
         "src/btlp/btlp_8006CEE0.c",
         "src/btlp/btlp_8006DBD0.c",
         "src/btlp/btlp_8007472C.c",
-        "src/btlp/btlp_80078FF8.c",
         "src/btlp/btlp_8006A83C.c",
         "src/btlp/btlp_80078258.c",
         "src/btlp/btlp_8007BAA0.c",
@@ -151,7 +152,6 @@
         "src/btlp/btlp_800796B4.c",
         "src/btlp/btlp_8007CDB0.c",
         "src/btlp/btlp_8007D688.c",
-        "src/btlp/btlp_80081CF4.c",
         "src/btlp/btlp_800827EC.c",
         "src/btlp/btlp_800939E4.c",
         "src/btlp/btlp_80067AE8.c",
@@ -160,53 +160,42 @@
         "src/btlp/btlp_80082798.c",
         "src/btlp/btlp_80093990.c",
         "src/btlp/btlp_80094718.c",
-        "src/btlp/btlp_80097284.c",
-        "src/btlp/btlp_800973A0.c",
-        "src/btlp/btlp_80097284.c",
         "src/btlp/btlp_80097384.c",
         "src/btlp/btlp_80069228.c",
         "src/btlp/btlp_800807BC.c",
         "src/btlp/btlp_80098F98.c",
         "src/btlp/btlp_800A1270.c",
-        "src/btlp/btlp_80097ABC.c"
         "src/btlp/btlp_80097ABC.c",
         "src/btlp/btlp_8007DE68.c",
         "src/btlp/btlp_8007E484.c",
         "src/btlp/btlp_8007F1C8.c",
         "src/btlp/btlp_80080C7C.c",
-        "src/btlp/btlp_800B9684.c"
-        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_800B9684.c",
         "src/btlp/btlp_800B99E0.c",
         "src/btlp/btlp_800B9D44.c",
         "src/btlp/btlp_800B9F90.c",
-        "src/btlp/btlp_800BA318.c"
-        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_800BA318.c",
         "src/btlp/btlp_800BA720.c",
         "src/btlp/btlp_800BAB1C.c",
         "src/btlp/btlp_800BAFE4.c",
         "src/btlp/btlp_800BD3A0.c",
-        "src/btlp/btlp_800BD528.c"
-        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_800BD528.c",
         "src/btlp/btlp_800BD568.c",
         "src/btlp/btlp_800BD83C.c",
         "src/btlp/btlp_800BDBBC.c",
-        "src/btlp/btlp_800BF584.c"
-        "src/btlp/btlp_80097ABC.c",
-        "src/btlp/btlp_800C06A4.c"
-        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_800BF584.c",
+        "src/btlp/btlp_800C06A4.c",
         "src/btlp/btlp_800C07A4.c",
         "src/btlp/btlp_800C0854.c",
         "src/btlp/btlp_800C0EA8.c",
-        "src/btlp/btlp_800C0F10.c"
-        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_800C0F10.c",
         "src/btlp/btlp_80068E60.c",
         "src/btlp/btlp_800761E8.c",
         "src/btlp/btlp_8007CE18.c",
         "src/btlp/btlp_8007D6F8.c",
         "src/btlp/btlp_8007DE88.c",
         "src/btlp/btlp_8007E2C0.c",
-        "src/btlp/btlp_8007FAB4.c"
-        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_8007FAB4.c",
         "src/btlp/btlp_8007F240.c",
         "src/btlp/btlp_800AAD3C.c",
         "src/btlp/btlp_800AAD9C.c",
@@ -214,8 +203,7 @@
         "src/btlp/btlp_800AB160.c",
         "src/btlp/btlp_800ABA84.c",
         "src/btlp/btlp_800ABAEC.c",
-        "src/btlp/btlp_800ABB4C.c"
-        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_800ABB4C.c",
         "src/btlp/btlp_800ABBC4.c",
         "src/btlp/btlp_800ABC30.c",
         "src/btlp/btlp_800ABC9C.c",
@@ -223,43 +211,35 @@
         "src/btlp/btlp_800ABD68.c",
         "src/btlp/btlp_800AC7E0.c",
         "src/btlp/btlp_800ACB5C.c",
-        "src/btlp/btlp_800ACBCC.c"
-        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_800ACBCC.c",
         "src/btlp/btlp_800BA3B8.c",
         "src/btlp/btlp_800BB49C.c",
         "src/btlp/btlp_800BBAE4.c",
         "src/btlp/btlp_800BC300.c",
         "src/btlp/btlp_800BD3E0.c",
         "src/btlp/btlp_800BDF34.c",
-        "src/btlp/btlp_800BE4EC.c"
-        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_800BE4EC.c",
         "src/btlp/btlp_800BF2E8.c",
         "src/btlp/btlp_800BF5C4.c",
         "src/btlp/btlp_800C0D28.c",
         "src/btlp/btlp_800C0E80.c",
         "src/btlp/btlp_800C0EE8.c",
         "src/btlp/btlp_800C0F50.c",
-        "src/btlp/btlp_800C150C.c"
-        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_800C150C.c",
         "src/btlp/btlp_800BE028.c",
         "src/btlp/btlp_800BE140.c",
-        "src/btlp/btlp_800BE468.c"
-        "src/btlp/btlp_80097ABC.c",
-        "src/btlp/btlp_800BF66C.c"
-        "src/btlp/btlp_80097ABC.c",
-        "src/btlp/btlp_800C1584.c"
-        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_800BE468.c",
+        "src/btlp/btlp_800BF66C.c",
+        "src/btlp/btlp_800C1584.c",
         "src/btlp/btlp_8007FA80.c",
         "src/btlp/btlp_80082828.c",
-        "src/btlp/btlp_800B9A00.c"
-        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_800B9A00.c",
         "src/btlp/btlp_800695A8.c",
         "src/btlp/btlp_80070944.c",
         "src/btlp/btlp_80075610.c",
         "src/btlp/btlp_8007BAD0.c",
         "src/btlp/btlp_8007F1E8.c",
-        "src/btlp/btlp_800C5F68.c"
-        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_800C5F68.c",
         "src/btlp/btlp_800AAD64.c",
         "src/btlp/btlp_800AAE58.c",
         "src/btlp/btlp_800ABB14.c",
@@ -267,48 +247,40 @@
         "src/btlp/btlp_800AD1C0.c",
         "src/btlp/btlp_800AD344.c",
         "src/btlp/btlp_800AD3A4.c",
-        "src/btlp/btlp_800AD404.c"
-        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_800AD404.c",
         "src/btlp/btlp_8006A84C.c",
         "src/btlp/btlp_8006B000.c",
         "src/btlp/btlp_80071854.c",
         "src/btlp/btlp_80075648.c",
-        "src/btlp/btlp_800C081C.c"
-        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_800C081C.c",
         "src/btlp/btlp_80071890.c",
         "src/btlp/btlp_80078F60.c",
         "src/btlp/btlp_80079240.c",
         "src/btlp/btlp_800A5014.c",
         "src/btlp/btlp_800AF1B4.c",
-        "src/btlp/btlp_800C780C.c"
-        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_800C780C.c",
         "src/btlp/btlp_8007EC64.c",
         "src/btlp/btlp_8007FA40.c",
         "src/btlp/btlp_8009ACFC.c",
         "src/btlp/btlp_800ABAAC.c",
-        "src/btlp/btlp_800AD220.c"
-        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_800AD220.c",
         "src/btlp/btlp_800ABC58.c",
         "src/btlp/btlp_800ABCC4.c",
-        "src/btlp/btlp_800B9C78.c"
-        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_800B9C78.c",
         "src/btlp/btlp_8007B660.c",
         "src/btlp/btlp_800936E0.c",
-        "src/btlp/btlp_800B7200.c"
-        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_800B7200.c",
         "src/btlp/btlp_80096620.c",
         "src/btlp/btlp_800A985C.c",
-        "src/btlp/btlp_800AB8F8.c"
-        "src/btlp/btlp_80097ABC.c",
-        "src/btlp/btlp_80078C9C.c"
-        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_800AB8F8.c",
+        "src/btlp/btlp_80078C9C.c",
         "src/btlp/btlp_80082670.c",
-        "src/btlp/btlp_80096534.c"
-        "src/btlp/btlp_80097ABC.c",
+        "src/btlp/btlp_80096534.c",
         "src/btlp/btlp_80067F88.c",
         "src/btlp/btlp_800681EC.c",
         "src/btlp/btlp_800AA49C.c",
-        "src/btlp/btlp_800AE368.c"
+        "src/btlp/btlp_800AE368.c",
+        "src/btlp/btlp_80067414.c"
       ]
     },
     {
@@ -338,29 +310,29 @@
         "src/casino/casino_80085134.c",
         "src/casino/casino_8008A81C.c",
         "src/casino/casino_8008ED44.c",
-        "src/casino/casino_80095158.c"
-        "src/casino/casino_80092BD0.c"
+        "src/casino/casino_80095158.c",
+        "src/casino/casino_80092BD0.c",
         "src/casino/casino_8007EAE8.c",
         "src/casino/casino_8008DD4C.c",
-        "src/casino/casino_8008ED04.c"
+        "src/casino/casino_8008ED04.c",
         "src/casino/casino_80067FC4.c",
         "src/casino/casino_8006AD38.c",
-        "src/casino/casino_8007D0A4.c"
+        "src/casino/casino_8007D0A4.c",
         "src/casino/casino_8006ACE4.c",
         "src/casino/casino_8006BBA0.c",
         "src/casino/casino_8006C16C.c",
-        "src/casino/casino_80092488.c"
+        "src/casino/casino_80092488.c",
         "src/casino/casino_8006E614.c",
         "src/casino/casino_8006E740.c",
         "src/casino/casino_80075A4C.c",
-        "src/casino/casino_80083A44.c"
+        "src/casino/casino_80083A44.c",
         "src/casino/casino_80072F4C.c",
         "src/casino/casino_8008E5CC.c",
-        "src/casino/casino_800914B0.c"
+        "src/casino/casino_800914B0.c",
         "src/casino/casino_80076A78.c",
         "src/casino/casino_80077F8C.c",
         "src/casino/casino_80078190.c",
-        "src/casino/casino_8007D710.c"
+        "src/casino/casino_8007D710.c",
         "src/casino/casino_8006DFA4.c",
         "src/casino/casino_8006E6D8.c"
       ]
@@ -381,7 +353,6 @@
         "src/adv/adv_8006780C.c",
         "src/adv/adv_80069814.c",
         "src/adv/adv_80069288.c",
-        "src/adv/adv_80069B38.c",
         "src/adv/adv_800785B8.c",
         "src/adv/adv_8007E790.c",
         "src/adv/adv_8007E9A4.c",
@@ -391,21 +362,17 @@
         "src/adv/adv_8006776C.c",
         "src/adv/adv_80067964.c",
         "src/adv/adv_8006766C.c",
-        "src/adv/adv_80069B38.c",
         "src/adv/adv_8007C2F4.c",
         "src/adv/adv_8007FCEC.c",
         "src/adv/adv_8007EEE8.c",
         "src/adv/adv_80067E1C.c",
         "src/adv/adv_800673B4.c",
         "src/adv/adv_80069844.c",
-        "src/adv/adv_80069B38.c",
         "src/adv/adv_800784FC.c",
         "src/adv/adv_80077F3C.c",
         "src/adv/adv_8006C278.c",
-        "src/adv/adv_80069B38.c",
         "src/adv/adv_8007C590.c",
         "src/adv/adv_80069310.c",
-        "src/adv/adv_80069B38.c",
         "src/adv/adv_800810D4.c",
         "src/adv/adv_8006B138.c",
         "src/adv/adv_8006E184.c",
@@ -414,63 +381,62 @@
         "src/adv/adv_80089DA0.c",
         "src/adv/adv_8008A354.c",
         "src/adv/adv_8008C988.c",
-        "src/adv/adv_8008D6D0.c"
+        "src/adv/adv_8008D6D0.c",
         "src/adv/adv_8008F2EC.c",
         "src/adv/adv_80090454.c",
         "src/adv/adv_800AC5D0.c",
-        "src/adv/adv_800AC620.c"
+        "src/adv/adv_800AC620.c",
         "src/adv/adv_80090134.c",
-        "src/adv/adv_800A5D58.c"
+        "src/adv/adv_800A5D58.c",
         "src/adv/adv_80090420.c",
         "src/adv/adv_8009061C.c",
         "src/adv/adv_800A7124.c",
         "src/adv/adv_800AC5EC.c",
         "src/adv/adv_800AF1D8.c",
         "src/adv/adv_800AF748.c",
-        "src/adv/adv_800B1FE8.c"
+        "src/adv/adv_800B1FE8.c",
         "src/adv/adv_800900FC.c",
         "src/adv/adv_800960F4.c",
         "src/adv/adv_800A3CA8.c",
         "src/adv/adv_800A9820.c",
         "src/adv/adv_800AC2B0.c",
-        "src/adv/adv_800B0DE8.c"
+        "src/adv/adv_800B0DE8.c",
         "src/adv/adv_8008D82C.c",
         "src/adv/adv_800AC2EC.c",
         "src/adv/adv_800AF19C.c",
-        "src/adv/adv_800B2018.c"
+        "src/adv/adv_800B2018.c",
         "src/adv/adv_800A19A0.c",
         "src/adv/adv_800ABC38.c",
-        "src/adv/adv_800AC328.c"
-        "src/adv/adv_80090158.c"
+        "src/adv/adv_800AC328.c",
+        "src/adv/adv_80090158.c",
         "src/adv/adv_800AF288.c",
-        "src/adv/adv_800B0EA8.c"
+        "src/adv/adv_800B0EA8.c",
         "src/adv/adv_8008CD58.c",
         "src/adv/adv_8008DF4C.c",
-        "src/adv/adv_800A70DC.c"
+        "src/adv/adv_800A70DC.c",
         "src/adv/adv_800AC588.c",
-        "src/adv/adv_800B0DA0.c"
-        "src/adv/adv_800B0FC8.c"
-        "src/adv/adv_800A6430.c"
+        "src/adv/adv_800B0DA0.c",
+        "src/adv/adv_800B0FC8.c",
+        "src/adv/adv_800A6430.c",
         "src/adv/adv_800A7158.c",
         "src/adv/adv_800AC7F0.c",
-        "src/adv/adv_800B1014.c"
+        "src/adv/adv_800B1014.c",
         "src/adv/adv_8008C510.c",
-        "src/adv/adv_8008C988.c"
         "src/adv/adv_8008DE94.c",
-        "src/adv/adv_8008DFF4.c"
-        "src/adv/adv_8008EB24.c"
+        "src/adv/adv_8008DFF4.c",
+        "src/adv/adv_8008EB24.c",
         "src/adv/adv_8008EEB0.c",
         "src/adv/adv_800A3420.c",
         "src/adv/adv_800B19D4.c",
-        "src/adv/adv_800B1A74.c"
-        "src/adv/adv_8008CDA0.c"
+        "src/adv/adv_800B1A74.c",
+        "src/adv/adv_8008CDA0.c",
         "src/adv/adv_8008DF94.c",
         "src/adv/adv_8008FF24.c",
-        "src/adv/adv_800A7CD0.c"
-        "src/adv/adv_800B0F68.c"
+        "src/adv/adv_800A7CD0.c",
+        "src/adv/adv_800B0F68.c",
         "src/adv/adv_8008DEE8.c",
         "src/adv/adv_8008F14C.c",
-        "src/adv/adv_8009064C.c"
+        "src/adv/adv_8009064C.c",
         "src/adv/adv_80090734.c",
         "src/adv/adv_800911CC.c",
         "src/adv/adv_800AC1E8.c"
@@ -488,71 +454,58 @@
         "src/dng/dng_80074730.c",
         "src/dng/dng_80079204.c",
         "src/dng/dng_80090A6C.c",
-        "src/dng/dng_800917BC.c"
+        "src/dng/dng_800917BC.c",
         "src/dng/dng_800771FC.c",
         "src/dng/dng_80078B28.c",
         "src/dng/dng_80078EB4.c",
-        "src/dng/dng_80079204.c",
         "src/dng/dng_800870A4.c",
         "src/dng/dng_80093264.c",
         "src/dng/dng_80094080.c",
-        "src/dng/dng_800943A0.c"
+        "src/dng/dng_800943A0.c",
         "src/dng/dng_8006E998.c",
         "src/dng/dng_80071168.c",
         "src/dng/dng_800767D8.c",
         "src/dng/dng_80076D6C.c",
-        "src/dng/dng_80079204.c",
         "src/dng/dng_8008CC94.c",
         "src/dng/dng_8008CEA8.c",
         "src/dng/dng_8009436C.c",
-        "src/dng/dng_80094568.c"
+        "src/dng/dng_80094568.c",
         "src/dng/dng_800770B4.c",
         "src/dng/dng_80078ED8.c",
-        "src/dng/dng_80079204.c",
         "src/dng/dng_8008ADE0.c",
         "src/dng/dng_80091DF4.c",
-        "src/dng/dng_80094048.c"
-        "src/dng/dng_80079204.c",
+        "src/dng/dng_80094048.c",
         "src/dng/dng_800908C8.c",
-        "src/dng/dng_80091918.c"
+        "src/dng/dng_80091918.c",
         "src/dng/dng_80071518.c",
         "src/dng/dng_80077804.c",
-        "src/dng/dng_80079204.c",
         "src/dng/dng_80086FE8.c",
-        "src/dng/dng_800940A4.c"
+        "src/dng/dng_800940A4.c",
         "src/dng/dng_80072AC8.c",
         "src/dng/dng_800789BC.c",
-        "src/dng/dng_80079204.c",
-        "src/dng/dng_80090E44.c"
+        "src/dng/dng_80090E44.c",
         "src/dng/dng_800700D4.c",
         "src/dng/dng_80073774.c",
-        "src/dng/dng_80079204.c",
         "src/dng/dng_80086A28.c",
-        "src/dng/dng_80091F60.c"
+        "src/dng/dng_80091F60.c",
         "src/dng/dng_80073358.c",
         "src/dng/dng_8007715C.c",
         "src/dng/dng_80077354.c",
         "src/dng/dng_800766A8.c",
         "src/dng/dng_80076DA4.c",
         "src/dng/dng_80078F10.c",
-        "src/dng/dng_80079204.c"
         "src/dng/dng_80077224.c",
-        "src/dng/dng_80079204.c",
         "src/dng/dng_8007B748.c",
-        "src/dng/dng_8008B07C.c"
+        "src/dng/dng_8008B07C.c",
         "src/dng/dng_8007705C.c",
-        "src/dng/dng_80079204.c",
         "src/dng/dng_80091EA8.c",
-        "src/dng/dng_80092008.c"
+        "src/dng/dng_80092008.c",
         "src/dng/dng_80078A44.c",
-        "src/dng/dng_80079204.c",
         "src/dng/dng_80092A9C.c",
-        "src/dng/dng_80092E28.c"
-        "src/dng/dng_80079204.c",
+        "src/dng/dng_80092E28.c",
         "src/dng/dng_8007A670.c",
         "src/dng/dng_8007D168.c",
-        "src/dng/dng_80090E8C.c"
-        "src/dng/dng_80079204.c",
+        "src/dng/dng_80090E8C.c",
         "src/dng/dng_80091FA8.c",
         "src/dng/dng_80093E9C.c"
       ]
@@ -580,113 +533,90 @@
         "src/s2d/s2d_800810CC.c",
         "src/s2d/s2d_80081E1C.c",
         "src/s2d/s2d_8009C8A0.c",
-        "src/s2d/s2d_8009C9CC.c"
+        "src/s2d/s2d_8009C9CC.c",
         "src/s2d/s2d_80084A1C.c",
         "src/s2d/s2d_8008B064.c",
         "src/s2d/s2d_8008B148.c",
         "src/s2d/s2d_8008B290.c",
         "src/s2d/s2d_80094CF8.c",
         "src/s2d/s2d_8009C13C.c",
-        "src/s2d/s2d_8009C88C.c"
+        "src/s2d/s2d_8009C88C.c",
         "src/s2d/s2d_800838E0.c",
         "src/s2d/s2d_800846FC.c",
         "src/s2d/s2d_8008B188.c",
         "src/s2d/s2d_80099310.c",
-        "src/s2d/s2d_8009AF14.c"
+        "src/s2d/s2d_8009AF14.c",
         "src/s2d/s2d_8008B160.c",
         "src/s2d/s2d_8008B240.c",
         "src/s2d/s2d_800976E8.c",
-        "src/s2d/s2d_80098358.c"
+        "src/s2d/s2d_80098358.c",
         "src/s2d/s2d_8007D45C.c",
-        "src/s2d/s2d_800810CC.c",
-        "src/s2d/s2d_80081E1C.c",
         "src/s2d/s2d_8008B264.c",
         "src/s2d/s2d_80098A34.c",
         "src/s2d/s2d_80099228.c",
         "src/s2d/s2d_8009B560.c",
         "src/s2d/s2d_8009B860.c",
-        "src/s2d/s2d_8009D00C.c"
+        "src/s2d/s2d_8009D00C.c",
         "src/s2d/s2d_80084BE4.c",
         "src/s2d/s2d_80099D70.c",
         "src/s2d/s2d_80099DE8.c",
         "src/s2d/s2d_8009AFB4.c",
         "src/s2d/s2d_8009B588.c",
         "src/s2d/s2d_8009CA10.c",
-        "src/s2d/s2d_8009CFDC.c"
+        "src/s2d/s2d_8009CFDC.c",
         "src/s2d/s2d_800849E8.c",
         "src/s2d/s2d_8008B114.c",
         "src/s2d/s2d_8009C9DC.c",
-        "src/s2d/s2d_8009D6F0.c"
+        "src/s2d/s2d_8009D6F0.c",
         "src/s2d/s2d_800671B4.c",
         "src/s2d/s2d_80068F9C.c",
-        "src/s2d/s2d_800692C8.c",
         "src/s2d/s2d_8007B360.c",
-        "src/s2d/s2d_800810CC.c",
-        "src/s2d/s2d_80081E1C.c",
         "src/s2d/s2d_80082460.c",
-        "src/s2d/s2d_800846C4.c"
+        "src/s2d/s2d_800846C4.c",
         "src/s2d/s2d_80068AC8.c",
-        "src/s2d/s2d_800692C8.c",
         "src/s2d/s2d_8007D9A0.c",
         "src/s2d/s2d_80080F28.c",
-        "src/s2d/s2d_800810CC.c",
-        "src/s2d/s2d_80081E1C.c",
         "src/s2d/s2d_8008AEC0.c",
         "src/s2d/s2d_8009B48C.c",
-        "src/s2d/s2d_8009B524.c"
+        "src/s2d/s2d_8009B524.c",
         "src/s2d/s2d_80081F78.c",
         "src/s2d/s2d_800949A4.c",
-        "src/s2d/s2d_8009BDF8.c"
+        "src/s2d/s2d_8009BDF8.c",
         "src/s2d/s2d_800678B4.c",
         "src/s2d/s2d_80068A80.c",
         "src/s2d/s2d_8006715C.c",
         "src/s2d/s2d_80067378.c",
         "src/s2d/s2d_80066EA4.c",
         "src/s2d/s2d_80068FD4.c",
-        "src/s2d/s2d_800692C8.c",
         "src/s2d/s2d_80077568.c",
-        "src/s2d/s2d_800810CC.c",
-        "src/s2d/s2d_80081E1C.c",
-        "src/s2d/s2d_80084720.c"
+        "src/s2d/s2d_80084720.c",
         "src/s2d/s2d_800814A4.c",
-        "src/s2d/s2d_80081E1C.c",
         "src/s2d/s2d_800825CC.c",
         "src/s2d/s2d_8009029C.c",
-        "src/s2d/s2d_80099DA0.c"
+        "src/s2d/s2d_80099DA0.c",
         "src/s2d/s2d_80076FA8.c",
-        "src/s2d/s2d_800810CC.c",
-        "src/s2d/s2d_80081E1C.c",
         "src/s2d/s2d_8009B444.c",
         "src/s2d/s2d_8009B818.c",
-        "src/s2d/s2d_8009BE38.c"
-        "src/s2d/s2d_80095B04.c"
+        "src/s2d/s2d_8009BE38.c",
+        "src/s2d/s2d_80095B04.c",
         "src/s2d/s2d_8006B80C.c",
-        "src/s2d/s2d_800810CC.c",
-        "src/s2d/s2d_80081E1C.c",
-        "src/s2d/s2d_800999C0.c"
+        "src/s2d/s2d_800999C0.c",
         "src/s2d/s2d_8007B5FC.c",
-        "src/s2d/s2d_800810CC.c",
-        "src/s2d/s2d_80081E1C.c",
         "src/s2d/s2d_80082514.c",
-        "src/s2d/s2d_8008D220.c"
-        "src/s2d/s2d_80082674.c"
+        "src/s2d/s2d_8008D220.c",
+        "src/s2d/s2d_80082674.c",
         "src/s2d/s2d_80083118.c",
         "src/s2d/s2d_800834A4.c",
-        "src/s2d/s2d_8009117C.c"
+        "src/s2d/s2d_8009117C.c",
         "src/s2d/s2d_80096504.c",
-        "src/s2d/s2d_8009B4C8.c"
+        "src/s2d/s2d_8009B4C8.c",
         "src/s2d/s2d_8006A6CC.c",
         "src/s2d/s2d_8006D368.c",
-        "src/s2d/s2d_800810CC.c",
         "src/s2d/s2d_800814EC.c",
-        "src/s2d/s2d_80081E1C.c",
-        "src/s2d/s2d_80082614.c"
-        "src/s2d/s2d_80081E1C.c",
+        "src/s2d/s2d_80082614.c",
         "src/s2d/s2d_80084518.c",
-        "src/s2d/s2d_800902E4.c"
-        "src/s2d/s2d_80081E1C.c",
-        "src/s2d/s2d_80082568.c"
-        "src/s2d/s2d_80081E1C.c",
+        "src/s2d/s2d_800902E4.c",
+        "src/s2d/s2d_80082568.c",
         "src/s2d/s2d_80083740.c",
         "src/s2d/s2d_80084C14.c",
         "src/s2d/s2d_80084CFC.c",
@@ -719,10 +649,9 @@
       "sources": [
         "src/exe/atlus/atlus_80081888.c",
         "src/exe/atlus/atlus_80081A00.c",
-        "src/exe/atlus/atlus_80081A88.c"
+        "src/exe/atlus/atlus_80081A88.c",
         "src/exe/atlus/atlus_800818A0.c",
-        "src/exe/atlus/atlus_800818D8.c",
-        "src/exe/atlus/atlus_80081A00.c"
+        "src/exe/atlus/atlus_800818D8.c"
       ]
     },
     {
@@ -748,12 +677,10 @@
       "symbols": "config/movie.symbols.txt",
       "relocs": "config/movie.relocs.txt",
       "sources": [
-        "src/exe/movie/movie_80081764.c",
         "src/exe/movie/movie_800818DC.c",
-        "src/exe/movie/movie_80081964.c"
+        "src/exe/movie/movie_80081964.c",
         "src/exe/movie/movie_80081630.c",
-        "src/exe/movie/movie_8008177C.c",
-        "src/exe/movie/movie_800818DC.c"
+        "src/exe/movie/movie_8008177C.c"
       ]
     },
     {
