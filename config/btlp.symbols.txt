@@ -431,7 +431,7 @@ D_800EB99C kind:data(short[1]) addr:0x800EB99C
 D_800EB9A0 kind:data(short[1]) addr:0x800EB9A0
 D_800EB9A4 kind:data(short[1]) addr:0x800EB9A4
 D_800EB9A8 kind:data(short[1]) addr:0x800EB9A8
-D_800F7218 kind:data(short[1]) addr:0x800F7218
+D_800F7218 kind:data(short[8]) addr:0x800F7218
 func_80096620 kind:function(size=0x50) addr:0x80096620
 func_800A985C kind:function(size=0x50) addr:0x800A985C
 func_800AB8F8 kind:function(size=0x50) addr:0x800AB8F8

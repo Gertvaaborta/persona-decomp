@@ -37,9 +37,9 @@ struct AdvEntry60;
 /* Fixed non-linked RAM. 0x800EAE4C is outside every linked section. func_80094080
  * clears 383 halfwords, ending at 0x800EB148, with lui+ori and no relocation. */
 
-/* Pointer global in the gap between SLUS_003.39's image end (0x80057800) and its
- * linked BSS (0x8005FC80). func_800A1270 loads it as lui 0x8006 + lo -0x1268. */
-#define D_8005ED98 (*(u_char **)0x8005ED98)
+/* Cross-overlay BTLP record table in shared memory. Records are 0xEC bytes;
+ * the first word of each record is an actor pointer. */
+#define D_8005ED98 ((struct BtlSlot *)0x8005ED98)
 
 /* Fixed byte in the shared 0x801F work region. S2D.BIN func_8008B188 stores it with
  * lui+sb, and func_8008B160 loads it with lbu. Compile-time constant, not a linker reloc. */
@@ -47,12 +47,6 @@ struct AdvEntry60;
 /* Fixed 0x17F-short buffer outside S2D.BIN linked sections (data ends at 0x800BB244).
  * func_800846FC clears it from 0x8010B148 downward, and func_8007FA6C passes 0x8010AE4C via
  * lui+ori. Compile-time constant, not a linker reloc. */
-
-/* Fixed non-linked work RAM outside SLUS_003.39 (image ends 0x80057800) and BTLP.BIN
- * (image ends 0x800F85D0). BTLP func_800673B0 writes these with lui 0x8018 / sh lo 0x801E
- * and lo 0x8020 (absolute immediates, no reloc). */
-#define D_8017801E ((short *)0x8017801E)
-#define D_80178020 ((short *)0x80178020)
 
 /* Fixed non-linked bit table in the 0x801F0000 work region. BTLP func_80068BE0 loads
  * it with lui 0x801F / lbu lo 0x2A68 (absolute immediate, no reloc). */
@@ -256,8 +250,8 @@ struct AdvUnk44;
 
 /* Halfwords outside DNG.BIN (data ends 0x800A1F30) and ADV.BIN. func_80086A28 and
  * ADV func_80077F3C store here with lui+sh. Same numeric address as BTLP data_800EB680. */
-#define D_800EB680 (*(short *)0x800EB680)
-#define D_800EB684 (*(short *)0x800EB684)
+#define DNG_800EB680 (*(short *)0x800EB680)
+#define DNG_800EB684 (*(short *)0x800EB684)
 
 /* 25-byte table outside DNG.BIN. func_80091F60 materializes 0x800EB34C with lui+ori,
  * not a %hi/%lo symbol reloc. */
@@ -351,17 +345,6 @@ typedef struct DngRecord {
  * ADV.BIN's linked image ends at 0x800BDE74. These addresses are work RAM past that image.
  * The retail instructions are lui/ori or lui/addu immediates, not linker relocs.
  */
-typedef struct AdvUnk44 {
-    /* 0x00 */ int unk_00;
-    /* 0x04 */ int unk_04;
-    /* 0x08 */ u_int unk_08;
-    /* 0x0C */ int unk_0C;
-    /* 0x10 */ int unk_10;
-    /* 0x14 */ short unk_14;
-    /* 0x16 */ short unk_16;
-    /* 0x18 */ u_char pad_18[0x2C];
-} AdvUnk44;
-
 /* Fixed non-linked work RAM. func_8006766C folds field addresses to 0x800DC114. */
 
 /* Fixed non-linked work RAM. func_8008DE94 materializes 0x800EB380 with lui+ori. */

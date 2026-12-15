@@ -15,7 +15,6 @@ typedef struct UintPair {
     /* 0x04 */ u_int hi;
 } UintPair;
 extern u_char D_8004F4F0[][25];
-extern u_char D_800448CC[];
 extern u_char D_800448CC[][0x20];
 
 short func_80019AC4(int arg0, short arg1);

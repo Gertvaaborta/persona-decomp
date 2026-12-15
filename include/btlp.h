@@ -140,7 +140,7 @@ extern u_short D_800EB99C;
 extern u_short D_800EB9A0;
 extern u_short D_800EB9A4;
 extern u_short D_800EB9A8;
-extern short D_800F7218;
+extern short D_800F7218[];
 
 void func_80079280(u_char *arg0, int arg1);
 
@@ -194,7 +194,7 @@ typedef struct BtlLink {
 } BtlLink;
 
 typedef struct BtlSlot {
-    /* 0x00 */ int unk_00;
+    /* 0x00 */ struct BtlActor *actor;
     /* 0x04 */ u_char pad_04[0x3A];
     /* 0x3E */ u_char unk_3E;
     /* 0x3F */ u_char pad_3F[0x78];
@@ -226,6 +226,9 @@ void func_80026600(int arg0, void *arg1, int arg2);
 typedef struct BtlpEntry {
     /* 0x00 */ int unk_00;
     /* 0x04 */ short unk_04;
+    /* 0x06 */ u_char pad_06[2];
+    /* 0x08 */ u_short flags;
+    /* 0x0A */ u_char unk_0A;
 } BtlpEntry;
 
 typedef struct BtlpNode {
@@ -482,7 +485,7 @@ void func_800BA378(void);
 void func_800BA398(void);
 void func_800BB4C4(void);
 void func_800BB684(void);
-void func_800BD408(void);
+int func_800BD408(void);
 void func_800BD568(void);
 void func_800BD588(void);
 void func_800BD83C(void);
@@ -743,8 +746,6 @@ typedef struct BtlRoster {
     /* 0x01 */ u_char pad_01[0xEB];
 } BtlRoster;
 
-extern BtlSlot D_8005ED98[];
-
 void func_80071890(u_char arg0);
 void func_80078F60(void);
 int func_80079240(BtlTimer *arg0);
@@ -767,7 +768,7 @@ extern u_char D_800CEE3D;
 
 void func_800ACBF4(void *arg0);
 void func_800C18B4(int arg0, int arg1, int arg2, int arg3);
-void func_800C1C0C(int arg0);
+int func_800C1C0C(int arg0);
 
 void func_800AC220(void);
 void func_800ACB84(void);
