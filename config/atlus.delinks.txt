@@ -8,7 +8,6 @@ src/exe/atlus/atlus_800818A0.c:
 src/exe/atlus/atlus_800818D8.c:
     .text start:0x800818D8 end:0x80081964
 src/exe/atlus/atlus_80081A00.c:
-    .text start:0x80081A00 end:0x80081A0C
+    .text start:0x80081A00 end:0x80081A88
 src/exe/atlus/atlus_80081A88.c:
     .text start:0x80081A88 end:0x80081AA8
-    .text start:0x80081A00 end:0x80081A88

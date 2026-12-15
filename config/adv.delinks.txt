@@ -5,16 +5,29 @@ src/adv/adv_800693F4.c:
     .text start:0x800693F4 end:0x80069414
 src/adv/adv_800697F0.c:
     .text start:0x800697F0 end:0x80069814
+src/adv/adv_8006780C.c:
+    .text start:0x8006780C end:0x80067834
 src/adv/adv_80069814.c:
     .text start:0x80069814 end:0x80069844
+src/adv/adv_8006737C.c:
+    .text start:0x8006737C end:0x800673B4
+src/adv/adv_800676C4.c:
+    .text start:0x800676C4 end:0x800676FC
+src/adv/adv_80067E1C.c:
+    .text start:0x80067E1C end:0x80067E60
 src/adv/adv_80069288.c:
     .text start:0x80069288 end:0x800692D0
+.bss start:0x800EB680 end:0x800EB688 kind:bss align:4
 src/adv/adv_8006776C.c:
     .text start:0x8006776C end:0x8006780C
 src/adv/adv_80067964.c:
     .text start:0x80067964 end:0x800679B4
+src/adv/adv_8006C278.c:
+    .text start:0x8006C278 end:0x8006C2CC
 src/adv/adv_8006766C.c:
     .text start:0x8006766C end:0x800676C4
+src/adv/adv_80069310.c:
+    .text start:0x80069310 end:0x8006936C
 src/adv/adv_800673B4.c:
     .text start:0x800673B4 end:0x80067418
 src/adv/adv_80069844.c:
@@ -23,10 +36,6 @@ src/adv/adv_80069B38.c:
     .text start:0x80069B38 end:0x80069B50
 src/adv/adv_800837C4.c:
     .text start:0x800837C4 end:0x800837E4
-src/adv/adv_8006780C.c:
-    .text start:0x8006780C end:0x80067834
-src/adv/adv_80069B38.c:
-    .text start:0x80069B38 end:0x80069B50
 src/adv/adv_800785B8.c:
     .text start:0x800785B8 end:0x80078608
 src/adv/adv_8007E790.c:
@@ -35,39 +44,18 @@ src/adv/adv_8007E9A4.c:
     .text start:0x8007E9A4 end:0x8007E9D0
 src/adv/adv_800845F4.c:
     .text start:0x800845F4 end:0x80084620
-src/adv/adv_8006737C.c:
-    .text start:0x8006737C end:0x800673B4
-src/adv/adv_800676C4.c:
-    .text start:0x800676C4 end:0x800676FC
-src/adv/adv_80069B38.c:
-    .text start:0x80069B38 end:0x80069B50
 src/adv/adv_8007C2F4.c:
     .text start:0x8007C2F4 end:0x8007C32C
 src/adv/adv_8007FCEC.c:
     .text start:0x8007FCEC end:0x8007FD24
 src/adv/adv_8007EEE8.c:
     .text start:0x8007EEE8 end:0x8007EF28
-src/adv/adv_80067E1C.c:
-    .text start:0x80067E1C end:0x80067E60
-src/adv/adv_80069B38.c:
-    .text start:0x80069B38 end:0x80069B50
 src/adv/adv_800784FC.c:
     .text start:0x800784FC end:0x80078540
-.bss start:0x800EB680 end:0x800EB688 kind:bss align:4
-src/adv/adv_80069B38.c:
-    .text start:0x80069B38 end:0x80069B50
 src/adv/adv_80077F3C.c:
     .text start:0x80077F3C end:0x80077F88
-src/adv/adv_8006C278.c:
-    .text start:0x8006C278 end:0x8006C2CC
-src/adv/adv_80069B38.c:
-    .text start:0x80069B38 end:0x80069B50
 src/adv/adv_8007C590.c:
     .text start:0x8007C590 end:0x8007C638
-src/adv/adv_80069310.c:
-    .text start:0x80069310 end:0x8006936C
-src/adv/adv_80069B38.c:
-    .text start:0x80069B38 end:0x80069B50
 src/adv/adv_800810D4.c:
     .text start:0x800810D4 end:0x80081130
 src/adv/adv_8006B138.c:
