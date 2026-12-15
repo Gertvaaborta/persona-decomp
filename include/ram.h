@@ -120,6 +120,12 @@ typedef struct UnkRec44 {
 #define D_801F29C8 ((u_char *)0x801F29C8)
 /* Fixed non-linked bitset. BTLP 0x80068BB0 materializes 0x801F2A68 with lui+ori
  * (compile-time constant, not a linker reloc). */
+/* Fixed non-linked high-RAM addresses outside ADV.BIN. ADV.BIN materializes these
+ * with lui+ori (compile-time constants, not linker relocs): 0x801F256C (func_800AF1D8),
+ * 0x801F2674 and 0x801F2678 (func_800A7124, func_800AC5EC), 0x801F2A68 (func_800B1FE8). */
+#define D_801F256C ((u_char *)0x801F256C)
+#define D_801F2674 (*(u_int *)0x801F2674)
+#define D_801F2678 (*(u_int *)0x801F2678)
 #define D_801F2A68 ((u_char *)0x801F2A68)
 
 #endif /* INCLUDE_RAM_H */

@@ -12,6 +12,7 @@ typedef struct AdvUnk10 {
 } AdvUnk10;
 
 typedef struct AdvUnk20 {
+typedef struct AdvSlot {
     /* 0x00 */ int unk_00;
     /* 0x04 */ int unk_04;
     /* 0x08 */ int unk_08;
@@ -45,6 +46,27 @@ typedef struct AdvCellMap {
 extern AdvCellMap *D_800BD2E8;
 
 void func_8006780C(u_char arg0, u_char arg1);
+} AdvSlot;
+
+typedef struct AdvPair8 {
+    /* 0x00 */ u_char unk_00;
+    /* 0x01 */ u_char unk_01;
+    /* 0x02 */ u_short unk_02;
+    /* 0x04 */ u_short unk_04;
+    /* 0x06 */ u_short unk_06;
+} AdvPair8;
+
+extern AdvSlot D_800BD8B8[];
+extern short D_800B9A98;
+extern short D_800B9A9A;
+extern short D_800B9A9C;
+extern short D_800B9A9E;
+extern u_short D_800B7988;
+extern u_short D_800BD0F8;
+extern u_short D_800BD0FC;
+extern u_short D_800BD104;
+
+void func_80069814(void);
 void func_80069B38(void);
 void func_80069B40(void);
 void func_80069B48(void);
@@ -68,5 +90,13 @@ void func_800AC63C(int arg0);
 void func_8008C9F4(void);
 void func_80090134(void);
 int func_800A5D58(short arg0);
+void func_80090420(void);
+void func_8009061C(AdvPair8 *entry, u_char count);
+u_int func_800A7124(void);
+void func_800AC5EC(u_int amount);
+u_char func_800AF288(u_char arg0);
+void func_800AF1D8(u_char arg0);
+void func_800AF748(void);
+void func_800B1FE8(u_char bit);
 
 #endif /* INCLUDE_ADV_H */
