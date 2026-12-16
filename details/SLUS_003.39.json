@@ -1,0 +1,112 @@
+{
+  "func_800119AC": {
+    "source": "void func_800119AC(void) {\n}",
+    "srcPath": "src/slus/slus_800119AC.c",
+    "srcLine": 4
+  },
+  "func_800122A4": {
+    "source": "void func_800122A4(int size, void *buf) {\n    int sectors;\n\n    sectors = (size + 0x7FF) / 0x800;\n    while (func_80029080(sectors, buf, 0x80) == 0) {\n    }\n}",
+    "srcPath": "src/slus/slus_800122A4.c",
+    "srcLine": 4
+  },
+  "func_800125D0": {
+    "source": "void func_800125D0(void) {\n    while (func_80026864(9, 0, 0) == 0) {\n    }\n}",
+    "srcPath": "src/slus/slus_800125D0.c",
+    "srcLine": 4
+  },
+  "func_80012748": {
+    "source": "void func_80012748(u_char arg0) {\n    if (arg0 == 2) {\n        func_80029254(0);\n        D_80057028 = -1;\n    } else if (arg0 == 5) {\n        D_80057028 = -3;\n    }\n}",
+    "srcPath": "src/slus/slus_80012748.c",
+    "srcLine": 4
+  },
+  "func_80012EA0": {
+    "source": "int func_80012EA0(int arg0, void *arg1, int arg2) {\n    int status;\n\n    func_80029080((arg0 + 2047) / 2048, arg1, arg2);\n    while ((status = func_80029188(1, 0)) > 0) {\n        func_80025650(0);\n    }\n    return status;\n}",
+    "srcPath": "src/slus/slus_80012EA0.c",
+    "srcLine": 4
+  },
+  "func_80015AFC": {
+    "source": "int func_80015AFC(u_short *arg0) {\n    u_short value;\n\n    value = *arg0;\n    /* Fixed non-linked 0x801F29C8 bitset (see include/ram.h). */\n    return (D_801F29C8[value >> 3] >> (value & 7)) & 1;\n}",
+    "srcPath": "src/slus/slus_80015AFC.c",
+    "srcLine": 5
+  },
+  "func_80016304": {
+    "source": "void func_80016304(void) {\n    /* Fixed non-linked 0x80140000 staging buffer (see include/ram.h). */\n    func_80011C38(str_80010258, D_80140000);\n}",
+    "srcPath": "src/slus/slus_80016304.c",
+    "srcLine": 5
+  },
+  "func_80016B00": {
+    "source": "int func_80016B00(UintPair arg0, UintPair arg1) {\n    if (arg0.hi > arg1.hi) {\n        return 1;\n    }\n    if (arg0.hi < arg1.hi) {\n        return -1;\n    }\n    if (arg0.lo > arg1.lo) {\n        return 1;\n    }\n    return (arg0.lo < arg1.lo) ? -1 : 0;\n}",
+    "srcPath": "src/slus/slus_80016B00.c",
+    "srcLine": 4
+  },
+  "func_80017628": {
+    "source": "int func_80017628(u_int arg0, u_int arg1, u_int arg2, u_int arg3) {\n    /* goto shared exits. Clean if/return cross-jumps at -O2 into beq $a2 and drops the\n       trailing j; retail is bne $a2 / ori $v0,1 / j / addu $v0,$zero,$zero. */\n    if (arg1 == arg3 && arg0 == arg2) {\n        goto equal;\n    }\n    if ((arg1 & 0x7FFFFFFF) != 0 || arg0 != 0) {\n        goto differ;\n    }\n    if ((arg3 & 0x7FFFFFFF) != 0 || arg2 != 0) {\n        goto differ;\n    }\nequal:\n    return 0;\ndiffer:\n    return 1;\n}",
+    "srcPath": "src/slus/slus_80017628.c",
+    "srcLine": 5
+  },
+  "func_80017678": {
+    "source": "double func_80017678(double arg0) {\n    DoubleBits bits;\n    double result;\n\n    result = arg0;\n    bits.value = result;\n    if ((bits.words.hi != 0) || (bits.words.lo != 0)) {\n        bits.words.hi ^= 0x80000000;\n        result = bits.value;\n    }\n    return result;\n}",
+    "srcPath": "src/slus/slus_80017678.c",
+    "srcLine": 13
+  },
+  "func_8001DFC8": {
+    "source": "void func_8001DFC8(void) {\n    D_8005FC80 = 0;\n}",
+    "srcPath": "src/slus/slus_8001DFC8.c",
+    "srcLine": 4
+  },
+  "func_8001EBC8": {
+    "source": "int func_8001EBC8(void) {\n    return D_8004F6E0 == 0;\n}",
+    "srcPath": "src/slus/slus_8001EBC8.c",
+    "srcLine": 4
+  },
+  "func_80021844": {
+    "source": "void func_80021844(void) {\n}",
+    "srcPath": "src/slus/slus_80021844.c",
+    "srcLine": 4
+  },
+  "func_8002184C": {
+    "source": "void func_8002184C(void) {\n}",
+    "srcPath": "src/slus/slus_80021844.c",
+    "srcLine": 7
+  },
+  "func_80023788": {
+    "source": "void func_80023788(void) {\n}",
+    "srcPath": "src/slus/slus_80023788.c",
+    "srcLine": 4
+  },
+  "func_800254CC": {
+    "source": "void func_800254CC(void) {\n    host_break_101();\n}",
+    "srcPath": "src/slus/slus_800254CC.c",
+    "srcLine": 5
+  },
+  "func_8002A468": {
+    "source": "void func_8002A468(int arg0) {\n    gte_SetGeomScreen(arg0);\n}",
+    "srcPath": "src/slus/slus_8002A468.c",
+    "srcLine": 5
+  },
+  "func_8003300C": {
+    "source": "int func_8003300C(void) {\n    int screen;\n\n    gte_ReadGeomScreen(screen);\n    return screen;\n}",
+    "srcPath": "src/slus/slus_8003300C.c",
+    "srcLine": 5
+  },
+  "func_800347FC": {
+    "source": "void func_800347FC(int arg0) {\n    gte_ldir0(arg0);\n}",
+    "srcPath": "src/slus/slus_800347FC.c",
+    "srcLine": 5
+  },
+  "func_80034870": {
+    "source": "void func_80034870(int arg0) {\n    gte_ldlzc(arg0);\n}",
+    "srcPath": "src/slus/slus_80034870.c",
+    "srcLine": 5
+  },
+  "func_8003487C": {
+    "source": "void func_8003487C(int arg0) {\n    gte_lddqa(arg0);\n}",
+    "srcPath": "src/slus/slus_80034870.c",
+    "srcLine": 9
+  },
+  "func_80034888": {
+    "source": "void func_80034888(int arg0) {\n    gte_lddqb(arg0);\n}",
+    "srcPath": "src/slus/slus_80034870.c",
+    "srcLine": 13
+  }
+}

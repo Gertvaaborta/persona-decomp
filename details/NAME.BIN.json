@@ -1,0 +1,52 @@
+{
+  "func_8006657C": {
+    "source": "void func_8006657C(int arg0) {\n    func_8001D374(D_801F537E[arg0], 0, 1);\n}",
+    "srcPath": "src/name/name_8006657C.c",
+    "srcLine": 5
+  },
+  "func_800665B0": {
+    "source": "int func_800665B0(void) {\n    int i;\n\n    for (i = 0; i < 8; i++) {\n        if (D_800683D4[i] != 0) {\n            break;\n        }\n    }\n    return i != 8;\n}",
+    "srcPath": "src/name/name_8006657C.c",
+    "srcLine": 9
+  },
+  "func_80066A24": {
+    "source": "void func_80066A24(void) {\n    if (D_8007A215[D_8007AEE4 * 2] != 0) {\n        u_int *flags;\n        u_int id;\n\n        flags = &D_8007A1CC;\n        id = (D_8007AF00 + 1) & 0xFFFF;\n        *flags &= ~0x80;\n        func_800681A8(id, D_8007A24C, 2);\n        func_80067C74(0x238, 0x20, 4, 0x10, D_8007A24C);\n    } else {\n        u_int *flags;\n\n        flags = &D_8007A1CC;\n        *flags |= 0x80;\n    }\n}",
+    "srcPath": "src/name/name_80066A24.c",
+    "srcLine": 4
+  },
+  "func_80066AD8": {
+    "source": "void func_80066AD8(void) {\n    D_800683AE = 0;\n    D_8007A1B8[0] &= ~0x80;\n    D_8007A1BC &= ~0x80;\n    D_8007A130 &= ~0x80;\n    D_8007A134 |= 0x80;\n    D_8007A1CC |= 0x80;\n}",
+    "srcPath": "src/name/name_80066A24.c",
+    "srcLine": 22
+  },
+  "func_80067340": {
+    "source": "void func_80067340(u_char arg0) {\n    int prev;\n\n    prev = D_800683B0;\n    D_800683B0 = arg0;\n    D_8007A7F8[prev + 7].value = 0x1000;\n    D_8007A7FA[prev + 7].value = 0x1000;\n    D_8007A7F8[prev + 0x1D].value = 0x1000;\n    D_8007A7FA[prev + 0x1D].value = 0x1000;\n    D_8007A7F8[arg0 + 7].value = 0x1400;\n    D_8007A7FA[arg0 + 7].value = 0x1200;\n    D_8007A7F8[arg0 + 0x1D].value = 0x1200;\n    D_8007A7FA[arg0 + 0x1D].value = 0x1200;\n    func_800682AC(arg0);\n}",
+    "srcPath": "src/name/name_80067340.c",
+    "srcLine": 4
+  },
+  "func_80067420": {
+    "source": "void func_80067420(void) {\n    int x;\n    int y;\n\n    func_800681A8(D_800683B4[D_800683AF][D_800683E4[D_800683AF]], D_8007A24C, 2);\n    y = D_800683F0[D_800683AF];\n    x = D_800683E4[D_800683AF] * 4 + 0x200;\n    func_80067C74(y + x, D_800683F4[D_800683AF], 4, 0x10, D_8007A24C);\n}",
+    "srcPath": "src/name/name_80067340.c",
+    "srcLine": 20
+  },
+  "func_80067B54": {
+    "source": "void func_80067B54(void) {\n    u_long cur;\n    u_long edge;\n\n    D_8006A00C = D_8007AEFC;\n    cur = func_80025600(1);\n    D_8007AEFC = cur;\n    if (cur != 0) {\n        edge = cur ^ (cur & D_8006A00C);\n        D_8006A010 = edge;\n        if (edge == 0) {\n            if (D_800683AD != 0) {\n                if (D_800683AC < 25) {\n                    D_800683AC = D_800683AC + 1;\n                } else {\n                    D_8007AEF8 = cur;\n                    D_800683AD = 0;\n                }\n            } else if (D_800683AC < 5) {\n                D_800683AC = D_800683AC + 1;\n            } else {\n                D_8007AEF8 = cur;\n                D_800683AC = 0;\n            }\n        } else {\n            D_8007AEF8 = edge;\n            D_800683AC = 0;\n            D_800683AD = 1;\n        }\n    } else {\n        D_8007AEF8 = 0;\n        D_800683AC = 0;\n        D_800683AD = 0;\n    }\n}",
+    "srcPath": "src/name/name_80067B54.c",
+    "srcLine": 4
+  },
+  "func_80067C74": {
+    "source": "void func_80067C74(int x, int y, int w, int h, void *data) {\n    RECT rect;\n\n    rect.x = x;\n    rect.y = y;\n    rect.w = w;\n    rect.h = h;\n    func_8002D2E4(&rect, data);\n    func_8002D0BC(0);\n}",
+    "srcPath": "src/name/name_gfx.c",
+    "srcLine": 4
+  },
+  "func_80067CB0": {
+    "source": "void func_80067CB0(u_long *image, int arg1) {\n    RECT rect;\n    ImageInfo info;\n\n    func_80034C50(image + 1, &info);\n    rect.x = info.x;\n    rect.y = info.y;\n    rect.w = info.w;\n    rect.h = info.h;\n    func_8002D2E4(&rect, info.pixels);\n    if (arg1 == 0) {\n        if (((info.flags >> 3) & 1) != 0) {\n            rect.x = info.clut_x;\n            rect.y = info.clut_y;\n            rect.w = info.clut_w;\n            rect.h = info.clut_h;\n            func_8002D2E4(&rect, info.clut);\n        }\n    }\n}",
+    "srcPath": "src/name/name_gfx.c",
+    "srcLine": 15
+  },
+  "func_80067DB8": {
+    "source": "void func_80067DB8(u_long *tim, short x, short y, short count) {\n    RECT rect;\n    u_long packed;\n\n    tim += 3;\n    rect.x = x;\n    rect.y = y;\n    packed = *tim;\n    tim += 1;\n    if (x < 0) {\n        rect.x = packed;\n    }\n    if (y < 0) {\n        rect.y = packed >> 16;\n    }\n    packed = *tim;\n    tim += 1;\n    rect.h = packed >> 16;\n    rect.w = packed;\n    if (count != 0) {\n        do {\n            func_8002D2E4(&rect, tim);\n            tim += 0x85;\n            count -= 1;\n            rect.y += 1;\n        } while (count != 0);\n    }\n}",
+    "srcPath": "src/name/name_80067DB8.c",
+    "srcLine": 4
+  }
+}

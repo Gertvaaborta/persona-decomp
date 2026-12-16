@@ -1,0 +1,517 @@
+{
+  "func_8006737C": {
+    "source": "void func_8006737C(void) {\n    int i;\n\n    i = 80;\n    do {\n        i--;\n        func_800673B4(i);\n    } while (i != 0);\n}",
+    "srcPath": "src/adv/adv_8006737C.c",
+    "srcLine": 4
+  },
+  "func_800673B4": {
+    "source": "void func_800673B4(u_char arg0) {\n    /* D_800DC10C is fixed work RAM outside every linked section (see include/ram.h). */\n    D_800DC10C[arg0].unk_04 = -1;\n    D_800DC10C[arg0].unk_00 = -1;\n    D_800DC10C[arg0].unk_34 = -1;\n    D_800DC10C[arg0].unk_38 = -1;\n    D_800DC10C[arg0].unk_3C = -1;\n    D_800DC10C[arg0].unk_40 = -1;\n}",
+    "srcPath": "src/adv/adv_800673B4.c",
+    "srcLine": 5
+  },
+  "func_8006766C": {
+    "source": "void func_8006766C(u_char arg0, int arg1, int arg2, int arg3) {\n    u_int value;\n\n    /* Fixed non-linked 0x800DC10C work RAM (see include/ram.h). */\n    value = D_800DC10C[arg0].flags;\n    D_800DC10C[arg0].unk_14 = arg2;\n    D_800DC10C[arg0].unk_16 = arg3;\n    D_800DC10C[arg0].flags = (value & 0x0FFFFC00) + arg1;\n}",
+    "srcPath": "src/adv/adv_8006766C.c",
+    "srcLine": 5
+  },
+  "func_800676C4": {
+    "source": "void func_800676C4(void) {\n    volatile u_char *entry;\n    u_char *counter;\n    int i;\n\n    /* volatile u_char * keeps one pointer. A plain u_char * at -O2 splits the\n     * three stores across 0x800DD661 and 0x800DD662. Retail is sb -2/-1/0 from\n     * 0x800DD662 only. 0x800DC00C and 0x800DD662 are fixed work RAM past the ADV.BIN\n     * image (data ends at 0x800BDE74); both are lui+ori, not linker relocs. */\n    counter = D_800DC00C;\n    i = 0;\n    entry = D_800DD662;\n    for (; i < 512; i++) {\n        entry[-2] = 0;\n        entry[-1] = 0;\n        entry[0] = 0;\n        entry += 0x24;\n    }\n    *counter = 0;\n}",
+    "srcPath": "src/adv/adv_800676C4.c",
+    "srcLine": 5
+  },
+  "func_8006776C": {
+    "source": "void func_8006776C(u_char arg0, u_char arg1) {\n    /* D_800DC10C is fixed RAM outside ADV.BIN (see include/ram.h). */\n    D_800DC10C[arg0].unk_33 = arg1;\n    D_800DC10C[arg0].flags = (D_800DC10C[arg0].flags & 0xFFFDEFFF) | 0x10000;\n}",
+    "srcPath": "src/adv/adv_8006776C.c",
+    "srcLine": 5
+  },
+  "func_800677BC": {
+    "source": "void func_800677BC(u_char arg0, u_char arg1) {\n    /* D_800DC10C is fixed RAM outside ADV.BIN (see include/ram.h). */\n    D_800DC10C[arg0].unk_33 = arg1;\n    D_800DC10C[arg0].flags = (D_800DC10C[arg0].flags & 0xFFFEEFFF) | 0x20000;\n}",
+    "srcPath": "src/adv/adv_8006776C.c",
+    "srcLine": 11
+  },
+  "func_8006780C": {
+    "source": "void func_8006780C(u_char arg0, u_char arg1) {\n    /* Fixed actor table outside ADV.BIN linked sections (see include/ram.h). */\n    D_800DC10C[arg0].unk_2C = arg1;\n}",
+    "srcPath": "src/adv/adv_8006780C.c",
+    "srcLine": 5
+  },
+  "func_80067964": {
+    "source": "void func_80067964(u_short arg0) {\n    /* Fixed non-linked 0x801F537C shared RAM table (see include/ram.h). */\n    func_8001D964(D_801F537C[arg0]);\n    func_8001D304(D_801F537C[arg0], 1, 1);\n}",
+    "srcPath": "src/adv/adv_80067964.c",
+    "srcLine": 5
+  },
+  "func_80067E1C": {
+    "source": "void func_80067E1C(u_short arg0) {\n    int i;\n\n    for (i = 0; i < 30; i++) {\n        D_800BD738[arg0 * 30 + i] = 0;\n    }\n}",
+    "srcPath": "src/adv/adv_80067E1C.c",
+    "srcLine": 4
+  },
+  "func_80069288": {
+    "source": "void func_80069288(u_char *arg0, u_short *arg1, int arg2, int arg3, u_short arg4) {\n    int byte;\n\n    if ((arg3 & 0xFFFF) != 0) {\n        do {\n            byte = *arg0;\n            if (byte == 0xFF) {\n                return;\n            }\n            *arg1 = arg2 + byte;\n            arg0 += 1;\n            arg1 += arg4;\n            arg3 -= 1;\n        } while ((arg3 & 0xFFFF) != 0);\n    }\n}",
+    "srcPath": "src/adv/adv_80069288.c",
+    "srcLine": 4
+  },
+  "func_80069310": {
+    "source": "void func_80069310(u_short *dst, u_short value, u_short width, u_short height, u_short stride) {\n    int y;\n    int x;\n\n    for (y = 0; y < height; y++) {\n        for (x = 0; x < width; x++) {\n            *dst++ = value;\n        }\n        dst -= width;\n        dst += stride;\n    }\n}",
+    "srcPath": "src/adv/adv_80069310.c",
+    "srcLine": 4
+  },
+  "func_800693F4": {
+    "source": "void func_800693F4(AdvUnk10 *arg0, int arg1, int arg2, int arg3, int arg4) {\n    arg0->unk_00 = arg1;\n    arg0->unk_04 = arg2;\n    arg0->unk_08 = arg3;\n    arg0->unk_0C = 0;\n    arg0->unk_0E = arg4 | 1;\n}",
+    "srcPath": "src/adv/adv_800693F4.c",
+    "srcLine": 4
+  },
+  "func_800697F0": {
+    "source": "void func_800697F0(int arg0) {\n    D_800BD8B8[arg0].val = -1;\n}",
+    "srcPath": "src/adv/adv_800697F0.c",
+    "srcLine": 4
+  },
+  "func_80069814": {
+    "source": "void func_80069814(void) {\n    int i;\n\n    i = 16;\n    do {\n        i--;\n        D_800BD8B8[i].val = -1;\n    } while (i != 0);\n}",
+    "srcPath": "src/adv/adv_80069814.c",
+    "srcLine": 4
+  },
+  "func_80069844": {
+    "source": "void func_80069844(int arg0, int arg1, short arg2, short arg3, u_short arg4, u_short arg5) {\n    D_800BD8B8[arg0].val = arg1;\n    D_800BD8C4[arg0].val = arg2;\n    D_800BD8C6[arg0].val = arg3;\n    D_800BD8C0[arg0].val = 0;\n    D_800BD8C8[arg0].val = arg4;\n    D_800BD8CA[arg0].val = arg5;\n}",
+    "srcPath": "src/adv/adv_80069844.c",
+    "srcLine": 4
+  },
+  "func_80069B38": {
+    "source": "void func_80069B38(void) {\n}",
+    "srcPath": "src/adv/adv_80069B38.c",
+    "srcLine": 4
+  },
+  "func_80069B40": {
+    "source": "void func_80069B40(void) {\n}",
+    "srcPath": "src/adv/adv_80069B38.c",
+    "srcLine": 7
+  },
+  "func_80069B48": {
+    "source": "void func_80069B48(void) {\n}",
+    "srcPath": "src/adv/adv_80069B38.c",
+    "srcLine": 10
+  },
+  "func_8006B138": {
+    "source": "void func_8006B138(void) {\n    func_80077F88();\n    func_800678E4(0x2D, 0, 0, 0, 0x30, 0, 0, 0);\n    func_80079600(0, 1);\n    func_8007BCE0(0, 3);\n}",
+    "srcPath": "src/adv/adv_8006B138.c",
+    "srcLine": 4
+  },
+  "func_8006C278": {
+    "source": "void func_8006C278(short arg0) {\n    u_short value;\n\n    /* 0x800EAE4C is outside ADV.BIN; a symbol reference emits addu $at, $at, $index. */\n    value = D_800EAE4C[arg0];\n    if ((value >> 9) == 0 || (value & 0x1FF) == 0) {\n        func_8007ECA4(0, 56, 14);\n    } else {\n        func_8007ECA4(value & 0x1FF, 56, 14);\n    }\n}",
+    "srcPath": "src/adv/adv_8006C278.c",
+    "srcLine": 5
+  },
+  "func_8006E184": {
+    "source": "void func_8006E184(void) {\n    func_80077F88();\n    func_800678E4(0x2D, 0, 0, 0, 0, 0xC, 0, 0);\n    func_80079600(1, 2);\n    func_8007BCE0(1, 6);\n}",
+    "srcPath": "src/adv/adv_8006E184.c",
+    "srcLine": 4
+  },
+  "func_80077F3C": {
+    "source": "void func_80077F3C(u_char arg0) {\n    switch (arg0) {\n    case 0:\n        D_800EB680 = 5;\n        D_800EB684 = 10;\n        break;\n    case 1:\n        D_800EB680 = 8;\n        D_800EB684 = 2;\n        break;\n    }\n}",
+    "srcPath": "src/adv/adv_80077F3C.c",
+    "srcLine": 4
+  },
+  "func_800784FC": {
+    "source": "u_char func_800784FC(short arg0) {\n    RamUnk1DAC *entry;\n    int i;\n\n    /* Fixed non-linked 0x801F1DAC work RAM (see include/ram.h). */\n    entry = &D_801F1DAC[arg0];\n    for (i = 6; i >= 0; i--) {\n        if (entry->unk_2D[i] != 0) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
+    "srcPath": "src/adv/adv_800784FC.c",
+    "srcLine": 5
+  },
+  "func_800785B8": {
+    "source": "void func_800785B8(short *arg0) {\n    int i;\n    short *p;\n    int val;\n\n    i = 11;\n    p = arg0 + 11;\n    val = 0x56;\n    do {\n        *p = val;\n        p -= 1;\n        val -= 1;\n    } while (--i >= 0);\n}",
+    "srcPath": "src/adv/adv_800785B8.c",
+    "srcLine": 4
+  },
+  "func_800785E0": {
+    "source": "void func_800785E0(short *arg0) {\n    int i;\n    short *p;\n    int val;\n\n    i = 9;\n    p = arg0 + 9;\n    val = 0x56;\n    do {\n        *p = val;\n        p -= 1;\n        val -= 1;\n    } while (--i >= 0);\n}",
+    "srcPath": "src/adv/adv_800785B8.c",
+    "srcLine": 19
+  },
+  "func_8007C2F4": {
+    "source": "void func_8007C2F4(u_short *arg0, u_char arg1) {\n    *arg0 = 0x19;\n    while (--arg1 != 0) {\n        arg0++;\n        *arg0 = 0x1A;\n    }\n}",
+    "srcPath": "src/adv/adv_8007C2F4.c",
+    "srcLine": 4
+  },
+  "func_8007C590": {
+    "source": "void func_8007C590(u_short *arg0, u_char arg1) {\n    *arg0 = 25;\n    while (--arg1 != 0) {\n        arg0++;\n        if (arg1 == 1) {\n            *arg0 = 27;\n        } else {\n            *arg0 = 26;\n        }\n    }\n}",
+    "srcPath": "src/adv/adv_8007C590.c",
+    "srcLine": 4
+  },
+  "func_8007C5E4": {
+    "source": "void func_8007C5E4(u_short *arg0, u_char arg1) {\n    *arg0 = 32;\n    while (--arg1 != 0) {\n        arg0++;\n        if (arg1 == 1) {\n            *arg0 = 34;\n        } else {\n            *arg0 = 33;\n        }\n    }\n}",
+    "srcPath": "src/adv/adv_8007C590.c",
+    "srcLine": 16
+  },
+  "func_8007E790": {
+    "source": "void func_8007E790(void) {\n    func_8007E7B8();\n    func_8008C9F4();\n}",
+    "srcPath": "src/adv/adv_8007E790.c",
+    "srcLine": 4
+  },
+  "func_8007E9A4": {
+    "source": "u_char func_8007E9A4(void) {\n    int i;\n\n    /* Fixed non-linked 0x801F256C work RAM (see include/ram.h). */\n    for (i = 4;; i--) {\n        if (D_801F256C[(u_char)i] != 0xFF) {\n            return (u_char)i;\n        }\n    }\n}",
+    "srcPath": "src/adv/adv_8007E9A4.c",
+    "srcLine": 5
+  },
+  "func_8007EEE8": {
+    "source": "u_char *func_8007EEE8(u_char *arg0, u_char *arg1) {\n    int end_mark;\n    int cont;\n    u_char byte;\n\n    end_mark = 0xFF;\n    cont = 1;\n    while (1) {\n        byte = *arg1;\n        if (byte != end_mark || arg1[1] != cont) {\n            *arg0 = byte;\n            arg0++;\n            arg1++;\n            continue;\n        }\n        return arg0;\n    }\n}",
+    "srcPath": "src/adv/adv_8007EEE8.c",
+    "srcLine": 4
+  },
+  "func_8007FCEC": {
+    "source": "void func_8007FCEC(void) {\n    /* 0x801F5358 and 0x801F537C are fixed non-linked shorts (see include/ram.h). */\n    if (D_801F5358[0] != 0) {\n        func_8001DF4C(D_801F537C[0], 0x7F, 0x20);\n    }\n}",
+    "srcPath": "src/adv/adv_8007FCEC.c",
+    "srcLine": 5
+  },
+  "func_800810D4": {
+    "source": "void func_800810D4(void) {\n    int id;\n    u_char flag;\n    u_short word;\n\n    /* Fixed non-linked 0x801F work RAM (see include/ram.h). */\n    id = D_801F5390;\n    flag = 1;\n    D_801F15F2 = flag;\n    func_8001D964(id);\n    word = D_800BD134;\n    D_801F15FA = flag;\n    D_801F15EF = word;\n    func_80083954(0);\n}",
+    "srcPath": "src/adv/adv_800810D4.c",
+    "srcLine": 5
+  },
+  "func_800837C4": {
+    "source": "void func_800837C4(void) {\n    func_800878E4();\n}",
+    "srcPath": "src/adv/adv_800837C4.c",
+    "srcLine": 4
+  },
+  "func_800845F4": {
+    "source": "u_char func_800845F4(u_char arg0, u_char arg1) {\n    return D_800BD2E8->unk_20[(arg1 << 5) + arg0];\n}",
+    "srcPath": "src/adv/adv_800845F4.c",
+    "srcLine": 4
+  },
+  "func_80084BE8": {
+    "source": "void func_80084BE8(void *arg0, void *arg1, int arg2, int arg3, int arg4, int arg5) {\n}",
+    "srcPath": "src/adv/adv_80084BE8.c",
+    "srcLine": 4
+  },
+  "func_80087F00": {
+    "source": "void func_80087F00(void) {\n}",
+    "srcPath": "src/adv/adv_80087F00.c",
+    "srcLine": 4
+  },
+  "func_80089DA0": {
+    "source": "void func_80089DA0(void) {\n    int i;\n\n    /* D_801F539E is fixed non-linked high RAM (see include/ram.h). */\n    for (i = 0; i < 6; i++) {\n        u_short *entry;\n\n        entry = D_800B97CC[i];\n        entry[0] = 0xFFFF;\n        entry[1] = 0xFFFF;\n        D_801F539E[i] = -1;\n    }\n}",
+    "srcPath": "src/adv/adv_80089DA0.c",
+    "srcLine": 5
+  },
+  "func_8008A354": {
+    "source": "void func_8008A354(void) {\n}",
+    "srcPath": "src/adv/adv_8008A354.c",
+    "srcLine": 4
+  },
+  "func_8008C510": {
+    "source": "void func_8008C510(void) {\n    int view[8];\n\n    func_800340C4(300);\n    view[0] = 0;\n    view[1] = 0;\n    view[2] = 2000;\n    view[3] = 0;\n    view[4] = 0;\n    view[5] = 0;\n    view[6] = 0;\n    view[7] = 0;\n    func_80034D54(view);\n    func_80033F24(100);\n}",
+    "srcPath": "src/adv/adv_8008C510.c",
+    "srcLine": 5
+  },
+  "func_8008C988": {
+    "source": "void func_8008C988(void) {\n}",
+    "srcPath": "src/adv/adv_8008C988.c",
+    "srcLine": 4
+  },
+  "func_8008CD58": {
+    "source": "void func_8008CD58(short arg0) {\n    while (arg0 != 0) {\n        func_8008C9F4();\n        arg0--;\n    }\n}",
+    "srcPath": "src/adv/adv_8008CD58.c",
+    "srcLine": 4
+  },
+  "func_8008CDA0": {
+    "source": "void func_8008CDA0(void) {\n    u_long *prev_slot;\n    u_long *btn;\n    u_long cur;\n    u_long prev;\n\n    /* Fixed non-linked pad words at 0x800DC000/4/8 (see include/ram.h). */\n    prev_slot = &D_800DC008;\n    btn = &D_800DC000;\n    *prev_slot = *btn;\n    cur = func_80025600(1);\n    prev = *prev_slot;\n    *btn = cur;\n    prev &= cur;\n    D_800DC004 = prev ^ cur;\n}",
+    "srcPath": "src/adv/adv_8008CDA0.c",
+    "srcLine": 5
+  },
+  "func_8008D6D0": {
+    "source": "void func_8008D6D0(void) {\n}",
+    "srcPath": "src/adv/adv_8008D6D0.c",
+    "srcLine": 4
+  },
+  "func_8008D82C": {
+    "source": "void func_8008D82C(void) {\n    u_char i;\n\n    for (i = 0; i < 16; i++) {\n        func_8008D86C(i);\n    }\n}",
+    "srcPath": "src/adv/adv_8008D82C.c",
+    "srcLine": 4
+  },
+  "func_8008DE94": {
+    "source": "int func_8008DE94(u_char arg0, u_char arg1) {\n    u_char i;\n    u_char *table;\n\n    /* Fixed non-linked 0x800EB380 work RAM (see include/ram.h). */\n    table = D_800EB380;\n    for (i = 0; i < 5; i++) {\n        if (table[i] == arg1 && i != arg0) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
+    "srcPath": "src/adv/adv_8008DE94.c",
+    "srcLine": 5
+  },
+  "func_8008DEE8": {
+    "source": "void func_8008DEE8(void) {\n    u_char i;\n    u_char *base;\n\n    /* Fixed non-linked 0x800EB380 work RAM (see include/ram.h). */\n    base = D_800EB380;\n    for (i = 0; i < 5; i++) {\n        base[i] = func_8008DF4C(i);\n    }\n}",
+    "srcPath": "src/adv/adv_8008DEE8.c",
+    "srcLine": 5
+  },
+  "func_8008DF4C": {
+    "source": "u_char func_8008DF4C(u_char arg0) {\n    u_char i;\n    u_char *table;\n\n    /* D_800EB34C is fixed work RAM past the ADV.BIN image (see include/ram.h). */\n    table = D_800EB34C;\n    for (i = 0; i < 25; i++) {\n        if (table[i] == arg0) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
+    "srcPath": "src/adv/adv_8008DF4C.c",
+    "srcLine": 5
+  },
+  "func_8008DF94": {
+    "source": "int func_8008DF94(u_char arg0, u_char arg1) {\n    u_char *row;\n    u_char i;\n\n    /* Fixed non-linked 0x801F2584 byte rows (see include/ram.h). */\n    row = D_801F2584 + arg1 * 25;\n    for (i = 0; i < 25; i++) {\n        if (row[i] == arg0) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
+    "srcPath": "src/adv/adv_8008DF94.c",
+    "srcLine": 5
+  },
+  "func_8008DFF4": {
+    "source": "int func_8008DFF4(void) {\n    u_char i;\n\n    for (i = 0; i < 25; i++) {\n        if (func_8008E04C(i) != 0) {\n            return i;\n        }\n    }\n}",
+    "srcPath": "src/adv/adv_8008DFF4.c",
+    "srcLine": 4
+  },
+  "func_8008EB24": {
+    "source": "void func_8008EB24(void *arg0) {\n    func_8008EB80(arg0, 0);\n    func_8008EB80(arg0, 1);\n    func_8008EB80(arg0, 2);\n    func_8008EB80(arg0, 3);\n    func_8008EB80(arg0, 4);\n}",
+    "srcPath": "src/adv/adv_8008EB24.c",
+    "srcLine": 4
+  },
+  "func_8008EEB0": {
+    "source": "void func_8008EEB0(void *arg0) {\n    func_8008EF0C(arg0, 0);\n    func_8008EF0C(arg0, 1);\n    func_8008EF0C(arg0, 2);\n    func_8008EF0C(arg0, 3);\n    func_8008EF0C(arg0, 4);\n}",
+    "srcPath": "src/adv/adv_8008EEB0.c",
+    "srcLine": 4
+  },
+  "func_8008F14C": {
+    "source": "void func_8008F14C(short arg0) {\n    func_8008F1B0(arg0, 0);\n    func_8008F1B0(arg0, 1);\n    func_8008F1B0(arg0, 2);\n    func_8008F1B0(arg0, 3);\n    func_8008F1B0(arg0, 4);\n}",
+    "srcPath": "src/adv/adv_8008F14C.c",
+    "srcLine": 4
+  },
+  "func_8008F2EC": {
+    "source": "void func_8008F2EC(u_char *arg0, u_char arg1) {\n    /* Byte step of (arg1 * 2 - 2); a u_short index folds -2 into the store offset. */\n    *(u_short *)arg0 = 0x3A0;\n    arg0 += arg1 * 2 - 2;\n    *(u_short *)arg0 = 0x3A0;\n}",
+    "srcPath": "src/adv/adv_8008F2EC.c",
+    "srcLine": 4
+  },
+  "func_8008FF24": {
+    "source": "int func_8008FF24(u_short arg0) {\n    u_short *table;\n    short i;\n\n    /* Fixed non-linked 0x801F267C halfword table (see include/ram.h). */\n    table = D_801F267C;\n    for (i = 0; i < 383; i++) {\n        if ((table[i] & 0x1FF) == arg0) {\n            return i;\n        }\n    }\n    return -1;\n}",
+    "srcPath": "src/adv/adv_8008FF24.c",
+    "srcLine": 5
+  },
+  "func_8008FF84": {
+    "source": "int func_8008FF84(u_short arg0) {\n    u_short *table;\n    short i;\n\n    /* Fixed 0x800EAE4C halfword table outside ADV.BIN (see include/ram.h). */\n    table = D_800EAE4C;\n    for (i = 0; i < 383; i++) {\n        if ((table[i] & 0x1FF) == arg0) {\n            return i;\n        }\n    }\n    return -1;\n}",
+    "srcPath": "src/adv/adv_8008FF24.c",
+    "srcLine": 19
+  },
+  "func_800900FC": {
+    "source": "void func_800900FC(u_short *src, u_short *dst, u_short count) {\n    int i;\n\n    for (i = 0; i < count; i++) {\n        *dst++ = *src++;\n    }\n}",
+    "srcPath": "src/adv/adv_800900FC.c",
+    "srcLine": 4
+  },
+  "func_80090134": {
+    "source": "void func_80090134(void) {\n    int i;\n\n    /* Fixed buffer outside ADV.BIN linked sections (see include/ram.h). */\n    for (i = 0x17E; i >= 0; i--) {\n        D_800EAE4C[i] = 0;\n    }\n}",
+    "srcPath": "src/adv/adv_80090134.c",
+    "srcLine": 5
+  },
+  "func_80090158": {
+    "source": "void func_80090158(void) {\n    u_short *entry;\n    int i;\n    u_short value;\n\n    /* Fixed non-linked 0x801F267C work RAM (see include/ram.h).\n     * i is cleared before the pointer load; a for-init after that load schedules\n     * the clear too late and swaps the first two instructions. */\n    i = 0;\n    entry = D_801F267C;\n    for (; i < 383; i++) {\n        value = *entry;\n        if ((value >> 9) == 0 || (value & 0x1FF) == 0) {\n            *entry = 0;\n        }\n        entry++;\n    }\n}",
+    "srcPath": "src/adv/adv_80090158.c",
+    "srcLine": 5
+  },
+  "func_80090420": {
+    "source": "void func_80090420(void) {\n    D_800B9A98 = 0x10;\n    D_800B9A9A = 8;\n    D_800B9A9C = 0xF0;\n    D_800B9A9E = 0x10;\n}",
+    "srcPath": "src/adv/adv_80090420.c",
+    "srcLine": 4
+  },
+  "func_80090454": {
+    "source": "void func_80090454(void) {\n    D_800B9A9C = 0;\n    D_800B9A9E = 0;\n}",
+    "srcPath": "src/adv/adv_80090454.c",
+    "srcLine": 4
+  },
+  "func_8009061C": {
+    "source": "void func_8009061C(AdvPair8 *entry, u_char count) {\n    for (; count != 0; count--) {\n        entry->unk_00 = 0xFF;\n        entry->unk_01 = 0xFF;\n        entry++;\n    }\n}",
+    "srcPath": "src/adv/adv_8009061C.c",
+    "srcLine": 4
+  },
+  "func_8009064C": {
+    "source": "void func_8009064C(AdvUnk8 *arg0, u_char *arg1, u_short arg2) {\n    int i;\n\n    for (i = 0; i < arg2; i++) {\n        arg0->unk_00 = (*arg1 << 3) + 0x30;\n        arg0->unk_01 = 0x48;\n        arg0->unk_04 = 0x3C0;\n        arg0->unk_06 = 0x1A0;\n        arg1 += 1;\n        arg0 -= 1;\n    }\n}",
+    "srcPath": "src/adv/adv_8009064C.c",
+    "srcLine": 4
+  },
+  "func_80090734": {
+    "source": "void func_80090734(AdvUnk8 *arg0, u_char *arg1, int arg2) {\n    int i;\n    u_char ch;\n\n    for (i = 0; i < (u_short)arg2; i++) {\n        ch = *arg1;\n        arg1++;\n        arg0->unk_00 = (ch << 3) - 0x70;\n        arg0->unk_01 = 0x40;\n        arg0->unk_04 = 0x3C0;\n        arg0->unk_06 = 0x1A0;\n        arg0--;\n    }\n}",
+    "srcPath": "src/adv/adv_80090734.c",
+    "srcLine": 4
+  },
+  "func_800911CC": {
+    "source": "void func_800911CC(int arg0, u_short *arg1, int arg2, int arg3) {\n    if ((short)arg0 != 0) {\n        func_80069228(D_800448CC[(short)arg0], arg1, (u_short)arg2, 10);\n    } else {\n        arg1 += 1;\n        /* Low halfword of arg3. Zero skips the fallback copy. */\n        if ((arg3 << 16) != 0) {\n            func_80069228(D_800BA8AC, arg1, 0xD7, 7);\n        }\n    }\n}",
+    "srcPath": "src/adv/adv_800911CC.c",
+    "srcLine": 5
+  },
+  "func_800960F4": {
+    "source": "int func_800960F4(u_char arg0, u_char arg1) {\n    int idx;\n\n    /* Fixed non-linked 0x801F256C and 0x801F1BCC work RAM (see include/ram.h). */\n    idx = D_801F256C[arg0];\n    return D_801F1BCC[idx].unk_49 == arg1;\n}",
+    "srcPath": "src/adv/adv_800960F4.c",
+    "srcLine": 5
+  },
+  "func_800A19A0": {
+    "source": "short func_800A19A0(void) {\n    int i;\n\n    /* Fixed non-linked 0x801F2574 shared RAM table (see include/ram.h). */\n    for (i = 0; i < 16; i++) {\n        if (D_801F2574[i] == 0xFF) {\n            return i;\n        }\n    }\n    return -1;\n}",
+    "srcPath": "src/adv/adv_800A19A0.c",
+    "srcLine": 5
+  },
+  "func_800A3420": {
+    "source": "int func_800A3420(short arg0, short arg1) {\n    u_char *entry;\n    int i;\n\n    entry = D_8004B6D4[arg0].unk_00;\n    for (i = 0; i < 6; i++) {\n        if (entry[i] == arg1) {\n            return 1;\n        }\n    }\n    return 0;\n}",
+    "srcPath": "src/adv/adv_800A3420.c",
+    "srcLine": 4
+  },
+  "func_800A3CA8": {
+    "source": "int func_800A3CA8(short arg0) {\n    int i;\n\n    for (i = 0; i < 40; i++) {\n        if (D_800BB96C[i] == arg0) {\n            return 1;\n        }\n    }\n    return 0;\n}",
+    "srcPath": "src/adv/adv_800A3CA8.c",
+    "srcLine": 4
+  },
+  "func_800A5D58": {
+    "source": "int func_800A5D58(short arg0) {\n    /* Fixed non-linked 0x801F1DD8 work RAM (see include/ram.h). */\n    return D_801F1DD8[arg0 * 64] >= 8;\n}",
+    "srcPath": "src/adv/adv_800A5D58.c",
+    "srcLine": 5
+  },
+  "func_800A6430": {
+    "source": "void func_800A6430(void) {\n    switch (D_800BD8A0) {\n    case 0:\n        func_800A6480();\n        break;\n    case 1:\n        func_800A68DC();\n        break;\n    }\n}",
+    "srcPath": "src/adv/adv_800A6430.c",
+    "srcLine": 4
+  },
+  "func_800A70DC": {
+    "source": "void func_800A70DC(void) {\n    /* D_800DC004 is fixed work RAM past the ADV.BIN image (see include/ram.h). */\n    func_8007E790();\n    while (D_800DC004 == 0) {\n        func_80068018();\n        func_8007E790();\n    }\n    func_8007E790();\n}",
+    "srcPath": "src/adv/adv_800A70DC.c",
+    "srcLine": 5
+  },
+  "func_800A7124": {
+    "source": "u_int func_800A7124(void) {\n    u_int value;\n\n    /* Fixed non-linked 0x801F2674/0x801F2678 shared RAM (see include/ram.h). */\n    value = 99999999 - D_801F2678;\n    if (value < D_801F2674) {\n        return value;\n    }\n    return D_801F2674;\n}",
+    "srcPath": "src/adv/adv_800A7124.c",
+    "srcLine": 5
+  },
+  "func_800A7158": {
+    "source": "void func_800A7158(void) {\n    switch (D_800BD8A0) {\n    case 0:\n        func_800A71A8();\n        break;\n    case 1:\n        func_800A78D0();\n        break;\n    }\n}",
+    "srcPath": "src/adv/adv_800A7158.c",
+    "srcLine": 4
+  },
+  "func_800A7CD0": {
+    "source": "void func_800A7CD0(void) {\n    func_80077F88();\n    func_800678E4(0x2D, 0, 0, 0, 0, 0x30, 0, 0);\n    func_80079FE0(0, 4);\n    func_8007BDEC(0, 8);\n}",
+    "srcPath": "src/adv/adv_800A7CD0.c",
+    "srcLine": 4
+  },
+  "func_800A9820": {
+    "source": "void func_800A9820(void) {\n    func_80077F88();\n    func_80079600(3, 1);\n    func_8007BCE0(3, 8);\n}",
+    "srcPath": "src/adv/adv_800A9820.c",
+    "srcLine": 4
+  },
+  "func_800ABC38": {
+    "source": "void func_800ABC38(u_char arg0, u_char arg1, u_char arg2) {\n    /* 0x800DC10C is outside ADV.BIN linked sections (see include/ram.h). */\n    D_800BD0F0 = &D_800DC10C[arg0];\n    D_800DC10C[arg0].unk_2F = arg1;\n    D_800BD0F0->unk_30 = arg2;\n}",
+    "srcPath": "src/adv/adv_800ABC38.c",
+    "srcLine": 5
+  },
+  "func_800AC1E8": {
+    "source": "int func_800AC1E8(int arg0) {\n    int result;\n    u_short *table;\n    short index;\n\n    /* D_801F267C is fixed non-linked high RAM (see include/ram.h). */\n    result = 0;\n    table = D_801F267C;\n    index = func_8008FF24(arg0);\n    if (index != -1) {\n        result = (u_int)table[index] >> 9;\n    }\n    return result;\n}",
+    "srcPath": "src/adv/adv_800AC1E8.c",
+    "srcLine": 5
+  },
+  "func_800AC24C": {
+    "source": "int func_800AC24C(int arg0) {\n    int result;\n    u_short *table;\n    short index;\n\n    /* D_800EAE4C is a fixed buffer outside ADV.BIN's linked image. */\n    result = 0;\n    table = D_800EAE4C;\n    index = func_8008FF84(arg0);\n    if (index != -1) {\n        result = (u_int)table[index] >> 9;\n    }\n    return result;\n}",
+    "srcPath": "src/adv/adv_800AC1E8.c",
+    "srcLine": 20
+  },
+  "func_800AC2B0": {
+    "source": "u_char func_800AC2B0(u_int arg0) {\n    u_int value;\n\n    /* Fixed non-linked 0x801F2674 counter (see include/ram.h). */\n    value = D_801F2674 / arg0;\n    if (value >= 100) {\n        value = 99;\n    }\n    return value;\n}",
+    "srcPath": "src/adv/adv_800AC2B0.c",
+    "srcLine": 5
+  },
+  "func_800AC2EC": {
+    "source": "u_char func_800AC2EC(u_int arg0) {\n    u_int quot;\n\n    /* Fixed non-linked 0x801F2678 word (see include/ram.h). */\n    quot = D_801F2678 / arg0;\n    if (quot >= 100) {\n        quot = 99;\n    }\n    return quot;\n}",
+    "srcPath": "src/adv/adv_800AC2EC.c",
+    "srcLine": 5
+  },
+  "func_800AC328": {
+    "source": "void func_800AC328(u_char arg0) {\n    func_800693F4(&D_800BD018, 1, 0, func_800AC3A8(arg0), 0x50);\n}",
+    "srcPath": "src/adv/adv_800AC328.c",
+    "srcLine": 4
+  },
+  "func_800AC368": {
+    "source": "void func_800AC368(u_char arg0) {\n    func_800693F4(&D_800BD018, 1, 0, func_800AC498(arg0), 0x50);\n}",
+    "srcPath": "src/adv/adv_800AC328.c",
+    "srcLine": 8
+  },
+  "func_800AC588": {
+    "source": "void func_800AC588(short arg0) {\n    func_800693F4(&D_800BD018, 1, 0, func_800AC5D0(arg0), 0x50);\n}",
+    "srcPath": "src/adv/adv_800AC588.c",
+    "srcLine": 4
+  },
+  "func_800AC5D0": {
+    "source": "short func_800AC5D0(short arg0) {\n    /* Fixed non-linked 0x800EAE4C table (see include/ram.h). */\n    return D_800EAE4C[arg0] >> 9;\n}",
+    "srcPath": "src/adv/adv_800AC5D0.c",
+    "srcLine": 5
+  },
+  "func_800AC5EC": {
+    "source": "void func_800AC5EC(u_int amount) {\n    u_int value;\n\n    /* Fixed non-linked 0x801F2674 shared RAM (see include/ram.h). */\n    value = D_801F2674;\n    value = value + amount;\n    D_801F2674 = value;\n    if (value > 999999999) {\n        D_801F2674 = 999999999;\n    }\n}",
+    "srcPath": "src/adv/adv_800AC5EC.c",
+    "srcLine": 5
+  },
+  "func_800AC620": {
+    "source": "void func_800AC620(int arg0) {\n    /* Fixed non-linked 0x801F2674 counter (see include/ram.h). */\n    D_801F2674 -= arg0;\n}",
+    "srcPath": "src/adv/adv_800AC620.c",
+    "srcLine": 5
+  },
+  "func_800AC63C": {
+    "source": "void func_800AC63C(int arg0) {\n    /* Fixed non-linked 0x801F2678 counter (see include/ram.h). */\n    D_801F2678 -= arg0;\n}",
+    "srcPath": "src/adv/adv_800AC620.c",
+    "srcLine": 10
+  },
+  "func_800AC7F0": {
+    "source": "void func_800AC7F0(void) {\n    func_800673B4(3);\n    func_800673B4(8);\n    func_800673B4(9);\n    func_800673B4(10);\n    func_800673B4(11);\n    func_800673B4(12);\n    func_800673B4(13);\n}",
+    "srcPath": "src/adv/adv_800AC7F0.c",
+    "srcLine": 4
+  },
+  "func_800AF19C": {
+    "source": "void func_800AF19C(int arg0) {\n    /* Fixed non-linked 0x801F256C byte table (see include/ram.h). */\n    D_801F256C[func_800AF288(0xFF)] = arg0;\n}",
+    "srcPath": "src/adv/adv_800AF19C.c",
+    "srcLine": 5
+  },
+  "func_800AF1D8": {
+    "source": "void func_800AF1D8(u_char arg0) {\n    /* Fixed non-linked 0x801F256C shared RAM (see include/ram.h). */\n    D_801F256C[func_800AF288(arg0)] = 0xFF;\n}",
+    "srcPath": "src/adv/adv_800AF1D8.c",
+    "srcLine": 5
+  },
+  "func_800AF288": {
+    "source": "u_char func_800AF288(u_char arg0) {\n    u_char i;\n\n    /* Fixed non-linked 0x801F256C table; lui 0x801F + lbu 0x256C, no reloc. */\n    for (i = 0; i < 5; i++) {\n        if (D_801F256C[i] == arg0) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
+    "srcPath": "src/adv/adv_800AF288.c",
+    "srcLine": 5
+  },
+  "func_800AF748": {
+    "source": "void func_800AF748(void) {\n    D_800B7988 = 0;\n    D_800BD104 = 0;\n    D_800BD0F8 = 0;\n    D_800BD104 = 0;\n    D_800BD0FC = 0;\n}",
+    "srcPath": "src/adv/adv_800AF748.c",
+    "srcLine": 4
+  },
+  "func_800B0DA0": {
+    "source": "int func_800B0DA0(u_char arg0) {\n    u_char i;\n    u_char *table;\n\n    /* Fixed non-linked 0x801F297C byte table (see include/ram.h). */\n    table = D_801F297C;\n    for (i = 0; i < 15; i++) {\n        if (table[i] == arg0) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
+    "srcPath": "src/adv/adv_800B0DA0.c",
+    "srcLine": 5
+  },
+  "func_800B0DE8": {
+    "source": "void func_800B0DE8(int arg0) {\n    /* Fixed non-linked 0x801F297C slot table (see include/ram.h). */\n    D_801F297C[func_800B0EA8()] = arg0;\n}",
+    "srcPath": "src/adv/adv_800B0DE8.c",
+    "srcLine": 5
+  },
+  "func_800B0EA8": {
+    "source": "u_char func_800B0EA8(void) {\n    u_char *slots;\n    u_char i;\n\n    /* Fixed non-linked 0x801F297C table; lui+ori 0x801F297C, no reloc. */\n    slots = D_801F297C;\n    for (i = 0; i < 15; i++) {\n        if (slots[i] == 0) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
+    "srcPath": "src/adv/adv_800B0EA8.c",
+    "srcLine": 5
+  },
+  "func_800B0F68": {
+    "source": "u_char func_800B0F68(u_char arg0) {\n    short i;\n\n    /* D_801F1BE8 is fixed non-linked high RAM; the id byte is at 0x22 (0x801F1C0A). */\n    for (i = 0; i < 5; i++) {\n        if (D_801F1BE8[i].unk_22 == arg0) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
+    "srcPath": "src/adv/adv_800B0F68.c",
+    "srcLine": 5
+  },
+  "func_800B0FC8": {
+    "source": "int func_800B0FC8(void) {\n    u_char i;\n\n    /* D_801F1C00 is fixed high RAM outside ADV.BIN (see include/ram.h). */\n    for (i = 0; i < 5; i++) {\n        if (D_801F1C00[i].unk_0A == 0) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
+    "srcPath": "src/adv/adv_800B0FC8.c",
+    "srcLine": 5
+  },
+  "func_800B1014": {
+    "source": "int func_800B1014(u_char arg0) {\n    u_char i;\n\n    /* Fixed non-linked 0x801F1C00 shared RAM table (see include/ram.h). */\n    for (i = 0; i < 5; i++) {\n        if (D_801F1C00[i].unk_0A == arg0) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
+    "srcPath": "src/adv/adv_800B1014.c",
+    "srcLine": 5
+  },
+  "func_800B19D4": {
+    "source": "u_char func_800B19D4(u_char arg0, u_char arg1) {\n    AdvUnk60 *slot;\n    u_char i;\n\n    /* Fixed non-linked 0x801F1BCC shared RAM table (see include/ram.h). */\n    slot = &D_801F1BCC[arg0];\n    for (i = 0; i < 3; i++) {\n        if (slot->unk_58[i] == arg1) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
+    "srcPath": "src/adv/adv_800B19D4.c",
+    "srcLine": 5
+  },
+  "func_800B1A74": {
+    "source": "u_char func_800B1A74(u_char arg0) {\n    AdvUnk60 *slot;\n    u_char i;\n\n    /* Fixed non-linked 0x801F1BCC shared RAM table (see include/ram.h). */\n    slot = &D_801F1BCC[arg0];\n    for (i = 0; i < 3; i++) {\n        if (slot->unk_58[i] == 0xFF) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
+    "srcPath": "src/adv/adv_800B1A74.c",
+    "srcLine": 5
+  },
+  "func_800B1FE8": {
+    "source": "void func_800B1FE8(u_char bit) {\n    u_char *byte;\n    u_char value;\n\n    /* Fixed non-linked 0x801F2A68 shared RAM bitset (see include/ram.h). */\n    byte = &D_801F2A68[bit >> 3];\n    value = *byte;\n    value |= 1 << (bit & 7);\n    *byte = value;\n}",
+    "srcPath": "src/adv/adv_800B1FE8.c",
+    "srcLine": 5
+  },
+  "func_800B2018": {
+    "source": "short func_800B2018(void) {\n    int i;\n\n    /* Fixed non-linked 0x801F2574 byte table (see include/ram.h). */\n    for (i = 15; i >= 0; i--) {\n        if (D_801F2574[i] != 0xFF) {\n            return i;\n        }\n    }\n    return -1;\n}",
+    "srcPath": "src/adv/adv_800B2018.c",
+    "srcLine": 5
+  }
+}

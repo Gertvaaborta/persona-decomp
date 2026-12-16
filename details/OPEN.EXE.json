@@ -1,0 +1,52 @@
+{
+  "func_800898BC": {
+    "source": "void func_800898BC(void) {\n}",
+    "srcPath": "src/exe/open/open_800898BC.c",
+    "srcLine": 4
+  },
+  "func_800899E4": {
+    "source": "u_char *func_800899E4(u_char *dst, int n) {\n    u_char *start;\n\n    if (dst == NULL || n <= 0) {\n        return NULL;\n    }\n    start = dst;\n    do {\n        *dst++ = 0;\n    } while (--n > 0);\n    return start;\n}",
+    "srcPath": "src/exe/open/open_800899E4.c",
+    "srcLine": 4
+  },
+  "func_80089A10": {
+    "source": "u_char *func_80089A10(u_char *dst, u_char *src, int n) {\n    u_char *start;\n\n    if (dst == NULL) {\n        return NULL;\n    }\n    start = dst;\n    while (n > 0) {\n        *dst++ = *src++;\n        n--;\n    }\n    return start;\n}",
+    "srcPath": "src/exe/open/open_800899E4.c",
+    "srcLine": 17
+  },
+  "func_80089A44": {
+    "source": "char *func_80089A44(char *dst, char *src) {\n    char *saved;\n\n    if (dst == NULL || src == NULL) {\n        return NULL;\n    }\n    saved = dst;\n    while ((*dst++ = *src++) != 0) {\n    }\n    return saved;\n}",
+    "srcPath": "src/exe/open/open_80089A44.c",
+    "srcLine": 4
+  },
+  "func_80089AC8": {
+    "source": "int func_80089AC8(int arg0) {\n    func_80089B10(arg0);\n    return func_80089B00(arg0, 0x3F, 0);\n}",
+    "srcPath": "src/exe/open/open_80089AC8.c",
+    "srcLine": 4
+  },
+  "func_80089B20": {
+    "source": "void func_80089B20(int arg0) {\n    if (arg0 == 0) {\n        func_80093934();\n    }\n    func_80089DB0(arg0);\n}",
+    "srcPath": "src/exe/open/open_80089B20.c",
+    "srcLine": 4
+  },
+  "func_80089C80": {
+    "source": "u_short func_80089C80(u_short *arg0) {\n    return *arg0;\n}",
+    "srcPath": "src/exe/open/open_80089C80.c",
+    "srcLine": 4
+  },
+  "func_8009A338": {
+    "source": "void func_8009A338(void) {\n}",
+    "srcPath": "src/exe/open/open_8009A338.c",
+    "srcLine": 4
+  },
+  "func_8009A340": {
+    "source": "void func_8009A340(void) {\n}",
+    "srcPath": "src/exe/open/open_8009A338.c",
+    "srcLine": 7
+  },
+  "func_8009C27C": {
+    "source": "void func_8009C27C(void) {\n}",
+    "srcPath": "src/exe/open/open_8009C27C.c",
+    "srcLine": 4
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "func_8006E998": {
+    "source": "void func_8006E998(void) {\n    int mode;\n\n    mode = D_80057048;\n    /* if/else if, not ||. CC1PSX -O2 turns (mode == 2 || mode == 3) into addiu/sltiu. */\n    if (mode == 2) {\n        D_800A1B7C[0x15B0] = 0;\n    } else if (mode == 3) {\n        D_800A1B7C[0x15B0] = 0;\n    }\n}",
+    "srcPath": "src/dng/dng_8006E998.c",
+    "srcLine": 5
+  },
+  "func_800700D4": {
+    "source": "void func_800700D4(void) {\n    int i;\n    short neg;\n\n    func_8001CE48();\n    func_8001BFD8();\n    func_8001BF88();\n    /* extra short. `D_801F537C[i] = -1` swaps the -1 and the 31 init\n     * (addiu/ori, 19/21). Assigning -1 first matches CC1PSX -O2. Table is the\n     * fixed non-linked 0x801F537C buffer (see include/ram.h). */\n    neg = -1;\n    for (i = 31; i >= 0; i--) {\n        D_801F537C[i] = neg;\n    }\n}",
+    "srcPath": "src/dng/dng_800700D4.c",
+    "srcLine": 6
+  },
+  "func_80071168": {
+    "source": "u_long *func_80071168(u_long *arg0) {\n    arg0 += 1;\n    func_8003404C(arg0);\n    return arg0 + 2;\n}",
+    "srcPath": "src/dng/dng_80071168.c",
+    "srcLine": 4
+  },
+  "func_80071518": {
+    "source": "void func_80071518(u_short *arg0, u_short arg1) {\n    u_int low_mask;\n    u_short count;\n    u_short i;\n\n    /* extra temp. `count = *arg0` and `count = loaded & 0xFFFF` both\n     * compile to `addu` because lhu already zero-extends. Keeping the mask in\n     * a local preserves the retail `andi $a2, $v0, 0xFFFF`. */\n    low_mask = 0xFFFF;\n    arg0 += 2;\n    count = *arg0 & low_mask;\n    arg0 += 5;\n    for (i = 0; i < count; i++) {\n        *arg0 = (*arg0 & 0xFFE0) | arg1;\n        arg0 += 4;\n    }\n}",
+    "srcPath": "src/dng/dng_80071518.c",
+    "srcLine": 4
+  },
+  "func_80072AC8": {
+    "source": "void func_80072AC8(int arg0) {\n    int i;\n\n    for (i = 0; i < 64; i++) {\n        func_80072B10(arg0);\n    }\n}",
+    "srcPath": "src/dng/dng_80072AC8.c",
+    "srcLine": 4
+  },
+  "func_80073358": {
+    "source": "void func_80073358(void) {\n    while (D_800A1EE4->unk_14 != 0) {\n        func_800733AC();\n    }\n}",
+    "srcPath": "src/dng/dng_80073358.c",
+    "srcLine": 4
+  },
+  "func_80073774": {
+    "source": "void func_80073774(void) {\n    int i;\n\n    func_80033F34(0x140, 0x100, 0, 0xF0);\n    for (i = 0; i < 65; i++) {\n        func_800737C0();\n    }\n}",
+    "srcPath": "src/dng/dng_80073774.c",
+    "srcLine": 5
+  },
+  "func_80074730": {
+    "source": "void func_80074730(void) {\n    D_8009A938 = 0;\n}",
+    "srcPath": "src/dng/dng_80074730.c",
+    "srcLine": 4
+  },
+  "func_800766A8": {
+    "source": "int func_800766A8(u_char arg0) {\n    u_char *entry;\n    int i;\n    int sentinel;\n    int key;\n    u_char id;\n\n    /* Fixed non-linked 0x801F256C / 0x801F1C00 shared RAM (see include/ram.h). */\n    /* extra sentinel temp. `id != 0xFF` schedules the ori after the key add (2-insn diff). */\n    entry = D_801F256C;\n    i = 0;\n    sentinel = 0xFF;\n    key = arg0 + 1;\n    while (i < 5) {\n        id = *entry;\n        if (id != sentinel && D_801F1C00[id].unk_0A == key) {\n            return id;\n        }\n        i++;\n        entry++;\n    }\n    return -1;\n}",
+    "srcPath": "src/dng/dng_800766A8.c",
+    "srcLine": 5
+  },
+  "func_800767D8": {
+    "source": "void func_800767D8(u_int arg0) {\n    D_800A10E0 = arg0 & 0x1F;\n    D_800A10E4 = D_8009AF58[(arg0 >> 5) & 7];\n}",
+    "srcPath": "src/dng/dng_800767D8.c",
+    "srcLine": 4
+  },
+  "func_80076D6C": {
+    "source": "void func_80076D6C(void) {\n    int i;\n\n    i = 80;\n    do {\n        i--;\n        func_80076DA4(i);\n    } while (i != 0);\n}",
+    "srcPath": "src/dng/dng_80076D6C.c",
+    "srcLine": 4
+  },
+  "func_80076DA4": {
+    "source": "void func_80076DA4(u_char arg0) {\n    /* Fixed non-linked 0x800DC10C actor table outside the DNG image (see include/ram.h). */\n    D_800DC10C[arg0].unk_04 = -1;\n    D_800DC10C[arg0].unk_00 = -1;\n    D_800DC10C[arg0].unk_34 = -1;\n    D_800DC10C[arg0].unk_38 = -1;\n    D_800DC10C[arg0].unk_3C = -1;\n    D_800DC10C[arg0].unk_40 = -1;\n}",
+    "srcPath": "src/dng/dng_80076DA4.c",
+    "srcLine": 5
+  },
+  "func_8007705C": {
+    "source": "void func_8007705C(u_char arg0, int arg1, short arg2, short arg3) {\n    /* Fixed non-linked 0x800DC10C slot table (see include/ram.h). */\n    D_800DC10C[arg0].flags = (D_800DC10C[arg0].flags & 0x0FFFFC00) + arg1;\n    D_800DC10C[arg0].unk_14 = arg2;\n    D_800DC10C[arg0].unk_16 = arg3;\n}",
+    "srcPath": "src/dng/dng_8007705C.c",
+    "srcLine": 5
+  },
+  "func_800770B4": {
+    "source": "void func_800770B4(void) {\n    u_char *counter;\n    u_char *base;\n    int i;\n\n    /* Fixed work RAM. base is byte 2 of each 0x24-byte record (see ram.h). */\n    counter = D_800DC00C;\n    base = D_800DD662;\n    for (i = 0; i < 512; i++) {\n        base[i * 0x24 - 2] = 0;\n        base[i * 0x24 - 1] = 0;\n        base[i * 0x24] = 0;\n    }\n    *counter = 0;\n}",
+    "srcPath": "src/dng/dng_800770B4.c",
+    "srcLine": 5
+  },
+  "func_800770EC": {
+    "source": "int func_800770EC(u_char arg0, u_char arg1) {\n    int clamped;\n    u_char *counter;\n    int sum;\n\n    /* Flag is declared and cleared first so CC1PSX -O2 allocates it ahead of the pointer. */\n    clamped = 0;\n    counter = D_800DC00C;\n    sum = *counter + arg0;\n    if (arg1 < sum) {\n        sum = arg1;\n        clamped = 1;\n    }\n    *counter = sum;\n    return clamped;\n}",
+    "srcPath": "src/dng/dng_800770B4.c",
+    "srcLine": 21
+  },
+  "func_80077124": {
+    "source": "int func_80077124(u_char arg0, u_char arg1) {\n    int clamped;\n    u_char *counter;\n    int next;\n\n    /* Flag is declared and cleared first so CC1PSX -O2 allocates it ahead of the pointer. */\n    clamped = 0;\n    counter = D_800DC00C;\n    next = *counter - arg0;\n    if (next < arg1) {\n        next = arg1;\n        clamped = 1;\n    }\n    *counter = next;\n    return clamped;\n}",
+    "srcPath": "src/dng/dng_800770B4.c",
+    "srcLine": 38
+  },
+  "func_8007715C": {
+    "source": "void func_8007715C(u_char arg0, int arg1) {\n    /* Fixed non-linked 0x800DC10C table (see include/ram.h). */\n    D_800DC10C[arg0].flags = (D_800DC10C[arg0].flags & 0xFFFDEFFF) | 0x10000;\n    D_800DC10C[arg0].unk_33 = arg1;\n}",
+    "srcPath": "src/dng/dng_8007715C.c",
+    "srcLine": 5
+  },
+  "func_800771AC": {
+    "source": "void func_800771AC(u_char arg0, int arg1) {\n    /* Fixed non-linked 0x800DC10C table (see include/ram.h). */\n    D_800DC10C[arg0].flags = (D_800DC10C[arg0].flags & 0xFFFEEFFF) | 0x20000;\n    D_800DC10C[arg0].unk_33 = arg1;\n}",
+    "srcPath": "src/dng/dng_8007715C.c",
+    "srcLine": 11
+  },
+  "func_800771FC": {
+    "source": "void func_800771FC(u_char arg0, u_char arg1) {\n    /* Fixed non-linked RAM at 0x800DC114, outside the DNG.BIN image. */\n    D_800DC114[arg0].unk_24 = arg1;\n}",
+    "srcPath": "src/dng/dng_800771FC.c",
+    "srcLine": 5
+  },
+  "func_80077224": {
+    "source": "void func_80077224(u_char arg0, u_char arg1) {\n    RamUnk44 *record;\n\n    /* Fixed non-linked 0x800DC10C work RAM (see include/ram.h). */\n    record = &D_800DC10C[arg0];\n    if (arg1 != 0) {\n        record->flags |= 0x1000;\n    } else {\n        record->flags &= ~0x1000;\n    }\n}",
+    "srcPath": "src/dng/dng_80077224.c",
+    "srcLine": 5
+  },
+  "func_80077354": {
+    "source": "void func_80077354(u_short arg0) {\n    /* Fixed non-linked 0x801F537C shared RAM table (see include/ram.h). */\n    func_8001D964(D_801F537C[arg0]);\n    func_8001D304(D_801F537C[arg0], 1, 1);\n}",
+    "srcPath": "src/dng/dng_80077354.c",
+    "srcLine": 5
+  },
+  "func_80077804": {
+    "source": "void func_80077804(u_short arg0) {\n    int i;\n    int base;\n\n    /* `for (i = 0; i < 30; i++) D_800A1808[arg0][i] = 0` strength-reduces\n     * to a backward store. Initializing i before the row offset keeps the\n     * forward index loop. */\n    i = 0;\n    base = arg0 * 30;\n    for (; i < 30; i++) {\n        D_800A1808[base + i] = 0;\n    }\n}",
+    "srcPath": "src/dng/dng_80077804.c",
+    "srcLine": 4
+  },
+  "func_800789BC": {
+    "source": "void func_800789BC(u_char *arg0, u_short *arg1, int arg2, int arg3, u_short arg4) {\n    u_char byte;\n    int sum;\n\n    while ((u_short)arg3 != 0) {\n        byte = *arg0;\n        if (byte == 0xFF) {\n            return;\n        }\n        /* extra temp keeps addu operand order. `*arg1 = arg2 + byte` is\n           addu $v0, $v0, $a2; retail is addu $v0, $a2, $v0. */\n        sum = arg2;\n        sum = sum + byte;\n        *arg1 = sum;\n        arg0++;\n        arg1 += arg4;\n        arg3--;\n    }\n}",
+    "srcPath": "src/dng/dng_800789BC.c",
+    "srcLine": 4
+  },
+  "func_80078A44": {
+    "source": "void func_80078A44(u_short *dst, u_short value, u_short width, u_short height, u_short stride) {\n    int x;\n    int y;\n\n    for (y = 0; y < height; y++) {\n        for (x = 0; x < width; x++) {\n            *dst = value;\n            dst += 1;\n        }\n        dst -= width;\n        dst += stride;\n    }\n}",
+    "srcPath": "src/dng/dng_80078A44.c",
+    "srcLine": 4
+  },
+  "func_80078B28": {
+    "source": "void func_80078B28(DngUnk10 *arg0, int arg1, int arg2, int arg3, int arg4) {\n    arg0->unk_00 = arg1;\n    arg0->unk_04 = arg2;\n    arg0->unk_08 = arg3;\n    arg0->unk_0C = 0;\n    arg0->unk_0E = arg4 | 1;\n}",
+    "srcPath": "src/dng/dng_80078B28.c",
+    "srcLine": 4
+  },
+  "func_80078EB4": {
+    "source": "void func_80078EB4(int arg0) {\n    D_800A1994[arg0].unk_00 = -1;\n}",
+    "srcPath": "src/dng/dng_80078EB4.c",
+    "srcLine": 4
+  },
+  "func_80078ED8": {
+    "source": "void func_80078ED8(void) {\n    int i;\n\n    i = 16;\n    do {\n        i--;\n        func_80078EB4(i);\n    } while (i != 0);\n}",
+    "srcPath": "src/dng/dng_80078ED8.c",
+    "srcLine": 4
+  },
+  "func_80078F10": {
+    "source": "void func_80078F10(int arg0, void *arg1, u_short arg2, u_short arg3, u_short arg4, u_short arg5) {\n    D_800A1994[arg0].unk_00 = arg1;\n    D_800A19A0[arg0].unk_00 = arg2;\n    D_800A19A2[arg0].unk_00 = arg3;\n    D_800A199C[arg0].unk_00 = 0;\n    D_800A19A4[arg0].unk_00 = arg4;\n    D_800A19A6[arg0].unk_00 = arg5;\n}",
+    "srcPath": "src/dng/dng_80078F10.c",
+    "srcLine": 4
+  },
+  "func_80079204": {
+    "source": "void func_80079204(void) {\n}",
+    "srcPath": "src/dng/dng_80079204.c",
+    "srcLine": 4
+  },
+  "func_8007920C": {
+    "source": "void func_8007920C(void) {\n}",
+    "srcPath": "src/dng/dng_80079204.c",
+    "srcLine": 7
+  },
+  "func_80079214": {
+    "source": "void func_80079214(void) {\n}",
+    "srcPath": "src/dng/dng_80079204.c",
+    "srcLine": 10
+  },
+  "func_8007A670": {
+    "source": "void func_8007A670(void) {\n    func_80086A74();\n    func_800772D4(45, 0, 0, 0, 48, 0, 0, 0);\n    func_800880EC(0, 1);\n    func_8008A7CC(0, 3);\n}",
+    "srcPath": "src/dng/dng_8007A670.c",
+    "srcLine": 4
+  },
+  "func_8007B748": {
+    "source": "void func_8007B748(short arg0) {\n    u_short val;\n\n    /* Fixed non-linked 0x800EAE4C work RAM (see include/ram.h). */\n    val = D_800EAE4C[arg0];\n    if ((val >> 9) == 0 || (val & 0x1FF) == 0) {\n        func_8008D1A8(0, 0x38, 0xE);\n    } else {\n        func_8008D1A8(val & 0x1FF, 0x38, 0xE);\n    }\n}",
+    "srcPath": "src/dng/dng_8007B748.c",
+    "srcLine": 5
+  },
+  "func_8007D168": {
+    "source": "void func_8007D168(void) {\n    func_80086A74();\n    func_800772D4(45, 0, 0, 0, 0, 12, 0, 0);\n    func_800880EC(1, 2);\n    func_8008A7CC(1, 6);\n}",
+    "srcPath": "src/dng/dng_8007D168.c",
+    "srcLine": 4
+  },
+  "func_80086A28": {
+    "source": "void func_80086A28(u_char arg0) {\n    /* Fixed shorts at 0x800EB680 / 0x800EB684, outside DNG.BIN (see include/ram.h). */\n    switch (arg0) {\n    case 0:\n        DNG_800EB680 = 5;\n        DNG_800EB684 = 10;\n        break;\n    case 1:\n        DNG_800EB680 = 8;\n        DNG_800EB684 = 2;\n        break;\n    }\n}",
+    "srcPath": "src/dng/dng_80086A28.c",
+    "srcLine": 5
+  },
+  "func_80086FE8": {
+    "source": "u_char func_80086FE8(short arg0) {\n    RamUnk1DAC *entry;\n    int i;\n\n    /* Fixed non-linked 0x801F1DAC record table (see include/ram.h). */\n    entry = &D_801F1DAC[arg0];\n    for (i = 6; i >= 0; i--) {\n        if (entry->unk_2D[i] != 0) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
+    "srcPath": "src/dng/dng_80086FE8.c",
+    "srcLine": 5
+  },
+  "func_800870A4": {
+    "source": "void func_800870A4(short *arg0) {\n    int i;\n    int val;\n\n    i = 11;\n    arg0 += 11;\n    val = 0x56;\n    do {\n        *arg0 = val;\n        arg0--;\n        i--;\n        val--;\n    } while (i >= 0);\n}",
+    "srcPath": "src/dng/dng_800870A4.c",
+    "srcLine": 4
+  },
+  "func_800870CC": {
+    "source": "void func_800870CC(short *arg0) {\n    int i;\n    int val;\n\n    i = 9;\n    arg0 += 9;\n    val = 0x56;\n    do {\n        *arg0 = val;\n        arg0--;\n        i--;\n        val--;\n    } while (i >= 0);\n}",
+    "srcPath": "src/dng/dng_800870A4.c",
+    "srcLine": 19
+  },
+  "func_8008ADE0": {
+    "source": "void func_8008ADE0(short *dst, u_char count) {\n    *dst = 25;\n    if (--count != 0) {\n        do {\n            dst++;\n            *dst = 26;\n        } while (--count != 0);\n    }\n}",
+    "srcPath": "src/dng/dng_8008ADE0.c",
+    "srcLine": 4
+  },
+  "func_8008B07C": {
+    "source": "void func_8008B07C(u_short *arg0, u_char arg1) {\n    *arg0 = 0x19;\n    arg1--;\n    if (arg1 != 0) {\n        do {\n            arg0++;\n            if (arg1 == 1) {\n                *arg0 = 0x1B;\n            } else {\n                *arg0 = 0x1A;\n            }\n            arg1--;\n        } while (arg1 != 0);\n    }\n}",
+    "srcPath": "src/dng/dng_8008B07C.c",
+    "srcLine": 4
+  },
+  "func_8008B0D0": {
+    "source": "void func_8008B0D0(u_short *arg0, u_char arg1) {\n    *arg0 = 0x20;\n    arg1--;\n    if (arg1 != 0) {\n        do {\n            arg0++;\n            if (arg1 == 1) {\n                *arg0 = 0x22;\n            } else {\n                *arg0 = 0x21;\n            }\n            arg1--;\n        } while (arg1 != 0);\n    }\n}",
+    "srcPath": "src/dng/dng_8008B07C.c",
+    "srcLine": 20
+  },
+  "func_8008CC94": {
+    "source": "void func_8008CC94(void) {\n    func_8008CCBC();\n    func_80090AD8();\n}",
+    "srcPath": "src/dng/dng_8008CC94.c",
+    "srcLine": 4
+  },
+  "func_8008CEA8": {
+    "source": "int func_8008CEA8(void) {\n    int index;\n\n    /* 0x801F256C is fixed non-linked high RAM (see include/ram.h). for(;;) avoids\n     * peeling index 4 into a constant lbu, which a while loop does at -O2. */\n    index = 4;\n    for (;;) {\n        if (D_801F256C[index & 0xFF] != 0xFF) {\n            return index & 0xFF;\n        }\n        index--;\n    }\n}",
+    "srcPath": "src/dng/dng_8008CEA8.c",
+    "srcLine": 5
+  },
+  "func_800908C8": {
+    "source": "int func_800908C8(u_char arg0, u_char arg1) {\n    u_char index;\n    u_char value;\n\n    /* Fixed non-linked 0x801F256C and 0x801F1C15 tables (see include/ram.h). */\n    index = D_801F256C[arg0];\n    value = D_801F1C15[index * 96];\n    return value == arg1;\n}",
+    "srcPath": "src/dng/dng_800908C8.c",
+    "srcLine": 5
+  },
+  "func_80090A6C": {
+    "source": "void func_80090A6C(void) {\n}",
+    "srcPath": "src/dng/dng_80090A6C.c",
+    "srcLine": 4
+  },
+  "func_80090E44": {
+    "source": "void func_80090E44(short arg0) {\n    while (arg0 != 0) {\n        func_80090AD8();\n        arg0--;\n    }\n}",
+    "srcPath": "src/dng/dng_80090E44.c",
+    "srcLine": 4
+  },
+  "func_80090E8C": {
+    "source": "void func_80090E8C(void) {\n    u_long *prev_pad;\n    u_long *cur_pad;\n    u_long cur;\n    u_long prev;\n\n    /* Fixed non-linked pad words at 0x800DC000 (see include/ram.h). */\n    prev_pad = &D_800DC008;\n    cur_pad = &D_800DC000;\n    *prev_pad = *cur_pad;\n    cur = func_80025600(1);\n    prev = *prev_pad;\n    *cur_pad = cur;\n    prev &= cur;\n    D_800DC004 = prev ^ cur;\n}",
+    "srcPath": "src/dng/dng_80090E8C.c",
+    "srcLine": 5
+  },
+  "func_800917BC": {
+    "source": "void func_800917BC(void) {\n}",
+    "srcPath": "src/dng/dng_800917BC.c",
+    "srcLine": 4
+  },
+  "func_80091918": {
+    "source": "void func_80091918(void) {\n    u_char i;\n\n    for (i = 0; i < 16; i++) {\n        func_80091958(i);\n    }\n}",
+    "srcPath": "src/dng/dng_80091918.c",
+    "srcLine": 4
+  },
+  "func_80091DF4": {
+    "source": "void func_80091DF4(void) {\n    func_80091D08();\n    func_80091EFC();\n    func_800921B8();\n    func_800926EC();\n}",
+    "srcPath": "src/dng/dng_80091DF4.c",
+    "srcLine": 4
+  },
+  "func_80091EA8": {
+    "source": "int func_80091EA8(u_char arg0, u_char arg1) {\n    u_char *table;\n    u_char i;\n\n    /* Fixed non-linked 0x800EB380 byte table (see include/ram.h). */\n    table = D_800EB380;\n    for (i = 0; i < 5; i++) {\n        if (table[i] == arg1 && i != arg0) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
+    "srcPath": "src/dng/dng_80091EA8.c",
+    "srcLine": 5
+  },
+  "func_80091F60": {
+    "source": "int func_80091F60(u_char arg0) {\n    u_char *table;\n    u_char i;\n\n    /* Fixed 25-byte table at 0x800EB34C, outside DNG.BIN (see include/ram.h).\n     * A local base is required: D_800EB34C[i] folds into lbu+offset (13/19). */\n    table = D_800EB34C;\n    for (i = 0; i < 25; i++) {\n        if (table[i] == arg0) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
+    "srcPath": "src/dng/dng_80091F60.c",
+    "srcLine": 5
+  },
+  "func_80091FA8": {
+    "source": "int func_80091FA8(u_char arg0, u_char arg1) {\n    u_char *row;\n    u_char i;\n\n    /* 0x801F2584 is fixed work RAM, lui+ori in DNG text with no reloc. */\n    row = D_801F2584 + (arg1 * 25);\n    for (i = 0; i < 25; i++) {\n        if (row[i] == arg0) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
+    "srcPath": "src/dng/dng_80091FA8.c",
+    "srcLine": 5
+  },
+  "func_80092008": {
+    "source": "u_char func_80092008(void) {\n    u_char i;\n    int in_range;\n\n    /* extra int reuses the sltiu result; a for-loop `return 0` emits an extra clear. */\n    i = 0;\n    do {\n        if (func_80092060(i) != 0) {\n            return i;\n        }\n        i++;\n        in_range = i < 25;\n    } while (in_range);\n    return in_range;\n}",
+    "srcPath": "src/dng/dng_80092008.c",
+    "srcLine": 4
+  },
+  "func_80092A9C": {
+    "source": "void func_80092A9C(void *arg0) {\n    func_80092AF8(arg0, 0);\n    func_80092AF8(arg0, 1);\n    func_80092AF8(arg0, 2);\n    func_80092AF8(arg0, 3);\n    func_80092AF8(arg0, 4);\n}",
+    "srcPath": "src/dng/dng_80092A9C.c",
+    "srcLine": 4
+  },
+  "func_80092E28": {
+    "source": "void func_80092E28(void *arg0) {\n    func_80092E84(arg0, 0);\n    func_80092E84(arg0, 1);\n    func_80092E84(arg0, 2);\n    func_80092E84(arg0, 3);\n    func_80092E84(arg0, 4);\n}",
+    "srcPath": "src/dng/dng_80092E28.c",
+    "srcLine": 4
+  },
+  "func_80093264": {
+    "source": "void func_80093264(short *arg0, u_char arg1) {\n    *arg0 = 0x3A0;\n    arg0 += arg1 - 1;\n    *arg0 = 0x3A0;\n}",
+    "srcPath": "src/dng/dng_80093264.c",
+    "srcLine": 4
+  },
+  "func_80093E9C": {
+    "source": "int func_80093E9C(u_short arg0) {\n    /* 0x801F267C is fixed work RAM, lui+ori in DNG text with no reloc. */\n    u_short *table = D_801F267C;\n    short i;\n\n    for (i = 0; i < 383; i++) {\n        if ((table[i] & 0x1FF) == arg0) {\n            return i;\n        }\n    }\n    return -1;\n}",
+    "srcPath": "src/dng/dng_80093E9C.c",
+    "srcLine": 5
+  },
+  "func_80093EFC": {
+    "source": "int func_80093EFC(u_short arg0) {\n    /* 0x800EAE4C is fixed work RAM past the DNG image, lui+ori with no reloc. */\n    u_short *table = D_800EAE4C;\n    short i;\n\n    for (i = 0; i < 383; i++) {\n        if ((table[i] & 0x1FF) == arg0) {\n            return i;\n        }\n    }\n    return -1;\n}",
+    "srcPath": "src/dng/dng_80093E9C.c",
+    "srcLine": 18
+  },
+  "func_80094048": {
+    "source": "void func_80094048(u_short *src, u_short *dst, u_short count) {\n    int i;\n\n    for (i = 0; i < count; i++) {\n        *dst++ = *src++;\n    }\n}",
+    "srcPath": "src/dng/dng_80094048.c",
+    "srcLine": 4
+  },
+  "func_80094080": {
+    "source": "void func_80094080(void) {\n    int i;\n\n    /* Fixed non-linked RAM at 0x800EAE4C, outside the DNG.BIN image. */\n    for (i = 382; i >= 0; i--) {\n        D_800EAE4C[i] = 0;\n    }\n}",
+    "srcPath": "src/dng/dng_80094080.c",
+    "srcLine": 5
+  },
+  "func_800940A4": {
+    "source": "void func_800940A4(void) {\n    int i;\n    u_short *entry;\n\n    /* Fixed non-linked 0x801F267C halfword table (see include/ram.h).\n     * i is cleared before the pointer load; the other order swaps the first\n     * instruction with the lui/ori pair. */\n    i = 0;\n    entry = D_801F267C;\n    for (; i < 0x17F; i++) {\n        u_short value;\n\n        value = *entry;\n        if ((value >> 9) == 0 || (value & 0x1FF) == 0) {\n            *entry = 0;\n        }\n        entry++;\n    }\n}",
+    "srcPath": "src/dng/dng_800940A4.c",
+    "srcLine": 5
+  },
+  "func_8009436C": {
+    "source": "void func_8009436C(void) {\n    D_8009CF48 = 16;\n    D_8009CF4A = 8;\n    D_8009CF4C = 240;\n    D_8009CF4E = 16;\n}",
+    "srcPath": "src/dng/dng_8009436C.c",
+    "srcLine": 4
+  },
+  "func_800943A0": {
+    "source": "void func_800943A0(void) {\n    D_8009CF4C = 0;\n    D_8009CF4E = 0;\n}",
+    "srcPath": "src/dng/dng_800943A0.c",
+    "srcLine": 4
+  },
+  "func_80094568": {
+    "source": "void func_80094568(DngPair8 *arg0, u_char arg1) {\n    while (arg1 != 0) {\n        arg0->unk_00 = 0xFF;\n        arg0->unk_01 = 0xFF;\n        arg0++;\n        arg1--;\n    }\n}",
+    "srcPath": "src/dng/dng_80094568.c",
+    "srcLine": 4
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "func_80082CBC": {
+    "source": "void func_80082CBC(Unk80082CBC *arg0, short arg1, short arg2, short arg3, int arg4) {\n    arg0->unk_00 = D_800ADF6C;\n    arg0->unk_04 = D_800D5F6C;\n    arg0->unk_0C = D_800FDF6C;\n    arg0->unk_08 = 0;\n    arg0->unk_20 = 0;\n    arg0->unk_2C = 0;\n    arg0->unk_10 = arg1;\n    arg0->unk_12 = arg2;\n    arg0->unk_14 = 480;\n    arg0->unk_16 = 240;\n    arg0->unk_18 = arg3;\n    arg0->unk_1C = 480;\n    arg0->unk_1E = 240;\n    arg0->unk_24 = arg1;\n    arg0->unk_26 = arg2;\n    arg0->unk_28 = 24;\n    arg0->unk_2A = 240;\n    arg0->unk_1A = arg4;\n}",
+    "srcPath": "src/exe/end/end_80082CBC.c",
+    "srcLine": 4
+  },
+  "func_80082D30": {
+    "source": "void func_80082D30(u_char *arg0) {\n    while (func_80088DDC(0x15, arg0, 0) == 0) {\n    }\n    while (func_8008B918(0x1C0) == 0) {\n    }\n}",
+    "srcPath": "src/exe/end/end_80082CBC.c",
+    "srcLine": 25
+  },
+  "func_800830B0": {
+    "source": "void func_800830B0(int arg0, u_char *arg1) {\n    int sectors;\n\n    sectors = (arg0 + 2047) / 2048;\n    while (func_8008B72C(sectors, arg1, 0x80) == 0) {\n    }\n}",
+    "srcPath": "src/exe/end/end_800830B0.c",
+    "srcLine": 4
+  },
+  "func_80083130": {
+    "source": "void func_80083130(void) {\n}",
+    "srcPath": "src/exe/end/end_80083130.c",
+    "srcLine": 4
+  },
+  "func_800832A8": {
+    "source": "u_short func_800832A8(u_short *arg0) {\n    return *arg0;\n}",
+    "srcPath": "src/exe/end/end_800832A8.c",
+    "srcLine": 4
+  },
+  "func_80083330": {
+    "source": "void func_80083330(u_long *arg0, int arg1) {\n    func_80083568(arg0, arg1);\n}",
+    "srcPath": "src/exe/end/end_80083330.c",
+    "srcLine": 4
+  },
+  "func_80083350": {
+    "source": "void func_80083350(void) {\n    func_800835F8();\n}",
+    "srcPath": "src/exe/end/end_80083330.c",
+    "srcLine": 8
+  },
+  "func_8009588C": {
+    "source": "void func_8009588C(void) {\n}",
+    "srcPath": "src/exe/end/end_8009588C.c",
+    "srcLine": 4
+  }
+}

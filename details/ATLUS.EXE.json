@@ -1,0 +1,27 @@
+{
+  "func_80081888": {
+    "source": "void func_80081888(void) {\n}",
+    "srcPath": "src/exe/atlus/atlus_80081888.c",
+    "srcLine": 4
+  },
+  "func_800818D8": {
+    "source": "AtlusMdecTables *func_800818D8(AtlusMdecTables *arg0) {\n    u_long *src;\n    u_long *dst;\n    int i;\n\n    dst = arg0->quant_y.word;\n    src = D_80096C48.word;\n    /* 15..-1 countdown matches; struct copy unrolls and i < 16 uses slti. */\n    for (i = 15; i != -1; i -= 1) {\n        *dst = *src;\n        src += 1;\n        dst += 1;\n    }\n\n    dst = arg0->quant_c.word;\n    src = D_80096C88.word;\n    for (i = 15; i != -1; i -= 1) {\n        *dst = *src;\n        src += 1;\n        dst += 1;\n    }\n\n    dst = arg0->scale.word;\n    src = D_80096CCC.word;\n    for (i = 31; i != -1; i -= 1) {\n        *dst = *src;\n        src += 1;\n        dst += 1;\n    }\n\n    return arg0;\n}",
+    "srcPath": "src/exe/atlus/atlus_800818D8.c",
+    "srcLine": 4
+  },
+  "func_80081A00": {
+    "source": "u_short func_80081A00(u_short *arg0) {\n    return *arg0;\n}",
+    "srcPath": "src/exe/atlus/atlus_80081A00.c",
+    "srcLine": 4
+  },
+  "func_80081A0C": {
+    "source": "void func_80081A0C(u_long *arg0, int arg1) {\n    if (arg1 & 1) {\n        *arg0 &= 0xF7FFFFFF;\n    } else {\n        *arg0 |= 0x08000000;\n    }\n    if (arg1 & 2) {\n        *arg0 |= 0x02000000;\n    } else {\n        *arg0 &= 0xFDFFFFFF;\n    }\n    func_80081C2C(arg0, *(u_short *)arg0);\n}",
+    "srcPath": "src/exe/atlus/atlus_80081A00.c",
+    "srcLine": 8
+  },
+  "func_80081A88": {
+    "source": "void func_80081A88(u_long *buf, int size) {\n    func_80081CC0(buf, size);\n}",
+    "srcPath": "src/exe/atlus/atlus_80081A88.c",
+    "srcLine": 4
+  }
+}
