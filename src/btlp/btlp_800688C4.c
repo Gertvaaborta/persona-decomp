@@ -14,3 +14,10 @@ int func_800688C4(int arg0) {
     }
     return D_800CD120[i];
 }
+
+int func_80068928(void) {
+    if (D_800EB280 == 0) {
+        return 1;
+    }
+    return (D_800EB284 == 0) << 1;
+}

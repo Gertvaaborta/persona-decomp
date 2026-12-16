@@ -3,7 +3,7 @@
 #include "s2d.h"
 
 u_char func_80077568(short arg0) {
-    S2dUnk1DAC *rec;
+    RamUnk1DAC *rec;
     int i;
 
     /* Fixed non-linked 0x801F1DAC shared RAM table (see include/ram.h). */

@@ -84,3 +84,4 @@ func_80012C8C kind:function(size=0xC0) addr:0x80012C8C
 func_8001D304 kind:function(size=0x38) addr:0x8001D304
 func_8001D964 kind:function(size=0x28) addr:0x8001D964
 func_80026600 kind:function(size=0x138) addr:0x80026600
+D_8005ED81 kind:bss(size=1) addr:0x8005ED81

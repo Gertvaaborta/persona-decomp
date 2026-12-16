@@ -14,3 +14,14 @@ void func_80078C6C(u_short *arg0) {
         dst++;
     } while (i < 4);
 }
+
+void func_80078C9C(void) {
+    int *slot;
+
+    slot = &D_800CE974;
+    if (*slot != -1) {
+        func_80078EB4(*slot);
+        func_80078F48();
+        *slot = -1;
+    }
+}

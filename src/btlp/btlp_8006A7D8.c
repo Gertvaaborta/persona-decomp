@@ -11,3 +11,14 @@ void func_8006A7D8(void) {
         }
     }
 }
+
+int func_8006A83C(void) {
+    return D_800F79D4;
+}
+
+void func_8006A84C(void) {
+    func_8007629C();
+    func_8006B078();
+    D_800EB294 = 0;
+    D_800CCFA6 = 1;
+}

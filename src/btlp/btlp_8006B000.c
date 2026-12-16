@@ -2,7 +2,7 @@
 #include "btlp.h"
 
 int func_8006B000(u_char arg0) {
-    Unk48 *entry;
+    BtlpRec48 *entry;
     int i;
 
     entry = D_800EB358;
@@ -15,7 +15,7 @@ int func_8006B000(u_char arg0) {
 }
 
 int func_8006B03C(void) {
-    Unk48 *entry;
+    BtlpRec48 *entry;
     int i;
 
     entry = D_800EB358;

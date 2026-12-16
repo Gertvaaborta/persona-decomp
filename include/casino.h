@@ -152,7 +152,7 @@ extern u_char D_80097478[];
 extern u_char D_800975A0[];
 extern u_char D_800976C8[];
 extern u_char D_800A9D54;
-extern int D_800AA938;
+extern u_int D_800AA938;
 extern u_char D_800AAA1C;
 extern int D_800B0CD4;
 extern int D_800B21B0;

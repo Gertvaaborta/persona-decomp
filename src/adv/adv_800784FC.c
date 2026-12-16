@@ -3,13 +3,13 @@
 #include "adv.h"
 
 u_char func_800784FC(short arg0) {
-    u_char *entry;
+    RamUnk1DAC *entry;
     int i;
 
     /* Fixed non-linked 0x801F1DAC work RAM (see include/ram.h). */
-    entry = D_801F1DAC + (arg0 << 6);
+    entry = &D_801F1DAC[arg0];
     for (i = 6; i >= 0; i--) {
-        if ((entry + i)[0x2D] != 0) {
+        if (entry->unk_2D[i] != 0) {
             return i;
         }
     }

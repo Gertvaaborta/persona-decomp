@@ -4,8 +4,8 @@
 
 void func_8008B114(void) {
     /* Fixed non-linked 0x801F266A byte (see include/ram.h). */
-    if (*D_801F266A == 0) {
-        *D_801F266A = 0x80;
+    if (D_801F266A == 0) {
+        D_801F266A = 0x80;
     }
-    D_800A6188 = *D_801F266A;
+    D_800A6188 = D_801F266A;
 }

@@ -14,6 +14,34 @@ struct AdvUnk60;
 struct AdvEntry44;
 struct AdvEntry60;
 
+typedef struct RamUnk44 {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ int unk_04;
+    /* 0x08 */ u_int flags;
+    /* 0x0C */ u_char pad_0C[8];
+    /* 0x14 */ short unk_14;
+    /* 0x16 */ short unk_16;
+    /* 0x18 */ u_char pad_18[0x14];
+    /* 0x2C */ u_short unk_2C;
+    /* 0x2E */ u_char pad_2E;
+    /* 0x2F */ u_char unk_2F;
+    /* 0x30 */ u_char unk_30;
+    /* 0x31 */ u_char pad_31[2];
+    /* 0x33 */ u_char unk_33;
+    /* 0x34 */ int unk_34;
+    /* 0x38 */ int unk_38;
+    /* 0x3C */ int unk_3C;
+    /* 0x40 */ int unk_40;
+} RamUnk44;
+
+typedef struct RamUnk1DAC {
+    /* 0x00 */ u_char pad_00[0x2D];
+    /* 0x2D */ u_char unk_2D[7];
+    /* 0x34 */ u_char pad_34[0x0C];
+} RamUnk1DAC;
+
+struct S2dSlot24;
+
 /* Fixed non-linked high-RAM address outside SLUS_003.39 and NAME.BIN; SLUS_003.39
  * at 0x80015A0C loads 0x801F537E via lui+ori (compile-time constant, not a linker reloc). */
 #define D_801F537E ((short *)0x801F537E)
@@ -36,10 +64,6 @@ struct AdvEntry60;
 
 /* Fixed non-linked RAM. 0x800EAE4C is outside every linked section. func_80094080
  * clears 383 halfwords, ending at 0x800EB148, with lui+ori and no relocation. */
-
-/* Cross-overlay BTLP record table in shared memory. Records are 0xEC bytes;
- * the first word of each record is an actor pointer. */
-#define D_8005ED98 ((struct BtlSlot *)0x8005ED98)
 
 /* Fixed byte in the shared 0x801F work region. S2D.BIN func_8008B188 stores it with
  * lui+sb, and func_8008B160 loads it with lbu. Compile-time constant, not a linker reloc. */
@@ -100,7 +124,7 @@ typedef struct UnkRec44 {
 
 /* Fixed non-linked word at 0x801F2670. func_8008B264 loads it with lui 0x801F and
  * lw offset 0x2670 (compile-time constant, not a linker reloc). */
-#define D_801F2670 ((int *)0x801F2670)
+#define D_801F2670 (*(int *)0x801F2670)
 
 /* Fixed non-linked bit table at 0x801F29C8. func_8009D00C and func_8009CFDC address
  * it with lui 0x801F and a byte offset of 0x29C8 (compile-time constant, not a linker reloc). */
@@ -128,7 +152,7 @@ typedef struct UnkRec44 {
 
 /* Fixed non-linked high-RAM byte. S2D.BIN func_8008B114 builds 0x801F266A with
  * lui+ori (compile-time constant, not a linker reloc) and reads it as an unsigned byte. */
-#define D_801F266A ((u_char *)0x801F266A)
+#define D_801F266A (*(u_char *)0x801F266A)
 
 /* Fixed non-linked high-RAM address outside BTLP.BIN; func_80075610 at 0x80075610
  * loads 0x801F297C via lui+ori (3C04801F / 3484297C), not a HI/LO linker reloc. */
@@ -139,7 +163,7 @@ typedef struct UnkRec44 {
 
 /* Fixed non-linked 0x800FD650 table. Records are 0x24 bytes; func_800671B4 clears
  * the three bytes at offset 0x10. 0x800FD660 in other code is that field, not the base. */
-#define D_800FD650 ((u_char *)0x800FD650)
+#define D_800FD650 ((struct S2dSlot24 *)0x800FD650)
 
 /* ADV.BIN lui+ori to 0x801F5358 / 0x801F537C. Not a linker reloc. */
 
@@ -198,6 +222,7 @@ typedef struct UnkRec44 {
 
 /* Fixed non-linked high-RAM. BTLP.BIN func_8009ACFC writes 0x801F5350 and 0x801F5355
  * via lui+sh/sb (compile-time constants, not linker relocs). */
+#define D_801F5350_U16 (*(u_short *)0x801F5350)
 #define D_801F5355 (*(u_char *)0x801F5355)
 
 /* Fixed non-linked high-RAM address outside ADV.BIN; 0x800A19A0 loads bytes at
@@ -220,7 +245,7 @@ struct AdvUnk44;
 
 /* Fixed non-linked high-RAM address outside DNG.BIN; 0x80086FE8 loads 0x801F1DAC
  * via lui+ori (compile-time constant, not a linker reloc). 0x40-byte records. */
-#define D_801F1DAC ((u_char *)0x801F1DAC)
+#define D_801F1DAC ((RamUnk1DAC *)0x801F1DAC)
 
 /* Fixed non-linked high-RAM address outside DNG.BIN; 0x800940A4 loads 0x801F267C
  * via lui+ori (compile-time constant, not a linker reloc). 0x17F halfwords. */
@@ -312,14 +337,6 @@ typedef struct Unk801F1C00 {
 /* 0x17F-entry u_short table outside ADV.BIN (data ends 0x800BDE74). Callers load
  * 0x800EAE4C with lui+ori, and indexed loads add the index first, so the address is a
  * compile-time constant rather than a linker symbol. */
-
-/* 0x44-byte records in dungeon work RAM. flags is the word at 0x800DC114. */
-typedef struct DngRecord {
-    /* 0x00 */ int unk_00;
-    /* 0x04 */ int unk_04;
-    /* 0x08 */ u_int flags;
-    /* 0x0C */ u_char unk_0C[0x38];
-} DngRecord;
 
 /* Fixed non-linked work RAM past DNG.BIN's linked image (data ends at 0x800A1F30).
  * DNG.BIN addresses these with lui+addu and has no HI/LO relocation. */
@@ -453,11 +470,9 @@ struct AdvUnk60;
  * and adv.relocs.txt has no HI16/LO16 for that access. */
 #define D_801F1BE8 ((struct AdvEntry60 *)0x801F1BE8)
 
-struct S2dMapSlot;
-
 /* Fixed work RAM outside S2D.BIN's linked image. 0x80066954 materializes 0x800FC10C
  * with lui+ori, an integer constant, not a HI16/LO16 symbol. */
-#define D_800FC10C ((struct S2dMapSlot *)0x800FC10C)
+#define D_800FC10C ((RamUnk44 *)0x800FC10C)
 
 /* Fixed work RAM outside S2D.BIN's linked image. func_80082568 materializes 0x8010B380
  * with lui+ori, an integer constant, not a HI16/LO16 symbol. */
@@ -472,25 +487,15 @@ typedef struct DngPartySlot {
     /* 0x0B */ u_char unk_0B[85];
 } DngPartySlot;
 
-typedef struct DngActor {
-    /* 0x00 */ int unk_00;
-    /* 0x04 */ int unk_04;
-    /* 0x08 */ u_char unk_08[0x2C];
-    /* 0x34 */ int unk_34;
-    /* 0x38 */ int unk_38;
-    /* 0x3C */ int unk_3C;
-    /* 0x40 */ int unk_40;
-} DngActor;
-
 #define D_801F256C ((u_char *)0x801F256C)
 #define D_801F1C00 ((DngPartySlot *)0x801F1C00)
-#define D_800DC10C ((DngActor *)0x800DC10C)
+#define D_800DC10C ((RamUnk44 *)0x800DC10C)
 
 /* Fixed non-linked high-RAM shorts. CASINO.BIN func_8006DFA4 loads 0x801F535C and
  * 0x801F537C with lhu and stores 0x801F5358 with sh (compile-time constants, not linker relocs). */
-#define D_801F5358 ((u_short *)0x801F5358)
+#define D_801F5358 ((short *)0x801F5358)
 #define D_801F535C ((u_short *)0x801F535C)
-#define D_801F537C ((u_short *)0x801F537C)
+#define D_801F537C ((short *)0x801F537C)
 
 /* Fixed address outside ADV.BIN. The linked image ends at 0x800BDE74.
  * func_8008DEE8 loads it with lui+ori and no relocation. The OR keeps the low

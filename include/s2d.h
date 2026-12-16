@@ -103,6 +103,14 @@ extern char D_800B7B1C[];
 void func_80011EFC(char *path, void *dest);
 void func_8009B6C8(void);
 
+typedef struct S2dSlot24 {
+    /* 0x00 */ u_char pad_00[0x10];
+    /* 0x10 */ u_char unk_10;
+    /* 0x11 */ u_char unk_11;
+    /* 0x12 */ u_char unk_12;
+    /* 0x13 */ u_char pad_13[0x11];
+} S2dSlot24;
+
 typedef struct S2dSlot {
     /* 0x00 */ u_int unk_00;
     /* 0x04 */ u_int unk_04;
@@ -147,7 +155,7 @@ extern char D_800A9A9E[];
 extern char D_800B7B04[];
 
 void func_8001D304(short arg0, int arg1, int arg2);
-void func_8001D75C(short arg0, int arg1, int arg2);
+void func_8001D75C(short arg0, short arg1, short arg2);
 void func_8001D964(short arg0);
 void func_80012C8C(char *dst, char *src);
 void func_80026600(int arg0, char *arg1, int arg2);
@@ -166,16 +174,6 @@ extern int D_800B2720;
 extern int D_800B2724;
 extern int D_800B2728;
 extern int D_800B4B30;
-
-typedef struct S2dMapSlot {
-    /* 0x00 */ int unk_00;
-    /* 0x04 */ int unk_04;
-    /* 0x08 */ u_char pad_08[0x2C];
-    /* 0x34 */ int unk_34;
-    /* 0x38 */ int unk_38;
-    /* 0x3C */ int unk_3C;
-    /* 0x40 */ int unk_40;
-} S2dMapSlot;
 
 typedef struct S2dSeqWord {
     /* 0x00 */ int value;

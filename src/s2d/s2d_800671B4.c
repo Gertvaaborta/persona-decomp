@@ -2,21 +2,13 @@
 #include "ram.h"
 #include "s2d.h"
 
-typedef struct S2dSlot {
-    /* 0x00 */ u_char unk_00[0x10];
-    /* 0x10 */ u_char unk_10;
-    /* 0x11 */ u_char unk_11;
-    /* 0x12 */ u_char unk_12;
-    /* 0x13 */ u_char unk_13[0x11];
-} S2dSlot;
-
 void func_800671B4(void) {
     /* Fixed non-linked record table at 0x800FD650; see include/ram.h. */
-    S2dSlot *slot;
+    S2dSlot24 *slot;
     int i;
     u_char *counter = &D_800FC00C;
 
-    slot = (S2dSlot *)D_800FD650;
+    slot = D_800FD650;
     for (i = 0; i < 512; i++) {
         slot->unk_10 = 0;
         slot->unk_11 = 0;

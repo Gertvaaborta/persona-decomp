@@ -21,3 +21,35 @@ void func_800AE368(int arg0, int arg1, int arg2) {
         arg2--;
     } while (arg2 >= 0);
 }
+
+int func_800AE3C0(int arg0) {
+    u_char index;
+
+    index = D_8005ED8F[arg0].unk_00;
+    if (index == 0xFF) {
+        return -1;
+    }
+    return D_8005ED90[arg0].unk_00[index];
+}
+
+int func_800AE408(void) {
+    int i;
+
+    for (i = 0; i < 6; i++) {
+        if (func_80082828(D_800F6F1C[i], 0) == 0) {
+            return 0;
+        }
+    }
+    return 1;
+}
+
+int func_800AE468(void) {
+    int i;
+
+    for (i = 0; i < 5; i++) {
+        if (D_800F6E8C[i] != 0) {
+            return 0;
+        }
+    }
+    return 1;
+}

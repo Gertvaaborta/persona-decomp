@@ -2,7 +2,7 @@
 #include "ram.h"
 #include "adv.h"
 
-int func_800B0EA8(void) {
+u_char func_800B0EA8(void) {
     u_char *slots;
     u_char i;
 

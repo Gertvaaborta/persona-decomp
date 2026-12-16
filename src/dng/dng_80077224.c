@@ -3,7 +3,7 @@
 #include "dng.h"
 
 void func_80077224(u_char arg0, u_char arg1) {
-    DngRecord *record;
+    RamUnk44 *record;
 
     /* Fixed non-linked 0x800DC10C work RAM (see include/ram.h). */
     record = &D_800DC10C[arg0];

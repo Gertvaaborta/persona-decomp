@@ -12,3 +12,9 @@ void func_80093990(void) {
     slot.unk_0C = 1;
     func_80082E5C(&slot, 4, 0);
 }
+
+void func_800939E4(void) {
+    while (func_8001EF18(0) == 0) {
+        func_80081CFC();
+    }
+}

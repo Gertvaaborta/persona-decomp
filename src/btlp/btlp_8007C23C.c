@@ -11,3 +11,7 @@ void func_8007C23C(void) {
         D_800CEA6A = 4;
     }
 }
+
+int func_8007C284(void) {
+    return D_800CEA6A;
+}
