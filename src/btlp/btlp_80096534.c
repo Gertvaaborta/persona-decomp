@@ -15,7 +15,6 @@ int func_80096534(void) {
     return mask;
 }
 
-
 int func_8009658C(void) {
     int i;
     int mask;

@@ -17,7 +17,6 @@ void func_800B9C78(void) {
     func_800C1C0C(0);
 }
 
-
 void func_800B9CBC(void) {
     BtlpNode *a;
     BtlpNode *b;

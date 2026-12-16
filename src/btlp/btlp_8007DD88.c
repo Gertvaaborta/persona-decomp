@@ -5,7 +5,6 @@ int func_8007DD88(void) {
     return D_800EB9AE;
 }
 
-
 void func_8007DD98(void) {
     D_800EBB3C = 0x28;
     D_800EBB3E = 0xAC;

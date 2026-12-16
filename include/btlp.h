@@ -173,7 +173,8 @@ typedef struct UnkBtlp82728 {
     /* 0x04 */ BtlUnk8 *unk_04;
 } UnkBtlp82728;
 
-BtlUnkB8 *func_80082440(UnkBtlp82728 *arg0, u_char arg1, BtlUnkB8 *arg2, u_char arg3, int arg4, int *arg5, u_char arg6, u_char arg7);
+BtlUnkB8 *func_80082440(UnkBtlp82728 *arg0, u_char arg1, BtlUnkB8 *arg2, u_char arg3, int arg4,
+                        int *arg5, u_char arg6, u_char arg7);
 BtlUnkB8 *func_80082728(BtlUnkB8 *arg0);
 
 typedef struct BtlUnk10 {
