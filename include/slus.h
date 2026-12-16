@@ -5,19 +5,63 @@
 
 extern short D_8005FC80;
 extern int D_8004F6E0;
+extern char str_80010258[];
+extern int D_80057048;
+extern int D_80057050;
+extern int D_80057028;
+
+typedef struct UintPair {
+    /* 0x00 */ u_int lo;
+    /* 0x04 */ u_int hi;
+} UintPair;
+extern u_char D_8004F4F0[][25];
+extern u_char D_800448CC[][0x20];
+
+short func_80019AC4(int arg0, short arg1);
+void func_8001D75C(short arg0, short arg1, short arg2);
 
 void func_800119AC(void);
+void func_800125D0(void);
+int func_80015AFC(u_short *arg0);
+void func_80016304(void);
+double func_80017678(double arg0);
+int func_80026864(int arg0, int arg1, int arg2);
+void func_80012748(u_char arg0);
+int func_80012EA0(int arg0, void *arg1, int arg2);
+int func_80016B00(UintPair arg0, UintPair arg1);
+int func_80017628(u_int arg0, u_int arg1, u_int arg2, u_int arg3);
+int func_80025650(int arg0);
+int func_80029188(int arg0, void *arg1);
+int func_80029254(int arg0);
+void func_8001BF88(void);
+void func_8001BFD8(void);
+void func_8001CE48(void);
+void func_800122A4(int size, void *buf);
 void func_8001DFC8(void);
 int func_8001EBC8(void);
 void func_80021844(void);
 void func_8002184C(void);
 void func_80023788(void);
+void func_8002549C(int arg0);
+int func_800254AC(char *arg0, int arg1);
 void func_800254CC(void);
+int func_800254D8(int arg0, void *arg1, int arg2);
 void func_8002A468(int arg0);
 int func_8003300C(void);
+void func_80033F34(int arg0, int arg1, int arg2, int arg3);
 void func_800347FC(int arg0);
+void func_80033F24(int arg0);
+void func_800340C4(int arg0);
 void func_80034870(int arg0);
 void func_8003487C(int arg0);
 void func_80034888(int arg0);
+void func_80015470(void);
+void func_80015CE0(void);
+void func_80016044(void);
+void func_8004185C(int arg0);
+void func_80034D54(int *arg0);
+int func_80029080(int sectors, void *buf, int mode);
+
+void func_80011C38(char *path, void *dest);
 
 #endif /* INCLUDE_SLUS_H */

@@ -1,0 +1,17 @@
+#include "types.h"
+#include "ram.h"
+#include "adv.h"
+
+u_char func_800784FC(short arg0) {
+    RamUnk1DAC *entry;
+    int i;
+
+    /* Fixed non-linked 0x801F1DAC work RAM (see include/ram.h). */
+    entry = &D_801F1DAC[arg0];
+    for (i = 6; i >= 0; i--) {
+        if (entry->unk_2D[i] != 0) {
+            return i;
+        }
+    }
+    return 0xFF;
+}

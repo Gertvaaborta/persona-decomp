@@ -1,0 +1,12 @@
+from:0x80081A90 kind:jump to:0x80081CC0 module:atlus
+from:0x800818B4 kind:jump to:0x8008B024 module:atlus
+from:0x800818BC kind:jump to:0x80081B30 module:atlus
+from:0x800818DC kind:hi to:0x80096C48 module:atlus
+from:0x800818E0 kind:lo to:0x80096C48 module:atlus
+from:0x80081908 kind:hi to:0x80096C88 module:atlus
+from:0x8008190C kind:lo to:0x80096C88 module:atlus
+from:0x80081934 kind:hi to:0x80096CCC module:atlus
+from:0x80081938 kind:lo to:0x80096CCC module:atlus
+from:0x80081A28 kind:jump to:0x80081A0C add:0x30 module:atlus
+from:0x80081A50 kind:jump to:0x80081A0C add:0x5C module:atlus
+from:0x80081A70 kind:jump to:0x80081C2C module:atlus

@@ -1,0 +1,5 @@
+from:0x800125E0 kind:jump to:0x80026864 module:slus
+from:0x8001630C kind:hi to:0x80010258 module:slus
+from:0x80016310 kind:lo to:0x80010258 module:slus
+from:0x80016314 kind:jump to:0x80011C38 module:slus
+from:0x800122D4 kind:jump to:0x80029080 module:slus
