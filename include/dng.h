@@ -146,6 +146,9 @@ extern DngEffectHalf D_800A19A2[16];
 extern DngEffectHalf D_800A19A4[16];
 extern DngEffectHalf D_800A19A6[16];
 
+void func_8006706C(void);
+void func_80076108(u_short arg0);
+void func_80076584(u_char *arg0, u_char arg1);
 int func_800766A8(u_char arg0);
 void func_80076DA4(u_char arg0);
 void func_80078F10(int arg0, void *arg1, u_short arg2, u_short arg3, u_short arg4, u_short arg5);
