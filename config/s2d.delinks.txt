@@ -1,5 +1,5 @@
-.rodata start:0x80065A84 end:0x80066798 kind:rodata align:4
-.text start:0x80066798 end:0x8009DB24 kind:code align:4
+.rodata start:0x80065A84 end:0x80066E6C kind:rodata align:4
+.text start:0x80066E6C end:0x8009DB24 kind:code align:4
 .data start:0x8009DB24 end:0x800BB244 kind:data align:4
 .bss start:0x8010B680 end:0x8010B688 kind:bss align:4
 src/s2d/s2d_80066E6C.c:
@@ -191,7 +191,8 @@ src/s2d/s2d_8009BE38.c:
 src/s2d/s2d_8009C13C.c:
     .text start:0x8009C13C end:0x8009C150
 src/s2d/s2d_8009C88C.c:
-    .text start:0x8009C88C end:0x8009C8A0
+    .rodata start:0x800667A8 end:0x800667C4
+    .text start:0x8009C824 end:0x8009C8A0
 src/s2d/s2d_8009C8A0.c:
     .text start:0x8009C8A0 end:0x8009C8B0
 src/s2d/s2d_8009C9CC.c:

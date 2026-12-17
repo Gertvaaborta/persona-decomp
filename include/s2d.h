@@ -34,6 +34,7 @@ typedef struct S2dUnk14 {
 
 extern u_short D_800A9A74;
 extern short D_800B7334[16];
+extern int D_800B7B34[7];
 
 void func_80068BEC(S2dUnk10 *arg0, int arg1, int arg2, int arg3, int arg4);
 extern int D_800A6190;
@@ -241,6 +242,7 @@ void func_8008B148(void);
 void func_8008B290(void);
 void func_80094CF8(void);
 u_int func_8009C13C(S2dHalfwords *arg0);
+void func_8009C824(int arg0, int arg1);
 void func_8009C88C(void);
 void func_800838E0(u_char *arg0, u_char arg1);
 void func_800846FC(void);
