@@ -372,6 +372,8 @@ from:0x8006D398 kind:jump to:0x800673D4 module:s2d
 from:0x8006D3A4 kind:jump to:0x8007866C module:s2d
 from:0x8006D3B0 kind:jump to:0x8007AD4C module:s2d
 from:0x80081514 kind:jump to:0x80025600 module:slus
+from:0x800843F8 kind:jump to:0x80084578 module:s2d
+from:0x800844C8 kind:jump to:0x80084578 module:s2d
 from:0x8008454C kind:jump to:0x80084518 add:0x58 module:s2d
 from:0x800845AC kind:jump to:0x80084578 add:0x58 module:s2d
 from:0x800902E4 kind:hi to:0x800B2720 module:s2d
