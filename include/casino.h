@@ -192,4 +192,33 @@ void func_80079774(int arg0);
 void func_8007D710(void);
 void func_8008124C(int arg0);
 
+typedef struct CasinoPool {
+    /* 0x00 */ u_short *unk_00[2];
+    /* 0x08 */ short *unk_08[2];
+    /* 0x10 */ short unk_10[2];
+} CasinoPool;
+
+typedef struct CasinoTrail {
+    /* 0x00 */ short unk_00[2][8];
+    /* 0x20 */ short unk_20[2][8];
+    /* 0x40 */ u_char unk_40[2][8];
+    /* 0x50 */ u_short unk_50[2];
+} CasinoTrail;
+
+typedef struct CasinoPoolEntry {
+    /* 0x00 */ u_char pad_00[0x0E];
+    /* 0x0E */ u_short unk_0E;
+    /* 0x10 */ u_char pad_10[0x18];
+} CasinoPoolEntry;
+
+extern CasinoPool D_800A9C88;
+extern CasinoTrail D_800B1FE4;
+extern CasinoPoolEntry *D_800B1748[2];
+extern int D_800AA8A0;
+
+void func_8002C650(void *arg0, int arg1);
+void func_8006B680(void);
+void func_8006B74C(short arg0, short arg1, u_char arg2);
+void func_8006B870(void);
+
 #endif /* INCLUDE_CASINO_H */

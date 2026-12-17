@@ -99,6 +99,7 @@ func_8002A9A8 kind:function(size=0x28C) addr:0x8002A9A8
 func_8002A7C8 kind:function(size=0x7C) addr:0x8002A7C8
 func_8002AC38 kind:function(size=0x21C) addr:0x8002AC38
 func_8002C59C kind:function(size=0x3C) addr:0x8002C59C
+func_8002C650 kind:function(size=0x28) addr:0x8002C650
 func_80034D54 kind:function(size=0x3D4) addr:0x80034D54
 func_8001BE58 kind:function(size=0x24) addr:0x8001BE58
 func_8001E430 kind:function(size=0x34) addr:0x8001E430
