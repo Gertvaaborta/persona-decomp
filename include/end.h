@@ -7,6 +7,20 @@ void func_800834D4(u_long *arg0, int arg1);
 void func_80083568(u_long *arg0, int arg1);
 void func_800835F8(void);
 
+typedef struct EndBlock64 {
+    u_long word[16];
+} EndBlock64;
+
+typedef struct EndBlock128 {
+    u_long word[32];
+} EndBlock128;
+
+typedef struct EndMdecTables {
+    /* 0x00 */ EndBlock64 quant_y;
+    /* 0x40 */ EndBlock64 quant_c;
+    /* 0x80 */ EndBlock128 scale;
+} EndMdecTables;
+
 typedef struct Unk80082CBC {
     /* 0x00 */ u_char *unk_00;
     /* 0x04 */ u_char *unk_04;
@@ -28,6 +42,11 @@ typedef struct Unk80082CBC {
     /* 0x2C */ int unk_2C;
 } Unk80082CBC;
 
+extern u_long D_8009AC54;
+extern EndBlock64 D_8009AC58;
+extern EndBlock64 D_8009AC98;
+extern u_long D_8009ACD8;
+extern EndBlock128 D_8009ACDC;
 extern u_char D_800ADF6C[];
 extern u_char D_800D5F6C[];
 extern u_char D_800FDF6C[];
@@ -43,6 +62,8 @@ void func_80082D30(u_char *arg0);
 void func_800830B0(int arg0, u_char *arg1);
 void func_80083148(int arg0);
 void func_80083130(void);
+EndMdecTables *func_80083180(EndMdecTables *arg0);
+EndMdecTables *func_8008320C(EndMdecTables *arg0);
 u_short func_800832A8(u_short *arg0);
 void func_800832B4(u_long *arg0, int arg1);
 void func_80083330(u_long *arg0, int arg1);

@@ -9,7 +9,7 @@ src/exe/end/end_800830B0.c:
 src/exe/end/end_80083130.c:
     .text start:0x80083130 end:0x80083138
 src/exe/end/end_80083148.c:
-    .text start:0x80083148 end:0x80083180
+    .text start:0x80083148 end:0x800832A8
 src/exe/end/end_800832A8.c:
     .text start:0x800832A8 end:0x80083330
 src/exe/end/end_80083330.c:
