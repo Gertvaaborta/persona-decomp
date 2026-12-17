@@ -648,6 +648,7 @@ void func_800ABC58(void);
 void func_800ABCC4(void);
 void func_800B9C78(void);
 void func_8007B660(u_char *arg0, u_char *arg1, int arg2);
+void func_80093664(void *arg0, int arg1, int arg2);
 void func_800936E0(void *arg0, int arg1, int arg2);
 void func_800B7200(void *arg0);
 void func_80078C9C(void);
