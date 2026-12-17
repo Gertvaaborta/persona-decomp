@@ -44,6 +44,9 @@ typedef struct DngPair8 {
 } DngPair8;
 
 extern u_char *D_800A1B7C;
+extern u_int D_8009AF0C[];
+extern u_int D_8009AF3C[];
+extern u_short D_8009AF48[];
 extern u_int D_8009AF58[];
 extern u_char D_800A1154;
 extern u_char D_800A10E0;
@@ -85,12 +88,23 @@ void func_800789BC(u_char *arg0, u_short *arg1, int arg2, int arg3, u_short arg4
 void func_800700D4(void);
 void func_80073774(void);
 void func_800737C0(void);
+typedef struct DngUnkC {
+    /* 0x00 */ short unk_00;
+    /* 0x02 */ short unk_02;
+    /* 0x04 */ short unk_04;
+    /* 0x06 */ short unk_06;
+    /* 0x08 */ u_char unk_08;
+    /* 0x09 */ u_char pad_09[3];
+    /* 0x0C */ u_int *unk_0C;
+} DngUnkC;
+
 typedef struct DngStride24 {
     /* 0x00 */ u_char pad_00[0x14];
     /* 0x14 */ u_char unk_14;
     /* 0x15 */ u_char unk_15;
     /* 0x16 */ u_char unk_16;
-    /* 0x17 */ u_char pad_17[0xD];
+    /* 0x17 */ u_char pad_17[0x6E9E5];
+    /* 0x6E9FC */ DngUnkC unk_6E9FC;
 } DngStride24;
 
 extern DngStride24 *D_800A1EE4;
@@ -154,6 +168,7 @@ extern DngEffectHalf D_800A19A6[16];
 
 void func_8006706C(void);
 void func_80076108(u_short arg0);
+void func_80076428(int arg0);
 void func_80076584(u_char *arg0, u_char arg1);
 int func_800766A8(u_char arg0);
 void func_80076DA4(u_char arg0);
