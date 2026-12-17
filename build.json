@@ -572,6 +572,7 @@
       "symbols": "config/movie.symbols.txt",
       "relocs": "config/movie.relocs.txt",
       "sources": [
+        "src/exe/movie/movie_80080E3C.c",
         "src/exe/movie/movie_800818DC.c",
         "src/exe/movie/movie_80081964.c",
         "src/exe/movie/movie_80081630.c",

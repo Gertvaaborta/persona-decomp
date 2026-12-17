@@ -28,11 +28,23 @@ extern u_char D_800A9EA0[];
 extern u_char D_800D1EA0[];
 extern u_char D_800F9EA0[];
 
+void func_800819E8(int arg0);
+void func_80082A90(int arg0);
+void func_80082E90(int arg0);
+int func_80086BEC(void);
+int func_80086EA8(int arg0);
 int func_80087124(int arg0, u_char *arg1, int arg2);
+void func_800872B0(int arg0);
 int func_80089C60(int arg0);
+void func_8008AC2C(int arg0);
+void func_8008ACAC(void);
 void func_8008AF00(void);
 void func_80081A0C(int arg0);
+void func_8008AFF4(void);
+void func_8008BB5C(int arg0, int arg1, int arg2);
 
+void func_80080E3C(void);
+int func_80080F04(void);
 void func_80081630(MovieUnk *arg0, int arg1, int arg2, int arg3, int arg4);
 void func_800816A4(u_char *arg0);
 void func_800816F0(short arg0, char *arg1, short arg2);
