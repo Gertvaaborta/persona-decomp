@@ -24,9 +24,28 @@ typedef struct MovieUnk {
     /* 0x2C */ int unk_2C;
 } MovieUnk;
 
+typedef struct MovieBlock64 {
+    u_long word[16];
+} MovieBlock64;
+
+typedef struct MovieBlock128 {
+    u_long word[32];
+} MovieBlock128;
+
+typedef struct MovieMdecTables {
+    /* 0x00 */ MovieBlock64 quant_y;
+    /* 0x40 */ MovieBlock64 quant_c;
+    /* 0x80 */ MovieBlock128 scale;
+} MovieMdecTables;
+
 extern u_char D_800A9EA0[];
 extern u_char D_800D1EA0[];
 extern u_char D_800F9EA0[];
+extern u_long D_80096BF8;
+extern MovieBlock64 D_80096BFC;
+extern MovieBlock64 D_80096C3C;
+extern u_long D_80096C7C;
+extern MovieBlock128 D_80096C80;
 
 void func_800819E8(int arg0);
 void func_80082A90(int arg0);
@@ -50,6 +69,8 @@ void func_800816A4(u_char *arg0);
 void func_800816F0(short arg0, char *arg1, short arg2);
 void func_80081764(void);
 void func_8008177C(int arg0);
+MovieMdecTables *func_800817B4(MovieMdecTables *arg0);
+MovieMdecTables *func_80081840(MovieMdecTables *arg0);
 u_short func_800818DC(u_short *arg0);
 void func_800818E8(u_long *arg0, int arg1);
 void func_80081964(u_long *arg0, int arg1);

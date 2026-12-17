@@ -7,7 +7,7 @@ src/exe/movie/movie_80080E3C.c:
 src/exe/movie/movie_80081630.c:
     .text start:0x80081630 end:0x8008176C
 src/exe/movie/movie_8008177C.c:
-    .text start:0x8008177C end:0x800817B4
+    .text start:0x8008177C end:0x800818DC
 src/exe/movie/movie_800818DC.c:
     .text start:0x800818DC end:0x80081964
 src/exe/movie/movie_80081964.c:
