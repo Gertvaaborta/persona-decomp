@@ -72,6 +72,7 @@ void func_80067420(void);
 void func_80067B54(void);
 void func_80067C74(int x, int y, int w, int h, void *data);
 void func_80067CB0(u_long *image, int arg1);
+void func_80067D54(volatile u_long *tim, short x, short y);
 void func_80067DB8(u_long *tim, short x, short y, short count);
 
 #endif /* INCLUDE_NAME_H */

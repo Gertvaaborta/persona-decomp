@@ -32,3 +32,26 @@ void func_80067CB0(u_long *image, int arg1) {
         }
     }
 }
+
+void func_80067D54(volatile u_long *tim, short x, short y) {
+    RECT rect;
+    u_long packed;
+
+    /* volatile u_long * keeps the second pointer increment in the load delay slot. */
+    tim += 3;
+    rect.x = x;
+    rect.y = y;
+    packed = *tim;
+    tim += 1;
+    if (x < 0) {
+        rect.x = packed;
+    }
+    if (y < 0) {
+        rect.y = packed >> 16;
+    }
+    packed = *tim;
+    tim += 1;
+    rect.h = packed >> 16;
+    rect.w = packed;
+    func_8002D2E4(&rect, tim);
+}
