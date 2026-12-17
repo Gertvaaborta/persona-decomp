@@ -68,3 +68,31 @@ short func_80084578(u_short arg0) {
     }
     return -1;
 }
+
+void func_800845D8(void) {
+    u_short *src_table;
+    u_short *dst_table;
+    u_short *entry;
+    u_short value;
+    short index;
+    short i;
+
+    src_table = D_8010AE4C;
+    dst_table = D_801F267C;
+    for (i = 0; i < 383; i++) {
+        value = src_table[i];
+        if (value != 0) {
+            index = func_80084518(value & 0x1FF);
+            if (index >= 0) {
+                dst_table[index] = src_table[i];
+                continue;
+            }
+            entry = &src_table[i];
+            do {
+                index++;
+                value = dst_table[index];
+            } while ((value & 0x1FF) != 0 && (value >> 9) != 0);
+            dst_table[index] = *entry;
+        }
+    }
+}
