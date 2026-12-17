@@ -130,6 +130,10 @@ func_800AC3A8 kind:function(size=0xF0) addr:0x800AC3A8
 func_800AC498 kind:function(size=0xF0) addr:0x800AC498
 D_800BD0F0 kind:data(word[1]) addr:0x800BD0F0
 func_80090158 kind:function(size=0x44) addr:0x80090158
+func_8009019C kind:function(size=0x7C) addr:0x8009019C
+func_80090218 kind:function(size=0x7C) addr:0x80090218
+func_80090294 kind:function(size=0x8C) addr:0x80090294
+func_80090320 kind:function(size=0x100) addr:0x80090320
 D_800BD738 kind:data(short[29]) addr:0x800BD738
 func_800AF288 kind:function(size=0x44) addr:0x800AF288
 func_800B0EA8 kind:function(size=0x44) addr:0x800B0EA8
