@@ -34,6 +34,7 @@ func_80069B40 kind:function(size=0x8) addr:0x80069B40
 func_80069B48 kind:function(size=0x8) addr:0x80069B48
 func_80083708 kind:function(size=0x38) addr:0x80083708
 func_800837C4 kind:function(size=0x20) addr:0x800837C4
+func_80078540 kind:function(size=0x78) addr:0x80078540
 func_800785B8 kind:function(size=0x28) addr:0x800785B8
 func_800785E0 kind:function(size=0x28) addr:0x800785E0
 func_8007E7B8 kind:function(size=0x1EC) addr:0x8007E7B8

@@ -95,6 +95,10 @@ from:0x80077F6C kind:hi to:0x800EB680 module:adv
 from:0x80077F70 kind:lo to:0x800EB680 module:adv
 from:0x80077F78 kind:hi to:0x800EB684 module:adv
 from:0x80077F7C kind:lo to:0x800EB684 module:adv
+from:0x80078564 kind:jump to:0x80068018 module:adv
+from:0x8007856C kind:jump to:0x8007E790 module:adv
+from:0x80078590 kind:jump to:0x80068018 module:adv
+from:0x80078598 kind:jump to:0x8007E790 module:adv
 from:0x800AC594 kind:jump to:0x800AC5D0 module:adv
 from:0x800AC5A0 kind:hi to:0x800BD018 module:adv
 from:0x800AC5A4 kind:lo to:0x800BD018 module:adv

@@ -186,6 +186,7 @@ void func_80069B40(void);
 void func_80069B48(void);
 int func_80083708(short arg0);
 void func_800837C4(void);
+void func_80078540(short arg0);
 void func_800785B8(short *arg0);
 void func_800785E0(short *arg0);
 void func_8007E7B8(void);
