@@ -3,7 +3,7 @@
 .data start:0x800C7848 end:0x800F85D0 kind:data align:4
 .bss start:0x80178000 end:0x8017802C kind:bss align:4
 src/btlp/btlp_800673B0.c:
-    .text start:0x800673B0 end:0x80067480
+    .text start:0x800673B0 end:0x80067588
 src/btlp/btlp_80067588.c:
     .text start:0x80067588 end:0x80067590
 src/btlp/btlp_800676D0.c:
