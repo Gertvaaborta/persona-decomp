@@ -249,6 +249,5 @@ extern u_char D_800A1BE8;
 
 void func_80076210(void);
 void func_80076504(void *arg0, u_char arg1, int arg2, int arg3, int arg4);
-void func_8002D250(RECT *rect, u_char arg1, u_char arg2, u_char arg3);
 
 #endif /* INCLUDE_DNG_H */

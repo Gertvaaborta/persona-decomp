@@ -59,6 +59,7 @@ extern u_short D_8007AF00;
 void func_8001D374(short arg0, short arg1, short arg2);
 int func_80025600(int arg0);
 void func_8002D0BC(int arg0);
+void func_8002D250(RECT *rect, u_char arg1, u_char arg2, u_char arg3);
 void func_8002D2E4(RECT *rect, void *data);
 void func_80034C50(u_long *src, ImageInfo *info);
 void func_800681A8(int arg0, void *arg1, int arg2);

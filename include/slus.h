@@ -106,6 +106,7 @@ void func_8002549C(int arg0);
 int func_800254AC(char *arg0, int arg1);
 void func_800254CC(void);
 int func_800254D8(int arg0, void *arg1, int arg2);
+void *func_8002D834(void *arg0);
 void func_8002A468(int arg0);
 int func_8003300C(void);
 void func_80033F34(int arg0, int arg1, int arg2, int arg3);
