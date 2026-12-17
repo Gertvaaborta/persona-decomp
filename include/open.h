@@ -37,6 +37,8 @@ void func_80089EAC(u_long *arg0, int arg1);
 void func_80093934(void);
 char *func_80089A44(char *dst, char *src);
 u_short func_80089C80(u_short *arg0);
+void func_80089C8C(u_long *arg0, int arg1);
+void func_80089EAC(u_long *arg0, int arg1);
 void func_8009C27C(void);
 void func_8009A338(void);
 void func_8009A340(void);
