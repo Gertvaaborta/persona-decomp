@@ -128,6 +128,8 @@ from:0x80083C04 kind:lo to:0x8009FEB8 add:0xC module:casino
 from:0x80083C30 kind:hi to:0x8009FEB8 add:0x4 module:casino
 from:0x80083C34 kind:lo to:0x8009FEB8 add:0x4 module:casino
 from:0x80083C68 kind:jump to:0x8006B130 module:casino
+from:0x80083CFC kind:jump to:0x8004184C module:slus
+from:0x80083D40 kind:jump to:0x80083D90 module:casino
 from:0x80072F54 kind:hi to:0x800B124A module:casino
 from:0x80072F58 kind:lo to:0x800B124A module:casino
 from:0x80072F5C kind:hi to:0x800A9C64 module:casino

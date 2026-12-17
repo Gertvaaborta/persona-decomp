@@ -207,6 +207,8 @@ void func_8006E614(int arg0, int arg1, short *arg2);
 void func_8006E740(u_short *arg0);
 void func_80075A4C(void);
 int func_80083A44(u_char arg0, u_char arg1, u_char arg2, u_char arg3);
+void func_80083C98(u_char *arg0, int arg1, int arg2, int arg3);
+int func_80083D90(u_char *arg0, u_char arg1, int arg2, int arg3);
 
 extern u_char D_80097478[];
 extern u_char D_800975A0[];

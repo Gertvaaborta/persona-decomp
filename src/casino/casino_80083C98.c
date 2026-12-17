@@ -1,0 +1,18 @@
+#include "types.h"
+#include "slus.h"
+#include "casino.h"
+
+void func_80083C98(u_char *arg0, int arg1, int arg2, int arg3) {
+    int i;
+    int val;
+
+    for (i = 0; i < arg1; i++) {
+        arg0[i] = 0xFF;
+    }
+    for (i = 0; i < arg1; i++) {
+        do {
+            val = func_8004184C() % arg2;
+        } while (func_80083D90(arg0, val, arg1, arg3) == 0);
+        arg0[i] = val;
+    }
+}
