@@ -184,6 +184,8 @@ from:0x8007C468 kind:jump to:0x8007C440 add:0x54 module:adv
 from:0x8007C480 kind:jump to:0x8007C440 add:0x54 module:adv
 from:0x8007C4D8 kind:jump to:0x8007C4B0 add:0x54 module:adv
 from:0x8007C4F0 kind:jump to:0x8007C4B0 add:0x54 module:adv
+from:0x8007C548 kind:jump to:0x8007C520 add:0x54 module:adv
+from:0x8007C560 kind:jump to:0x8007C520 add:0x54 module:adv
 from:0x8007C5C0 kind:jump to:0x8007C590 add:0x3C module:adv
 from:0x8007C614 kind:jump to:0x8007C5E4 add:0x3C module:adv
 from:0x8008C518 kind:jump to:0x800340C4 module:slus

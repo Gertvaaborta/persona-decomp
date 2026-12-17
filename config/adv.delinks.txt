@@ -45,7 +45,7 @@ src/adv/adv_800784FC.c:
 src/adv/adv_8007C2F4.c:
     .text start:0x8007C2F4 end:0x8007C520
 src/adv/adv_8007C590.c:
-    .text start:0x8007C590 end:0x8007C638
+    .text start:0x8007C520 end:0x8007C638
 src/adv/adv_8007E790.c:
     .text start:0x8007E790 end:0x8007E7B8
 src/adv/adv_8007E9A4.c:
