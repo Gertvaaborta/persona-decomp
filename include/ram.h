@@ -515,4 +515,18 @@ typedef struct DngPartySlot {
  * reloc. func_8008FF84 scans 0x17F halfwords at this address. */
 #define D_800EAE4C ((u_short *)0x800EAE4C)
 
+/* Fixed non-linked work RAM used by ADV.BIN; all are compile-time constants. */
+#define D_80118000 0x80118000
+#define D_80118020 ((int *)0x80118020)
+#define D_801F29BC ((u_char *)0x801F29BC)
+#define D_801F29C0 ((u_char *)0x801F29C0)
+#define D_801F29C4 (*(u_char *)0x801F29C4)
+#define D_800E1E4C (*(int *)0x800E1E4C)
+#define D_800E1E50 (*(short *)0x800E1E50)
+#define D_800E1E52 (*(short *)0x800E1E52)
+#define D_800E1E54 (*(short *)0x800E1E54)
+#define D_800E1E56 (*(short *)0x800E1E56)
+#define D_800E1E58 (*(void **)0x800E1E58)
+#define D_800E224C ((void *)0x800E224C)
+
 #endif /* INCLUDE_RAM_H */
