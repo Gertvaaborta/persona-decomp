@@ -109,7 +109,7 @@ src/dng/dng_800930C4.c:
 src/dng/dng_80093264.c:
     .text start:0x80093264 end:0x80093284
 src/dng/dng_80093E9C.c:
-    .text start:0x80093E9C end:0x80093F5C
+    .text start:0x80093C04 end:0x80093F5C
 src/dng/dng_80094048.c:
     .text start:0x80094048 end:0x80094080
 src/dng/dng_80094080.c:
