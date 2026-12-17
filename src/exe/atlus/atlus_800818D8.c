@@ -33,3 +33,29 @@ AtlusMdecTables *func_800818D8(AtlusMdecTables *arg0) {
 
     return arg0;
 }
+
+AtlusMdecTables *func_80081964(AtlusMdecTables *arg0) {
+    u_long *src;
+    u_long *dst;
+    int i;
+
+    dst = D_80096C48.word;
+    src = arg0->quant_y.word;
+    for (i = 15; i != -1; i -= 1) {
+        *dst = *src;
+        src += 1;
+        dst += 1;
+    }
+
+    dst = D_80096C88.word;
+    src = arg0->quant_c.word;
+    for (i = 15; i != -1; i -= 1) {
+        *dst = *src;
+        src += 1;
+        dst += 1;
+    }
+
+    func_80081C2C(&D_80096C44, 0x20);
+    func_80081C2C(&D_80096CC8, 0x20);
+    return arg0;
+}

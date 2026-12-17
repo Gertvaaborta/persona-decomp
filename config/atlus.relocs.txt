@@ -7,6 +7,16 @@ from:0x80081908 kind:hi to:0x80096C88 module:atlus
 from:0x8008190C kind:lo to:0x80096C88 module:atlus
 from:0x80081934 kind:hi to:0x80096CCC module:atlus
 from:0x80081938 kind:lo to:0x80096CCC module:atlus
+from:0x80081970 kind:hi to:0x80096C48 module:atlus
+from:0x80081974 kind:lo to:0x80096C48 module:atlus
+from:0x8008199C kind:hi to:0x80096C88 module:atlus
+from:0x800819A0 kind:lo to:0x80096C88 module:atlus
+from:0x800819C8 kind:hi to:0x80096C44 module:atlus
+from:0x800819CC kind:lo to:0x80096C44 module:atlus
+from:0x800819D0 kind:jump to:0x80081C2C module:atlus
+from:0x800819D8 kind:hi to:0x80096CC8 module:atlus
+from:0x800819DC kind:lo to:0x80096CC8 module:atlus
+from:0x800819E0 kind:jump to:0x80081C2C module:atlus
 from:0x80081A28 kind:jump to:0x80081A0C add:0x30 module:atlus
 from:0x80081A50 kind:jump to:0x80081A0C add:0x5C module:atlus
 from:0x80081A70 kind:jump to:0x80081C2C module:atlus
