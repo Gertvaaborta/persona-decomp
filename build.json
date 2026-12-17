@@ -12,6 +12,7 @@
       "delinks": "config/slus_003.39.delinks.txt",
       "symbols": "config/slus_003.39.symbols.txt",
       "relocs": "config/slus_003.39.relocs.txt",
+      "gp": "0x80056FF0",
       "sources": [
         "src/slus/slus_800119AC.c",
         "src/slus/slus_800125D0.c",
@@ -548,6 +549,7 @@
       "delinks": "config/atlus.delinks.txt",
       "symbols": "config/atlus.symbols.txt",
       "relocs": "config/atlus.relocs.txt",
+      "gp": "0x800A9EC8",
       "sources": [
         "src/exe/atlus/atlus_80081888.c",
         "src/exe/atlus/atlus_80081A00.c",
@@ -594,6 +596,7 @@
       "delinks": "config/open.delinks.txt",
       "symbols": "config/open.symbols.txt",
       "relocs": "config/open.relocs.txt",
+      "gp": "0x800B4154",
       "sources": [
         "src/exe/open/open_800898BC.c",
         "src/exe/open/open_800899E4.c",
