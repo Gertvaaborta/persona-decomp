@@ -37,7 +37,8 @@ typedef struct MATRIX {
 } MATRIX;
 
 typedef struct CasinoEntry {
-    /* 0x00 */ u_char unk_00[0x22];
+    /* 0x00 */ u_char unk_00[0x20];
+    /* 0x20 */ u_short unk_20;
     /* 0x22 */ u_char unk_22;
     /* 0x23 */ u_char unk_23;
 } CasinoEntry;
@@ -47,7 +48,40 @@ typedef struct CasinoGroup {
     /* 0x04 */ short unk_04;
     /* 0x06 */ short unk_06;
     /* 0x08 */ CasinoEntry *unk_08;
+    /* 0x0C */ int unk_0C;
 } CasinoGroup;
+
+typedef struct CasinoCardInfo {
+    /* 0x00 */ u_char unk_00[0x0C];
+    /* 0x0C */ u_short unk_0C;
+    /* 0x0E */ u_char unk_0E;
+    /* 0x10 */ short unk_10;
+} CasinoCardInfo;
+
+typedef struct CasinoCardData {
+    /* 0x00 */ short unk_00;
+    /* 0x02 */ short unk_02;
+    /* 0x04 */ short unk_04;
+    /* 0x06 */ short unk_06;
+    /* 0x08 */ u_short unk_08;
+    /* 0x0A */ u_short unk_0A;
+} CasinoCardData;
+
+typedef struct CasinoCardSet {
+    /* 0x00 */ CasinoCardInfo *unk_00;
+    /* 0x04 */ CasinoCardData *unk_04;
+    /* 0x08 */ short *unk_08;
+    /* 0x0C */ short *unk_0C;
+    /* 0x10 */ CasinoGroup *unk_10;
+} CasinoCardSet;
+
+typedef struct CasinoCardTables {
+    /* 0x00 */ CasinoCardInfo *unk_00;
+    /* 0x04 */ CasinoCardData *unk_04;
+    /* 0x08 */ short **unk_08;
+    /* 0x0C */ short **unk_0C;
+    /* 0x10 */ CasinoGroup *unk_10;
+} CasinoCardTables;
 
 typedef struct CasinoTransform {
     /* 0x00 */ SVECTOR rot;
@@ -233,5 +267,13 @@ void func_8002C650(void *arg0, int arg1);
 void func_8006B680(void);
 void func_8006B74C(short arg0, short arg1, u_char arg2);
 void func_8006B870(void);
+
+extern CasinoCardTables D_8009FEB8;
+
+void func_80083B10(u_char arg0, u_char arg1, short arg2, short arg3);
+void func_80083BE4(u_char arg0, short arg1);
+void func_8006B130(short arg0, short arg1, short arg2, short arg3, u_short arg4, u_short arg5,
+                   int arg6);
+void func_8006BE80(CasinoCardSet *arg0);
 
 #endif /* INCLUDE_CASINO_H */
