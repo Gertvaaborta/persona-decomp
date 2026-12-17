@@ -226,6 +226,7 @@ u_char func_80077568(short arg0);
 void func_80076FA8(u_char arg0);
 void func_8006B80C(short index);
 void func_8007D75C(int arg0, int arg1, int arg2);
+void func_8007B58C(u_short *arg0, u_char arg1);
 void func_8007B5FC(u_short *arg0, u_char arg1);
 void func_8007B650(u_short *arg0, u_char arg1);
 extern short D_8009E66C;
