@@ -59,6 +59,7 @@ void func_8008CCBC(void);
 
 void func_8006E998(void);
 u_long *func_80071168(u_long *arg0);
+void func_80071198(u_long *image, int arg1);
 void func_800767D8(u_int arg0);
 void func_80076D6C(void);
 void func_800770B4(void);
