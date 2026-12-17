@@ -76,6 +76,7 @@ func_80015470 kind:function(size=0x2F0) addr:0x80015470
 func_80015CE0 kind:function(size=0xAC) addr:0x80015CE0
 func_80016044 kind:function(size=0x110) addr:0x80016044
 D_80057050 kind:data(word[1]) addr:0x80057050
+func_8004184C kind:function(size=0x10) addr:0x8004184C
 func_8004185C kind:function(size=0x10) addr:0x8004185C
 D_80041C44 kind:data(byte[1]) addr:0x80041C44
 func_8001203C kind:function(size=0xCC) addr:0x8001203C

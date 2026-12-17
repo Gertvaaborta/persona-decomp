@@ -72,6 +72,7 @@ void func_80034888(int arg0);
 void func_80015470(void);
 void func_80015CE0(void);
 void func_80016044(void);
+int func_8004184C(void);
 void func_8004185C(int arg0);
 void func_80034D54(int *arg0);
 int func_80029080(int sectors, void *buf, int mode);
