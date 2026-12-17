@@ -86,7 +86,7 @@ src/dng/dng_800917BC.c:
 src/dng/dng_80091918.c:
     .text start:0x80091918 end:0x80091958
 src/dng/dng_80091DF4.c:
-    .text start:0x80091DF4 end:0x80091E2C
+    .text start:0x80091DF4 end:0x80091EA8
 src/dng/dng_80091EA8.c:
     .text start:0x80091EA8 end:0x80091F60
 src/dng/dng_80091F60.c:

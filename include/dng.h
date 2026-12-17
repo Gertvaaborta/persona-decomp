@@ -184,6 +184,7 @@ void func_8008ADE0(short *dst, u_char count);
 
 void func_80091D08(void);
 void func_80091DF4(void);
+void func_80091E2C(u_char arg0);
 void func_80091EFC(void);
 void func_800921B8(void);
 void func_800926EC(void);

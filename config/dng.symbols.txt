@@ -62,6 +62,7 @@ D_800A1B7C kind:data(word[1]) addr:0x800A1B7C
 func_8008ADE0 kind:function(size=0x38) addr:0x8008ADE0
 func_80091D08 kind:function(size=0xEC) addr:0x80091D08
 func_80091DF4 kind:function(size=0x38) addr:0x80091DF4
+func_80091E2C kind:function(size=0x7C) addr:0x80091E2C
 func_80091EFC kind:function(size=0x64) addr:0x80091EFC
 func_800921B8 kind:function(size=0x10C) addr:0x800921B8
 func_800926EC kind:function(size=0x90) addr:0x800926EC
