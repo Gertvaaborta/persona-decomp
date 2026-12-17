@@ -2,6 +2,7 @@
 #define INCLUDE_DNG_H
 
 #include "types.h"
+#include "name.h"
 
 extern u_char D_8009A938;
 extern short D_8009BABC;
@@ -229,5 +230,12 @@ void func_8009A734(void);
 short func_8009A800(short arg0);
 
 void func_80094048(u_short *src, u_short *dst, u_short count);
+
+extern u_int *D_800A1B88;
+extern u_char D_800A1BE8;
+
+void func_80076210(void);
+void func_80076504(void *arg0, u_char arg1, int arg2, int arg3, int arg4);
+void func_8002D250(RECT *rect, u_char arg1, u_char arg2, u_char arg3);
 
 #endif /* INCLUDE_DNG_H */

@@ -549,6 +549,7 @@ typedef struct DngPartySlot {
 /* Fixed non-linked work RAM used by ADV.BIN; all are compile-time constants. */
 #define D_80118000 0x80118000
 #define D_80118020 ((int *)0x80118020)
+#define D_80130000 ((u_char *)0x80130000)
 #define D_801F29BC ((u_char *)0x801F29BC)
 #define D_801F29C0 ((u_char *)0x801F29C0)
 #define D_801F29C4 (*(u_char *)0x801F29C4)

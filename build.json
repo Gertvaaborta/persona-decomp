@@ -344,6 +344,7 @@
       "small_data": "G0",
       "sources": [
         "src/dng/dng_80074730.c",
+        "src/dng/dng_80076210.c",
         "src/dng/dng_80079204.c",
         "src/dng/dng_80090A6C.c",
         "src/dng/dng_800917BC.c",
