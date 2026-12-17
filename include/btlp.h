@@ -100,7 +100,10 @@ typedef struct Unk6744C {
     /* 0x04 */ int unk_04;
     /* 0x08 */ u_char pad_08[6];
     /* 0x0E */ u_short unk_0E;
-    /* 0x10 */ u_char pad_10[0xDC];
+    /* 0x10 */ u_char pad_10[0x34];
+    /* 0x44 */ int unk_44;
+    /* 0x48 */ int unk_48;
+    /* 0x4C */ u_char pad_4C[0xA0];
 } Unk6744C;
 
 typedef struct Unk78EB4 {
