@@ -1,7 +1,7 @@
 .rodata start:0x80010000 end:0x80011220 kind:rodata align:4
 .text start:0x80011220 end:0x80041C98 kind:code align:4
 .data start:0x80041C98 end:0x80057800 kind:data align:4
-.bss start:0x8005ED74 end:0x8005FC84 kind:bss align:4
+.bss start:0x8005ED74 end:0x8005FE28 kind:bss align:4
 src/slus/slus_800119AC.c:
     .text start:0x800119AC end:0x800119B4
 src/slus/slus_800122A4.c:
@@ -9,7 +9,7 @@ src/slus/slus_800122A4.c:
 src/slus/slus_800125D0.c:
     .text start:0x800125D0 end:0x80012600
 src/slus/slus_80012748.c:
-    .text start:0x80012748 end:0x80012790
+    .text start:0x80012748 end:0x800128B4
 src/slus/slus_80012EA0.c:
     .text start:0x80012EA0 end:0x80012EF4
 src/slus/slus_80015AFC.c:

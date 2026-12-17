@@ -1,4 +1,35 @@
 from:0x800125E0 kind:jump to:0x80026864 module:slus
+from:0x8001275C kind:jump to:0x80029254 module:slus
+from:0x80012764 kind:jump to:0x80012748 add:0x30 module:slus
+from:0x80012778 kind:hi to:0x80057028 module:slus
+from:0x8001277C kind:lo to:0x80057028 module:slus
+from:0x800127A4 kind:jump to:0x80029254 module:slus
+from:0x800127AC kind:hi to:0x80057028 module:slus
+from:0x800127B0 kind:lo to:0x80057028 module:slus
+from:0x800127C0 kind:hi to:0x80012748 module:slus
+from:0x800127C4 kind:lo to:0x80012748 module:slus
+from:0x800127C8 kind:jump to:0x800265D0 module:slus
+from:0x800127D4 kind:hi to:0x8005FE20 module:slus
+from:0x800127D8 kind:lo to:0x8005FE20 module:slus
+from:0x800127DC kind:jump to:0x80026864 module:slus
+from:0x800127EC kind:jump to:0x80012790 add:0x78 module:slus
+from:0x80012800 kind:hi to:0x80057028 module:slus
+from:0x80012804 kind:lo to:0x80057028 module:slus
+from:0x8001282C kind:jump to:0x80012AD4 module:slus
+from:0x80012834 kind:hi to:0x80057028 module:slus
+from:0x80012838 kind:lo to:0x80057028 module:slus
+from:0x80012848 kind:hi to:0x80057044 module:slus
+from:0x8001284C kind:lo to:0x80057044 module:slus
+from:0x80012858 kind:hi to:0x80057044 module:slus
+from:0x8001285C kind:lo to:0x80057044 module:slus
+from:0x80012860 kind:hi to:0x80057044 module:slus
+from:0x80012864 kind:lo to:0x80057044 module:slus
+from:0x80012868 kind:hi to:0x8005702C module:slus
+from:0x8001286C kind:lo to:0x8005702C module:slus
+from:0x80012880 kind:jump to:0x800128F4 module:slus
+from:0x80012888 kind:jump to:0x80012818 add:0x8C module:slus
+from:0x8001289C kind:hi to:0x80057028 module:slus
+from:0x800128A0 kind:lo to:0x80057028 module:slus
 from:0x8001630C kind:hi to:0x80010258 module:slus
 from:0x80016310 kind:lo to:0x80010258 module:slus
 from:0x80016314 kind:jump to:0x80011C38 module:slus

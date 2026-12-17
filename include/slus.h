@@ -9,6 +9,11 @@ extern char str_80010258[];
 extern int D_80057048;
 extern int D_80057050;
 extern int D_80057028;
+extern volatile int D_8005702C;
+extern volatile int D_80057044;
+extern u_char D_8005FE20[];
+
+typedef void (*SlusCallback)(u_char arg0, void *arg1);
 
 typedef struct UintPair {
     /* 0x00 */ u_int lo;
@@ -28,13 +33,18 @@ double func_8001632C(double arg0, double arg1);
 double func_80017678(double arg0);
 double func_800176B0(double arg0, double arg1);
 int func_80026864(int arg0, int arg1, int arg2);
-void func_80012748(u_char arg0);
+void func_80012748(u_char arg0, void *arg1);
+void func_80012790(u_char arg0, void *arg1);
+void func_80012818(u_char arg0, void *arg1);
+void func_800128F4(void);
+void func_80012AD4(void);
 int func_80012EA0(int arg0, void *arg1, int arg2);
 int func_80016B00(UintPair arg0, UintPair arg1);
 int func_80017628(u_int arg0, u_int arg1, u_int arg2, u_int arg3);
 int func_80025650(int arg0);
 int func_80029188(int arg0, void *arg1);
-int func_80029254(int arg0);
+SlusCallback func_800265D0(SlusCallback arg0);
+SlusCallback func_80029254(SlusCallback arg0);
 void func_8001BF88(void);
 void func_8001BFD8(void);
 void func_8001CE48(void);
