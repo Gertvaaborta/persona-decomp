@@ -56,6 +56,7 @@ void func_800770B4(void);
 int func_800770EC(u_char arg0, u_char arg1);
 int func_80077124(u_char arg0, u_char arg1);
 
+void func_80078E48(DngUnk10 *arg0);
 void func_80078EB4(int arg0);
 void func_80078ED8(void);
 
