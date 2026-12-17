@@ -499,10 +499,13 @@
         "src/s2d/s2d_8007B5FC.c",
         "src/s2d/s2d_80082514.c",
         "src/s2d/s2d_8008D220.c",
+        "src/s2d/s2d_8008F6F8.c",
         "src/s2d/s2d_80082674.c",
+        "src/s2d/s2d_80083040.c",
         "src/s2d/s2d_80083118.c",
         "src/s2d/s2d_800834A4.c",
         "src/s2d/s2d_8009117C.c",
+        "src/s2d/s2d_80096014.c",
         "src/s2d/s2d_80096504.c",
         "src/s2d/s2d_8009B4C8.c",
         "src/s2d/s2d_8006A6CC.c",
@@ -515,7 +518,8 @@
         "src/s2d/s2d_80083740.c",
         "src/s2d/s2d_80084C14.c",
         "src/s2d/s2d_80084CFC.c",
-        "src/s2d/s2d_80085794.c"
+        "src/s2d/s2d_80085794.c",
+        "src/s2d/s2d_800886A0.c"
       ]
     },
     {

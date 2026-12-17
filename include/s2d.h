@@ -306,6 +306,7 @@ short func_80095B04(void);
 void func_800999C0(int arg0);
 void func_80099A10(void);
 u_char func_80082514(u_char arg0, u_char arg1);
+void func_80083040(void);
 int func_8008D220(void);
 int func_80082674(void);
 u_char func_800826CC(u_char arg0);
@@ -328,5 +329,13 @@ void func_80083740(short arg0);
 void func_80084C14(S2dCell *arg0, u_char *arg1, u_short arg2);
 void func_80084CFC(S2dCell *arg0, u_char *arg1, u_short arg2);
 void func_80085794(short arg0, u_short *arg1, u_short arg2, short arg3);
+void func_800886A0(short arg0, short arg1);
+void func_80088708(u_char *arg0, u_char *arg1, short arg2);
+extern int D_800B2C8C;
+extern int D_800B2C94;
+extern int D_800B2C98;
+int func_8008F6F8(int arg0);
+extern u_char *D_800B3B20;
+u_char func_80096014(short arg0, short arg1);
 
 #endif /* INCLUDE_S2D_H */
