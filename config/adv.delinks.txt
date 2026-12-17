@@ -166,7 +166,7 @@ src/adv/adv_800AC5EC.c:
 src/adv/adv_800AC620.c:
     .text start:0x800AC620 end:0x800AC658
 src/adv/adv_800AC7F0.c:
-    .text start:0x800AC7F0 end:0x800AC840
+    .text start:0x800AC6E4 end:0x800AC840
 src/adv/adv_800ACA1C.c:
     .text start:0x800ACA1C end:0x800ACA80
 src/adv/adv_800AF19C.c:
