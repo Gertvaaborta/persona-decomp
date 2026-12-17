@@ -1,3 +1,6 @@
+from:0x800832D0 kind:jump to:0x800832B4 add:0x30 module:end
+from:0x800832F8 kind:jump to:0x800832B4 add:0x5C module:end
+from:0x80083318 kind:jump to:0x800834D4 module:end
 from:0x80083338 kind:jump to:0x80083568 module:end
 from:0x80083358 kind:jump to:0x800835F8 module:end
 from:0x80082CBC kind:hi to:0x800ADF6C module:end

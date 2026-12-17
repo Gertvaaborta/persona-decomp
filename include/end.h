@@ -3,6 +3,7 @@
 
 #include "types.h"
 
+void func_800834D4(u_long *arg0, int arg1);
 void func_80083568(u_long *arg0, int arg1);
 void func_800835F8(void);
 
@@ -43,6 +44,7 @@ void func_800830B0(int arg0, u_char *arg1);
 void func_80083148(int arg0);
 void func_80083130(void);
 u_short func_800832A8(u_short *arg0);
+void func_800832B4(u_long *arg0, int arg1);
 void func_80083330(u_long *arg0, int arg1);
 void func_80083350(void);
 void func_8009588C(void);

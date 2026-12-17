@@ -11,7 +11,7 @@ src/exe/end/end_80083130.c:
 src/exe/end/end_80083148.c:
     .text start:0x80083148 end:0x80083180
 src/exe/end/end_800832A8.c:
-    .text start:0x800832A8 end:0x800832B4
+    .text start:0x800832A8 end:0x80083330
 src/exe/end/end_80083330.c:
     .text start:0x80083330 end:0x80083370
 src/exe/end/end_8009588C.c:
