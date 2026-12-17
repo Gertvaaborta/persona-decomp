@@ -64,3 +64,19 @@ void func_80082D30(u_char *arg0) {
     while (func_8008B918(0x1C0) == 0) {
     }
 }
+
+void func_80082D7C(short arg0, char *arg1, short arg2) {
+    short i;
+    short nibble;
+
+    for (i = 0; i < arg2; i++) {
+        nibble = arg0 % 16;
+        arg0 = arg0 / 16;
+        if (nibble < 10) {
+            *arg1 = nibble + 0x30;
+        } else {
+            *arg1 = nibble + 0x37;
+        }
+        arg1 = arg1 - 1;
+    }
+}

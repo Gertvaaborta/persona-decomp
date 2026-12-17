@@ -2,6 +2,7 @@ func_80082BC8 kind:function(size=0x7C) addr:0x80082BC8
 func_80082C44 kind:function(size=0x78) addr:0x80082C44
 func_80082CBC kind:function(size=0x74) addr:0x80082CBC
 func_80082D30 kind:function(size=0x4C) addr:0x80082D30
+func_80082D7C kind:function(size=0x74) addr:0x80082D7C
 func_80083004 kind:function(size=0xAC) addr:0x80083004
 func_800830B0 kind:function(size=0x58) addr:0x800830B0
 func_80083148 kind:function(size=0x38) addr:0x80083148

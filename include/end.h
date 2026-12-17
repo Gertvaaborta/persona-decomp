@@ -74,6 +74,7 @@ u_char *func_80082BC8(void);
 void func_80082C44(Unk80082CBC *arg0);
 void func_80082CBC(Unk80082CBC *arg0, short arg1, short arg2, short arg3, int arg4);
 void func_80082D30(u_char *arg0);
+void func_80082D7C(short arg0, char *arg1, short arg2);
 void func_80083004(u_char *arg0, int arg1, u_char *arg2);
 void func_800830B0(int arg0, u_char *arg1);
 void func_80083148(int arg0);
