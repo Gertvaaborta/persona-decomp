@@ -583,6 +583,10 @@ typedef struct DngPartySlot {
 #define D_800E1E58 (*(void **)0x800E1E58)
 #define D_800E224C ((void *)0x800E224C)
 
+/* Fixed RAM outside DNG.BIN's linked image. */
+#define D_80180020 ((int *)0x80180020)
+#define D_801F535C_S16 ((short *)0x801F535C)
+
 /* Fixed non-linked high-RAM bitmap table. NAME.BIN func_800681A8 builds
  * 0x801E001F + (id & 0xFFFF) * 32 with lui+ori (compile-time constant, not a
  * linker reloc). */

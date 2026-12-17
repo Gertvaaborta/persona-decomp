@@ -102,6 +102,10 @@ void func_800733AC(void);
 void func_8007715C(u_char arg0, int arg1);
 void func_800771AC(u_char arg0, int arg1);
 void func_80077354(u_short arg0);
+void func_800773A4(u_short arg0, u_short arg1, short arg2);
+void func_80077454(u_short arg0, u_short arg1, short arg2);
+void func_800774C0(void);
+void func_8007757C(void);
 void func_80077224(u_char arg0, u_char arg1);
 typedef struct DngSlot {
     /* 0x00 */ int unk_00;
