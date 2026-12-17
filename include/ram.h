@@ -451,6 +451,11 @@ struct AdvUnk60;
  * S2D func_80084578 addresses 0x8010AE4C with lui+ori. Callers index it as u_short[0x17F]. */
 #define D_8010AE4C ((u_short *)0x8010AE4C)
 
+/* Fixed non-linked S2D work buffers, addressed with lui+ori rather than linker relocs. */
+#define D_8010E180 ((u_short *)0x8010E180)
+#define D_8010F580 ((u_short *)0x8010F580)
+#define D_80110980 ((u_short *)0x80110980)
+
 /* Fixed non-linked 0x801F2584 byte table. ADV.BIN loads it with lui+ori, not a reloc. */
 
 /* Fixed non-linked 0x801F267C halfword table. ADV.BIN loads it with lui+ori, not a reloc. */

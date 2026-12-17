@@ -39,7 +39,8 @@ src/s2d/s2d_80068FD4.c:
 src/s2d/s2d_800692C8.c:
     .text start:0x800692C8 end:0x800692E0
 src/s2d/s2d_8006A6CC.c:
-    .text start:0x8006A6CC end:0x8006A72C
+    .rodata start:0x80065AF8 end:0x80065B18
+    .text start:0x8006A3E4 end:0x8006A72C
 src/s2d/s2d_8006B80C.c:
     .text start:0x8006B80C end:0x8006B860
 src/s2d/s2d_8006D368.c:
