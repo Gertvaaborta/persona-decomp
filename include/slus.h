@@ -8,9 +8,15 @@ extern int D_8004F6E0;
 extern char str_80010258[];
 extern int D_80057048;
 extern int D_80057050;
+extern u_char D_80057020[];
 extern volatile int D_80057028;
 extern volatile int D_8005702C;
+extern volatile int D_80057030;
+extern int D_80057034;
+extern volatile short D_80057038;
+extern u_char D_80057040[];
 extern volatile int D_80057044;
+extern int D_8005704C;
 
 typedef struct SlusUnk4 {
     /* 0x00 */ u_char unk_00[4];
@@ -19,6 +25,12 @@ typedef struct SlusUnk4 {
 extern SlusUnk4 D_8005FE20[];
 
 typedef void (*SlusCallback)(u_char arg0, void *arg1);
+
+typedef struct SlusCdFile {
+    /* 0x00 */ u_char pos[4];
+    /* 0x04 */ u_long size;
+    /* 0x08 */ u_char unk_08[16];
+} SlusCdFile;
 
 typedef struct UintPair {
     /* 0x00 */ u_int lo;
@@ -75,6 +87,16 @@ void func_8001BFD8(void);
 void func_8001CE48(void);
 void func_800121F0(int arg0, int sectors, void *buf);
 void func_800122A4(int size, void *buf);
+void func_800122FC(char *path, short arg1);
+void func_800123F0(char *path, short arg1);
+void func_80012528(int arg0);
+void func_80012684(u_char arg0, void *arg1);
+void func_80012B44(u_char arg0, void *arg1);
+void func_8001911C(u_char arg0, u_char arg1, u_char arg2);
+void func_800191B0(u_char arg0, u_char arg1, u_char arg2);
+short func_8001EF18(short arg0);
+SlusCallback func_800265E8(SlusCallback arg0);
+int func_80026B38(u_char *arg0);
 void func_8001DFC8(void);
 int func_8001EBC8(void);
 void func_80021844(void);

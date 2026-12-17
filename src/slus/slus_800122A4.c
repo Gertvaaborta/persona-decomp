@@ -79,3 +79,42 @@ void func_800122A4(int size, void *buf) {
     while (func_80029080(sectors, buf, 0x80) == 0) {
     }
 }
+
+void func_800122FC(char *path, short arg1) {
+    SlusCdFile file;
+    u_char mode;
+
+    while (D_80057028 != -1) {
+    }
+    D_80057038 = arg1;
+    D_80057028 = 0;
+    func_80012C8C(&file, path);
+    D_80057034 = (file.size + 0x7FF) / 0x800;
+    mode = 0x80;
+    while (func_80026864(14, &mode, 0) == 0) {
+    }
+    func_800265E8(func_80012684);
+    while (func_80026864(6, &file, 0) == 0) {
+    }
+    while (D_80057028 != -1) {
+    }
+    func_8001EF18(1);
+}
+
+void func_800123F0(char *path, short arg1) {
+    SlusCdFile file;
+    u_char mode;
+
+    while (D_80057028 != -1) {
+    }
+    D_80057038 = arg1;
+    D_80057028 = 0;
+    func_80012C8C(&file, path);
+    D_80057034 = (file.size + 0x7FF) / 0x800;
+    mode = 0x80;
+    while (func_80026864(14, &mode, 0) == 0) {
+    }
+    func_800265E8(func_80012684);
+    while (func_80026864(6, &file, 0) == 0) {
+    }
+}
