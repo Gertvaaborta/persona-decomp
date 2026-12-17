@@ -2,6 +2,7 @@
 #define INCLUDE_CASINO_H
 
 #include "types.h"
+#include "name.h"
 
 extern int D_800AC4EC;
 
@@ -112,6 +113,17 @@ void func_80095158(void);
 void func_80095160(CasinoUnk28 *arg0);
 int func_80092BD0(u_char arg0, int *arg1);
 void func_8006ACE4(short arg0, short arg1, u_short *arg2);
+typedef struct CasinoRectQueue {
+    /* 0x00 */ RECT *volatile rects;
+    /* 0x04 */ u_long **data;
+    /* 0x08 */ short count;
+} CasinoRectQueue;
+
+extern CasinoRectQueue D_800AAD80;
+extern u_long *D_800A9920;
+void func_8006B9C8(u_long *arg0, short arg1, short arg2, short arg3, short arg4);
+void func_8006BA64(u_long *arg0, RECT *arg1);
+void func_8006BAEC(void);
 void func_8006BBA0(CasinoGroup *arg0, short arg1, short arg2, u_char arg3);
 void func_8006C16C(CasinoTransform *arg0);
 void func_80092488(void);
