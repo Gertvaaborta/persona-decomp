@@ -70,6 +70,7 @@ extern u_short *D_800B1750;
 
 extern u_short D_800A9C82;
 extern u_char D_800AA934;
+extern u_char D_800B5C78;
 extern u_short D_800B1248;
 extern u_char D_800B1CA0;
 
@@ -80,6 +81,7 @@ void func_800685B4(void);
 void func_800685BC(void);
 void func_800685C4(void);
 void func_800685CC(void);
+void func_800685D4(u_char *arg0);
 void func_80068670(int *arg0);
 void func_80068698(void);
 void func_8007F074(u_char *arg0);

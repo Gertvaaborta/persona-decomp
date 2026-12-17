@@ -1,3 +1,5 @@
+from:0x8006864C kind:hi to:0x800B5C78 module:casino
+from:0x80068650 kind:lo to:0x800B5C78 module:casino
 from:0x80068684 kind:hi to:0x800AA934 module:casino
 from:0x80068688 kind:lo to:0x800AA934 module:casino
 from:0x800686CC kind:jump to:0x800697D0 module:casino
