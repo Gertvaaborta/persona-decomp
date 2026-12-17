@@ -1,3 +1,6 @@
+from:0x80081904 kind:jump to:0x800818E8 add:0x30 module:movie
+from:0x8008192C kind:jump to:0x800818E8 add:0x5C module:movie
+from:0x8008194C kind:jump to:0x80081B08 module:movie
 from:0x8008196C kind:jump to:0x80081B9C module:movie
 from:0x80080E44 kind:jump to:0x80081764 module:movie
 from:0x80080E4C kind:jump to:0x80082A90 module:movie

@@ -51,7 +51,9 @@ void func_800816F0(short arg0, char *arg1, short arg2);
 void func_80081764(void);
 void func_8008177C(int arg0);
 u_short func_800818DC(u_short *arg0);
+void func_800818E8(u_long *arg0, int arg1);
 void func_80081964(u_long *arg0, int arg1);
+void func_80081B08(u_long *arg0, int arg1);
 void func_80081B9C(u_long *arg0, int arg1);
 
 #endif /* INCLUDE_MOVIE_H */
