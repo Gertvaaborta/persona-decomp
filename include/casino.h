@@ -54,6 +54,12 @@ typedef struct CasinoTransform {
     /* 0x18 */ VECTOR scale;
 } CasinoTransform;
 
+typedef struct CasinoUnk28 {
+    /* 0x00 */ u_char pad_00[2];
+    /* 0x02 */ short unk_02;
+    /* 0x04 */ u_char pad_04[0x24];
+} CasinoUnk28;
+
 void func_8002A258(MATRIX *arg0, VECTOR *arg1);
 void func_8002A288(MATRIX *arg0, VECTOR *arg1);
 void func_8002A3B8(MATRIX *arg0);
@@ -101,6 +107,7 @@ int func_8008394C(u_char *arg0);
 void func_8008A81C(void);
 void func_8008ED44(void);
 void func_80095158(void);
+void func_80095160(CasinoUnk28 *arg0);
 int func_80092BD0(u_char arg0, int *arg1);
 void func_8006ACE4(short arg0, short arg1, u_short *arg2);
 void func_8006BBA0(CasinoGroup *arg0, short arg1, short arg2, u_char arg3);

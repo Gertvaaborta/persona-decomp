@@ -114,6 +114,10 @@ from:0x800914F0 kind:hi to:0x800B1DFC module:casino
 from:0x800914F4 kind:lo to:0x800B1DFC module:casino
 from:0x800914F8 kind:hi to:0x800B1DFE module:casino
 from:0x800914FC kind:lo to:0x800B1DFE module:casino
+from:0x8009516C kind:jump to:0x8004184C module:slus
+from:0x800951B4 kind:jump to:0x80095160 add:0x78 module:casino
+from:0x800951BC kind:jump to:0x80095160 add:0x68 module:casino
+from:0x800951CC kind:jump to:0x80095160 add:0x7C module:casino
 from:0x800752FC kind:hi to:0x800AAC78 module:casino
 from:0x80075300 kind:lo to:0x800AAC78 module:casino
 from:0x80075318 kind:hi to:0x80097B00 module:casino
