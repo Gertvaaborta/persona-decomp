@@ -507,6 +507,18 @@ typedef struct DngPartySlot {
  * half unsigned so CC1PSX emits ori rather than a sign-adjusted addiu. */
 #define D_800EB380 ((u_char *)(0x800E0000 | 0xB380))
 
+/* Fixed non-linked high-RAM values used by S2D.BIN. The OR form keeps
+ * 0x801D8000 an unadjusted lui+ori constant. */
+#define D_801D8000 (0x801D0000 | 0x8000)
+#define D_801D8020 (*(int *)0x801D8020)
+#define D_801D8024 (*(int *)0x801D8024)
+#define D_801D8028 (*(int *)0x801D8028)
+#define D_801D802C (*(int *)0x801D802C)
+#define D_801D8064 (*(int *)0x801D8064)
+#define D_801F535E (*(short *)0x801F535E)
+#define D_801F5392 (*(short *)0x801F5392)
+#define D_801F5394 (*(short *)0x801F5394)
+
 /* Fixed non-linked high-RAM table. ADV.BIN loads 0x801F267C with lui+ori
  * (compile-time constant, not a HI/LO reloc). func_8008FF24 scans 0x17F halfwords. */
 #define D_801F267C ((u_short *)0x801F267C)
