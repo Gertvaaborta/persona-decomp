@@ -218,6 +218,8 @@ void func_8007D248(void);
 void func_8007D270(void);
 int func_8007D45C(void);
 void func_8007B360(u_short *arg0, u_char arg1);
+void func_8007B398(u_short *arg0, short arg1, short arg2, short arg3);
+void func_8007B58C(u_short *arg0, u_char arg1);
 u_char *func_8007D9A0(u_char *dst, u_char *src);
 int func_80080F28(u_char arg0, u_char arg1);
 u_char func_80077568(short arg0);
