@@ -279,6 +279,7 @@ void func_8009D6F0(int arg0);
 void func_8009D724(void);
 void func_80082374(void);
 void func_80082460(void);
+void func_80082498(u_char arg0);
 void func_80082824(void);
 void func_80082D5C(void);
 void func_800846C4(u_short *src, u_short *dst, u_short count);
