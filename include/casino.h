@@ -95,6 +95,7 @@ void func_80069850(void);
 void func_80069B04(void);
 void func_8007184C(int arg0, u_char *arg1, int arg2);
 void func_80073340(void);
+int func_80073BDC(u_char *arg0);
 void func_80073D38(u_char *arg0);
 void func_800752FC(void);
 void func_80078C4C(void);
