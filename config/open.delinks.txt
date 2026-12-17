@@ -10,7 +10,7 @@ src/exe/open/open_80089A44.c:
 src/exe/open/open_80089AC8.c:
     .text start:0x80089AC8 end:0x80089B00
 src/exe/open/open_80089B20.c:
-    .text start:0x80089B20 end:0x80089B58
+    .text start:0x80089B20 end:0x80089C80
 src/exe/open/open_80089C80.c:
     .text start:0x80089C80 end:0x80089C8C
 src/exe/open/open_8009A338.c:
