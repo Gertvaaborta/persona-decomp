@@ -4,6 +4,9 @@
 #include "types.h"
 
 extern u_char D_8009A938;
+extern short D_8009BABC;
+extern short D_8009BABE;
+extern u_int D_8009C4C0;
 
 void func_80074730(void);
 typedef struct DngUnk10 {
@@ -28,6 +31,8 @@ typedef struct DngUnk44 {
 
 void func_800771FC(u_char arg0, u_char arg1);
 void func_80078B28(DngUnk10 *arg0, int arg1, int arg2, int arg3, int arg4);
+int func_80078B48(DngUnk10 *arg0);
+void func_80076F30(void *arg0, u_char arg1, u_short arg2, short arg3, u_short arg4);
 typedef struct DngPair8 {
     /* 0x00 */ u_char unk_00;
     /* 0x01 */ u_char unk_01;
@@ -39,7 +44,10 @@ typedef struct DngPair8 {
 extern u_char *D_800A1B7C;
 extern u_int D_8009AF58[];
 extern u_char D_800A10E0;
+extern u_char D_800A10F0;
+extern u_char D_800A1114;
 extern u_int D_800A10E4;
+extern DngUnk10 *D_800A1128;
 extern short D_8009CF48;
 extern short D_8009CF4A;
 extern short D_8009CF4C;
@@ -170,7 +178,26 @@ void func_8008D1A8(int arg0, int arg1, int arg2);
 int func_80091EA8(u_char arg0, u_char arg1);
 u_char func_80092008(void);
 u_char func_80092060(u_char arg0);
+void func_8007A390(void);
+void func_8007A400(void);
+void func_8007A4F0(void);
+void func_8007A59C(void);
 void func_8007A670(void);
+void func_8007A6D0(void);
+void func_8007ADD4(void);
+void func_8007B430(void);
+void func_8007BA70(void);
+void func_8007BC48(void);
+void func_8007C15C(void);
+void func_8007C7D0(void);
+void func_800870F4(void);
+void func_80087BD4(void);
+void func_80089218(short arg0);
+void func_8008B90C(void);
+void func_8008CAA0(void);
+int func_800940E8(u_char arg0);
+int func_80094164(u_char arg0);
+void func_800943B8(short arg0);
 void func_8007D168(void);
 void func_80086A74(void);
 void func_800880EC(int arg0, int arg1);

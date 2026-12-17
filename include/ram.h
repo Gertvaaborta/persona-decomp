@@ -286,6 +286,12 @@ struct AdvUnk44;
  * not a %hi/%lo symbol reloc. */
 #define D_800EB34C ((u_char *)0x800EB34C)
 
+/* Fixed non-linked u_short buffers outside DNG.BIN. func_8007A400 materializes
+ * them with lui+ori, so the OR form keeps CC1PSX from sign-adjusting the low half. */
+#define D_800EE180 ((u_short *)(0x800E0000 | 0xE180))
+#define D_800EF580 ((u_short *)(0x800E0000 | 0xF580))
+#define D_800F0980 ((u_short *)(0x800F0000 | 0x0980))
+
 /* Fixed non-linked high-RAM byte. S2D.BIN loads 0x801F5350 with lui+lbu. */
 
 /* Fixed non-linked file-load buffer. S2D.BIN passes 0x80122000 with lui+ori. */
