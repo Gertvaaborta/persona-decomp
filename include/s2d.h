@@ -92,6 +92,8 @@ typedef struct S2dUnk1DAC {
 } S2dUnk1DAC;
 
 extern u_short D_800BAB48[];
+extern u_short D_800A9DB4[8][16];
+extern u_char D_800A9EB4[];
 
 void func_800678B4(u_short arg0);
 void func_80068A80(u_char *arg0, u_short *arg1, int arg2, int arg3, u_short arg4);
@@ -262,10 +264,12 @@ void func_8009B860(void);
 int func_8009D00C(u_short *arg0);
 void func_80084BE4(u_char *arg0, u_char arg1);
 int func_80099DE8(u_char *arg0);
+void func_80099E18(void *arg0, short arg1, short arg2, short arg3, short arg4);
 void func_8009AFB4(int arg0, int arg1);
 void func_8009B588(void);
 void func_8009B5B4(void);
 void func_8009CA10(void);
+void func_8009CF74(void);
 void func_8009CFDC(u_short arg0);
 void func_800849E8(void);
 void func_8008B114(void);
