@@ -56,7 +56,9 @@ extern int D_80178028;
 typedef struct Unk6744C {
     /* 0x00 */ int unk_00;
     /* 0x04 */ int unk_04;
-    /* 0x08 */ u_char pad_08[0xE4];
+    /* 0x08 */ u_char pad_08[6];
+    /* 0x0E */ u_short unk_0E;
+    /* 0x10 */ u_char pad_10[0xDC];
 } Unk6744C;
 
 typedef struct Unk78EB4 {
@@ -331,8 +333,11 @@ void func_8007DD98(void);
 int func_8009658C(void);
 int func_800676D0(void);
 void func_800676D8(int arg0);
+int func_800676E0(int arg0);
+int func_800677A0(int arg0);
 void func_80067864(int arg0);
 void func_8006786C(int arg0, int arg1);
+void func_80067874(int arg0);
 void func_80067968(void);
 void func_80069228(void);
 void func_80069248(void);
@@ -600,6 +605,8 @@ void func_800C0FD8(void);
 void func_800C26C0(void *arg0);
 
 extern short D_800C794C;
+extern int D_800C7994;
+extern u_short D_800C7998[];
 void func_800ABBC4(void);
 void func_800ABC30(void);
 void func_800ABC9C(void);
