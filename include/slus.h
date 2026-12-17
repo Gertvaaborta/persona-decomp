@@ -11,7 +11,12 @@ extern int D_80057050;
 extern volatile int D_80057028;
 extern volatile int D_8005702C;
 extern volatile int D_80057044;
-extern u_char D_8005FE20[];
+
+typedef struct SlusUnk4 {
+    /* 0x00 */ u_char unk_00[4];
+} SlusUnk4;
+
+extern SlusUnk4 D_8005FE20[];
 
 typedef void (*SlusCallback)(u_char arg0, void *arg1);
 
@@ -35,6 +40,10 @@ void func_8001BE58(short arg0);
 void func_8001D75C(short arg0, short arg1, short arg2);
 
 void func_800119AC(void);
+void func_80011EFC(char *path, void *dest);
+void func_80011F9C(char *path, void *dest);
+void func_8001203C(u_char *arg0, int arg1, void *arg2);
+void func_80012108(u_char *arg0, int arg1, void *arg2, SlusUnk4 *arg3);
 void func_800125D0(void);
 int func_80015AFC(u_short *arg0);
 void func_80016304(void);

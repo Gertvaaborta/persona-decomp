@@ -5,7 +5,7 @@
 src/slus/slus_800119AC.c:
     .text start:0x800119AC end:0x800119B4
 src/slus/slus_800122A4.c:
-    .text start:0x800121F0 end:0x800122FC
+    .text start:0x80011EFC end:0x800122FC
 src/slus/slus_800125D0.c:
     .text start:0x800125D0 end:0x80012600
 src/slus/slus_80012748.c:
