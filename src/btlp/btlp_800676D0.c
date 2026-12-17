@@ -6,7 +6,7 @@ int func_800676D0(void) {
     return 0;
 }
 
-void func_800676D8(int arg0) {
+void func_800676D8(void *arg0) {
 }
 
 int func_800676E0(int arg0) {

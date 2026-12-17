@@ -4,6 +4,7 @@ func_80067414 kind:function(size=0x8) addr:0x80067414
 func_8006741C kind:function(size=0x30) addr:0x8006741C
 func_80067480 kind:function(size=0x108) addr:0x80067480
 func_80067588 kind:function(size=0x8) addr:0x80067588
+func_80067590 kind:function(size=0x140) addr:0x80067590
 func_800676D0 kind:function(size=0x8) addr:0x800676D0
 func_800676D8 kind:function(size=0x8) addr:0x800676D8
 func_800676E0 kind:function(size=0xC0) addr:0x800676E0
@@ -63,6 +64,8 @@ func_8006DBD0 kind:function(size=0x8) addr:0x8006DBD0
 func_80078FF8 kind:function(size=0x8) addr:0x80078FF8
 func_8006A83C kind:function(size=0x10) addr:0x8006A83C
 func_80078258 kind:function(size=0x10) addr:0x80078258
+func_8007B7F8 kind:function(size=0x184) addr:0x8007B7F8
+func_8007B97C kind:function(size=0x124) addr:0x8007B97C
 func_8007BAA0 kind:function(size=0x10) addr:0x8007BAA0
 func_8007BAB0 kind:function(size=0x10) addr:0x8007BAB0
 func_8007BAC0 kind:function(size=0x10) addr:0x8007BAC0
@@ -80,9 +83,11 @@ func_8007F220 kind:function(size=0x10) addr:0x8007F220
 func_8007F230 kind:function(size=0x10) addr:0x8007F230
 func_8007FAD8 kind:function(size=0x10) addr:0x8007FAD8
 D_800CEBA0 kind:data(word[1]) addr:0x800CEBA0
+func_800772F0 kind:function(size=0x1C8) addr:0x800772F0
 func_800774B8 kind:function(size=0x14) addr:0x800774B8
 func_800774CC kind:function(size=0x14) addr:0x800774CC
 func_8007761C kind:function(size=0x14) addr:0x8007761C
+func_80077FA0 kind:function(size=0x278) addr:0x80077FA0
 func_80078244 kind:function(size=0x14) addr:0x80078244
 func_800807D8 kind:function(size=0x14) addr:0x800807D8
 D_800CD8A0 kind:data(word[1]) addr:0x800CD8A0
@@ -158,6 +163,7 @@ func_800C1894 kind:function(size=0x20) addr:0x800C1894
 func_800C0FD8 kind:function(size=0x74) addr:0x800C0FD8
 func_800C26C0 kind:function(size=0x28C) addr:0x800C26C0
 D_800C7848 kind:data(byte[256]) addr:0x800C7848
+D_800C7948 kind:data(word[1]) addr:0x800C7948
 D_800C794C kind:data(short[1]) addr:0x800C794C
 D_800C794E kind:data(short[1]) addr:0x800C794E
 D_800C7954 kind:data(word[16]) addr:0x800C7954
