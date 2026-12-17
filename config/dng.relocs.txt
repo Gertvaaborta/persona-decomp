@@ -58,6 +58,17 @@ from:0x8007B784 kind:jump to:0x8008D1A8 module:dng
 from:0x8008B0AC kind:jump to:0x8008B07C add:0x3C module:dng
 from:0x8008B100 kind:jump to:0x8008B0D0 add:0x3C module:dng
 from:0x80092020 kind:jump to:0x80092060 module:dng
+from:0x80092A34 kind:jump to:0x80076DA4 module:dng
+from:0x80092A3C kind:jump to:0x80076DA4 module:dng
+from:0x80092A44 kind:jump to:0x80076DA4 module:dng
+from:0x80092A4C kind:jump to:0x80076DA4 module:dng
+from:0x80092A54 kind:jump to:0x80076DA4 module:dng
+from:0x80092A5C kind:jump to:0x80076DA4 module:dng
+from:0x80092A64 kind:jump to:0x80076DA4 module:dng
+from:0x80092A6C kind:jump to:0x80076DA4 module:dng
+from:0x80092A74 kind:jump to:0x80076DA4 module:dng
+from:0x80092A7C kind:jump to:0x80076DA4 module:dng
+from:0x80092A84 kind:jump to:0x80076DA4 module:dng
 from:0x80092AAC kind:jump to:0x80092AF8 module:dng
 from:0x80092AB8 kind:jump to:0x80092AF8 module:dng
 from:0x80092AC4 kind:jump to:0x80092AF8 module:dng
