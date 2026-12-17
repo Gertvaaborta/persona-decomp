@@ -32,3 +32,37 @@ int func_80067B30(u_char *arg0) {
     }
     return count;
 }
+
+void func_80067B60(BtlpPartList *arg0, u_int *arg1, int arg2, int arg3) {
+    int i;
+    int count;
+    int depth;
+    u_int ir0;
+    u_int flags;
+    BtlpPart70 *part;
+    BtlpPrim28 *prim;
+
+    count = arg0->count;
+    part = arg0->parts;
+    for (i = 0; i < count; i++) {
+        prim = &part->prims[arg3];
+        depth = func_8002A7C8(&part->verts[0], &part->verts[1], &part->verts[2], &part->verts[3],
+                              &prim->xy0, &prim->xy1, &prim->xy2, &prim->xy3, &ir0, &flags);
+        func_8002C59C(arg1 + (depth >> (14 - arg2)), &prim->tag);
+        part++;
+    }
+}
+
+void func_80067C48(VECTOR *arg0, SVECTOR *arg1, VECTOR *arg2, void *arg3, u_int *arg4, int arg5,
+                   int arg6) {
+    MATRIX mat;
+
+    func_80029ED4();
+    func_8002A9A8(arg1, &mat);
+    func_8002A258(&mat, arg0);
+    func_8002A288(&mat, arg2);
+    func_8002A3B8(&mat);
+    func_8002A3E8(&mat);
+    func_8002AC38(arg3, arg4, arg5, arg6, 0, 0, 0, 0);
+    func_80029F74();
+}

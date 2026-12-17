@@ -3,6 +3,48 @@
 
 #include "types.h"
 
+typedef struct SVECTOR {
+    /* 0x00 */ short vx;
+    /* 0x02 */ short vy;
+    /* 0x04 */ short vz;
+    /* 0x06 */ short pad;
+} SVECTOR;
+
+typedef struct VECTOR {
+    /* 0x00 */ long vx;
+    /* 0x04 */ long vy;
+    /* 0x08 */ long vz;
+    /* 0x0C */ long pad;
+} VECTOR;
+
+typedef struct MATRIX {
+    /* 0x00 */ short m[3][3];
+    /* 0x14 */ long t[3];
+} MATRIX;
+
+typedef struct BtlpPrim28 {
+    /* 0x00 */ u_int tag;
+    /* 0x04 */ u_char pad_04[4];
+    /* 0x08 */ u_int xy0;
+    /* 0x0C */ u_char pad_0C[4];
+    /* 0x10 */ u_int xy1;
+    /* 0x14 */ u_char pad_14[4];
+    /* 0x18 */ u_int xy2;
+    /* 0x1C */ u_char pad_1C[4];
+    /* 0x20 */ u_int xy3;
+    /* 0x24 */ u_char pad_24[4];
+} BtlpPrim28;
+
+typedef struct BtlpPart70 {
+    /* 0x00 */ BtlpPrim28 prims[2];
+    /* 0x50 */ SVECTOR verts[4];
+} BtlpPart70;
+
+typedef struct BtlpPartList {
+    /* 0x00 */ int count;
+    /* 0x04 */ BtlpPart70 parts[1];
+} BtlpPartList;
+
 typedef struct BtlpUnk8 {
     /* 0x00 */ void *unk_00;
     /* 0x04 */ u_char unk_04;
@@ -323,6 +365,19 @@ extern BtlpSignedByteEC D_8005ED81[];
 extern BtlpWordEC D_8005ED9C[];
 extern BtlpByteEC D_8005EDF0[];
 
+void func_80029ED4(void);
+void func_80029F74(void);
+void func_8002A258(MATRIX *arg0, VECTOR *arg1);
+void func_8002A288(MATRIX *arg0, VECTOR *arg1);
+void func_8002A3B8(MATRIX *arg0);
+void func_8002A3E8(MATRIX *arg0);
+int func_8002A7C8(SVECTOR *arg0, SVECTOR *arg1, SVECTOR *arg2, SVECTOR *arg3, u_int *arg4,
+                  u_int *arg5, u_int *arg6, u_int *arg7, u_int *arg8, u_int *arg9);
+void func_8002A9A8(SVECTOR *arg0, MATRIX *arg1);
+void func_8002AC38(void *arg0, u_int *arg1, int arg2, int arg3, int arg4, int arg5, int arg6,
+                   int arg7);
+void func_8002C59C(u_int *arg0, u_int *arg1);
+
 void func_80067414(void);
 void func_8006741C(int arg0);
 void func_8006744C(int arg0, int arg1, int arg2);
@@ -342,6 +397,9 @@ void func_80067968(void);
 void func_80069228(void);
 void func_80069248(void);
 int func_80067B30(u_char *arg0);
+void func_80067B60(BtlpPartList *arg0, u_int *arg1, int arg2, int arg3);
+void func_80067C48(VECTOR *arg0, SVECTOR *arg1, VECTOR *arg2, void *arg3, u_int *arg4, int arg5,
+                   int arg6);
 int func_80068928(void);
 void func_80068BB0(short arg0);
 void func_800745F8(int arg0);
