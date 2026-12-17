@@ -14,6 +14,24 @@ struct AdvUnk60;
 struct AdvEntry44;
 struct AdvEntry60;
 
+typedef struct AdvUnk60 {
+    /* 0x00 */ u_char pad_00[0x20];
+    /* 0x20 */ u_short unk_20;
+    /* 0x22 */ u_short unk_22;
+    /* 0x24 */ u_short unk_24;
+    /* 0x26 */ u_short unk_26;
+    /* 0x28 */ u_short unk_28;
+    /* 0x2A */ u_short unk_2A;
+    /* 0x2C */ u_short unk_2C;
+    /* 0x2E */ u_char pad_2E[0x10];
+    /* 0x3E */ u_char unk_3E;
+    /* 0x3F */ u_char pad_3F[0x0A];
+    /* 0x49 */ u_char unk_49;
+    /* 0x4A */ u_char pad_4A[0x0E];
+    /* 0x58 */ u_char unk_58[3];
+    /* 0x5B */ u_char pad_5B[5];
+} AdvUnk60;
+
 typedef struct RamUnk44 {
     /* 0x00 */ int unk_00;
     /* 0x04 */ int unk_04;

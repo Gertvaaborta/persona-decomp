@@ -238,6 +238,7 @@ extern int D_8009F070;
 extern u_char D_800BA178;
 extern u_char D_800BA1E8;
 extern S2dUnk10 *D_800BA1F4;
+extern u_char D_800BA228;
 
 void func_8006A3E4(void);
 void func_8006A454(void);
@@ -315,7 +316,9 @@ void func_80082374(void);
 void func_80082460(void);
 void func_80082498(u_char arg0);
 void func_80082824(void);
+int func_80082CA8(u_char arg0, u_char arg1, u_short arg2, u_short arg3);
 void func_80082D5C(void);
+void func_80082DEC(u_char arg0, u_char arg1);
 void func_800846C4(u_short *src, u_short *dst, u_short count);
 void func_8008AEC0(void);
 void func_8009093C(void);

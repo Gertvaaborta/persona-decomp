@@ -121,13 +121,6 @@ short func_80067C64(u_int arg0, u_char *arg1, u_short arg2);
 void func_800692D0(u_char *arg0, u_short *arg1, u_short arg2, u_short arg3);
 void func_80069310(u_short *dst, u_short value, u_short width, u_short height, u_short stride);
 extern u_char D_800BDA78[];
-typedef struct AdvUnk60 {
-    /* 0x00 */ u_char pad_00[0x49];
-    /* 0x49 */ u_char unk_49;
-    /* 0x4A */ u_char pad_4A[0x0E];
-    /* 0x58 */ u_char unk_58[3];
-    /* 0x5B */ u_char pad_5B[5];
-} AdvUnk60;
 
 extern AdvUnk44 D_8004B6D4[];
 
