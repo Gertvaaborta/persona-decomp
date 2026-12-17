@@ -306,6 +306,11 @@ typedef struct {
     /* 0x01 */ u_char pad_01[0xEB];
 } BtlpSignedByteEC;
 
+typedef struct {
+    /* 0x00 */ u_int unk_00;
+    /* 0x04 */ u_char pad_04[0xE8];
+} BtlpWordEC;
+
 extern BtlpRec26 D_800EB298[];
 extern BtlpRec48 D_800EB358[];
 extern short D_800EB278;
@@ -313,6 +318,8 @@ extern int D_800CD5C8;
 extern BtlpByteEC D_8005ED76[];
 extern BtlpByteEC D_8005ED77[];
 extern BtlpSignedByteEC D_8005ED81[];
+extern BtlpWordEC D_8005ED9C[];
+extern BtlpByteEC D_8005EDF0[];
 
 void func_80067414(void);
 void func_8006741C(int arg0);
@@ -638,6 +645,10 @@ void func_8007F1E8(void);
 void func_800C5F68(BtlpNode *arg0, u_char arg1);
 void func_800C5F9C(BtlpNode *arg0, u_char arg1);
 void func_800C5FD0(BtlpNode *arg0, int arg1, int arg2, int arg3);
+int func_800C6004(int arg0);
+int func_800C60AC(int arg0);
+int func_800C6144(int arg0);
+int func_800C61E4(int arg0);
 void func_8006A84C(void);
 int func_8006B000(u_char arg0);
 int func_8006B03C(void);
