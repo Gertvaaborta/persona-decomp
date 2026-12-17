@@ -1,11 +1,13 @@
 .rodata start:0x80080000 end:0x80080EB4 kind:rodata align:4
 .text start:0x80080EB4 end:0x8009A258 kind:code align:4
-.data start:0x8009A258 end:0x800AE000 kind:data align:4
+.data start:0x8009A258 end:0x800ADEE0 kind:data align:4
+.sdata start:0x800ADEE0 end:0x800ADEE8 kind:data align:4
+.sbss start:0x800ADEE8 end:0x800AE000 kind:bss align:4
 .bss start:0x800D5F6C end:0x800FDF70 kind:bss align:4
 src/exe/end/end_80082CBC.c:
     .text start:0x80082CBC end:0x80082D7C
 src/exe/end/end_800830B0.c:
-    .text start:0x800830B0 end:0x80083108
+    .text start:0x80083004 end:0x80083108
 src/exe/end/end_80083130.c:
     .text start:0x80083130 end:0x80083138
 src/exe/end/end_80083148.c:

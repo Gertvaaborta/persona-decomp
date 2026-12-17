@@ -47,18 +47,21 @@ extern EndBlock64 D_8009AC58;
 extern EndBlock64 D_8009AC98;
 extern u_long D_8009ACD8;
 extern EndBlock128 D_8009ACDC;
+extern volatile int D_800ADF18;
 extern u_char D_800ADF6C[];
 extern u_char D_800D5F6C[];
 extern u_char D_800FDF6C[];
 
 int func_80088DDC(int arg0, u_char *arg1, u_char *arg2);
 int func_8008B72C(int arg0, u_char *arg1, int arg2);
+int func_8008B834(int arg0, int arg1);
 int func_8008B918(int arg0);
 void func_8008CBB8(void);
 void func_800833D8(int arg0);
 
 void func_80082CBC(Unk80082CBC *arg0, short arg1, short arg2, short arg3, int arg4);
 void func_80082D30(u_char *arg0);
+void func_80083004(u_char *arg0, int arg1, u_char *arg2);
 void func_800830B0(int arg0, u_char *arg1);
 void func_80083148(int arg0);
 void func_80083130(void);

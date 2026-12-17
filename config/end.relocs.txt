@@ -11,6 +11,11 @@ from:0x80082CD4 kind:hi to:0x800FDF6C module:end
 from:0x80082CD8 kind:lo to:0x800FDF6C module:end
 from:0x80082D48 kind:jump to:0x80088DDC module:end
 from:0x80082D58 kind:jump to:0x8008B918 module:end
+from:0x80083020 kind:gprel to:0x800ADF18 module:end
+from:0x80083038 kind:gprel to:0x800ADF18 module:end
+from:0x80083054 kind:jump to:0x80088DDC module:end
+from:0x8008306C kind:jump to:0x8008B72C module:end
+from:0x80083080 kind:jump to:0x8008B834 module:end
 from:0x800830E0 kind:jump to:0x8008B72C module:end
 from:0x8008315C kind:jump to:0x8008CBB8 module:end
 from:0x80083164 kind:jump to:0x800833D8 module:end

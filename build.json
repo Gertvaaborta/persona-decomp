@@ -559,6 +559,7 @@
       "delinks": "config/end.delinks.txt",
       "symbols": "config/end.symbols.txt",
       "relocs": "config/end.relocs.txt",
+      "gp": "0x800ADEE0",
       "sources": [
         "src/exe/end/end_80082CBC.c",
         "src/exe/end/end_800830B0.c",
