@@ -39,6 +39,7 @@ extern u_short D_800683D4[];
 extern signed char D_800683E4[];
 extern u_char D_800683F0[];
 extern u_char D_800683F4[];
+extern u_short D_800687E8[][6][13];
 extern u_long D_8006A00C;
 extern u_long D_8006A010;
 extern u_int D_8007A130;

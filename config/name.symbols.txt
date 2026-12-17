@@ -21,6 +21,7 @@ D_800683D4 kind:data(short[8]) addr:0x800683D4
 D_800683E4 kind:data(byte[1]) addr:0x800683E4
 D_800683F0 kind:data(byte[1]) addr:0x800683F0
 D_800683F4 kind:data(byte[1]) addr:0x800683F4
+D_800687E8 kind:data(short[312]) addr:0x800687E8
 D_8006A00C kind:data(word[1]) addr:0x8006A00C
 D_8006A010 kind:data(word[1]) addr:0x8006A010
 D_8007A130 kind:data(word[1]) addr:0x8007A130
