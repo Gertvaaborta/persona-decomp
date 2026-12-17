@@ -158,6 +158,7 @@ func_80093D58 kind:function(size=0xD0) addr:0x80093D58
 func_80093E28 kind:function(size=0x74) addr:0x80093E28
 func_80093E9C kind:function(size=0x60) addr:0x80093E9C
 func_80093EFC kind:function(size=0x60) addr:0x80093EFC
+func_80093F5C kind:function(size=0xEC) addr:0x80093F5C
 func_8009A734 kind:function(size=0xCC) addr:0x8009A734
 func_8009A800 kind:function(size=0x80) addr:0x8009A800
 D_800A1994 kind:data(word[1]) addr:0x800A1994

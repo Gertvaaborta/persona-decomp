@@ -239,6 +239,7 @@ void func_80093D58(int arg0, int arg1);
 void func_80093E28(int arg0, int arg1);
 short func_80093E9C(u_short arg0);
 short func_80093EFC(u_short arg0);
+void func_80093F5C(void);
 
 void func_8008ADE0(short *dst, u_char count);
 void func_8008AE18(u_short *arg0, short arg1, short arg2, short arg3);
