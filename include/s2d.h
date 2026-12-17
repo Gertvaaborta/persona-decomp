@@ -80,6 +80,7 @@ void func_80066E6C(void);
 void func_800671B4(void);
 int func_800671EC(int arg0, int arg1);
 int func_80067224(int arg0, int arg1);
+void func_80068F0C(S2dUnk10 *arg0);
 void func_80068F78(int arg0);
 void func_80068F9C(void);
 extern int D_800A6184;
