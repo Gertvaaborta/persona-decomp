@@ -1,6 +1,17 @@
 #include "types.h"
 #include "casino.h"
 
+void func_800832CC(void) {
+    short *slot;
+
+    slot = &D_800A9C6C;
+    func_8001D964(*slot);
+    func_8001D304(*slot, 1, 1);
+    D_800B20E7 = 119;
+    D_800AA278 = 122;
+    D_800AAC78 = -1;
+}
+
 void func_80083334(u_char *arg0, u_char *arg1) {
     u_char next;
 
