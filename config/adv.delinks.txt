@@ -97,7 +97,7 @@ src/adv/adv_8008DF94.c:
 src/adv/adv_8008DFF4.c:
     .text start:0x8008DFF4 end:0x8008E04C
 src/adv/adv_8008EA4C.c:
-    .text start:0x8008EA4C end:0x8008EAB4
+    .text start:0x8008EA4C end:0x8008EB24
 src/adv/adv_8008EB24.c:
     .text start:0x8008EB24 end:0x8008EB80
 src/adv/adv_8008EEB0.c:

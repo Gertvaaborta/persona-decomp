@@ -135,6 +135,17 @@ from:0x8008EA84 kind:jump to:0x800673B4 module:adv
 from:0x8008EA8C kind:jump to:0x800673B4 module:adv
 from:0x8008EA94 kind:jump to:0x800673B4 module:adv
 from:0x8008EA9C kind:jump to:0x800673B4 module:adv
+from:0x8008EABC kind:jump to:0x800673B4 module:adv
+from:0x8008EAC4 kind:jump to:0x800673B4 module:adv
+from:0x8008EACC kind:jump to:0x800673B4 module:adv
+from:0x8008EAD4 kind:jump to:0x800673B4 module:adv
+from:0x8008EADC kind:jump to:0x800673B4 module:adv
+from:0x8008EAE4 kind:jump to:0x800673B4 module:adv
+from:0x8008EAEC kind:jump to:0x800673B4 module:adv
+from:0x8008EAF4 kind:jump to:0x800673B4 module:adv
+from:0x8008EAFC kind:jump to:0x800673B4 module:adv
+from:0x8008EB04 kind:jump to:0x800673B4 module:adv
+from:0x8008EB0C kind:jump to:0x800673B4 module:adv
 from:0x8008EB34 kind:jump to:0x8008EB80 module:adv
 from:0x8008EB40 kind:jump to:0x8008EB80 module:adv
 from:0x8008EB4C kind:jump to:0x8008EB80 module:adv
