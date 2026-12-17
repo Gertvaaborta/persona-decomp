@@ -7,6 +7,7 @@ func_80016304 kind:function(size=0x28) addr:0x80016304
 func_8001632C kind:function(size=0x37C) addr:0x8001632C
 func_80017678 kind:function(size=0x38) addr:0x80017678
 func_800176B0 kind:function(size=0x84) addr:0x800176B0
+func_80018C38 kind:function(size=0x50) addr:0x80018C38
 func_800265D0 kind:function(size=0x18) addr:0x800265D0
 func_80026864 kind:function(size=0x144) addr:0x80026864
 str_80010258 kind:data(byte[16]) addr:0x80010258
