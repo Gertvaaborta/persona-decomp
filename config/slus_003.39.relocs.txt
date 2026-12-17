@@ -2,4 +2,8 @@ from:0x800125E0 kind:jump to:0x80026864 module:slus
 from:0x8001630C kind:hi to:0x80010258 module:slus
 from:0x80016310 kind:lo to:0x80010258 module:slus
 from:0x80016314 kind:jump to:0x80011C38 module:slus
+from:0x800176DC kind:jump to:0x800176B0 add:0x74 module:slus
+from:0x80017708 kind:jump to:0x80017678 module:slus
+from:0x80017710 kind:jump to:0x800176B0 add:0x74 module:slus
+from:0x8001771C kind:jump to:0x8001632C module:slus
 from:0x800122D4 kind:jump to:0x80029080 module:slus

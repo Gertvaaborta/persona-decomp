@@ -4,7 +4,9 @@ func_800119AC kind:function(size=0x8) addr:0x800119AC
 func_800125D0 kind:function(size=0x30) addr:0x800125D0
 func_80015AFC kind:function(size=0x28) addr:0x80015AFC
 func_80016304 kind:function(size=0x28) addr:0x80016304
+func_8001632C kind:function(size=0x37C) addr:0x8001632C
 func_80017678 kind:function(size=0x38) addr:0x80017678
+func_800176B0 kind:function(size=0x84) addr:0x800176B0
 func_80026864 kind:function(size=0x144) addr:0x80026864
 str_80010258 kind:data(byte[16]) addr:0x80010258
 func_80012748 kind:function(size=0x48) addr:0x80012748
