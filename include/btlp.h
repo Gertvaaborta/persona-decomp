@@ -874,5 +874,8 @@ void func_80083090(int arg0, short arg1);
 int func_80082828(BtlpNode *arg0, u_char arg1);
 int func_800AE408(void);
 int func_800C6280(int arg0);
+int func_800C62E0(int arg0);
+int func_800C6344(int arg0);
+int func_800C63B0(int arg0);
 
 #endif /* INCLUDE_BTLP_H */

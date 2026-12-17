@@ -829,6 +829,16 @@ from:0x800AE428 kind:jump to:0x80082828 module:btlp
 from:0x800AE438 kind:jump to:0x800AE408 add:0x48 module:btlp
 from:0x800C6280 kind:hi to:0x800CEDC8 module:btlp
 from:0x800C6284 kind:lo to:0x800CEDC8 module:btlp
+from:0x800C62E0 kind:hi to:0x800CEDC8 module:btlp
+from:0x800C62E4 kind:lo to:0x800CEDC8 module:btlp
+from:0x800C6370 kind:hi to:0x8005ED76 module:slus
+from:0x800C6378 kind:lo to:0x8005ED76 module:slus
+from:0x800C638C kind:hi to:0x8005ED81 module:slus
+from:0x800C6394 kind:lo to:0x8005ED81 module:slus
+from:0x800C63D8 kind:hi to:0x8005ED76 module:slus
+from:0x800C63E0 kind:lo to:0x8005ED76 module:slus
+from:0x800C63F4 kind:hi to:0x8005ED81 module:slus
+from:0x800C63FC kind:lo to:0x8005ED81 module:slus
 from:0x8006A7E8 kind:hi to:0x8005ED77 module:slus
 from:0x8006A7EC kind:lo to:0x8005ED77 module:slus
 from:0x8006A7F4 kind:hi to:0x8005ED76 module:slus
