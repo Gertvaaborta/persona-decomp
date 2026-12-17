@@ -165,6 +165,9 @@ void func_80012C8C(char *dst, char *src);
 void func_80026600(int arg0, char *arg1, int arg2);
 
 void func_800674A4(int arg0, u_short arg1, int arg2);
+void func_80067504(u_short arg0, u_short arg1, short arg2);
+void func_80067570(void);
+void func_8006762C(void);
 void func_800673D4(short arg0, short arg1, short arg2, u_char arg3, u_char arg4, u_char arg5,
                    u_short arg6, u_short arg7);
 extern int D_800A64A8;

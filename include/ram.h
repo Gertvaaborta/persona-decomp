@@ -137,6 +137,8 @@ typedef struct UnkRec44 {
 /* Fixed staging buffer at 0x800E0000, outside S2D.BIN's linked image. func_8009B860
  * passes it as a file destination via lui 0x800E with no low half (not a linker reloc). */
 #define D_800E0000 ((void *)0x800E0000)
+#define D_800E0000_BASE 0x800E0000
+#define D_800E0020 ((int *)0x800E0020)
 
 /* Fixed non-linked high-RAM bit array. S2D.BIN func_8009CFDC builds 0x801F29C8 via
  * lui+ori, and func_8009D00C reads it via lui+lbu (compile-time constant, not a linker reloc). */
