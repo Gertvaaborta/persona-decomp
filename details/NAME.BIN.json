@@ -48,5 +48,20 @@
     "source": "void func_80067DB8(u_long *tim, short x, short y, short count) {\n    RECT rect;\n    u_long packed;\n\n    tim += 3;\n    rect.x = x;\n    rect.y = y;\n    packed = *tim;\n    tim += 1;\n    if (x < 0) {\n        rect.x = packed;\n    }\n    if (y < 0) {\n        rect.y = packed >> 16;\n    }\n    packed = *tim;\n    tim += 1;\n    rect.h = packed >> 16;\n    rect.w = packed;\n    if (count != 0) {\n        do {\n            func_8002D2E4(&rect, tim);\n            tim += 0x85;\n            count -= 1;\n            rect.y += 1;\n        } while (count != 0);\n    }\n}",
     "srcPath": "src/name/name_80067DB8.c",
     "srcLine": 4
+  },
+  "func_80067D54": {
+    "source": "void func_80067D54(volatile u_long *tim, short x, short y) {\n    RECT rect;\n    u_long packed;\n\n    /* volatile u_long * keeps the second pointer increment in the load delay slot. */\n    tim += 3;\n    rect.x = x;\n    rect.y = y;\n    packed = *tim;\n    tim += 1;\n    if (x < 0) {\n        rect.x = packed;\n    }\n    if (y < 0) {\n        rect.y = packed >> 16;\n    }\n    packed = *tim;\n    tim += 1;\n    rect.h = packed >> 16;\n    rect.w = packed;\n    func_8002D2E4(&rect, tim);\n}",
+    "srcPath": "src/name/name_gfx.c",
+    "srcLine": 36
+  },
+  "func_800681A8": {
+    "source": "void func_800681A8(int arg0, void *arg1, int arg2) {\n    u_long buf[2];\n    u_char *src;\n    volatile u_long *dst;\n    u_char c;\n    int i;\n    int j;\n    int b;\n\n    /* Volatile destination keeps the carry load after the first store and the\n     * loop decrement out of the branch delay slot. */\n    dst = arg1;\n    src = D_801E001F + (arg0 & 0xFFFF) * 32;\n    for (i = 15; i >= 0; i--) {\n        buf[1] = 0;\n        buf[0] = 0;\n        for (j = 1; j >= 0; j--) {\n            c = *src--;\n            for (b = 7; b >= 0; b--) {\n                u_long x = buf[j];\n                x = x | ((c & 1) << (b * 4));\n                buf[j] = x;\n                c >>= 1;\n            }\n        }\n        dst[i * arg2] = buf[0];\n        dst[i * arg2 + 1] = buf[1];\n        if (i < 15) {\n            u_long mask = 0xF8000000;\n            u_long lo = dst[i * arg2];\n            u_long v;\n            u_long w;\n            u_long hi;\n            v = dst[(i + 1) * arg2];\n            dst[(i + 1) * arg2] = v | (lo << 5);\n            hi = dst[i * arg2 + 1];\n            w = dst[(i + 1) * arg2 + 1];\n            dst[(i + 1) * arg2 + 1] = w | ((hi << 5) | ((lo & mask) >> 27));\n        }\n    }\n}",
+    "srcPath": "src/name/name_800681A8.c",
+    "srcLine": 5
+  },
+  "func_800682AC": {
+    "source": "void func_800682AC(int arg0) {\n    int i;\n    int j;\n\n    if (arg0 < 4) {\n        for (i = 0; i < 6; i++) {\n            for (j = 0; j < 13; j++) {\n                func_800681A8(D_800687E8[arg0][i][j], D_8007A24C + j * 8, 0x1A);\n                func_80067C74(0x200, i * 16 + 0x30, 0x34, 0x10, D_8007A24C);\n            }\n        }\n    }\n}",
+    "srcPath": "src/name/name_800682AC.c",
+    "srcLine": 4
   }
 }

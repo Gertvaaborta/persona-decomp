@@ -1,23 +1,23 @@
 {
   "func_80081630": {
-    "source": "void func_80081630(MovieUnk *arg0, int arg1, int arg2, int arg3, int arg4) {\n    arg0->unk_00 = D_800A9EA0;\n    arg0->unk_04 = D_800D1EA0;\n    arg0->unk_0C = D_800F9EA0;\n    arg0->unk_08 = 0;\n    arg0->unk_20 = 0;\n    arg0->unk_2C = 0;\n    arg0->unk_10 = arg1;\n    arg0->unk_12 = arg2;\n    arg0->unk_14 = 0x1E0;\n    arg0->unk_16 = 0xF0;\n    arg0->unk_18 = arg3;\n    arg0->unk_1C = 0x1E0;\n    arg0->unk_1E = 0xF0;\n    arg0->unk_24 = arg1;\n    arg0->unk_26 = arg2;\n    arg0->unk_28 = 0x18;\n    arg0->unk_2A = 0xF0;\n    arg0->unk_1A = arg4;\n}",
+    "source": "void func_80081630(MovieUnk *arg0, int arg1, int arg2, int arg3, int arg4) {\n    arg0->unk_00 = D_800A9EA0;\n    arg0->unk_04 = D_800D1EA0;\n    arg0->unk_0C = D_800F9EA0;\n    arg0->unk_08 = 0;\n    arg0->unk_20 = 0;\n    arg0->unk_2C = 0;\n    arg0->unk_10[0].unk_00 = arg1;\n    arg0->unk_10[0].unk_02 = arg2;\n    arg0->unk_10[0].unk_04 = 0x1E0;\n    arg0->unk_10[0].unk_06 = 0xF0;\n    arg0->unk_10[1].unk_00 = arg3;\n    arg0->unk_10[1].unk_04 = 0x1E0;\n    arg0->unk_10[1].unk_06 = 0xF0;\n    arg0->unk_24 = arg1;\n    arg0->unk_26 = arg2;\n    arg0->unk_28 = 0x18;\n    arg0->unk_2A = 0xF0;\n    arg0->unk_10[1].unk_02 = arg4;\n}",
     "srcPath": "src/exe/movie/movie_80081630.c",
-    "srcLine": 4
+    "srcLine": 39
   },
   "func_800816A4": {
     "source": "void func_800816A4(u_char *arg0) {\n    while (func_80087124(0x15, arg0, 0) == 0) {\n    }\n    while (func_80089C60(0x1C0) == 0) {\n    }\n}",
     "srcPath": "src/exe/movie/movie_80081630.c",
-    "srcLine": 25
+    "srcLine": 60
   },
   "func_800816F0": {
     "source": "void func_800816F0(short arg0, char *arg1, short arg2) {\n    short i;\n    short nibble;\n\n    for (i = 0; i < arg2; i++) {\n        nibble = arg0 % 16;\n        arg0 = arg0 / 16;\n        if (nibble < 10) {\n            *arg1 = nibble + 0x30;\n        } else {\n            *arg1 = nibble + 0x37;\n        }\n        arg1 = arg1 - 1;\n    }\n}",
     "srcPath": "src/exe/movie/movie_80081630.c",
-    "srcLine": 32
+    "srcLine": 67
   },
   "func_80081764": {
     "source": "void func_80081764(void) {\n}",
     "srcPath": "src/exe/movie/movie_80081630.c",
-    "srcLine": 48
+    "srcLine": 83
   },
   "func_800818DC": {
     "source": "u_short func_800818DC(u_short *arg0) {\n    return *arg0;\n}",
@@ -28,5 +28,35 @@
     "source": "void func_80081964(u_long *arg0, int arg1) {\n    func_80081B9C(arg0, arg1);\n}",
     "srcPath": "src/exe/movie/movie_80081964.c",
     "srcLine": 4
+  },
+  "func_80080E3C": {
+    "source": "void func_80080E3C(void) {\n    u_char mode;\n\n    func_80081764();\n    func_80082A90(0);\n    func_8008AC2C(0);\n    while (func_80086BEC() == 0) {\n    }\n    func_8008AF00();\n    while (func_80080F04() != 0) {\n    }\n    func_80082E90(0);\n    func_8008BB5C(0, 0, 0);\n    mode = 0x80;\n    func_80087124(14, &mode, 0);\n    func_800819E8(0);\n    func_800872B0(0);\n    func_80086EA8(0);\n    func_80087124(9, NULL, 0);\n    func_80082A90(0);\n    func_8008ACAC();\n    func_8008AFF4();\n}",
+    "srcPath": "src/exe/movie/movie_80080E3C.c",
+    "srcLine": 4
+  },
+  "func_8008153C": {
+    "source": "u_char *func_8008153C(void) {\n    u_char *frame;\n    u_int *info;\n    int i;\n\n    i = 0x800000;\n    while (func_80089FE8(&frame, &info) != 0) {\n        if (--i == 0) {\n            return NULL;\n        }\n    }\n    if (info[2] >= D_80096A64[D_800A9E80] - 3) {\n        D_800A9E7C = 1;\n    }\n    return frame;\n}",
+    "srcPath": "src/exe/movie/movie_80081630.c",
+    "srcLine": 7
+  },
+  "func_800815B8": {
+    "source": "void func_800815B8(MovieUnk *arg0) {\n    int i;\n\n    i = 0x800000;\n    while (arg0->unk_2C == 0) {\n        if (--i == 0) {\n            arg0->unk_2C = 1;\n            arg0->unk_20 = arg0->unk_20 == 0;\n            arg0->unk_24 = arg0->unk_10[arg0->unk_20].unk_00;\n            arg0->unk_26 = arg0->unk_10[arg0->unk_20].unk_02;\n        }\n    }\n    arg0->unk_2C = 0;\n}",
+    "srcPath": "src/exe/movie/movie_80081630.c",
+    "srcLine": 24
+  },
+  "func_800817B4": {
+    "source": "MovieMdecTables *func_800817B4(MovieMdecTables *arg0) {\n    u_long *src;\n    u_long *dst;\n    int i;\n\n    dst = arg0->quant_y.word;\n    src = D_80096BFC.word;\n    for (i = 15; i != -1; i -= 1) {\n        *dst = *src;\n        src += 1;\n        dst += 1;\n    }\n\n    dst = arg0->quant_c.word;\n    src = D_80096C3C.word;\n    for (i = 15; i != -1; i -= 1) {\n        *dst = *src;\n        src += 1;\n        dst += 1;\n    }\n\n    dst = arg0->scale.word;\n    src = D_80096C80.word;\n    for (i = 31; i != -1; i -= 1) {\n        *dst = *src;\n        src += 1;\n        dst += 1;\n    }\n\n    return arg0;\n}",
+    "srcPath": "src/exe/movie/movie_8008177C.c",
+    "srcLine": 11
+  },
+  "func_80081840": {
+    "source": "MovieMdecTables *func_80081840(MovieMdecTables *arg0) {\n    u_long *src;\n    u_long *dst;\n    int i;\n\n    dst = D_80096BFC.word;\n    src = arg0->quant_y.word;\n    for (i = 15; i != -1; i -= 1) {\n        *dst = *src;\n        src += 1;\n        dst += 1;\n    }\n\n    dst = D_80096C3C.word;\n    src = arg0->quant_c.word;\n    for (i = 15; i != -1; i -= 1) {\n        *dst = *src;\n        src += 1;\n        dst += 1;\n    }\n\n    func_80081B08(&D_80096BF8, 0x20);\n    func_80081B08(&D_80096C7C, 0x20);\n\n    return arg0;\n}",
+    "srcPath": "src/exe/movie/movie_8008177C.c",
+    "srcLine": 43
+  },
+  "func_800818E8": {
+    "source": "void func_800818E8(u_long *arg0, int arg1) {\n    if (arg1 & 1) {\n        *arg0 &= 0xF7FFFFFF;\n    } else {\n        *arg0 |= 0x08000000;\n    }\n    if (arg1 & 2) {\n        *arg0 |= 0x02000000;\n    } else {\n        *arg0 &= 0xFDFFFFFF;\n    }\n    func_80081B08(arg0, *(u_short *)arg0);\n}",
+    "srcPath": "src/exe/movie/movie_800818DC.c",
+    "srcLine": 8
   }
 }

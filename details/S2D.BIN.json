@@ -45,7 +45,7 @@
     "srcLine": 5
   },
   "func_80067378": {
-    "source": "void func_80067378(u_char arg0, u_char arg1) {\n    S2dUnk44 *entry;\n\n    /* Fixed non-linked 0x800FC110 work RAM (see include/ram.h). */\n    entry = &D_800FC110[arg0];\n    if (arg1 != 0) {\n        entry->unk_04 |= 0x40000000;\n    } else {\n        entry->unk_04 &= ~0x40000000;\n    }\n}",
+    "source": "void func_80067378(u_char arg0, u_char arg1) {\n    RamUnk44 *entry;\n\n    /* Fixed non-linked 0x800FC10C work RAM (see include/ram.h). */\n    entry = &D_800FC10C[arg0];\n    if (arg1 != 0) {\n        entry->flags |= 0x40000000;\n    } else {\n        entry->flags &= ~0x40000000;\n    }\n}",
     "srcPath": "src/s2d/s2d_80067378.c",
     "srcLine": 5
   },
@@ -57,7 +57,7 @@
   "func_800674A4": {
     "source": "void func_800674A4(int arg0, u_short arg1, int arg2) {\n    short *entry;\n\n    /* Fixed non-linked 0x801F538A shared RAM table (see include/ram.h). */\n    entry = &D_801F538A[arg1];\n    func_8001D964(*entry);\n    func_8001D75C(*entry, 0x7F, 0x7F);\n    func_8001D304(*entry, 1, 1);\n}",
     "srcPath": "src/s2d/s2d_800674A4.c",
-    "srcLine": 5
+    "srcLine": 6
   },
   "func_800678B4": {
     "source": "void func_800678B4(u_short arg0) {\n    int i;\n\n    for (i = 0; i < 30; i++) {\n        D_800BAB48[arg0 * 30 + i] = 0;\n    }\n}",
@@ -86,8 +86,8 @@
   },
   "func_80068F78": {
     "source": "void func_80068F78(int arg0) {\n    D_800BACE4[arg0].value = -1;\n}",
-    "srcPath": "src/s2d/s2d_80068F78.c",
-    "srcLine": 4
+    "srcPath": "src/s2d/s2d_80068F0C.c",
+    "srcLine": 27
   },
   "func_80068F9C": {
     "source": "void func_80068F9C(void) {\n    int i;\n\n    i = 16;\n    do {\n        i--;\n        func_80068F78(i);\n    } while (i != 0);\n}",
@@ -117,7 +117,7 @@
   "func_8006A6CC": {
     "source": "void func_8006A6CC(void) {\n    func_80076FF4();\n    func_800673D4(45, 0, 0, 0, 48, 0, 0, 0);\n    func_8007866C(0, 1);\n    func_8007AD4C(0, 3);\n}",
     "srcPath": "src/s2d/s2d_8006A6CC.c",
-    "srcLine": 4
+    "srcLine": 81
   },
   "func_8006B80C": {
     "source": "void func_8006B80C(short index) {\n    u_int arg0;\n\n    /* D_8010AE4C is fixed non-linked work RAM (see include/ram.h). */\n    arg0 = D_8010AE4C[index];\n    if ((arg0 >> 9) == 0 || (arg0 & 0x1FF) == 0) {\n        arg0 = 0;\n    } else {\n        arg0 &= 0x1FF;\n    }\n    func_8007D75C(arg0, 0x38, 0xE);\n}",
@@ -152,17 +152,17 @@
   "func_8007B360": {
     "source": "void func_8007B360(u_short *arg0, u_char arg1) {\n    *arg0 = 0x19;\n    arg1--;\n    if (arg1 == 0) {\n        return;\n    }\n    do {\n        arg0++;\n        arg1--;\n        *arg0 = 0x1A;\n    } while (arg1 != 0);\n}",
     "srcPath": "src/s2d/s2d_8007B360.c",
-    "srcLine": 4
+    "srcLine": 7
   },
   "func_8007B5FC": {
     "source": "void func_8007B5FC(u_short *arg0, u_char arg1) {\n    *arg0 = 0x19;\n    while (--arg1 != 0) {\n        arg0++;\n        if (arg1 == 1) {\n            *arg0 = 0x1B;\n        } else {\n            *arg0 = 0x1A;\n        }\n    }\n}",
     "srcPath": "src/s2d/s2d_8007B5FC.c",
-    "srcLine": 4
+    "srcLine": 18
   },
   "func_8007B650": {
     "source": "void func_8007B650(u_short *arg0, u_char arg1) {\n    *arg0 = 0x20;\n    while (--arg1 != 0) {\n        arg0++;\n        if (arg1 == 1) {\n            *arg0 = 0x22;\n        } else {\n            *arg0 = 0x21;\n        }\n    }\n}",
     "srcPath": "src/s2d/s2d_8007B5FC.c",
-    "srcLine": 16
+    "srcLine": 30
   },
   "func_8007D248": {
     "source": "void func_8007D248(void) {\n    func_8007D270();\n    func_80081138();\n}",
@@ -212,7 +212,7 @@
   "func_80082460": {
     "source": "void func_80082460(void) {\n    func_80082374();\n    func_80082568();\n    func_80082824();\n    func_80082D5C();\n}",
     "srcPath": "src/s2d/s2d_80082460.c",
-    "srcLine": 4
+    "srcLine": 5
   },
   "func_80082514": {
     "source": "u_char func_80082514(u_char arg0, u_char arg1) {\n    u_char i;\n    u_char *table;\n\n    /* Fixed non-linked 0x8010B380 work RAM (see include/ram.h). */\n    table = D_8010B380;\n    for (i = 0; i < 5; i++) {\n        if (table[i] == arg1 && i != arg0) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
@@ -260,14 +260,14 @@
     "srcLine": 4
   },
   "func_80084518": {
-    "source": "int func_80084518(u_short arg0) {\n    u_short *table;\n    short i;\n\n    /* Fixed non-linked 0x801F267C work RAM table (see include/ram.h). */\n    table = D_801F267C;\n    for (i = 0; i < 383; i++) {\n        if ((table[i] & 0x1FF) == arg0) {\n            return i;\n        }\n    }\n    return -1;\n}",
+    "source": "short func_80084518(u_short arg0) {\n    u_short *table;\n    short i;\n\n    /* Fixed non-linked 0x801F267C work RAM table (see include/ram.h). */\n    table = D_801F267C;\n    for (i = 0; i < 383; i++) {\n        if ((table[i] & 0x1FF) == arg0) {\n            return i;\n        }\n    }\n    return -1;\n}",
     "srcPath": "src/s2d/s2d_80084518.c",
-    "srcLine": 5
+    "srcLine": 44
   },
   "func_80084578": {
-    "source": "int func_80084578(u_short arg0) {\n    u_short *table;\n    short i;\n\n    /* Fixed non-linked 0x8010AE4C buffer outside linked sections (see include/ram.h). */\n    table = D_8010AE4C;\n    for (i = 0; i < 383; i++) {\n        if ((table[i] & 0x1FF) == arg0) {\n            return i;\n        }\n    }\n    return -1;\n}",
+    "source": "short func_80084578(u_short arg0) {\n    u_short *table;\n    short i;\n\n    /* Fixed non-linked 0x8010AE4C buffer outside linked sections (see include/ram.h). */\n    table = D_8010AE4C;\n    for (i = 0; i < 383; i++) {\n        if ((table[i] & 0x1FF) == arg0) {\n            return i;\n        }\n    }\n    return -1;\n}",
     "srcPath": "src/s2d/s2d_80084518.c",
-    "srcLine": 19
+    "srcLine": 58
   },
   "func_800846C4": {
     "source": "void func_800846C4(u_short *src, u_short *dst, u_short count) {\n    int i;\n\n    for (i = 0; i < count; i++) {\n        dst[i] = src[i];\n    }\n}",
@@ -437,12 +437,12 @@
   "func_800999C0": {
     "source": "void func_800999C0(int arg0) {\n    int i;\n\n    D_800A97B4 = 0;\n    for (i = 0; i < 8; i++) {\n        if (D_800A9794[i] == arg0) {\n            D_800A97B4 = 1;\n            return;\n        }\n    }\n}",
     "srcPath": "src/s2d/s2d_800999C0.c",
-    "srcLine": 5
+    "srcLine": 6
   },
   "func_80099A10": {
     "source": "void func_80099A10(void) {\n    int value;\n\n    /* D_801F537C and D_801F15D4 are fixed non-linked work RAM (see include/ram.h). */\n    if (D_800A97B4 == 1) {\n        func_8001BCB4(*D_801F537C, 0, func_800159AC);\n    }\n    value = D_800A97B4;\n    *D_801F15D4 = value;\n}",
     "srcPath": "src/s2d/s2d_800999C0.c",
-    "srcLine": 17
+    "srcLine": 18
   },
   "func_80099D70": {
     "source": "void func_80099D70(u_char *arg0, u_char *arg1) {\n    while (1) {\n        *arg0 = *arg1;\n        arg0++;\n        if (*arg1 == 0xFF) {\n            break;\n        }\n        arg1++;\n    }\n}",
@@ -532,7 +532,7 @@
   "func_8009C88C": {
     "source": "void func_8009C88C(void) {\n    D_800ABB0E = 1;\n}",
     "srcPath": "src/s2d/s2d_8009C88C.c",
-    "srcLine": 4
+    "srcLine": 33
   },
   "func_8009C8A0": {
     "source": "void func_8009C8A0(void) {\n    D_800ABB0E = 0;\n}",
@@ -557,7 +557,7 @@
   "func_8009CFDC": {
     "source": "void func_8009CFDC(u_short arg0) {\n    u_char *byte;\n\n    /* Fixed non-linked 0x801F29C8 flag bits (see include/ram.h). */\n    byte = D_801F29C8 + (arg0 >> 3);\n    *byte |= 1 << (arg0 & 7);\n}",
     "srcPath": "src/s2d/s2d_8009CFDC.c",
-    "srcLine": 5
+    "srcLine": 10
   },
   "func_8009D00C": {
     "source": "int func_8009D00C(u_short *arg0) {\n    u_int value;\n\n    value = *arg0;\n    /* Fixed non-linked bit table at 0x801F29C8 (see include/ram.h). */\n    return (D_801F29C8[value >> 3] >> (value & 7)) & 1;\n}",
@@ -573,5 +573,140 @@
     "source": "void func_8009D724(void) {\n    D_800B7B68 = 0x1000;\n    D_800B7B6C = 0x1000;\n    D_800B7B70 = 0x1000;\n    D_800B2140 = 3;\n}",
     "srcPath": "src/s2d/s2d_8009D6F0.c",
     "srcLine": 12
+  },
+  "func_800673D4": {
+    "source": "void func_800673D4(short arg0, short arg1, short arg2, u_char arg3, u_char arg4, u_char arg5,\n                   u_short arg6, u_short arg7) {\n    RamUnk44 *entry;\n\n    entry = &D_800FC10C[arg0];\n    entry->unk_18 = arg1;\n    entry->unk_1A = arg2;\n    entry->unk_2E = arg3;\n    entry->unk_20 = arg6;\n    entry->unk_22 = arg7;\n    entry->unk_2F = arg4;\n    entry->unk_30 = arg5;\n}",
+    "srcPath": "src/s2d/s2d_80067378.c",
+    "srcLine": 17
+  },
+  "func_80067504": {
+    "source": "void func_80067504(u_short arg0, u_short arg1, short arg2) {\n    /* 0x800E0000 and the indexed tables are fixed non-linked RAM (see include/ram.h). */\n    D_801F537C[arg0] = func_80019AC4(D_800E0000_BASE + D_800E0020[arg1], (short)D_801F535C[arg2]);\n}",
+    "srcPath": "src/s2d/s2d_800674A4.c",
+    "srcLine": 16
+  },
+  "func_80067570": {
+    "source": "void func_80067570(void) {\n    u_char *time;\n\n    time = D_801F29BC;\n    if (time[3] == 59 && time[2] == time[3] && time[1] == time[2] && time[0] == 99) {\n        return;\n    }\n    if (++time[3] == 60) {\n        time[3] = 0;\n        if (++time[2] == 60) {\n            time[2] = 0;\n            if (++time[1] == 60) {\n                time[1] = 0;\n                time[0]++;\n            }\n        }\n    }\n}",
+    "srcPath": "src/s2d/s2d_800674A4.c",
+    "srcLine": 21
+  },
+  "func_8006762C": {
+    "source": "void func_8006762C(void) {\n    u_char *time;\n\n    time = D_801F29C0;\n    if (D_801F29C4 == 0) {\n        return;\n    }\n    if (time[3] == 59 && time[2] == time[3] && time[1] == time[2] && time[0] == 99) {\n        return;\n    }\n    if (++time[3] == 60) {\n        time[3] = 0;\n        if (++time[2] == 60) {\n            time[2] = 0;\n            if (++time[1] == 60) {\n                time[1] = 0;\n                time[0]++;\n            }\n        }\n    }\n}",
+    "srcPath": "src/s2d/s2d_800674A4.c",
+    "srcLine": 40
+  },
+  "func_80068F0C": {
+    "source": "void func_80068F0C(S2dUnk10 *arg0) {\n    int mask1;\n    int mask2;\n    u_long input;\n\n    mask1 = 0;\n    mask2 = 0;\n    if (arg0->unk_0E & 0x4) {\n        mask1 = 0x4000;\n        mask2 = 0x1000;\n    }\n    if (arg0->unk_0E & 0x8) {\n        mask1 |= 0x2000;\n        mask2 |= 0x8000;\n    }\n    input = D_800FC000;\n    if (!(input & mask1) && !(input & mask2)) {\n        arg0->unk_0C = 0;\n        arg0->unk_0E |= 1;\n    }\n}",
+    "srcPath": "src/s2d/s2d_80068F0C.c",
+    "srcLine": 5
+  },
+  "func_8006A3E4": {
+    "source": "void func_8006A3E4(void) {\n    switch (D_8009E66E) {\n    case 0:\n        func_8006A454();\n        D_800BA1E8 = 32;\n        D_8009E66E++;\n        break;\n    case 1:\n        func_8006A544();\n        break;\n    }\n}",
+    "srcPath": "src/s2d/s2d_8006A6CC.c",
+    "srcLine": 5
+  },
+  "func_8006A454": {
+    "source": "void func_8006A454(void) {\n    func_80084A34(0);\n    func_80068B08(D_8010E180, 0, 40, 64, 40);\n    func_80068B08(D_8010F580, 0, 40, 64, 40);\n    func_80068B08(D_80110980, 0, 40, 32, 40);\n    func_80066E6C();\n    func_80068BEC(D_800BA1F4, D_800BA1F4->unk_00, 0, 4, 46);\n    func_80067030(&D_8009F070, 47, 896, 0, 0);\n    func_8007BE90();\n    func_80077674();\n    if (D_800BA1E8 == 0xFF) {\n        func_80078154();\n    }\n}",
+    "srcPath": "src/s2d/s2d_8006A6CC.c",
+    "srcLine": 18
+  },
+  "func_8006A544": {
+    "source": "void func_8006A544(void) {\n    int value;\n\n    if (func_80068C0C(D_800BA1F4) != 0) {\n        func_80079798(0);\n        D_800BA1E8 = 0;\n    }\n    if ((u_char)func_80084764(2) != 0) {\n        value = D_800BA1F4->unk_00 + 1;\n        D_8009E66E = 0;\n        D_800BA1E8 = 31;\n        D_8009E66C = value;\n    } else if ((u_char)func_800847E0(2) != 0 || D_800BA178 != 0) {\n        D_8009E66C = 0xFF;\n    }\n    func_8007D04C();\n}",
+    "srcPath": "src/s2d/s2d_8006A6CC.c",
+    "srcLine": 33
+  },
+  "func_8006A5F8": {
+    "source": "void func_8006A5F8(void) {\n    switch (D_8009E66E) {\n    case 0:\n        func_8006A6CC();\n        D_8009E66E++;\n        break;\n    case 1:\n        func_8006A72C();\n        break;\n    case 2:\n        func_8006AE50();\n        break;\n    case 3:\n        func_8006BB3C();\n        break;\n    case 4:\n        func_8006BD20();\n        break;\n    case 5:\n        func_8006C26C();\n        break;\n    case 6:\n        func_8006C928();\n        break;\n    case 7:\n        func_8006B4CC();\n        break;\n    }\n}",
+    "srcPath": "src/s2d/s2d_8006A6CC.c",
+    "srcLine": 51
+  },
+  "func_8007B398": {
+    "source": "void func_8007B398(u_short *arg0, short arg1, short arg2, short arg3) {\n    u_char i;\n    u_char j;\n\n    for (i = 0; i < arg2; i++) {\n        for (j = 0; j < arg1; j++) {\n            if (i == 0) {\n                func_8007B4AC(arg0, arg1);\n            } else if (i == arg2 - 1) {\n                func_8007B58C(arg0, arg1);\n            } else {\n                func_8007B51C(arg0, arg1);\n            }\n        }\n        arg0 += arg3;\n    }\n}",
+    "srcPath": "src/s2d/s2d_8007B360.c",
+    "srcLine": 20
+  },
+  "func_8007B4AC": {
+    "source": "static void func_8007B4AC(u_short *arg0, u_char arg1) {\n    u_char i;\n\n    for (i = 0; i < arg1; i++) {\n        if (i == 0) {\n            *arg0 = 0xE;\n        } else if (i == arg1 - 1) {\n            arg0[i] = 0x10;\n        } else {\n            arg0[i] = 0xF;\n        }\n    }\n}",
+    "srcPath": "src/s2d/s2d_8007B360.c",
+    "srcLine": 38
+  },
+  "func_8007B51C": {
+    "source": "static void func_8007B51C(u_short *arg0, u_char arg1) {\n    u_char i;\n\n    for (i = 0; i < arg1; i++) {\n        if (i == 0) {\n            *arg0 = 0x11;\n        } else if (i == arg1 - 1) {\n            arg0[i] = 0x13;\n        } else {\n            arg0[i] = 0x12;\n        }\n    }\n}",
+    "srcPath": "src/s2d/s2d_8007B360.c",
+    "srcLine": 52
+  },
+  "func_8007B58C": {
+    "source": "void func_8007B58C(u_short *arg0, u_char arg1) {\n    u_char i;\n\n    for (i = 0; i < arg1; i++) {\n        if (i == 0) {\n            *arg0 = 0x14;\n        } else if (i == arg1 - 1) {\n            arg0[i] = 0x16;\n        } else {\n            arg0[i] = 0x15;\n        }\n    }\n}",
+    "srcPath": "src/s2d/s2d_8007B5FC.c",
+    "srcLine": 4
+  },
+  "func_80082498": {
+    "source": "void func_80082498(u_char arg0) {\n    u_char i;\n    u_char *slots;\n\n    slots = D_8010B380;\n    for (i = 0; i < 5; i++) {\n        slots[i] = func_80082614(i, arg0);\n    }\n    func_80082824();\n}",
+    "srcPath": "src/s2d/s2d_80082460.c",
+    "srcLine": 12
+  },
+  "func_80082CA8": {
+    "source": "int func_80082CA8(u_char arg0, u_char arg1, u_short arg2, u_short arg3) {\n    AdvUnk60 *slot;\n    u_short value;\n    int result;\n\n    slot = &D_801F1BCC[arg0];\n    result = 1;\n    switch (arg1) {\n    case 0:\n        value = slot->unk_20;\n        break;\n    case 1:\n        value = slot->unk_22;\n        break;\n    case 2:\n        value = slot->unk_24;\n        break;\n    case 3:\n        value = slot->unk_26;\n        break;\n    case 4:\n        value = slot->unk_28;\n        break;\n    case 5:\n        value = slot->unk_2A;\n        break;\n    case 6:\n        value = slot->unk_2C;\n        break;\n    default:\n        value = arg3;\n        break;\n    }\n    if ((value & 0x1FF) == (arg2 & 0x1FF)) {\n        result = 0;\n    }\n    return result;\n}",
+    "srcPath": "src/s2d/s2d_80082CA8.c",
+    "srcLine": 5
+  },
+  "func_80082D5C": {
+    "source": "void func_80082D5C(void) {\n    AdvUnk60 *slots;\n    int i;\n\n    slots = D_801F1BCC;\n    for (i = 0; i <= D_800BA228; i++) {\n        func_80082DEC(i, slots[D_801F256C[i]].unk_3E - 1);\n    }\n}",
+    "srcPath": "src/s2d/s2d_80082CA8.c",
+    "srcLine": 44
+  },
+  "func_80083040": {
+    "source": "void func_80083040(void) {\n    func_80066EA4(2);\n    func_80066EA4(3);\n    func_80066EA4(4);\n    func_80066EA4(5);\n    func_80066EA4(6);\n    func_80066EA4(27);\n    func_80066EA4(28);\n    func_80066EA4(29);\n    func_80066EA4(30);\n    func_80066EA4(31);\n}",
+    "srcPath": "src/s2d/s2d_80083040.c",
+    "srcLine": 4
+  },
+  "func_800843D4": {
+    "source": "void func_800843D4(int arg0, int arg1) {\n    u_short *table;\n    short index;\n    u_short bits;\n    short count;\n    int packed;\n    int id;\n\n    table = D_8010AE4C;\n    index = func_80084578(arg0 & 0xFFFF);\n    if (index < 0) {\n        do {\n            index++;\n            bits = table[index];\n        } while ((bits >> 9) != 0 && (bits & 0x1FF) != 0);\n        table[index] = 0;\n    }\n    id = arg0 & 0x1FF;\n    count = arg1 + (table[index] >> 9);\n    if (count >= 100) {\n        count = 99;\n    }\n    packed = count << 9;\n    table[index] = id + packed;\n}",
+    "srcPath": "src/s2d/s2d_80084518.c",
+    "srcLine": 5
+  },
+  "func_800844A4": {
+    "source": "void func_800844A4(int arg0, int arg1) {\n    u_short *table;\n    short index;\n    int count;\n    int packed;\n\n    table = D_8010AE4C;\n    index = func_80084578(arg0 & 0xFFFF);\n    count = (table[index] >> 9) - arg1;\n    packed = (short)count << 9;\n    table[index] = (arg0 & 0x1FF) + packed;\n}",
+    "srcPath": "src/s2d/s2d_80084518.c",
+    "srcLine": 31
+  },
+  "func_800845D8": {
+    "source": "void func_800845D8(void) {\n    u_short *src_table;\n    u_short *dst_table;\n    u_short *entry;\n    u_short value;\n    short index;\n    short i;\n\n    src_table = D_8010AE4C;\n    dst_table = D_801F267C;\n    for (i = 0; i < 383; i++) {\n        value = src_table[i];\n        if (value != 0) {\n            index = func_80084518(value & 0x1FF);\n            if (index >= 0) {\n                dst_table[index] = src_table[i];\n                continue;\n            }\n            entry = &src_table[i];\n            do {\n                index++;\n                value = dst_table[index];\n            } while ((value & 0x1FF) != 0 && (value >> 9) != 0);\n            dst_table[index] = *entry;\n        }\n    }\n}",
+    "srcPath": "src/s2d/s2d_80084518.c",
+    "srcLine": 72
+  },
+  "func_800886A0": {
+    "source": "void func_800886A0(short arg0, short arg1) {\n    u_char *base;\n    int index;\n\n    base = D_801DD000;\n    index = arg0 + base[4 + *(int *)base];\n    func_80088708(base + ((int *)base)[2 + index], base + ((int *)base)[1], arg1);\n}",
+    "srcPath": "src/s2d/s2d_800886A0.c",
+    "srcLine": 5
+  },
+  "func_8008F6F8": {
+    "source": "int func_8008F6F8(int arg0) {\n    switch (arg0) {\n    case 0:\n        return D_800B2C8C;\n    case 1:\n        return D_800B2C94;\n    case 2:\n        return D_800B2C98;\n    }\n    /* Other inputs use the leftover comparison value. */\n}",
+    "srcPath": "src/s2d/s2d_8008F6F8.c",
+    "srcLine": 4
+  },
+  "func_80096014": {
+    "source": "u_char func_80096014(short arg0, short arg1) {\n    u_char *bytes;\n    u_char *base;\n    int index;\n\n    index = arg1 * 100;\n    /* The separate base temporary preserves CC1PSX's addu operand order. */\n    base = D_800B3B20;\n    bytes = base + index;\n    index = arg0 / 2;\n    bytes += index;\n    if (index == 0) {\n        return bytes[0] & 0xF;\n    }\n    return bytes[0] >> 4;\n}",
+    "srcPath": "src/s2d/s2d_80096014.c",
+    "srcLine": 4
+  },
+  "func_80099A60": {
+    "source": "void func_80099A60(void) {\n    func_8001D964(D_801F5390);\n    func_8001D964(D_801F5392);\n    func_8001D964(D_801F5394);\n    func_8001BE58(D_801F5390);\n    func_8001BE58(D_801F5392);\n    func_8001BE58(D_801F5394);\n    D_801F5390 = func_80019AC4(D_801D8064 + D_801D8000, D_801F535E);\n    D_801F5392 = func_80019AC4(D_801D8064 + D_801D8000, D_801F535E);\n    D_801F5394 = func_80019AC4(D_801D802C + D_801D8000, D_801F535E);\n}",
+    "srcPath": "src/s2d/s2d_800999C0.c",
+    "srcLine": 29
+  },
+  "func_80099B48": {
+    "source": "void func_80099B48(void) {\n    func_8001D964(D_801F5390);\n    func_8001D964(D_801F5392);\n    func_8001D964(D_801F5394);\n    func_8001BE58(D_801F5390);\n    func_8001BE58(D_801F5392);\n    func_8001BE58(D_801F5394);\n    D_801F5390 = func_80019AC4(D_801D8020 + D_801D8000, D_801F535E);\n    D_801F5392 = func_80019AC4(D_801D8024 + D_801D8000, D_801F535E);\n    D_801F5394 = func_80019AC4(D_801D8028 + D_801D8000, D_801F535E);\n}",
+    "srcPath": "src/s2d/s2d_800999C0.c",
+    "srcLine": 41
+  },
+  "func_8009C824": {
+    "source": "void func_8009C824(int arg0, int arg1) {\n    int *ptr;\n\n    ptr = D_800B7B34;\n    switch (arg0) {\n    case 0:\n        ptr[0] = arg1;\n        break;\n    case 1:\n        ptr[1] = arg1;\n        break;\n    case 2:\n        ptr[3] = arg1;\n        break;\n    case 3:\n        ptr[4] = arg1;\n        break;\n    case 4:\n        ptr[6] = arg1;\n        break;\n    case 5:\n        ptr[5] = arg1;\n        break;\n    case 6:\n        ptr[2] = arg1;\n        break;\n    }\n}",
+    "srcPath": "src/s2d/s2d_8009C88C.c",
+    "srcLine": 4
+  },
+  "func_8009CF74": {
+    "source": "void func_8009CF74(void) {\n    func_80099E18(D_800A9DB4[D_801F2AC6], 0x200, 0xF2, 0x10, 1);\n    func_80099E18(D_800A9EB4, 0x280, 0x140, 0x40, 0x38);\n}",
+    "srcPath": "src/s2d/s2d_8009CFDC.c",
+    "srcLine": 5
   }
 }

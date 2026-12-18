@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16 19:36",
+  "generatedAt": "2026-12-18 13:55",
   "project": {
     "name": "persona-decomp",
     "github": "https://github.com/lunavyqo/persona-decomp",
@@ -8,9 +8,9 @@
   },
   "stats": {
     "totalFunctions": 5509,
-    "matchedFunctions": 724,
+    "matchedFunctions": 881,
     "totalBytes": 1950320,
-    "matchedBytes": 39060,
+    "matchedBytes": 69792,
     "moduleCount": 11,
     "dataSymbols": 18323,
     "dataBytes": 1065176
@@ -158,7 +158,8 @@
       "name": "func_800679B4",
       "addr": 2147908020,
       "size": 180,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80067964.c"
     },
     {
       "id": "ADV.BIN:0x80067A68",
@@ -166,7 +167,8 @@
       "name": "func_80067A68",
       "addr": 2147908200,
       "size": 112,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80067964.c"
     },
     {
       "id": "ADV.BIN:0x80067AD8",
@@ -174,7 +176,8 @@
       "name": "func_80067AD8",
       "addr": 2147908312,
       "size": 188,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80067964.c"
     },
     {
       "id": "ADV.BIN:0x80067B94",
@@ -182,7 +185,8 @@
       "name": "func_80067B94",
       "addr": 2147908500,
       "size": 208,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80067964.c"
     },
     {
       "id": "ADV.BIN:0x80067C64",
@@ -198,7 +202,8 @@
       "name": "func_80067D54",
       "addr": 2147908948,
       "size": 200,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80067E1C.c"
     },
     {
       "id": "ADV.BIN:0x80067E1C",
@@ -1093,7 +1098,8 @@
       "name": "func_80078540",
       "addr": 2147976512,
       "size": 120,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_800784FC.c"
     },
     {
       "id": "ADV.BIN:0x800785B8",
@@ -1102,7 +1108,7 @@
       "addr": 2147976632,
       "size": 40,
       "matched": true,
-      "srcPath": "src/adv/adv_800785B8.c"
+      "srcPath": "src/adv/adv_800784FC.c"
     },
     {
       "id": "ADV.BIN:0x800785E0",
@@ -1111,7 +1117,7 @@
       "addr": 2147976672,
       "size": 40,
       "matched": true,
-      "srcPath": "src/adv/adv_800785B8.c"
+      "srcPath": "src/adv/adv_800784FC.c"
     },
     {
       "id": "ADV.BIN:0x80078608",
@@ -1280,7 +1286,8 @@
       "name": "func_8007C32C",
       "addr": 2147992364,
       "size": 276,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_8007C2F4.c"
     },
     {
       "id": "ADV.BIN:0x8007C440",
@@ -1288,7 +1295,8 @@
       "name": "func_8007C440",
       "addr": 2147992640,
       "size": 112,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_8007C2F4.c"
     },
     {
       "id": "ADV.BIN:0x8007C4B0",
@@ -1296,7 +1304,8 @@
       "name": "func_8007C4B0",
       "addr": 2147992752,
       "size": 112,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_8007C2F4.c"
     },
     {
       "id": "ADV.BIN:0x8007C520",
@@ -1304,7 +1313,8 @@
       "name": "func_8007C520",
       "addr": 2147992864,
       "size": 112,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_8007C590.c"
     },
     {
       "id": "ADV.BIN:0x8007C590",
@@ -1533,7 +1543,8 @@
       "name": "func_8007FC78",
       "addr": 2148007032,
       "size": 116,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_8007FCEC.c"
     },
     {
       "id": "ADV.BIN:0x8007FCEC",
@@ -1558,7 +1569,8 @@
       "name": "func_8007FDB0",
       "addr": 2148007344,
       "size": 104,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_8007FDB0.c"
     },
     {
       "id": "ADV.BIN:0x8007FE18",
@@ -1582,7 +1594,8 @@
       "name": "func_800808B4",
       "addr": 2148010164,
       "size": 104,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_800808B4.c"
     },
     {
       "id": "ADV.BIN:0x8008091C",
@@ -2640,7 +2653,8 @@
       "name": "func_8008EA4C",
       "addr": 2148067916,
       "size": 104,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_8008EA4C.c"
     },
     {
       "id": "ADV.BIN:0x8008EAB4",
@@ -2648,7 +2662,8 @@
       "name": "func_8008EAB4",
       "addr": 2148068020,
       "size": 112,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_8008EA4C.c"
     },
     {
       "id": "ADV.BIN:0x8008EB24",
@@ -2809,7 +2824,8 @@
       "name": "func_8009019C",
       "addr": 2148073884,
       "size": 124,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80090158.c"
     },
     {
       "id": "ADV.BIN:0x80090218",
@@ -2817,7 +2833,8 @@
       "name": "func_80090218",
       "addr": 2148074008,
       "size": 124,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80090158.c"
     },
     {
       "id": "ADV.BIN:0x80090294",
@@ -2825,7 +2842,8 @@
       "name": "func_80090294",
       "addr": 2148074132,
       "size": 140,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80090158.c"
     },
     {
       "id": "ADV.BIN:0x80090320",
@@ -4438,7 +4456,8 @@
       "name": "func_800AC6E4",
       "addr": 2148189924,
       "size": 268,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_800AC7F0.c"
     },
     {
       "id": "ADV.BIN:0x800AC7F0",
@@ -4463,7 +4482,8 @@
       "name": "func_800ACA1C",
       "addr": 2148190748,
       "size": 100,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_800ACA1C.c"
     },
     {
       "id": "ADV.BIN:0x800ACA80",
@@ -4935,7 +4955,8 @@
       "name": "func_80081964",
       "addr": 2148014436,
       "size": 156,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/atlus/atlus_800818D8.c"
     },
     {
       "id": "ATLUS.EXE:0x80081A00",
@@ -8152,7 +8173,8 @@
       "name": "func_80067480",
       "addr": 2147906688,
       "size": 264,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800673B0.c"
     },
     {
       "id": "BTLP.BIN:0x80067588",
@@ -8169,7 +8191,8 @@
       "name": "func_80067590",
       "addr": 2147906960,
       "size": 320,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80067588.c"
     },
     {
       "id": "BTLP.BIN:0x800676D0",
@@ -8195,7 +8218,8 @@
       "name": "func_800676E0",
       "addr": 2147907296,
       "size": 192,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800676D0.c"
     },
     {
       "id": "BTLP.BIN:0x800677A0",
@@ -8203,7 +8227,8 @@
       "name": "func_800677A0",
       "addr": 2147907488,
       "size": 196,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800676D0.c"
     },
     {
       "id": "BTLP.BIN:0x80067864",
@@ -8229,7 +8254,8 @@
       "name": "func_80067874",
       "addr": 2147907700,
       "size": 244,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80067968.c"
     },
     {
       "id": "BTLP.BIN:0x80067968",
@@ -8289,7 +8315,8 @@
       "name": "func_80067B60",
       "addr": 2147908448,
       "size": 232,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80067AB8.c"
     },
     {
       "id": "BTLP.BIN:0x80067C48",
@@ -8297,7 +8324,8 @@
       "name": "func_80067C48",
       "addr": 2147908680,
       "size": 208,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80067AB8.c"
     },
     {
       "id": "BTLP.BIN:0x80067D18",
@@ -8313,7 +8341,8 @@
       "name": "func_80067DAC",
       "addr": 2147909036,
       "size": 216,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80067F88.c"
     },
     {
       "id": "BTLP.BIN:0x80067E84",
@@ -8321,7 +8350,8 @@
       "name": "func_80067E84",
       "addr": 2147909252,
       "size": 260,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80067F88.c"
     },
     {
       "id": "BTLP.BIN:0x80067F88",
@@ -9115,7 +9145,8 @@
       "name": "func_8007475C",
       "addr": 2147960668,
       "size": 120,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_8007472C.c"
     },
     {
       "id": "BTLP.BIN:0x800747D4",
@@ -9123,7 +9154,8 @@
       "name": "func_800747D4",
       "addr": 2147960788,
       "size": 120,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_8007472C.c"
     },
     {
       "id": "BTLP.BIN:0x8007484C",
@@ -11075,7 +11107,8 @@
       "name": "func_8008C8CC",
       "addr": 2148059340,
       "size": 252,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_8008C888.c"
     },
     {
       "id": "BTLP.BIN:0x8008C9C8",
@@ -11101,7 +11134,8 @@
       "name": "func_8008CA90",
       "addr": 2148059792,
       "size": 124,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_8008C9C8.c"
     },
     {
       "id": "BTLP.BIN:0x8008CB0C",
@@ -11109,7 +11143,8 @@
       "name": "func_8008CB0C",
       "addr": 2148059916,
       "size": 192,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_8008C9C8.c"
     },
     {
       "id": "BTLP.BIN:0x8008CBCC",
@@ -11117,7 +11152,8 @@
       "name": "func_8008CBCC",
       "addr": 2148060108,
       "size": 208,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_8008C9C8.c"
     },
     {
       "id": "BTLP.BIN:0x8008CC9C",
@@ -11309,7 +11345,8 @@
       "name": "func_80093664",
       "addr": 2148087396,
       "size": 124,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80093664.c"
     },
     {
       "id": "BTLP.BIN:0x800936E0",
@@ -11318,7 +11355,7 @@
       "addr": 2148087520,
       "size": 76,
       "matched": true,
-      "srcPath": "src/btlp/btlp_800936E0.c"
+      "srcPath": "src/btlp/btlp_80093664.c"
     },
     {
       "id": "BTLP.BIN:0x8009372C",
@@ -13079,7 +13116,8 @@
       "name": "func_800ACEF4",
       "addr": 2148191988,
       "size": 108,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800AD03C.c"
     },
     {
       "id": "BTLP.BIN:0x800ACF60",
@@ -13087,7 +13125,8 @@
       "name": "func_800ACF60",
       "addr": 2148192096,
       "size": 108,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800AD03C.c"
     },
     {
       "id": "BTLP.BIN:0x800ACFCC",
@@ -13095,7 +13134,8 @@
       "name": "func_800ACFCC",
       "addr": 2148192204,
       "size": 112,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800AD03C.c"
     },
     {
       "id": "BTLP.BIN:0x800AD03C",
@@ -15681,7 +15721,8 @@
       "name": "func_800C6004",
       "addr": 2148294660,
       "size": 168,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800C5F68.c"
     },
     {
       "id": "BTLP.BIN:0x800C60AC",
@@ -15689,7 +15730,8 @@
       "name": "func_800C60AC",
       "addr": 2148294828,
       "size": 152,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800C5F68.c"
     },
     {
       "id": "BTLP.BIN:0x800C6144",
@@ -15697,7 +15739,8 @@
       "name": "func_800C6144",
       "addr": 2148294980,
       "size": 160,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800C5F68.c"
     },
     {
       "id": "BTLP.BIN:0x800C61E4",
@@ -15705,7 +15748,8 @@
       "name": "func_800C61E4",
       "addr": 2148295140,
       "size": 156,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800C5F68.c"
     },
     {
       "id": "BTLP.BIN:0x800C6280",
@@ -15722,7 +15766,8 @@
       "name": "func_800C62E0",
       "addr": 2148295392,
       "size": 100,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800C6280.c"
     },
     {
       "id": "BTLP.BIN:0x800C6344",
@@ -15730,7 +15775,8 @@
       "name": "func_800C6344",
       "addr": 2148295492,
       "size": 108,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800C6280.c"
     },
     {
       "id": "BTLP.BIN:0x800C63B0",
@@ -15738,7 +15784,8 @@
       "name": "func_800C63B0",
       "addr": 2148295600,
       "size": 104,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800C6280.c"
     },
     {
       "id": "BTLP.BIN:0x800C6418",
@@ -16026,7 +16073,8 @@
       "name": "func_800685D4",
       "addr": 2147911124,
       "size": 156,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_800685B4.c"
     },
     {
       "id": "CASINO.BIN:0x80068670",
@@ -16378,7 +16426,8 @@
       "name": "func_8006B680",
       "addr": 2147923584,
       "size": 204,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_8006B680.c"
     },
     {
       "id": "CASINO.BIN:0x8006B74C",
@@ -16386,7 +16435,8 @@
       "name": "func_8006B74C",
       "addr": 2147923788,
       "size": 292,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_8006B680.c"
     },
     {
       "id": "CASINO.BIN:0x8006B870",
@@ -16394,7 +16444,8 @@
       "name": "func_8006B870",
       "addr": 2147924080,
       "size": 344,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_8006B680.c"
     },
     {
       "id": "CASINO.BIN:0x8006B9C8",
@@ -16402,7 +16453,8 @@
       "name": "func_8006B9C8",
       "addr": 2147924424,
       "size": 156,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_8006BBA0.c"
     },
     {
       "id": "CASINO.BIN:0x8006BA64",
@@ -16410,7 +16462,8 @@
       "name": "func_8006BA64",
       "addr": 2147924580,
       "size": 136,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_8006BBA0.c"
     },
     {
       "id": "CASINO.BIN:0x8006BAEC",
@@ -16418,7 +16471,8 @@
       "name": "func_8006BAEC",
       "addr": 2147924716,
       "size": 180,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_8006BBA0.c"
     },
     {
       "id": "CASINO.BIN:0x8006BBA0",
@@ -16654,7 +16708,8 @@
       "name": "func_8006E668",
       "addr": 2147935848,
       "size": 112,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_8006E614.c"
     },
     {
       "id": "CASINO.BIN:0x8006E6D8",
@@ -17074,7 +17129,8 @@
       "name": "func_80073BDC",
       "addr": 2147957724,
       "size": 348,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_80073D38.c"
     },
     {
       "id": "CASINO.BIN:0x80073D38",
@@ -17603,7 +17659,8 @@
       "name": "func_80079844",
       "addr": 2147981380,
       "size": 124,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_80079834.c"
     },
     {
       "id": "CASINO.BIN:0x800798C0",
@@ -18304,7 +18361,8 @@
       "name": "func_800832CC",
       "addr": 2148020940,
       "size": 104,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_800832CC.c"
     },
     {
       "id": "CASINO.BIN:0x80083334",
@@ -18313,7 +18371,7 @@
       "addr": 2148021044,
       "size": 96,
       "matched": true,
-      "srcPath": "src/casino/casino_80083334.c"
+      "srcPath": "src/casino/casino_800832CC.c"
     },
     {
       "id": "CASINO.BIN:0x80083394",
@@ -18412,7 +18470,8 @@
       "name": "func_80083B10",
       "addr": 2148023056,
       "size": 212,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_80083B10.c"
     },
     {
       "id": "CASINO.BIN:0x80083BE4",
@@ -18420,7 +18479,8 @@
       "name": "func_80083BE4",
       "addr": 2148023268,
       "size": 180,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_80083B10.c"
     },
     {
       "id": "CASINO.BIN:0x80083C98",
@@ -18428,7 +18488,8 @@
       "name": "func_80083C98",
       "addr": 2148023448,
       "size": 248,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_80083C98.c"
     },
     {
       "id": "CASINO.BIN:0x80083D90",
@@ -19782,7 +19843,8 @@
       "name": "func_80095160",
       "addr": 2148094304,
       "size": 144,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_80095158.c"
     },
     {
       "id": "DNG.BIN:0x80066388",
@@ -20249,7 +20311,8 @@
       "name": "func_80071198",
       "addr": 2147946904,
       "size": 164,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80071168.c"
     },
     {
       "id": "DNG.BIN:0x8007123C",
@@ -20265,7 +20328,8 @@
       "name": "func_800712A0",
       "addr": 2147947168,
       "size": 164,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_800712A0.c"
     },
     {
       "id": "DNG.BIN:0x80071344",
@@ -20590,7 +20654,8 @@
       "name": "func_80076210",
       "addr": 2147967504,
       "size": 124,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80076210.c"
     },
     {
       "id": "DNG.BIN:0x8007628C",
@@ -20614,7 +20679,8 @@
       "name": "func_80076428",
       "addr": 2147968040,
       "size": 220,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80076428.c"
     },
     {
       "id": "DNG.BIN:0x80076504",
@@ -20630,7 +20696,8 @@
       "name": "func_80076584",
       "addr": 2147968388,
       "size": 124,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80076584.c"
     },
     {
       "id": "DNG.BIN:0x80076600",
@@ -20794,7 +20861,8 @@
       "name": "func_800772D4",
       "addr": 2147971796,
       "size": 128,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80077354.c"
     },
     {
       "id": "DNG.BIN:0x80077354",
@@ -20811,7 +20879,8 @@
       "name": "func_800773A4",
       "addr": 2147972004,
       "size": 176,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80077354.c"
     },
     {
       "id": "DNG.BIN:0x80077454",
@@ -20819,7 +20888,8 @@
       "name": "func_80077454",
       "addr": 2147972180,
       "size": 108,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80077354.c"
     },
     {
       "id": "DNG.BIN:0x800774C0",
@@ -20827,7 +20897,8 @@
       "name": "func_800774C0",
       "addr": 2147972288,
       "size": 188,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80077354.c"
     },
     {
       "id": "DNG.BIN:0x8007757C",
@@ -20835,7 +20906,8 @@
       "name": "func_8007757C",
       "addr": 2147972476,
       "size": 208,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80077354.c"
     },
     {
       "id": "DNG.BIN:0x8007764C",
@@ -20967,7 +21039,8 @@
       "name": "func_80078E48",
       "addr": 2147978824,
       "size": 108,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80078EB4.c"
     },
     {
       "id": "DNG.BIN:0x80078EB4",
@@ -21085,7 +21158,8 @@
       "name": "func_8007A390",
       "addr": 2147984272,
       "size": 112,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8007A670.c"
     },
     {
       "id": "DNG.BIN:0x8007A400",
@@ -21093,7 +21167,8 @@
       "name": "func_8007A400",
       "addr": 2147984384,
       "size": 240,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8007A670.c"
     },
     {
       "id": "DNG.BIN:0x8007A4F0",
@@ -21101,7 +21176,8 @@
       "name": "func_8007A4F0",
       "addr": 2147984624,
       "size": 172,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8007A670.c"
     },
     {
       "id": "DNG.BIN:0x8007A59C",
@@ -21109,7 +21185,8 @@
       "name": "func_8007A59C",
       "addr": 2147984796,
       "size": 212,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8007A670.c"
     },
     {
       "id": "DNG.BIN:0x8007A670",
@@ -21933,7 +22010,8 @@
       "name": "func_8008AE18",
       "addr": 2148052504,
       "size": 276,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8008ADE0.c"
     },
     {
       "id": "DNG.BIN:0x8008AF2C",
@@ -21941,7 +22019,8 @@
       "name": "func_8008AF2C",
       "addr": 2148052780,
       "size": 112,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8008ADE0.c"
     },
     {
       "id": "DNG.BIN:0x8008AF9C",
@@ -21949,7 +22028,8 @@
       "name": "func_8008AF9C",
       "addr": 2148052892,
       "size": 112,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8008ADE0.c"
     },
     {
       "id": "DNG.BIN:0x8008B00C",
@@ -21957,7 +22037,8 @@
       "name": "func_8008B00C",
       "addr": 2148053004,
       "size": 112,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8008B07C.c"
     },
     {
       "id": "DNG.BIN:0x8008B07C",
@@ -22552,7 +22633,8 @@
       "name": "func_80091E2C",
       "addr": 2148081196,
       "size": 124,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80091DF4.c"
     },
     {
       "id": "DNG.BIN:0x80091EA8",
@@ -22569,7 +22651,8 @@
       "name": "func_80091EFC",
       "addr": 2148081404,
       "size": 100,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80091EA8.c"
     },
     {
       "id": "DNG.BIN:0x80091F60",
@@ -22620,7 +22703,8 @@
       "name": "func_800922C4",
       "addr": 2148082372,
       "size": 168,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_800922C4.c"
     },
     {
       "id": "DNG.BIN:0x8009236C",
@@ -22692,7 +22776,8 @@
       "name": "func_80092A2C",
       "addr": 2148084268,
       "size": 112,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80092A9C.c"
     },
     {
       "id": "DNG.BIN:0x80092A9C",
@@ -22742,7 +22827,8 @@
       "name": "func_800930C4",
       "addr": 2148085956,
       "size": 100,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_800930C4.c"
     },
     {
       "id": "DNG.BIN:0x80093128",
@@ -22775,7 +22861,8 @@
       "name": "func_80093C04",
       "addr": 2148088836,
       "size": 340,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80093E9C.c"
     },
     {
       "id": "DNG.BIN:0x80093D58",
@@ -22783,7 +22870,8 @@
       "name": "func_80093D58",
       "addr": 2148089176,
       "size": 208,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80093E9C.c"
     },
     {
       "id": "DNG.BIN:0x80093E28",
@@ -22791,7 +22879,8 @@
       "name": "func_80093E28",
       "addr": 2148089384,
       "size": 116,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80093E9C.c"
     },
     {
       "id": "DNG.BIN:0x80093E9C",
@@ -22817,7 +22906,8 @@
       "name": "func_80093F5C",
       "addr": 2148089692,
       "size": 236,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80093E9C.c"
     },
     {
       "id": "DNG.BIN:0x80094048",
@@ -22927,7 +23017,8 @@
       "name": "func_80094598",
       "addr": 2148091288,
       "size": 100,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80094568.c"
     },
     {
       "id": "DNG.BIN:0x800945FC",
@@ -22943,7 +23034,8 @@
       "name": "func_80094680",
       "addr": 2148091520,
       "size": 100,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80094680.c"
     },
     {
       "id": "DNG.BIN:0x800946E4",
@@ -23239,7 +23331,8 @@
       "name": "func_8009A734",
       "addr": 2148116276,
       "size": 204,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8009A734.c"
     },
     {
       "id": "DNG.BIN:0x8009A800",
@@ -23247,7 +23340,8 @@
       "name": "func_8009A800",
       "addr": 2148116480,
       "size": 128,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8009A734.c"
     },
     {
       "id": "END.EXE:0x80080EF8",
@@ -23255,7 +23349,8 @@
       "name": "func_80080EF8",
       "addr": 2148011768,
       "size": 4256,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80080EF8.c"
     },
     {
       "id": "END.EXE:0x80081F98",
@@ -23263,7 +23358,8 @@
       "name": "func_80081F98",
       "addr": 2148016024,
       "size": 684,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80080EF8.c"
     },
     {
       "id": "END.EXE:0x80082244",
@@ -23271,7 +23367,8 @@
       "name": "func_80082244",
       "addr": 2148016708,
       "size": 152,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80080EF8.c"
     },
     {
       "id": "END.EXE:0x800822DC",
@@ -23279,7 +23376,8 @@
       "name": "func_800822DC",
       "addr": 2148016860,
       "size": 256,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800822DC.c"
     },
     {
       "id": "END.EXE:0x800823DC",
@@ -23287,7 +23385,8 @@
       "name": "func_800823DC",
       "addr": 2148017116,
       "size": 168,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800822DC.c"
     },
     {
       "id": "END.EXE:0x80082484",
@@ -23295,7 +23394,8 @@
       "name": "func_80082484",
       "addr": 2148017284,
       "size": 560,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800822DC.c"
     },
     {
       "id": "END.EXE:0x800826B4",
@@ -23327,7 +23427,8 @@
       "name": "func_80082BC8",
       "addr": 2148019144,
       "size": 124,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80082CBC.c"
     },
     {
       "id": "END.EXE:0x80082C44",
@@ -23335,7 +23436,8 @@
       "name": "func_80082C44",
       "addr": 2148019268,
       "size": 120,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80082CBC.c"
     },
     {
       "id": "END.EXE:0x80082CBC",
@@ -23361,7 +23463,8 @@
       "name": "func_80082D7C",
       "addr": 2148019580,
       "size": 116,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80082CBC.c"
     },
     {
       "id": "END.EXE:0x80082DF0",
@@ -23393,7 +23496,8 @@
       "name": "func_80083004",
       "addr": 2148020228,
       "size": 172,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800830B0.c"
     },
     {
       "id": "END.EXE:0x800830B0",
@@ -23435,7 +23539,8 @@
       "name": "func_80083180",
       "addr": 2148020608,
       "size": 140,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80083148.c"
     },
     {
       "id": "END.EXE:0x8008320C",
@@ -23443,7 +23548,8 @@
       "name": "func_8008320C",
       "addr": 2148020748,
       "size": 156,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80083148.c"
     },
     {
       "id": "END.EXE:0x800832A8",
@@ -23460,7 +23566,8 @@
       "name": "func_800832B4",
       "addr": 2148020916,
       "size": 124,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800832A8.c"
     },
     {
       "id": "END.EXE:0x80083330",
@@ -26911,7 +27018,8 @@
       "name": "func_80080E3C",
       "addr": 2148011580,
       "size": 200,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80080E3C.c"
     },
     {
       "id": "MOVIE.EXE:0x80080F04",
@@ -26943,7 +27051,8 @@
       "name": "func_8008153C",
       "addr": 2148013372,
       "size": 124,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80081630.c"
     },
     {
       "id": "MOVIE.EXE:0x800815B8",
@@ -26951,7 +27060,8 @@
       "name": "func_800815B8",
       "addr": 2148013496,
       "size": 120,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80081630.c"
     },
     {
       "id": "MOVIE.EXE:0x80081630",
@@ -27003,7 +27113,8 @@
       "name": "func_800817B4",
       "addr": 2148014004,
       "size": 140,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008177C.c"
     },
     {
       "id": "MOVIE.EXE:0x80081840",
@@ -27011,7 +27122,8 @@
       "name": "func_80081840",
       "addr": 2148014144,
       "size": 156,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008177C.c"
     },
     {
       "id": "MOVIE.EXE:0x800818DC",
@@ -27028,7 +27140,8 @@
       "name": "func_800818E8",
       "addr": 2148014312,
       "size": 124,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_800818DC.c"
     },
     {
       "id": "MOVIE.EXE:0x80081964",
@@ -30302,7 +30415,8 @@
       "name": "func_80067D54",
       "addr": 2147908948,
       "size": 100,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/name/name_gfx.c"
     },
     {
       "id": "NAME.BIN:0x80067DB8",
@@ -30343,7 +30457,8 @@
       "name": "func_800681A8",
       "addr": 2147910056,
       "size": 260,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/name/name_800681A8.c"
     },
     {
       "id": "NAME.BIN:0x800682AC",
@@ -30351,7 +30466,8 @@
       "name": "func_800682AC",
       "addr": 2147910316,
       "size": 256,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/name/name_800682AC.c"
     },
     {
       "id": "OPEN.EXE:0x80080EF4",
@@ -31021,7 +31137,8 @@
       "name": "func_80089B58",
       "addr": 2148047704,
       "size": 140,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/open/open_80089B20.c"
     },
     {
       "id": "OPEN.EXE:0x80089BE4",
@@ -31029,7 +31146,8 @@
       "name": "func_80089BE4",
       "addr": 2148047844,
       "size": 156,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/open/open_80089B20.c"
     },
     {
       "id": "OPEN.EXE:0x80089C80",
@@ -31046,7 +31164,8 @@
       "name": "func_80089C8C",
       "addr": 2148048012,
       "size": 124,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/open/open_80089C80.c"
     },
     {
       "id": "OPEN.EXE:0x80089D08",
@@ -34507,7 +34626,8 @@
       "name": "func_800673D4",
       "addr": 2147906516,
       "size": 128,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_80067378.c"
     },
     {
       "id": "S2D.BIN:0x80067454",
@@ -34533,7 +34653,8 @@
       "name": "func_80067504",
       "addr": 2147906820,
       "size": 108,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_800674A4.c"
     },
     {
       "id": "S2D.BIN:0x80067570",
@@ -34541,7 +34662,8 @@
       "name": "func_80067570",
       "addr": 2147906928,
       "size": 188,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_800674A4.c"
     },
     {
       "id": "S2D.BIN:0x8006762C",
@@ -34549,7 +34671,8 @@
       "name": "func_8006762C",
       "addr": 2147907116,
       "size": 208,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_800674A4.c"
     },
     {
       "id": "S2D.BIN:0x800676FC",
@@ -34682,7 +34805,8 @@
       "name": "func_80068F0C",
       "addr": 2147913484,
       "size": 108,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_80068F0C.c"
     },
     {
       "id": "S2D.BIN:0x80068F78",
@@ -34691,7 +34815,7 @@
       "addr": 2147913592,
       "size": 36,
       "matched": true,
-      "srcPath": "src/s2d/s2d_80068F78.c"
+      "srcPath": "src/s2d/s2d_80068F0C.c"
     },
     {
       "id": "S2D.BIN:0x80068F9C",
@@ -34800,7 +34924,8 @@
       "name": "func_8006A3E4",
       "addr": 2147918820,
       "size": 112,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_8006A6CC.c"
     },
     {
       "id": "S2D.BIN:0x8006A454",
@@ -34808,7 +34933,8 @@
       "name": "func_8006A454",
       "addr": 2147918932,
       "size": 240,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_8006A6CC.c"
     },
     {
       "id": "S2D.BIN:0x8006A544",
@@ -34816,7 +34942,8 @@
       "name": "func_8006A544",
       "addr": 2147919172,
       "size": 180,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_8006A6CC.c"
     },
     {
       "id": "S2D.BIN:0x8006A5F8",
@@ -34824,7 +34951,8 @@
       "name": "func_8006A5F8",
       "addr": 2147919352,
       "size": 212,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_8006A6CC.c"
     },
     {
       "id": "S2D.BIN:0x8006A6CC",
@@ -35648,7 +35776,8 @@
       "name": "func_8007B398",
       "addr": 2147988376,
       "size": 276,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_8007B360.c"
     },
     {
       "id": "S2D.BIN:0x8007B4AC",
@@ -35656,7 +35785,8 @@
       "name": "func_8007B4AC",
       "addr": 2147988652,
       "size": 112,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_8007B360.c"
     },
     {
       "id": "S2D.BIN:0x8007B51C",
@@ -35664,7 +35794,8 @@
       "name": "func_8007B51C",
       "addr": 2147988764,
       "size": 112,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_8007B360.c"
     },
     {
       "id": "S2D.BIN:0x8007B58C",
@@ -35672,7 +35803,8 @@
       "name": "func_8007B58C",
       "addr": 2147988876,
       "size": 112,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_8007B5FC.c"
     },
     {
       "id": "S2D.BIN:0x8007B5FC",
@@ -36268,7 +36400,8 @@
       "name": "func_80082498",
       "addr": 2148017304,
       "size": 124,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_80082460.c"
     },
     {
       "id": "S2D.BIN:0x80082514",
@@ -36369,7 +36502,8 @@
       "name": "func_80082CA8",
       "addr": 2148019368,
       "size": 180,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_80082CA8.c"
     },
     {
       "id": "S2D.BIN:0x80082D5C",
@@ -36377,7 +36511,8 @@
       "name": "func_80082D5C",
       "addr": 2148019548,
       "size": 144,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_80082CA8.c"
     },
     {
       "id": "S2D.BIN:0x80082DEC",
@@ -36401,7 +36536,8 @@
       "name": "func_80083040",
       "addr": 2148020288,
       "size": 104,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_80083040.c"
     },
     {
       "id": "S2D.BIN:0x800830A8",
@@ -36501,7 +36637,8 @@
       "name": "func_800843D4",
       "addr": 2148025300,
       "size": 208,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_80084518.c"
     },
     {
       "id": "S2D.BIN:0x800844A4",
@@ -36509,7 +36646,8 @@
       "name": "func_800844A4",
       "addr": 2148025508,
       "size": 116,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_80084518.c"
     },
     {
       "id": "S2D.BIN:0x80084518",
@@ -36535,7 +36673,8 @@
       "name": "func_800845D8",
       "addr": 2148025816,
       "size": 236,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_80084518.c"
     },
     {
       "id": "S2D.BIN:0x800846C4",
@@ -36840,7 +36979,8 @@
       "name": "func_800886A0",
       "addr": 2148042400,
       "size": 104,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_800886A0.c"
     },
     {
       "id": "S2D.BIN:0x80088708",
@@ -37299,7 +37439,8 @@
       "name": "func_8008F6F8",
       "addr": 2148071160,
       "size": 104,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_8008F6F8.c"
     },
     {
       "id": "S2D.BIN:0x8008F760",
@@ -37689,7 +37830,8 @@
       "name": "func_80096014",
       "addr": 2148098068,
       "size": 100,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_80096014.c"
     },
     {
       "id": "S2D.BIN:0x80096078",
@@ -38034,7 +38176,8 @@
       "name": "func_80099A60",
       "addr": 2148112992,
       "size": 232,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_800999C0.c"
     },
     {
       "id": "S2D.BIN:0x80099B48",
@@ -38042,7 +38185,8 @@
       "name": "func_80099B48",
       "addr": 2148113224,
       "size": 224,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_800999C0.c"
     },
     {
       "id": "S2D.BIN:0x80099C28",
@@ -38387,7 +38531,8 @@
       "name": "func_8009C824",
       "addr": 2148124708,
       "size": 104,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_8009C88C.c"
     },
     {
       "id": "S2D.BIN:0x8009C88C",
@@ -38464,7 +38609,8 @@
       "name": "func_8009CF74",
       "addr": 2148126580,
       "size": 104,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_8009CFDC.c"
     },
     {
       "id": "S2D.BIN:0x8009CFDC",
@@ -38645,7 +38791,8 @@
       "name": "func_80011EFC",
       "addr": 2147557116,
       "size": 160,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_800122A4.c"
     },
     {
       "id": "SLUS_003.39:0x80011F9C",
@@ -38653,7 +38800,8 @@
       "name": "func_80011F9C",
       "addr": 2147557276,
       "size": 160,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_800122A4.c"
     },
     {
       "id": "SLUS_003.39:0x8001203C",
@@ -38661,7 +38809,8 @@
       "name": "func_8001203C",
       "addr": 2147557436,
       "size": 204,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_800122A4.c"
     },
     {
       "id": "SLUS_003.39:0x80012108",
@@ -38669,7 +38818,8 @@
       "name": "func_80012108",
       "addr": 2147557640,
       "size": 232,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_800122A4.c"
     },
     {
       "id": "SLUS_003.39:0x800121F0",
@@ -38677,7 +38827,8 @@
       "name": "func_800121F0",
       "addr": 2147557872,
       "size": 180,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_800122A4.c"
     },
     {
       "id": "SLUS_003.39:0x800122A4",
@@ -38694,7 +38845,8 @@
       "name": "func_800122FC",
       "addr": 2147558140,
       "size": 244,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_800122A4.c"
     },
     {
       "id": "SLUS_003.39:0x800123F0",
@@ -38702,7 +38854,8 @@
       "name": "func_800123F0",
       "addr": 2147558384,
       "size": 196,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_800122A4.c"
     },
     {
       "id": "SLUS_003.39:0x800124B4",
@@ -38718,7 +38871,8 @@
       "name": "func_80012528",
       "addr": 2147558696,
       "size": 168,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_800125D0.c"
     },
     {
       "id": "SLUS_003.39:0x800125D0",
@@ -38760,7 +38914,8 @@
       "name": "func_80012790",
       "addr": 2147559312,
       "size": 136,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_80012748.c"
     },
     {
       "id": "SLUS_003.39:0x80012818",
@@ -38768,7 +38923,8 @@
       "name": "func_80012818",
       "addr": 2147559448,
       "size": 156,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_80012748.c"
     },
     {
       "id": "SLUS_003.39:0x800128B4",
@@ -39294,7 +39450,8 @@
       "name": "func_800176B0",
       "addr": 2147579568,
       "size": 132,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_80017678.c"
     },
     {
       "id": "SLUS_003.39:0x80017734",
@@ -44905,7 +45062,7 @@
     {
       "id": "ADV.BIN:0x80065C68",
       "module": "ADV.BIN",
-      "name": "data_80065C68",
+      "name": "D_80065C68",
       "addr": 2147900520,
       "size": 32,
       "floor": "data"
@@ -66169,7 +66326,7 @@
     {
       "id": "ADV.BIN:0x800B99E4",
       "module": "ADV.BIN",
-      "name": "data_800B99E4",
+      "name": "D_800B99E4",
       "addr": 2148243940,
       "size": 1,
       "floor": "data"
@@ -66177,7 +66334,7 @@
     {
       "id": "ADV.BIN:0x800B99E5",
       "module": "ADV.BIN",
-      "name": "data_800B99E5",
+      "name": "D_800B99E5",
       "addr": 2148243941,
       "size": 1,
       "floor": "data"
@@ -66185,7 +66342,7 @@
     {
       "id": "ADV.BIN:0x800B99E6",
       "module": "ADV.BIN",
-      "name": "data_800B99E6",
+      "name": "D_800B99E6",
       "addr": 2148243942,
       "size": 2,
       "floor": "data"
@@ -66193,7 +66350,7 @@
     {
       "id": "ADV.BIN:0x800B99E8",
       "module": "ADV.BIN",
-      "name": "data_800B99E8",
+      "name": "D_800B99E8",
       "addr": 2148243944,
       "size": 4,
       "floor": "data"
@@ -66201,7 +66358,7 @@
     {
       "id": "ADV.BIN:0x800B99EC",
       "module": "ADV.BIN",
-      "name": "data_800B99EC",
+      "name": "D_800B99EC",
       "addr": 2148243948,
       "size": 4,
       "floor": "data"
@@ -66209,7 +66366,7 @@
     {
       "id": "ADV.BIN:0x800B99F0",
       "module": "ADV.BIN",
-      "name": "data_800B99F0",
+      "name": "D_800B99F0",
       "addr": 2148243952,
       "size": 4,
       "floor": "data"
@@ -66601,7 +66758,7 @@
     {
       "id": "ADV.BIN:0x800B9AA0",
       "module": "ADV.BIN",
-      "name": "data_800B9AA0",
+      "name": "D_800B9AA0",
       "addr": 2148244128,
       "size": 2,
       "floor": "data"
@@ -66609,7 +66766,7 @@
     {
       "id": "ADV.BIN:0x800B9AA2",
       "module": "ADV.BIN",
-      "name": "data_800B9AA2",
+      "name": "D_800B9AA2",
       "addr": 2148244130,
       "size": 2,
       "floor": "data"
@@ -68961,7 +69118,7 @@
     {
       "id": "ADV.BIN:0x800BCFAC",
       "module": "ADV.BIN",
-      "name": "data_800BCFAC",
+      "name": "D_800BCFAC",
       "addr": 2148257708,
       "size": 4,
       "floor": "data"
@@ -69409,7 +69566,7 @@
     {
       "id": "ADV.BIN:0x800BD144",
       "module": "ADV.BIN",
-      "name": "data_800BD144",
+      "name": "D_800BD144",
       "addr": 2148258116,
       "size": 4,
       "floor": "data"
@@ -69529,7 +69686,7 @@
     {
       "id": "ADV.BIN:0x800BD2EC",
       "module": "ADV.BIN",
-      "name": "data_800BD2EC",
+      "name": "D_800BD2EC",
       "addr": 2148258540,
       "size": 8,
       "floor": "data"
@@ -70305,7 +70462,7 @@
     {
       "id": "ADV.BIN:0x800BDA78",
       "module": "ADV.BIN",
-      "name": "data_800BDA78",
+      "name": "D_800BDA78",
       "addr": 2148260472,
       "size": 12,
       "floor": "data"
@@ -71729,7 +71886,7 @@
     {
       "id": "ATLUS.EXE:0x80096C44",
       "module": "ATLUS.EXE",
-      "name": "data_80096C44",
+      "name": "D_80096C44",
       "addr": 2148101188,
       "size": 4,
       "floor": "data"
@@ -71769,7 +71926,7 @@
     {
       "id": "ATLUS.EXE:0x80096CC8",
       "module": "ATLUS.EXE",
-      "name": "data_80096CC8",
+      "name": "D_80096CC8",
       "addr": 2148101320,
       "size": 4,
       "floor": "data"
@@ -74145,7 +74302,7 @@
     {
       "id": "BTLP.BIN:0x800C7848",
       "module": "BTLP.BIN",
-      "name": "data_800C7848",
+      "name": "D_800C7848",
       "addr": 2148300872,
       "size": 256,
       "floor": "data"
@@ -74153,7 +74310,7 @@
     {
       "id": "BTLP.BIN:0x800C7948",
       "module": "BTLP.BIN",
-      "name": "data_800C7948",
+      "name": "D_800C7948",
       "addr": 2148301128,
       "size": 4,
       "floor": "data"
@@ -74169,7 +74326,7 @@
     {
       "id": "BTLP.BIN:0x800C794E",
       "module": "BTLP.BIN",
-      "name": "data_800C794E",
+      "name": "D_800C794E",
       "addr": 2148301134,
       "size": 6,
       "floor": "data"
@@ -74177,7 +74334,7 @@
     {
       "id": "BTLP.BIN:0x800C7954",
       "module": "BTLP.BIN",
-      "name": "data_800C7954",
+      "name": "D_800C7954",
       "addr": 2148301140,
       "size": 64,
       "floor": "data"
@@ -74185,7 +74342,7 @@
     {
       "id": "BTLP.BIN:0x800C7994",
       "module": "BTLP.BIN",
-      "name": "data_800C7994",
+      "name": "D_800C7994",
       "addr": 2148301204,
       "size": 4,
       "floor": "data"
@@ -74193,7 +74350,7 @@
     {
       "id": "BTLP.BIN:0x800C7998",
       "module": "BTLP.BIN",
-      "name": "data_800C7998",
+      "name": "D_800C7998",
       "addr": 2148301208,
       "size": 12,
       "floor": "data"
@@ -74201,7 +74358,7 @@
     {
       "id": "BTLP.BIN:0x800C79A4",
       "module": "BTLP.BIN",
-      "name": "data_800C79A4",
+      "name": "D_800C79A4",
       "addr": 2148301220,
       "size": 4,
       "floor": "data"
@@ -74209,7 +74366,7 @@
     {
       "id": "BTLP.BIN:0x800C79A8",
       "module": "BTLP.BIN",
-      "name": "data_800C79A8",
+      "name": "D_800C79A8",
       "addr": 2148301224,
       "size": 4,
       "floor": "data"
@@ -85817,7 +85974,7 @@
     {
       "id": "BTLP.BIN:0x800CEDD8",
       "module": "BTLP.BIN",
-      "name": "data_800CEDD8",
+      "name": "D_800CEDD8",
       "addr": 2148330968,
       "size": 4,
       "floor": "data"
@@ -85841,7 +85998,7 @@
     {
       "id": "BTLP.BIN:0x800CEDF4",
       "module": "BTLP.BIN",
-      "name": "data_800CEDF4",
+      "name": "D_800CEDF4",
       "addr": 2148330996,
       "size": 4,
       "floor": "data"
@@ -86033,7 +86190,7 @@
     {
       "id": "BTLP.BIN:0x800CEE27",
       "module": "BTLP.BIN",
-      "name": "data_800CEE27",
+      "name": "D_800CEE27",
       "addr": 2148331047,
       "size": 1,
       "floor": "data"
@@ -86937,7 +87094,7 @@
     {
       "id": "BTLP.BIN:0x800CF390",
       "module": "BTLP.BIN",
-      "name": "data_800CF390",
+      "name": "D_800CF390",
       "addr": 2148332432,
       "size": 72,
       "floor": "data"
@@ -113161,7 +113318,7 @@
     {
       "id": "BTLP.BIN:0x800EAB6C",
       "module": "BTLP.BIN",
-      "name": "data_800EAB6C",
+      "name": "D_800EAB6C",
       "addr": 2148445036,
       "size": 864,
       "floor": "data"
@@ -113169,7 +113326,7 @@
     {
       "id": "BTLP.BIN:0x800EAECC",
       "module": "BTLP.BIN",
-      "name": "data_800EAECC",
+      "name": "D_800EAECC",
       "addr": 2148445900,
       "size": 384,
       "floor": "data"
@@ -115937,7 +116094,7 @@
     {
       "id": "BTLP.BIN:0x800F71D0",
       "module": "BTLP.BIN",
-      "name": "data_800F71D0",
+      "name": "D_800F71D0",
       "addr": 2148495824,
       "size": 4,
       "floor": "data"
@@ -117265,7 +117422,7 @@
     {
       "id": "BTLP.BIN:0x800F83DC",
       "module": "BTLP.BIN",
-      "name": "data_800F83DC",
+      "name": "D_800F83DC",
       "addr": 2148500444,
       "size": 8,
       "floor": "data"
@@ -120265,7 +120422,7 @@
     {
       "id": "CASINO.BIN:0x80097C44",
       "module": "CASINO.BIN",
-      "name": "data_80097C44",
+      "name": "D_80097C44",
       "addr": 2148105284,
       "size": 8,
       "floor": "data"
@@ -120289,7 +120446,7 @@
     {
       "id": "CASINO.BIN:0x80097CDC",
       "module": "CASINO.BIN",
-      "name": "data_80097CDC",
+      "name": "D_80097CDC",
       "addr": 2148105436,
       "size": 8,
       "floor": "data"
@@ -124793,7 +124950,7 @@
     {
       "id": "CASINO.BIN:0x8009FEB8",
       "module": "CASINO.BIN",
-      "name": "data_8009FEB8",
+      "name": "D_8009FEB8",
       "addr": 2148138680,
       "size": 4,
       "floor": "data"
@@ -131081,7 +131238,7 @@
     {
       "id": "CASINO.BIN:0x800A9920",
       "module": "CASINO.BIN",
-      "name": "data_800A9920",
+      "name": "D_800A9920",
       "addr": 2148178208,
       "size": 4,
       "floor": "data"
@@ -131465,7 +131622,7 @@
     {
       "id": "CASINO.BIN:0x800A9C6C",
       "module": "CASINO.BIN",
-      "name": "data_800A9C6C",
+      "name": "D_800A9C6C",
       "addr": 2148179052,
       "size": 2,
       "floor": "data"
@@ -131569,7 +131726,7 @@
     {
       "id": "CASINO.BIN:0x800A9C88",
       "module": "CASINO.BIN",
-      "name": "data_800A9C88",
+      "name": "D_800A9C88",
       "addr": 2148179080,
       "size": 4,
       "floor": "data"
@@ -132137,7 +132294,7 @@
     {
       "id": "CASINO.BIN:0x800AA8A0",
       "module": "CASINO.BIN",
-      "name": "data_800AA8A0",
+      "name": "D_800AA8A0",
       "addr": 2148182176,
       "size": 148,
       "floor": "data"
@@ -132329,7 +132486,7 @@
     {
       "id": "CASINO.BIN:0x800AAD80",
       "module": "CASINO.BIN",
-      "name": "data_800AAD80",
+      "name": "D_800AAD80",
       "addr": 2148183424,
       "size": 4,
       "floor": "data"
@@ -132337,7 +132494,7 @@
     {
       "id": "CASINO.BIN:0x800AAD84",
       "module": "CASINO.BIN",
-      "name": "data_800AAD84",
+      "name": "D_800AAD84",
       "addr": 2148183428,
       "size": 4,
       "floor": "data"
@@ -132345,7 +132502,7 @@
     {
       "id": "CASINO.BIN:0x800AAD88",
       "module": "CASINO.BIN",
-      "name": "data_800AAD88",
+      "name": "D_800AAD88",
       "addr": 2148183432,
       "size": 68,
       "floor": "data"
@@ -133329,7 +133486,7 @@
     {
       "id": "CASINO.BIN:0x800B1748",
       "module": "CASINO.BIN",
-      "name": "data_800B1748",
+      "name": "D_800B1748",
       "addr": 2148210504,
       "size": 4,
       "floor": "data"
@@ -134593,7 +134750,7 @@
     {
       "id": "CASINO.BIN:0x800B20E7",
       "module": "CASINO.BIN",
-      "name": "data_800B20E7",
+      "name": "D_800B20E7",
       "addr": 2148212967,
       "size": 1,
       "floor": "data"
@@ -134721,7 +134878,7 @@
     {
       "id": "CASINO.BIN:0x800B2208",
       "module": "CASINO.BIN",
-      "name": "data_800B2208",
+      "name": "D_800B2208",
       "addr": 2148213256,
       "size": 12812,
       "floor": "data"
@@ -134897,7 +135054,7 @@
     {
       "id": "CASINO.BIN:0x800B5C78",
       "module": "CASINO.BIN",
-      "name": "data_800B5C78",
+      "name": "D_800B5C78",
       "addr": 2148228216,
       "size": 4,
       "floor": "data"
@@ -135697,7 +135854,7 @@
     {
       "id": "DNG.BIN:0x8009AF0C",
       "module": "DNG.BIN",
-      "name": "data_8009AF0C",
+      "name": "D_8009AF0C",
       "addr": 2148118284,
       "size": 4,
       "floor": "data"
@@ -135713,7 +135870,7 @@
     {
       "id": "DNG.BIN:0x8009AF3C",
       "module": "DNG.BIN",
-      "name": "data_8009AF3C",
+      "name": "D_8009AF3C",
       "addr": 2148118332,
       "size": 12,
       "floor": "data"
@@ -137689,7 +137846,7 @@
     {
       "id": "DNG.BIN:0x8009BABC",
       "module": "DNG.BIN",
-      "name": "data_8009BABC",
+      "name": "D_8009BABC",
       "addr": 2148121276,
       "size": 2,
       "floor": "data"
@@ -137697,7 +137854,7 @@
     {
       "id": "DNG.BIN:0x8009BABE",
       "module": "DNG.BIN",
-      "name": "data_8009BABE",
+      "name": "D_8009BABE",
       "addr": 2148121278,
       "size": 2,
       "floor": "data"
@@ -138329,7 +138486,7 @@
     {
       "id": "DNG.BIN:0x8009C4C0",
       "module": "DNG.BIN",
-      "name": "data_8009C4C0",
+      "name": "D_8009C4C0",
       "addr": 2148123840,
       "size": 4,
       "floor": "data"
@@ -138913,7 +139070,7 @@
     {
       "id": "DNG.BIN:0x8009C7D4",
       "module": "DNG.BIN",
-      "name": "data_8009C7D4",
+      "name": "D_8009C7D4",
       "addr": 2148124628,
       "size": 8,
       "floor": "data"
@@ -141273,7 +141430,7 @@
     {
       "id": "DNG.BIN:0x800A10F0",
       "module": "DNG.BIN",
-      "name": "data_800A10F0",
+      "name": "D_800A10F0",
       "addr": 2148143344,
       "size": 4,
       "floor": "data"
@@ -141353,7 +141510,7 @@
     {
       "id": "DNG.BIN:0x800A1110",
       "module": "DNG.BIN",
-      "name": "data_800A1110",
+      "name": "D_800A1110",
       "addr": 2148143376,
       "size": 4,
       "floor": "data"
@@ -141361,7 +141518,7 @@
     {
       "id": "DNG.BIN:0x800A1114",
       "module": "DNG.BIN",
-      "name": "data_800A1114",
+      "name": "D_800A1114",
       "addr": 2148143380,
       "size": 8,
       "floor": "data"
@@ -141385,7 +141542,7 @@
     {
       "id": "DNG.BIN:0x800A1128",
       "module": "DNG.BIN",
-      "name": "data_800A1128",
+      "name": "D_800A1128",
       "addr": 2148143400,
       "size": 4,
       "floor": "data"
@@ -141465,7 +141622,7 @@
     {
       "id": "DNG.BIN:0x800A1154",
       "module": "DNG.BIN",
-      "name": "data_800A1154",
+      "name": "D_800A1154",
       "addr": 2148143444,
       "size": 16,
       "floor": "data"
@@ -141953,7 +142110,7 @@
     {
       "id": "DNG.BIN:0x800A196C",
       "module": "DNG.BIN",
-      "name": "data_800A196C",
+      "name": "D_800A196C",
       "addr": 2148145516,
       "size": 4,
       "floor": "data"
@@ -142209,7 +142366,7 @@
     {
       "id": "DNG.BIN:0x800A1B88",
       "module": "DNG.BIN",
-      "name": "data_800A1B88",
+      "name": "D_800A1B88",
       "addr": 2148146056,
       "size": 4,
       "floor": "data"
@@ -142321,7 +142478,7 @@
     {
       "id": "DNG.BIN:0x800A1BE8",
       "module": "DNG.BIN",
-      "name": "data_800A1BE8",
+      "name": "D_800A1BE8",
       "addr": 2148146152,
       "size": 84,
       "floor": "data"
@@ -142497,7 +142654,7 @@
     {
       "id": "END.EXE:0x80080028",
       "module": "END.EXE",
-      "name": "data_80080028",
+      "name": "D_80080028",
       "addr": 2148007976,
       "size": 48,
       "floor": "data"
@@ -143625,7 +143782,7 @@
     {
       "id": "END.EXE:0x8009A240",
       "module": "END.EXE",
-      "name": "data_8009A240",
+      "name": "D_8009A240",
       "addr": 2148115008,
       "size": 6,
       "floor": "data"
@@ -143649,7 +143806,7 @@
     {
       "id": "END.EXE:0x8009A2CA",
       "module": "END.EXE",
-      "name": "data_8009A2CA",
+      "name": "D_8009A2CA",
       "addr": 2148115146,
       "size": 2,
       "floor": "data"
@@ -143657,7 +143814,7 @@
     {
       "id": "END.EXE:0x8009A2CC",
       "module": "END.EXE",
-      "name": "data_8009A2CC",
+      "name": "D_8009A2CC",
       "addr": 2148115148,
       "size": 292,
       "floor": "data"
@@ -143665,7 +143822,7 @@
     {
       "id": "END.EXE:0x8009A3F0",
       "module": "END.EXE",
-      "name": "data_8009A3F0",
+      "name": "D_8009A3F0",
       "addr": 2148115440,
       "size": 12,
       "floor": "data"
@@ -143673,7 +143830,7 @@
     {
       "id": "END.EXE:0x8009A3FC",
       "module": "END.EXE",
-      "name": "data_8009A3FC",
+      "name": "D_8009A3FC",
       "addr": 2148115452,
       "size": 926,
       "floor": "data"
@@ -143681,7 +143838,7 @@
     {
       "id": "END.EXE:0x8009A79A",
       "module": "END.EXE",
-      "name": "data_8009A79A",
+      "name": "D_8009A79A",
       "addr": 2148116378,
       "size": 1026,
       "floor": "data"
@@ -143689,7 +143846,7 @@
     {
       "id": "END.EXE:0x8009AB9C",
       "module": "END.EXE",
-      "name": "data_8009AB9C",
+      "name": "D_8009AB9C",
       "addr": 2148117404,
       "size": 24,
       "floor": "data"
@@ -143705,7 +143862,7 @@
     {
       "id": "END.EXE:0x8009AC4C",
       "module": "END.EXE",
-      "name": "str_8009AC4C",
+      "name": "D_8009AC4C",
       "addr": 2148117580,
       "size": 8,
       "floor": "data"
@@ -143713,7 +143870,7 @@
     {
       "id": "END.EXE:0x8009AC54",
       "module": "END.EXE",
-      "name": "data_8009AC54",
+      "name": "D_8009AC54",
       "addr": 2148117588,
       "size": 4,
       "floor": "data"
@@ -143721,7 +143878,7 @@
     {
       "id": "END.EXE:0x8009AC58",
       "module": "END.EXE",
-      "name": "data_8009AC58",
+      "name": "D_8009AC58",
       "addr": 2148117592,
       "size": 64,
       "floor": "data"
@@ -143729,7 +143886,7 @@
     {
       "id": "END.EXE:0x8009AC98",
       "module": "END.EXE",
-      "name": "data_8009AC98",
+      "name": "D_8009AC98",
       "addr": 2148117656,
       "size": 38,
       "floor": "data"
@@ -143745,7 +143902,7 @@
     {
       "id": "END.EXE:0x8009ACD8",
       "module": "END.EXE",
-      "name": "data_8009ACD8",
+      "name": "D_8009ACD8",
       "addr": 2148117720,
       "size": 4,
       "floor": "data"
@@ -143753,7 +143910,7 @@
     {
       "id": "END.EXE:0x8009ACDC",
       "module": "END.EXE",
-      "name": "data_8009ACDC",
+      "name": "D_8009ACDC",
       "addr": 2148117724,
       "size": 128,
       "floor": "data"
@@ -145305,7 +145462,7 @@
     {
       "id": "END.EXE:0x800ADEE0",
       "module": "END.EXE",
-      "name": "data_800ADEE0",
+      "name": "D_800ADEE0",
       "addr": 2148196064,
       "size": 4,
       "floor": "data"
@@ -145313,7 +145470,7 @@
     {
       "id": "END.EXE:0x800ADEE4",
       "module": "END.EXE",
-      "name": "data_800ADEE4",
+      "name": "D_800ADEE4",
       "addr": 2148196068,
       "size": 4,
       "floor": "data"
@@ -146585,7 +146742,7 @@
     {
       "id": "MOVIE.EXE:0x80096A64",
       "module": "MOVIE.EXE",
-      "name": "data_80096A64",
+      "name": "D_80096A64",
       "addr": 2148100708,
       "size": 44,
       "floor": "data"
@@ -146601,7 +146758,7 @@
     {
       "id": "MOVIE.EXE:0x80096BF8",
       "module": "MOVIE.EXE",
-      "name": "data_80096BF8",
+      "name": "D_80096BF8",
       "addr": 2148101112,
       "size": 4,
       "floor": "data"
@@ -146609,7 +146766,7 @@
     {
       "id": "MOVIE.EXE:0x80096BFC",
       "module": "MOVIE.EXE",
-      "name": "data_80096BFC",
+      "name": "D_80096BFC",
       "addr": 2148101116,
       "size": 64,
       "floor": "data"
@@ -146617,7 +146774,7 @@
     {
       "id": "MOVIE.EXE:0x80096C3C",
       "module": "MOVIE.EXE",
-      "name": "data_80096C3C",
+      "name": "D_80096C3C",
       "addr": 2148101180,
       "size": 38,
       "floor": "data"
@@ -146633,7 +146790,7 @@
     {
       "id": "MOVIE.EXE:0x80096C7C",
       "module": "MOVIE.EXE",
-      "name": "data_80096C7C",
+      "name": "D_80096C7C",
       "addr": 2148101244,
       "size": 4,
       "floor": "data"
@@ -146641,7 +146798,7 @@
     {
       "id": "MOVIE.EXE:0x80096C80",
       "module": "MOVIE.EXE",
-      "name": "data_80096C80",
+      "name": "D_80096C80",
       "addr": 2148101248,
       "size": 128,
       "floor": "data"
@@ -148193,7 +148350,7 @@
     {
       "id": "MOVIE.EXE:0x800A9E7C",
       "module": "MOVIE.EXE",
-      "name": "data_800A9E7C",
+      "name": "D_800A9E7C",
       "addr": 2148179580,
       "size": 4,
       "floor": "data"
@@ -148377,7 +148534,7 @@
     {
       "id": "NAME.BIN:0x800687E8",
       "module": "NAME.BIN",
-      "name": "data_800687E8",
+      "name": "D_800687E8",
       "addr": 2147911656,
       "size": 5980,
       "floor": "data"
@@ -150217,7 +150374,7 @@
     {
       "id": "OPEN.EXE:0x800A0EC8",
       "module": "OPEN.EXE",
-      "name": "data_800A0EC8",
+      "name": "D_800A0EC8",
       "addr": 2148142792,
       "size": 4,
       "floor": "data"
@@ -150225,7 +150382,7 @@
     {
       "id": "OPEN.EXE:0x800A0ECC",
       "module": "OPEN.EXE",
-      "name": "data_800A0ECC",
+      "name": "D_800A0ECC",
       "addr": 2148142796,
       "size": 64,
       "floor": "data"
@@ -150233,7 +150390,7 @@
     {
       "id": "OPEN.EXE:0x800A0F0C",
       "module": "OPEN.EXE",
-      "name": "data_800A0F0C",
+      "name": "D_800A0F0C",
       "addr": 2148142860,
       "size": 38,
       "floor": "data"
@@ -150249,7 +150406,7 @@
     {
       "id": "OPEN.EXE:0x800A0F4C",
       "module": "OPEN.EXE",
-      "name": "data_800A0F4C",
+      "name": "D_800A0F4C",
       "addr": 2148142924,
       "size": 4,
       "floor": "data"
@@ -150257,7 +150414,7 @@
     {
       "id": "OPEN.EXE:0x800A0F50",
       "module": "OPEN.EXE",
-      "name": "data_800A0F50",
+      "name": "D_800A0F50",
       "addr": 2148142928,
       "size": 128,
       "floor": "data"
@@ -152201,7 +152358,7 @@
     {
       "id": "S2D.BIN:0x800660FC",
       "module": "S2D.BIN",
-      "name": "data_800660FC",
+      "name": "D_800660FC",
       "addr": 2147901692,
       "size": 32,
       "floor": "data"
@@ -153049,7 +153206,7 @@
     {
       "id": "S2D.BIN:0x800667A8",
       "module": "S2D.BIN",
-      "name": "data_800667A8",
+      "name": "D_800667A8",
       "addr": 2147903400,
       "size": 60,
       "floor": "data"
@@ -155041,7 +155198,7 @@
     {
       "id": "S2D.BIN:0x8009E66C",
       "module": "S2D.BIN",
-      "name": "data_8009E66C",
+      "name": "D_8009E66C",
       "addr": 2148132460,
       "size": 2,
       "floor": "data"
@@ -155049,7 +155206,7 @@
     {
       "id": "S2D.BIN:0x8009E66E",
       "module": "S2D.BIN",
-      "name": "data_8009E66E",
+      "name": "D_8009E66E",
       "addr": 2148132462,
       "size": 2,
       "floor": "data"
@@ -155673,7 +155830,7 @@
     {
       "id": "S2D.BIN:0x8009F070",
       "module": "S2D.BIN",
-      "name": "data_8009F070",
+      "name": "D_8009F070",
       "addr": 2148135024,
       "size": 4,
       "floor": "data"
@@ -159385,7 +159542,7 @@
     {
       "id": "S2D.BIN:0x800A9DB4",
       "module": "S2D.BIN",
-      "name": "data_800A9DB4",
+      "name": "D_800A9DB4",
       "addr": 2148179380,
       "size": 256,
       "floor": "data"
@@ -159393,7 +159550,7 @@
     {
       "id": "S2D.BIN:0x800A9EB4",
       "module": "S2D.BIN",
-      "name": "data_800A9EB4",
+      "name": "D_800A9EB4",
       "addr": 2148179636,
       "size": 340,
       "floor": "data"
@@ -176241,7 +176398,7 @@
     {
       "id": "S2D.BIN:0x800B2C8C",
       "module": "S2D.BIN",
-      "name": "data_800B2C8C",
+      "name": "D_800B2C8C",
       "addr": 2148215948,
       "size": 4,
       "floor": "data"
@@ -176257,7 +176414,7 @@
     {
       "id": "S2D.BIN:0x800B2C94",
       "module": "S2D.BIN",
-      "name": "data_800B2C94",
+      "name": "D_800B2C94",
       "addr": 2148215956,
       "size": 4,
       "floor": "data"
@@ -176265,7 +176422,7 @@
     {
       "id": "S2D.BIN:0x800B2C98",
       "module": "S2D.BIN",
-      "name": "data_800B2C98",
+      "name": "D_800B2C98",
       "addr": 2148215960,
       "size": 4,
       "floor": "data"
@@ -176697,7 +176854,7 @@
     {
       "id": "S2D.BIN:0x800B3B20",
       "module": "S2D.BIN",
-      "name": "data_800B3B20",
+      "name": "D_800B3B20",
       "addr": 2148219680,
       "size": 4,
       "floor": "data"
@@ -177561,7 +177718,7 @@
     {
       "id": "S2D.BIN:0x800B7B34",
       "module": "S2D.BIN",
-      "name": "data_800B7B34",
+      "name": "D_800B7B34",
       "addr": 2148236084,
       "size": 4,
       "floor": "data"
@@ -177745,7 +177902,7 @@
     {
       "id": "S2D.BIN:0x800BA178",
       "module": "S2D.BIN",
-      "name": "data_800BA178",
+      "name": "D_800BA178",
       "addr": 2148245880,
       "size": 4,
       "floor": "data"
@@ -177825,7 +177982,7 @@
     {
       "id": "S2D.BIN:0x800BA1E8",
       "module": "S2D.BIN",
-      "name": "data_800BA1E8",
+      "name": "D_800BA1E8",
       "addr": 2148245992,
       "size": 4,
       "floor": "data"
@@ -177849,7 +178006,7 @@
     {
       "id": "S2D.BIN:0x800BA1F4",
       "module": "S2D.BIN",
-      "name": "data_800BA1F4",
+      "name": "D_800BA1F4",
       "addr": 2148246004,
       "size": 4,
       "floor": "data"
@@ -177921,7 +178078,7 @@
     {
       "id": "S2D.BIN:0x800BA228",
       "module": "S2D.BIN",
-      "name": "data_800BA228",
+      "name": "D_800BA228",
       "addr": 2148246056,
       "size": 4,
       "floor": "data"
@@ -190977,7 +191134,7 @@
     {
       "id": "SLUS_003.39:0x80057020",
       "module": "SLUS_003.39",
-      "name": "data_80057020",
+      "name": "D_80057020",
       "addr": 2147840032,
       "size": 4,
       "floor": "data"
@@ -191001,7 +191158,7 @@
     {
       "id": "SLUS_003.39:0x8005702C",
       "module": "SLUS_003.39",
-      "name": "data_8005702C",
+      "name": "D_8005702C",
       "addr": 2147840044,
       "size": 4,
       "floor": "data"
@@ -191009,7 +191166,7 @@
     {
       "id": "SLUS_003.39:0x80057030",
       "module": "SLUS_003.39",
-      "name": "data_80057030",
+      "name": "D_80057030",
       "addr": 2147840048,
       "size": 4,
       "floor": "data"
@@ -191017,7 +191174,7 @@
     {
       "id": "SLUS_003.39:0x80057034",
       "module": "SLUS_003.39",
-      "name": "data_80057034",
+      "name": "D_80057034",
       "addr": 2147840052,
       "size": 4,
       "floor": "data"
@@ -191025,7 +191182,7 @@
     {
       "id": "SLUS_003.39:0x80057038",
       "module": "SLUS_003.39",
-      "name": "data_80057038",
+      "name": "D_80057038",
       "addr": 2147840056,
       "size": 4,
       "floor": "data"
@@ -191057,7 +191214,7 @@
     {
       "id": "SLUS_003.39:0x80057040",
       "module": "SLUS_003.39",
-      "name": "data_80057040",
+      "name": "D_80057040",
       "addr": 2147840064,
       "size": 4,
       "floor": "data"
@@ -191065,7 +191222,7 @@
     {
       "id": "SLUS_003.39:0x80057044",
       "module": "SLUS_003.39",
-      "name": "data_80057044",
+      "name": "D_80057044",
       "addr": 2147840068,
       "size": 4,
       "floor": "data"
@@ -191081,7 +191238,7 @@
     {
       "id": "SLUS_003.39:0x8005704C",
       "module": "SLUS_003.39",
-      "name": "data_8005704C",
+      "name": "D_8005704C",
       "addr": 2147840076,
       "size": 4,
       "floor": "data"

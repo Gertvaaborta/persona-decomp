@@ -48,5 +48,20 @@
     "source": "void func_8009C27C(void) {\n}",
     "srcPath": "src/exe/open/open_8009C27C.c",
     "srcLine": 4
+  },
+  "func_80089B58": {
+    "source": "OpenMdecTables *func_80089B58(OpenMdecTables *arg0) {\n    u_long *src;\n    u_long *dst;\n    int i;\n\n    dst = arg0->quant_y.word;\n    src = D_800A0ECC.word;\n    for (i = 15; i != -1; i -= 1) {\n        *dst = *src;\n        src += 1;\n        dst += 1;\n    }\n\n    dst = arg0->quant_c.word;\n    src = D_800A0F0C.word;\n    for (i = 15; i != -1; i -= 1) {\n        *dst = *src;\n        src += 1;\n        dst += 1;\n    }\n\n    dst = arg0->scale.word;\n    src = D_800A0F50.word;\n    for (i = 31; i != -1; i -= 1) {\n        *dst = *src;\n        src += 1;\n        dst += 1;\n    }\n\n    return arg0;\n}",
+    "srcPath": "src/exe/open/open_80089B20.c",
+    "srcLine": 11
+  },
+  "func_80089BE4": {
+    "source": "OpenMdecTables *func_80089BE4(OpenMdecTables *arg0) {\n    u_long *src;\n    u_long *dst;\n    int i;\n\n    dst = D_800A0ECC.word;\n    src = arg0->quant_y.word;\n    for (i = 15; i != -1; i -= 1) {\n        *dst = *src;\n        src += 1;\n        dst += 1;\n    }\n\n    dst = D_800A0F0C.word;\n    src = arg0->quant_c.word;\n    for (i = 15; i != -1; i -= 1) {\n        *dst = *src;\n        src += 1;\n        dst += 1;\n    }\n\n    func_80089EAC(&D_800A0EC8, 0x20);\n    func_80089EAC(&D_800A0F4C, 0x20);\n\n    return arg0;\n}",
+    "srcPath": "src/exe/open/open_80089B20.c",
+    "srcLine": 43
+  },
+  "func_80089C8C": {
+    "source": "void func_80089C8C(u_long *arg0, int arg1) {\n    if (arg1 & 1) {\n        *arg0 &= 0xF7FFFFFF;\n    } else {\n        *arg0 |= 0x08000000;\n    }\n    if (arg1 & 2) {\n        *arg0 |= 0x02000000;\n    } else {\n        *arg0 &= 0xFDFFFFFF;\n    }\n    func_80089EAC(arg0, *(u_short *)arg0);\n}",
+    "srcPath": "src/exe/open/open_80089C80.c",
+    "srcLine": 8
   }
 }

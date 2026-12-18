@@ -7,15 +7,15 @@
   "func_800122A4": {
     "source": "void func_800122A4(int size, void *buf) {\n    int sectors;\n\n    sectors = (size + 0x7FF) / 0x800;\n    while (func_80029080(sectors, buf, 0x80) == 0) {\n    }\n}",
     "srcPath": "src/slus/slus_800122A4.c",
-    "srcLine": 4
+    "srcLine": 75
   },
   "func_800125D0": {
     "source": "void func_800125D0(void) {\n    while (func_80026864(9, 0, 0) == 0) {\n    }\n}",
     "srcPath": "src/slus/slus_800125D0.c",
-    "srcLine": 4
+    "srcLine": 19
   },
   "func_80012748": {
-    "source": "void func_80012748(u_char arg0) {\n    if (arg0 == 2) {\n        func_80029254(0);\n        D_80057028 = -1;\n    } else if (arg0 == 5) {\n        D_80057028 = -3;\n    }\n}",
+    "source": "void func_80012748(u_char arg0, void *arg1) {\n    if (arg0 == 2) {\n        func_80029254(0);\n        D_80057028 = -1;\n    } else if (arg0 == 5) {\n        D_80057028 = -3;\n    }\n}",
     "srcPath": "src/slus/slus_80012748.c",
     "srcLine": 4
   },
@@ -108,5 +108,60 @@
     "source": "void func_80034888(int arg0) {\n    gte_lddqb(arg0);\n}",
     "srcPath": "src/slus/slus_80034870.c",
     "srcLine": 13
+  },
+  "func_80011EFC": {
+    "source": "void func_80011EFC(char *path, void *dest) {\n    SlusCdFileInfo file;\n\n    while (D_80057028 != -1) {\n    }\n    func_80012C8C(&file, path);\n    do {\n        while (func_80026864(2, &file, 0) == 0) {\n        }\n        func_800122A4(file.size, dest);\n    } while (func_80029188(0, NULL) == -1);\n}",
+    "srcPath": "src/slus/slus_800122A4.c",
+    "srcLine": 11
+  },
+  "func_80011F9C": {
+    "source": "void func_80011F9C(char *path, void *dest) {\n    SlusCdFileInfo file;\n\n    while (D_80057028 != -1) {\n    }\n    func_80012C8C(&file, path);\n    do {\n        while (func_80026864(2, &file, 0) == 0) {\n        }\n        func_800122A4(file.size, dest);\n    } while (func_80029188(0, NULL) == -1);\n}",
+    "srcPath": "src/slus/slus_800122A4.c",
+    "srcLine": 24
+  },
+  "func_8001203C": {
+    "source": "void func_8001203C(u_char *arg0, int arg1, void *arg2) {\n    while (D_80057028 != -1) {\n    }\n    D_80057028 = 0;\n    do {\n        while (func_80026864(2, arg0, 0) == 0) {\n        }\n        while (func_80029080(arg1, arg2, 0x80) == 0) {\n        }\n    } while (func_80029188(1, NULL) == -1);\n    func_80029254(func_80012748);\n}",
+    "srcPath": "src/slus/slus_800122A4.c",
+    "srcLine": 37
+  },
+  "func_80012108": {
+    "source": "void func_80012108(u_char *arg0, int arg1, void *arg2, SlusUnk4 *arg3) {\n    while (D_80057028 != -1) {\n    }\n    D_80057028 = 0;\n    D_8005FE20[0] = *arg3;\n    do {\n        while (func_80026864(2, arg0, 0) == 0) {\n        }\n        while (func_80029080(arg1, arg2, 0x80) == 0) {\n        }\n    } while (func_80029188(1, NULL) == -1);\n    func_80029254(func_80012790);\n}",
+    "srcPath": "src/slus/slus_800122A4.c",
+    "srcLine": 50
+  },
+  "func_800121F0": {
+    "source": "void func_800121F0(int arg0, int sectors, void *buf) {\n    while (D_80057028 != -1) {\n    }\n    do {\n        while (func_80026864(2, arg0, 0) == 0) {\n        }\n        while (func_80029080(sectors, buf, 0x80) == 0) {\n        }\n    } while (func_80029188(0, NULL) == -1);\n}",
+    "srcPath": "src/slus/slus_800122A4.c",
+    "srcLine": 64
+  },
+  "func_800122FC": {
+    "source": "void func_800122FC(char *path, short arg1) {\n    SlusCdFile file;\n    u_char mode;\n\n    while (D_80057028 != -1) {\n    }\n    D_80057038 = arg1;\n    D_80057028 = 0;\n    func_80012C8C(&file, path);\n    D_80057034 = (file.size + 0x7FF) / 0x800;\n    mode = 0x80;\n    while (func_80026864(14, &mode, 0) == 0) {\n    }\n    func_800265E8(func_80012684);\n    while (func_80026864(6, &file, 0) == 0) {\n    }\n    while (D_80057028 != -1) {\n    }\n    func_8001EF18(1);\n}",
+    "srcPath": "src/slus/slus_800122A4.c",
+    "srcLine": 83
+  },
+  "func_800123F0": {
+    "source": "void func_800123F0(char *path, short arg1) {\n    SlusCdFile file;\n    u_char mode;\n\n    while (D_80057028 != -1) {\n    }\n    D_80057038 = arg1;\n    D_80057028 = 0;\n    func_80012C8C(&file, path);\n    D_80057034 = (file.size + 0x7FF) / 0x800;\n    mode = 0x80;\n    while (func_80026864(14, &mode, 0) == 0) {\n    }\n    func_800265E8(func_80012684);\n    while (func_80026864(6, &file, 0) == 0) {\n    }\n}",
+    "srcPath": "src/slus/slus_800122A4.c",
+    "srcLine": 104
+  },
+  "func_80012528": {
+    "source": "void func_80012528(int arg0) {\n    u_char mode;\n\n    D_80057030 = arg0;\n    func_8001911C(0, 0, 1);\n    func_800191B0(0, 0x7F, 0x7F);\n    D_8005704C = func_80026B38(D_80057040);\n    mode = 5;\n    while (func_80026864(14, &mode, 0) == 0) {\n    }\n    func_800265E8(func_80012B44);\n    while (func_80026864(3, D_80057020, 0) == 0) {\n    }\n}",
+    "srcPath": "src/slus/slus_800125D0.c",
+    "srcLine": 4
+  },
+  "func_80012790": {
+    "source": "void func_80012790(u_char arg0, void *arg1) {\n    if (arg0 == 2) {\n        func_80029254(0);\n        if (D_80057028 == -2) {\n            D_80057028 = -1;\n        } else {\n            func_800265D0(func_80012748);\n            while (func_80026864(0x15, D_8005FE20, 0) == 0) {\n            }\n        }\n    } else if (arg0 == 5) {\n        D_80057028 = -3;\n    }\n}",
+    "srcPath": "src/slus/slus_80012748.c",
+    "srcLine": 13
+  },
+  "func_80012818": {
+    "source": "void func_80012818(u_char arg0, void *arg1) {\n    if (arg0 == 2) {\n        func_80012AD4();\n        if (D_80057028 == -2) {\n            D_80057028 = -1;\n        } else {\n            D_80057044 = D_80057044 + 1;\n            if (D_80057044 < D_8005702C) {\n                func_800128F4();\n            } else {\n                D_80057028 = -1;\n            }\n        }\n    } else if (arg0 == 5) {\n        D_80057028 = -3;\n    }\n}",
+    "srcPath": "src/slus/slus_80012748.c",
+    "srcLine": 28
+  },
+  "func_800176B0": {
+    "source": "double func_800176B0(double arg0, double arg1) {\n    DoubleBits left;\n    DoubleBits right;\n\n    left.value = arg0;\n    right.value = arg1;\n    if (((right.words.hi & 0x7FFFFFFF) == 0) && (right.words.lo == 0)) {\n        return arg0;\n    }\n    if (((left.words.hi & 0x7FFFFFFF) == 0) && (left.words.lo == 0)) {\n        return func_80017678(right.value);\n    }\n    right.words.hi ^= 0x80000000;\n    return func_8001632C(arg0, right.value);\n}",
+    "srcPath": "src/slus/slus_80017678.c",
+    "srcLine": 26
   }
 }

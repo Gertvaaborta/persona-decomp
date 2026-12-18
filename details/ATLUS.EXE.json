@@ -23,5 +23,10 @@
     "source": "void func_80081A88(u_long *buf, int size) {\n    func_80081CC0(buf, size);\n}",
     "srcPath": "src/exe/atlus/atlus_80081A88.c",
     "srcLine": 4
+  },
+  "func_80081964": {
+    "source": "AtlusMdecTables *func_80081964(AtlusMdecTables *arg0) {\n    u_long *src;\n    u_long *dst;\n    int i;\n\n    dst = D_80096C48.word;\n    src = arg0->quant_y.word;\n    for (i = 15; i != -1; i -= 1) {\n        *dst = *src;\n        src += 1;\n        dst += 1;\n    }\n\n    dst = D_80096C88.word;\n    src = arg0->quant_c.word;\n    for (i = 15; i != -1; i -= 1) {\n        *dst = *src;\n        src += 1;\n        dst += 1;\n    }\n\n    func_80081C2C(&D_80096C44, 0x20);\n    func_80081C2C(&D_80096CC8, 0x20);\n    return arg0;\n}",
+    "srcPath": "src/exe/atlus/atlus_800818D8.c",
+    "srcLine": 37
   }
 }
