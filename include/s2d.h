@@ -364,6 +364,7 @@ int func_80096504(u_short arg0, u_short arg1);
 void func_8009B4C8(void);
 int func_80082614(u_char arg0, u_char arg1);
 int func_80025600(int arg0);
+void func_80084280(void);
 void func_800843D4(int arg0, int arg1);
 void func_800844A4(int arg0, int arg1);
 short func_80084518(u_short arg0);

@@ -228,6 +228,7 @@ D_800B2D9C kind:data(byte[3452]) addr:0x800B2D9C
 D_800B2D9D kind:data(byte[3451]) addr:0x800B2D9D
 D_800B7B04 kind:data(byte[24]) addr:0x800B7B04
 func_80082614 kind:function(size=0x60) addr:0x80082614
+func_80084280 kind:function(size=0x154) addr:0x80084280
 func_800843D4 kind:function(size=0xD0) addr:0x800843D4
 func_800844A4 kind:function(size=0x74) addr:0x800844A4
 func_80084518 kind:function(size=0x60) addr:0x80084518
