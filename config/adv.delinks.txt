@@ -180,7 +180,7 @@ src/adv/adv_800AF748.c:
 src/adv/adv_800B0DA0.c:
     .text start:0x800B0DA0 end:0x800B0DE8
 src/adv/adv_800B0DE8.c:
-    .text start:0x800B0DE8 end:0x800B0E20
+    .text start:0x800B0DE8 end:0x800B0EA8
 src/adv/adv_800B0EA8.c:
     .text start:0x800B0EA8 end:0x800B0EEC
 src/adv/adv_800B0F68.c:

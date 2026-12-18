@@ -253,6 +253,7 @@ int func_800A3CA8(short arg0);
 void func_800A9820(void);
 u_char func_800AC2B0(u_int arg0);
 void func_800B0DE8(int arg0);
+void func_800B0E20(int arg0);
 void func_8008D82C(void);
 void func_8008D86C(u_char arg0);
 u_char func_800AC2EC(u_int arg0);
