@@ -592,4 +592,19 @@ typedef struct DngPartySlot {
  * linker reloc). */
 #define D_801E001F ((u_char *)0x801E001F)
 
+/* Fixed non-linked END work RAM and staging buffers. */
+#define D_80180000 ((u_char *)0x80180000)
+#define D_80180004 ((void *)0x80180004)
+#define D_801C0004 ((void *)0x801C0004)
+#define D_80140004 ((void *)0x80140004)
+#define D_801D0000 ((u_char *)0x801D0000)
+#define D_801D0004 ((void *)0x801D0004)
+#define D_801F15C2 (*(u_short *)0x801F15C2)
+#define D_801F15C4 (*(int *)0x801F15C4)
+#define D_801F29CD (*(u_char *)0x801F29CD)
+#define D_801F29CE (*(u_char *)0x801F29CE)
+#define D_801F29EC (*(u_char *)0x801F29EC)
+#define D_801F29F5 (*(u_char *)0x801F29F5)
+#define D_801F2AC8 (*(u_char *)0x801F2AC8)
+
 #endif /* INCLUDE_RAM_H */

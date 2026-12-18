@@ -29,9 +29,8 @@ int func_800822DC(u_char *arg0, int arg1, int arg2, int arg3) {
     }
 }
 
-void func_800823DC(Unk800823DC *arg0, int arg1, int arg2, int arg3, int arg4, int arg5) {
-    arg0->unk_00 =
-        ((arg2 & 0x7F) << 24) | ((arg2 & 0x80) ? (u_long)0xC0000000 : (u_long)0x40000000);
+void func_800823DC(EndSpriteHalf *arg0, int arg1, int arg2, int arg3, int arg4, int arg5) {
+    arg0->flags = ((arg2 & 0x7F) << 24) | ((arg2 & 0x80) ? (u_long)0xC0000000 : (u_long)0x40000000);
     arg0->unk_08 = arg1;
     arg0->unk_0A = D_8010FF5C.unk_0A;
     arg0->unk_18 = ((u_short)arg1) >> 1;
@@ -41,9 +40,9 @@ void func_800823DC(Unk800823DC *arg0, int arg1, int arg2, int arg3, int arg4, in
     arg0->unk_0F = 0;
     arg0->unk_10 = D_8010FF5C.unk_10;
     arg0->unk_12 = D_8010FF5C.unk_12;
-    arg0->unk_14 = 0;
-    arg0->unk_15 = 0;
-    arg0->unk_16 = 0;
+    arg0->fade_14 = 0;
+    arg0->fade_15 = 0;
+    arg0->fade_16 = 0;
     arg0->unk_20 = 0;
     arg0->unk_1C = 0x1000;
     arg0->unk_1E = 0x1000;
@@ -59,12 +58,12 @@ void func_80082484(void) {
     func_800886D4(&D_80103A20[D_800ADF14 * 0x1000]);
     func_8008854C(0, 0, &D_80105EB0[D_800ADF14]);
     for (i = 0; i < 2; i++) {
-        func_800871EC(D_80105BE4 + D_800ADF54 * 2 + i, &D_80105EB0[D_800ADF14], 2);
+        func_800871EC(&D_80105BE4[0].first + D_800ADF54 * 2 + i, &D_80105EB0[D_800ADF14], 2);
     }
     func_800871EC(&D_80105C74[0], &D_80105EB0[D_800ADF14], 1);
     func_800871EC(&D_80105C74[1], &D_80105EB0[D_800ADF14], 1);
     for (i = 0; i < 2; i++) {
-        func_800871EC(D_80105CBC + D_800ADF60 * 2 + i, &D_80105EB0[D_800ADF14], 0);
+        func_800871EC(&D_80105CBC[0].first + D_800ADF60 * 2 + i, &D_80105EB0[D_800ADF14], 0);
     }
     if (D_800ADEF0 != 0) {
         func_800871EC(&D_80105B7C, &D_80105EB0[D_800ADF14], 0);
