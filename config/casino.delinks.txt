@@ -42,6 +42,9 @@ src/casino/casino_80073F80.c:
 src/casino/casino_80074020.c:
     .rodata start:0x80065E2C end:0x80065E50
     .text start:0x80074020 end:0x80074274
+src/casino/casino_80074274.c:
+    .rodata start:0x80065E54 end:0x80065E78
+    .text start:0x80074274 end:0x800743EC
 src/casino/casino_800752FC.c:
     .text start:0x800752FC end:0x80075360
 src/casino/casino_80075A4C.c:
