@@ -171,6 +171,17 @@ typedef struct AdvUnk8 {
     /* 0x06 */ u_short unk_06;
 } AdvUnk8;
 
+typedef struct AdvCopyRange {
+    /* 0x00 */ u_char count;
+    /* 0x01 */ u_char start;
+} AdvCopyRange;
+
+extern u_int D_800BAEE4[];
+extern u_short D_800BB420[];
+extern u_short D_800BB584[];
+extern AdvCopyRange D_800BB740[];
+extern AdvCopyRange D_800BB764[];
+
 typedef struct AdvUnk34 {
     /* 0x00 */ u_char pad_00[0x2E];
     /* 0x2E */ u_short unk_2E;
@@ -261,6 +272,9 @@ void func_800AF19C(int arg0);
 short func_800B2018(void);
 short func_800A19A0(void);
 void func_800ABC38(u_char arg0, u_char arg1, u_char arg2);
+void func_800ABC78(short arg0);
+void func_800ABCF8(short arg0);
+void func_800ABD78(short arg0);
 void func_800AC328(u_char arg0);
 void func_800AC368(u_char arg0);
 void func_80090158(void);

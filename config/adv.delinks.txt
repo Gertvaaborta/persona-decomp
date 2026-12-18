@@ -148,7 +148,7 @@ src/adv/adv_800A7CD0.c:
 src/adv/adv_800A9820.c:
     .text start:0x800A9820 end:0x800A9858
 src/adv/adv_800ABC38.c:
-    .text start:0x800ABC38 end:0x800ABC78
+    .text start:0x800ABC38 end:0x800ABDF8
 src/adv/adv_800AC1E8.c:
     .text start:0x800AC1E8 end:0x800AC2B0
 src/adv/adv_800AC2B0.c:

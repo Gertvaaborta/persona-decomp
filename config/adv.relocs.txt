@@ -88,6 +88,24 @@ from:0x800ABC54 kind:hi to:0x800BD0F0 module:adv
 from:0x800ABC58 kind:lo to:0x800BD0F0 module:adv
 from:0x800ABC68 kind:hi to:0x800BD0F0 module:adv
 from:0x800ABC6C kind:lo to:0x800BD0F0 module:adv
+from:0x800ABC8C kind:hi to:0x800BB740 module:adv
+from:0x800ABC94 kind:lo to:0x800BB740 module:adv
+from:0x800ABC98 kind:hi to:0x800BB740 add:0x1 module:adv
+from:0x800ABCA0 kind:lo to:0x800BB740 add:0x1 module:adv
+from:0x800ABCB0 kind:hi to:0x800BB420 module:adv
+from:0x800ABCB4 kind:lo to:0x800BB420 module:adv
+from:0x800ABD0C kind:hi to:0x800BB740 module:adv
+from:0x800ABD14 kind:lo to:0x800BB740 module:adv
+from:0x800ABD18 kind:hi to:0x800BB740 add:0x1 module:adv
+from:0x800ABD20 kind:lo to:0x800BB740 add:0x1 module:adv
+from:0x800ABD30 kind:hi to:0x800BAEE4 module:adv
+from:0x800ABD34 kind:lo to:0x800BAEE4 module:adv
+from:0x800ABD8C kind:hi to:0x800BB764 module:adv
+from:0x800ABD94 kind:lo to:0x800BB764 module:adv
+from:0x800ABD98 kind:hi to:0x800BB764 add:0x1 module:adv
+from:0x800ABDA0 kind:lo to:0x800BB764 add:0x1 module:adv
+from:0x800ABDB0 kind:hi to:0x800BB584 module:adv
+from:0x800ABDB4 kind:lo to:0x800BB584 module:adv
 from:0x80067E30 kind:hi to:0x800BD738 module:adv
 from:0x80067E34 kind:lo to:0x800BD738 module:adv
 from:0x80089DB4 kind:hi to:0x800B97CC module:adv

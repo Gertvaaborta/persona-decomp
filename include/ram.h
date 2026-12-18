@@ -544,6 +544,8 @@ typedef struct DngPartySlot {
  * func_8008DEE8 loads it with lui+ori and no relocation. The OR keeps the low
  * half unsigned so CC1PSX emits ori rather than a sign-adjusted addiu. */
 #define D_800EB380 ((u_char *)(0x800E0000 | 0xB380))
+#define D_800EB590 ((u_short *)(0x800E0000 | 0xB590))
+#define D_800EB5D0 ((u_int *)(0x800E0000 | 0xB5D0))
 
 /* Fixed non-linked high-RAM values used by S2D.BIN. The OR form keeps
  * 0x801D8000 an unadjusted lui+ori constant. */
