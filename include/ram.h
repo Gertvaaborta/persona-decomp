@@ -7,6 +7,7 @@
  * Fixed high-RAM work region (0x801F0000-0x801FFFFF) shared between SLUS_003.39
  * and overlays outside all linked module sections.
  */
+#define D_801F0000_BASE 0x801F0000
 
 struct AdvUnk44;
 struct AdvUnk60;
@@ -138,6 +139,7 @@ typedef struct UnkRec44 {
 /* Fixed non-linked staging buffer. SLUS_003.39 at 0x80016318 passes it as lui 0x8014
  * (compile-time constant, not a linker reloc). */
 #define D_80140000 ((void *)0x80140000)
+#define D_80140000_BASE 0x80140000
 
 /* Fixed non-linked high-RAM address outside DNG.BIN sections; func_8008CEA8 indexes
  * bytes at 0x801F256C via lui+lbu (compile-time constant, not a linker reloc). */
