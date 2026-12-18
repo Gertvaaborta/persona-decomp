@@ -68,6 +68,8 @@ from:0x800A3CBC kind:lo to:0x800BB96C module:adv
 from:0x800A9828 kind:jump to:0x80077F88 module:adv
 from:0x800A9834 kind:jump to:0x80079600 module:adv
 from:0x800A9840 kind:jump to:0x8007BCE0 module:adv
+from:0x800B0D4C kind:jump to:0x800B0D28 add:0x4C module:adv
+from:0x800B0D68 kind:jump to:0x800B0D28 add:0x5C module:adv
 from:0x800B0DF4 kind:jump to:0x800B0EA8 module:adv
 from:0x800B0E54 kind:jump to:0x800B0E20 add:0x5C module:adv
 from:0x800B0E70 kind:jump to:0x800B0E20 add:0x6C module:adv
