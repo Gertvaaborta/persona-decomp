@@ -135,6 +135,8 @@ void func_80073D38(u_char *arg0);
 int func_80073D68(u_char *arg0, u_char *arg1);
 int func_80073F80(u_char *arg0, u_char arg1);
 void func_80074020(int arg0, u_char *arg1);
+void func_800740BC(int arg0, u_char *arg1, int arg2, int arg3);
+void func_80074130(u_char arg0);
 void func_800752FC(void);
 void func_80078C4C(void);
 void func_80079834(void);
