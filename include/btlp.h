@@ -444,10 +444,12 @@ void func_80067E84(void);
 void func_80067F88(char *arg0, u_short arg1, void *arg2);
 void func_80067FE4(int arg0, u_short *arg1, u_char *arg2);
 void func_800681EC(u_char *arg0);
+void func_80068248(void);
 void func_800AA49C(void);
 void func_800AE368(int arg0, int arg1, int arg2);
 
 extern int D_800C79AC;
+extern char D_80065A88[];
 extern u_char D_800EB04C[][32];
 extern void *D_800F6E18;
 
