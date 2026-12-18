@@ -37,3 +37,23 @@ void func_80067F88(char *arg0, u_short arg1, void *arg2) {
     func_800254D8(fd, arg2, arg1);
     func_8002549C(fd);
 }
+
+void func_80067FE4(int arg0, u_short *arg1, u_char *arg2) {
+    int i;
+    int j;
+    int k;
+    u_short value;
+
+    arg2 += arg0 << 6;
+    for (i = 0; i < 16; i++) {
+        for (j = 0; j < 4; j++) {
+            *arg1 = 0;
+            for (k = 0; k < 4; k++) {
+                value = (*arg2 & (3 << (k * 2))) >> (k * 2);
+                *arg1 |= value << (k * 4);
+            }
+            arg1++;
+            arg2++;
+        }
+    }
+}

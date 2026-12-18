@@ -501,6 +501,7 @@ D_800F71D0 kind:data(word[1]) addr:0x800F71D0
 func_80082670 kind:function(size=0x58) addr:0x80082670
 func_80096534 kind:function(size=0x58) addr:0x80096534
 func_80067F88 kind:function(size=0x5C) addr:0x80067F88
+func_80067FE4 kind:function(size=0x84) addr:0x80067FE4
 func_800681EC kind:function(size=0x5C) addr:0x800681EC
 func_800AA49C kind:function(size=0x58) addr:0x800AA49C
 func_800AE368 kind:function(size=0x58) addr:0x800AE368

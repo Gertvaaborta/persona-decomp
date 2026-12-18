@@ -442,6 +442,7 @@ void func_80067DAC(short arg0, short arg1, short arg2, short arg3, u_char arg4, 
                    u_char arg6);
 void func_80067E84(void);
 void func_80067F88(char *arg0, u_short arg1, void *arg2);
+void func_80067FE4(int arg0, u_short *arg1, u_char *arg2);
 void func_800681EC(u_char *arg0);
 void func_800AA49C(void);
 void func_800AE368(int arg0, int arg1, int arg2);
