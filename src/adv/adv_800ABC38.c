@@ -56,3 +56,19 @@ void func_800ABD78(short arg0) {
         dst[i] = D_800BB584[start + i];
     }
 }
+
+void func_800ABDF8(short arg0) {
+    u_char count;
+    u_char start;
+    u_char i;
+    u_int *dst;
+    /* Retail keeps an 8-byte frame despite having no stack accesses. */
+    u_char unused[8];
+
+    dst = D_800EB5D0;
+    count = D_800BB764[arg0].count;
+    start = D_800BB764[arg0].start;
+    for (i = 0; i < count; i++) {
+        dst[i] = D_800BB1AC[start + i];
+    }
+}
