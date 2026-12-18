@@ -1,6 +1,42 @@
 #include "types.h"
 #include "end.h"
 
+int D_800ADEE0;
+int D_800ADF58;
+
+u_char *func_80082BC8(void) {
+    u_char *buf;
+    Unk8008BCA0Slot *slot;
+    int i;
+
+    i = 0x800000;
+    while (func_8008BCA0(&buf, &slot) != 0) {
+        if (--i == 0) {
+            return NULL;
+        }
+    }
+    if (slot->unk_08 >= D_8009A2EC[D_800ADF58] - 3) {
+        D_800ADEE0 = 1;
+    }
+    return buf;
+}
+
+void func_80082C44(Unk80082CBC *arg0) {
+    int i;
+
+    /* The frame callback (func_80082A14) sets unk_2C asynchronously. */
+    i = 0x800000;
+    while (*(volatile int *)&arg0->unk_2C == 0) {
+        if (--i == 0) {
+            arg0->unk_2C = 1;
+            arg0->unk_20 = (arg0->unk_20 == 0);
+            arg0->unk_24 = arg0->rects[arg0->unk_20].x;
+            arg0->unk_26 = arg0->rects[arg0->unk_20].y;
+        }
+    }
+    arg0->unk_2C = 0;
+}
+
 void func_80082CBC(Unk80082CBC *arg0, short arg1, short arg2, short arg3, int arg4) {
     arg0->unk_00 = D_800ADF6C;
     arg0->unk_04 = D_800D5F6C;
@@ -8,23 +44,39 @@ void func_80082CBC(Unk80082CBC *arg0, short arg1, short arg2, short arg3, int ar
     arg0->unk_08 = 0;
     arg0->unk_20 = 0;
     arg0->unk_2C = 0;
-    arg0->unk_10 = arg1;
-    arg0->unk_12 = arg2;
-    arg0->unk_14 = 480;
-    arg0->unk_16 = 240;
-    arg0->unk_18 = arg3;
-    arg0->unk_1C = 480;
-    arg0->unk_1E = 240;
+    arg0->rects[0].x = arg1;
+    arg0->rects[0].y = arg2;
+    arg0->rects[0].w = 480;
+    arg0->rects[0].h = 240;
+    arg0->rects[1].x = arg3;
+    arg0->rects[1].w = 480;
+    arg0->rects[1].h = 240;
     arg0->unk_24 = arg1;
     arg0->unk_26 = arg2;
     arg0->unk_28 = 24;
     arg0->unk_2A = 240;
-    arg0->unk_1A = arg4;
+    arg0->rects[1].y = arg4;
 }
 
 void func_80082D30(u_char *arg0) {
     while (func_80088DDC(0x15, arg0, 0) == 0) {
     }
     while (func_8008B918(0x1C0) == 0) {
+    }
+}
+
+void func_80082D7C(short arg0, char *arg1, short arg2) {
+    short i;
+    short nibble;
+
+    for (i = 0; i < arg2; i++) {
+        nibble = arg0 % 16;
+        arg0 = arg0 / 16;
+        if (nibble < 10) {
+            *arg1 = nibble + 0x30;
+        } else {
+            *arg1 = nibble + 0x37;
+        }
+        arg1 = arg1 - 1;
     }
 }

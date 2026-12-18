@@ -14,6 +14,24 @@ struct AdvUnk60;
 struct AdvEntry44;
 struct AdvEntry60;
 
+typedef struct AdvUnk60 {
+    /* 0x00 */ u_char pad_00[0x20];
+    /* 0x20 */ u_short unk_20;
+    /* 0x22 */ u_short unk_22;
+    /* 0x24 */ u_short unk_24;
+    /* 0x26 */ u_short unk_26;
+    /* 0x28 */ u_short unk_28;
+    /* 0x2A */ u_short unk_2A;
+    /* 0x2C */ u_short unk_2C;
+    /* 0x2E */ u_char pad_2E[0x10];
+    /* 0x3E */ u_char unk_3E;
+    /* 0x3F */ u_char pad_3F[0x0A];
+    /* 0x49 */ u_char unk_49;
+    /* 0x4A */ u_char pad_4A[0x0E];
+    /* 0x58 */ u_char unk_58[3];
+    /* 0x5B */ u_char pad_5B[5];
+} AdvUnk60;
+
 typedef struct RamUnk44 {
     /* 0x00 */ int unk_00;
     /* 0x04 */ int unk_04;
@@ -21,9 +39,14 @@ typedef struct RamUnk44 {
     /* 0x0C */ u_char pad_0C[8];
     /* 0x14 */ short unk_14;
     /* 0x16 */ short unk_16;
-    /* 0x18 */ u_char pad_18[0x14];
+    /* 0x18 */ short unk_18;
+    /* 0x1A */ short unk_1A;
+    /* 0x1C */ u_char pad_1C[4];
+    /* 0x20 */ u_short unk_20;
+    /* 0x22 */ u_short unk_22;
+    /* 0x24 */ u_char pad_24[8];
     /* 0x2C */ u_short unk_2C;
-    /* 0x2E */ u_char pad_2E;
+    /* 0x2E */ u_char unk_2E;
     /* 0x2F */ u_char unk_2F;
     /* 0x30 */ u_char unk_30;
     /* 0x31 */ u_char pad_31[2];
@@ -132,10 +155,16 @@ typedef struct UnkRec44 {
 /* Fixed staging buffer at 0x800E0000, outside S2D.BIN's linked image. func_8009B860
  * passes it as a file destination via lui 0x800E with no low half (not a linker reloc). */
 #define D_800E0000 ((void *)0x800E0000)
+#define D_800E0000_BASE 0x800E0000
+#define D_800E0020 ((int *)0x800E0020)
 
 /* Fixed non-linked high-RAM bit array. S2D.BIN func_8009CFDC builds 0x801F29C8 via
  * lui+ori, and func_8009D00C reads it via lui+lbu (compile-time constant, not a linker reloc). */
 #define D_801F29C8 ((u_char *)0x801F29C8)
+
+/* Fixed non-linked high-RAM byte. S2D.BIN func_8009CF74 reads it with lui+lbu
+ * (compile-time constant, not a linker reloc). */
+#define D_801F2AC6 (*(u_char *)0x801F2AC6)
 
 /* Fixed non-linked bitset. BTLP 0x80068BB0 materializes 0x801F2A68 with lui+ori
  * (compile-time constant, not a linker reloc). */
@@ -282,6 +311,12 @@ struct AdvUnk44;
  * not a %hi/%lo symbol reloc. */
 #define D_800EB34C ((u_char *)0x800EB34C)
 
+/* Fixed non-linked u_short buffers outside DNG.BIN. func_8007A400 materializes
+ * them with lui+ori, so the OR form keeps CC1PSX from sign-adjusting the low half. */
+#define D_800EE180 ((u_short *)(0x800E0000 | 0xE180))
+#define D_800EF580 ((u_short *)(0x800E0000 | 0xF580))
+#define D_800F0980 ((u_short *)(0x800F0000 | 0x0980))
+
 /* Fixed non-linked high-RAM byte. S2D.BIN loads 0x801F5350 with lui+lbu. */
 
 /* Fixed non-linked file-load buffer. S2D.BIN passes 0x80122000 with lui+ori. */
@@ -293,6 +328,7 @@ struct AdvUnk44;
 /* Fixed non-linked work RAM. BTLP.BIN at 0x800691F8 passes 0x801C0000 with a bare lui
  * (page-aligned, no linker reloc) and func_800759E4 reads the archive header stored there. */
 #define D_801C0000 ((u_char *)0x801C0000)
+#define D_801DD000 ((u_char *)0x801DD000)
 
 /* Same fixed high-RAM table as D_801F537E, two bytes earlier. S2D at 0x80067454
  * materializes 0x801F537C with lui+ori (compile-time constant, not a linker reloc). */
@@ -446,6 +482,11 @@ struct AdvUnk60;
  * S2D func_80084578 addresses 0x8010AE4C with lui+ori. Callers index it as u_short[0x17F]. */
 #define D_8010AE4C ((u_short *)0x8010AE4C)
 
+/* Fixed non-linked S2D work buffers, addressed with lui+ori rather than linker relocs. */
+#define D_8010E180 ((u_short *)0x8010E180)
+#define D_8010F580 ((u_short *)0x8010F580)
+#define D_80110980 ((u_short *)0x80110980)
+
 /* Fixed non-linked 0x801F2584 byte table. ADV.BIN loads it with lui+ori, not a reloc. */
 
 /* Fixed non-linked 0x801F267C halfword table. ADV.BIN loads it with lui+ori, not a reloc. */
@@ -502,6 +543,18 @@ typedef struct DngPartySlot {
  * half unsigned so CC1PSX emits ori rather than a sign-adjusted addiu. */
 #define D_800EB380 ((u_char *)(0x800E0000 | 0xB380))
 
+/* Fixed non-linked high-RAM values used by S2D.BIN. The OR form keeps
+ * 0x801D8000 an unadjusted lui+ori constant. */
+#define D_801D8000 (0x801D0000 | 0x8000)
+#define D_801D8020 (*(int *)0x801D8020)
+#define D_801D8024 (*(int *)0x801D8024)
+#define D_801D8028 (*(int *)0x801D8028)
+#define D_801D802C (*(int *)0x801D802C)
+#define D_801D8064 (*(int *)0x801D8064)
+#define D_801F535E (*(short *)0x801F535E)
+#define D_801F5392 (*(short *)0x801F5392)
+#define D_801F5394 (*(short *)0x801F5394)
+
 /* Fixed non-linked high-RAM table. ADV.BIN loads 0x801F267C with lui+ori
  * (compile-time constant, not a HI/LO reloc). func_8008FF24 scans 0x17F halfwords. */
 #define D_801F267C ((u_short *)0x801F267C)
@@ -509,5 +562,49 @@ typedef struct DngPartySlot {
 /* Fixed buffer past ADV.BIN's linked image. Loaded with lui+ori, not a linker
  * reloc. func_8008FF84 scans 0x17F halfwords at this address. */
 #define D_800EAE4C ((u_short *)0x800EAE4C)
+
+/* DNG.BIN reuses the same fixed buffer as a byte list. */
+#define D_800EAE4C_U8 ((u_char *)0x800EAE4C)
+
+/* Fixed non-linked work RAM used by ADV.BIN; all are compile-time constants. */
+#define D_801F2A88 (*(u_short *)0x801F2A88)
+#define D_801F2A8C (*(u_short *)0x801F2A8C)
+#define D_80118000 0x80118000
+#define D_80118020 ((int *)0x80118020)
+#define D_80130000 ((u_char *)0x80130000)
+#define D_801F29BC ((u_char *)0x801F29BC)
+#define D_801F29C0 ((u_char *)0x801F29C0)
+#define D_801F29C4 (*(u_char *)0x801F29C4)
+#define D_800E1E4C (*(int *)0x800E1E4C)
+#define D_800E1E50 (*(short *)0x800E1E50)
+#define D_800E1E52 (*(short *)0x800E1E52)
+#define D_800E1E54 (*(short *)0x800E1E54)
+#define D_800E1E56 (*(short *)0x800E1E56)
+#define D_800E1E58 (*(void **)0x800E1E58)
+#define D_800E224C ((void *)0x800E224C)
+
+/* Fixed RAM outside DNG.BIN's linked image. */
+#define D_80180020 ((int *)0x80180020)
+#define D_801F535C_S16 ((short *)0x801F535C)
+
+/* Fixed non-linked high-RAM bitmap table. NAME.BIN func_800681A8 builds
+ * 0x801E001F + (id & 0xFFFF) * 32 with lui+ori (compile-time constant, not a
+ * linker reloc). */
+#define D_801E001F ((u_char *)0x801E001F)
+
+/* Fixed non-linked END work RAM and staging buffers. */
+#define D_80180000 ((u_char *)0x80180000)
+#define D_80180004 ((void *)0x80180004)
+#define D_801C0004 ((void *)0x801C0004)
+#define D_80140004 ((void *)0x80140004)
+#define D_801D0000 ((u_char *)0x801D0000)
+#define D_801D0004 ((void *)0x801D0004)
+#define D_801F15C2 (*(u_short *)0x801F15C2)
+#define D_801F15C4 (*(int *)0x801F15C4)
+#define D_801F29CD (*(u_char *)0x801F29CD)
+#define D_801F29CE (*(u_char *)0x801F29CE)
+#define D_801F29EC (*(u_char *)0x801F29EC)
+#define D_801F29F5 (*(u_char *)0x801F29F5)
+#define D_801F2AC8 (*(u_char *)0x801F2AC8)
 
 #endif /* INCLUDE_RAM_H */

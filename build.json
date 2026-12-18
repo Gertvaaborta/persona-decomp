@@ -161,7 +161,7 @@
         "src/btlp/btlp_8007FA40.c",
         "src/btlp/btlp_8009ACFC.c",
         "src/btlp/btlp_8007B660.c",
-        "src/btlp/btlp_800936E0.c",
+        "src/btlp/btlp_80093664.c",
         "src/btlp/btlp_800B7200.c",
         "src/btlp/btlp_800A985C.c",
         "src/btlp/btlp_800AB8F8.c",
@@ -192,7 +192,7 @@
         "src/casino/casino_80073D38.c",
         "src/casino/casino_800752FC.c",
         "src/casino/casino_80078C4C.c",
-        "src/casino/casino_80083334.c",
+        "src/casino/casino_800832CC.c",
         "src/casino/casino_80079834.c",
         "src/casino/casino_800798C0.c",
         "src/casino/casino_80083690.c",
@@ -216,6 +216,8 @@
         "src/casino/casino_8006E740.c",
         "src/casino/casino_80075A4C.c",
         "src/casino/casino_80083A44.c",
+        "src/casino/casino_80083B10.c",
+        "src/casino/casino_80083C98.c",
         "src/casino/casino_80072F4C.c",
         "src/casino/casino_8008E5CC.c",
         "src/casino/casino_800914B0.c",
@@ -224,7 +226,8 @@
         "src/casino/casino_80078190.c",
         "src/casino/casino_8007D710.c",
         "src/casino/casino_8006DFA4.c",
-        "src/casino/casino_8006E6D8.c"
+        "src/casino/casino_8006E6D8.c",
+        "src/casino/casino_8006B680.c"
       ]
     },
     {
@@ -243,7 +246,6 @@
         "src/adv/adv_8006780C.c",
         "src/adv/adv_80069814.c",
         "src/adv/adv_80069288.c",
-        "src/adv/adv_800785B8.c",
         "src/adv/adv_8007E790.c",
         "src/adv/adv_8007E9A4.c",
         "src/adv/adv_800845F4.c",
@@ -254,6 +256,7 @@
         "src/adv/adv_8006766C.c",
         "src/adv/adv_8007C2F4.c",
         "src/adv/adv_8007FCEC.c",
+        "src/adv/adv_8007FDB0.c",
         "src/adv/adv_8007EEE8.c",
         "src/adv/adv_80067E1C.c",
         "src/adv/adv_800673B4.c",
@@ -263,6 +266,7 @@
         "src/adv/adv_8006C278.c",
         "src/adv/adv_8007C590.c",
         "src/adv/adv_80069310.c",
+        "src/adv/adv_800808B4.c",
         "src/adv/adv_800810D4.c",
         "src/adv/adv_8006B138.c",
         "src/adv/adv_8006E184.c",
@@ -310,10 +314,12 @@
         "src/adv/adv_800A6430.c",
         "src/adv/adv_800A7158.c",
         "src/adv/adv_800AC7F0.c",
+        "src/adv/adv_800ACA1C.c",
         "src/adv/adv_800B1014.c",
         "src/adv/adv_8008C510.c",
         "src/adv/adv_8008DE94.c",
         "src/adv/adv_8008DFF4.c",
+        "src/adv/adv_8008EA4C.c",
         "src/adv/adv_8008EB24.c",
         "src/adv/adv_8008EEB0.c",
         "src/adv/adv_800A3420.c",
@@ -342,6 +348,9 @@
       "small_data": "G0",
       "sources": [
         "src/dng/dng_80074730.c",
+        "src/dng/dng_80076210.c",
+        "src/dng/dng_80076428.c",
+        "src/dng/dng_80076584.c",
         "src/dng/dng_80079204.c",
         "src/dng/dng_80090A6C.c",
         "src/dng/dng_800917BC.c",
@@ -354,12 +363,14 @@
         "src/dng/dng_800943A0.c",
         "src/dng/dng_8006E998.c",
         "src/dng/dng_80071168.c",
+        "src/dng/dng_800712A0.c",
         "src/dng/dng_800767D8.c",
         "src/dng/dng_80076D6C.c",
         "src/dng/dng_8008CC94.c",
         "src/dng/dng_8008CEA8.c",
         "src/dng/dng_8009436C.c",
         "src/dng/dng_80094568.c",
+        "src/dng/dng_80094680.c",
         "src/dng/dng_800770B4.c",
         "src/dng/dng_80078ED8.c",
         "src/dng/dng_8008ADE0.c",
@@ -390,14 +401,17 @@
         "src/dng/dng_8007705C.c",
         "src/dng/dng_80091EA8.c",
         "src/dng/dng_80092008.c",
+        "src/dng/dng_800922C4.c",
         "src/dng/dng_80078A44.c",
         "src/dng/dng_80092A9C.c",
         "src/dng/dng_80092E28.c",
+        "src/dng/dng_800930C4.c",
         "src/dng/dng_8007A670.c",
         "src/dng/dng_8007D168.c",
         "src/dng/dng_80090E8C.c",
         "src/dng/dng_80091FA8.c",
-        "src/dng/dng_80093E9C.c"
+        "src/dng/dng_80093E9C.c",
+        "src/dng/dng_8009A734.c"
       ]
     },
     {
@@ -410,7 +424,7 @@
       "small_data": "G0",
       "sources": [
         "src/s2d/s2d_80068BEC.c",
-        "src/s2d/s2d_80068F78.c",
+        "src/s2d/s2d_80068F0C.c",
         "src/s2d/s2d_800672FC.c",
         "src/s2d/s2d_80066E6C.c",
         "src/s2d/s2d_8006725C.c",
@@ -494,10 +508,14 @@
         "src/s2d/s2d_8007B5FC.c",
         "src/s2d/s2d_80082514.c",
         "src/s2d/s2d_8008D220.c",
+        "src/s2d/s2d_8008F6F8.c",
         "src/s2d/s2d_80082674.c",
+        "src/s2d/s2d_80082CA8.c",
+        "src/s2d/s2d_80083040.c",
         "src/s2d/s2d_80083118.c",
         "src/s2d/s2d_800834A4.c",
         "src/s2d/s2d_8009117C.c",
+        "src/s2d/s2d_80096014.c",
         "src/s2d/s2d_80096504.c",
         "src/s2d/s2d_8009B4C8.c",
         "src/s2d/s2d_8006A6CC.c",
@@ -510,7 +528,8 @@
         "src/s2d/s2d_80083740.c",
         "src/s2d/s2d_80084C14.c",
         "src/s2d/s2d_80084CFC.c",
-        "src/s2d/s2d_80085794.c"
+        "src/s2d/s2d_80085794.c",
+        "src/s2d/s2d_800886A0.c"
       ]
     },
     {
@@ -527,7 +546,9 @@
         "src/name/name_80067340.c",
         "src/name/name_80067B54.c",
         "src/name/name_gfx.c",
-        "src/name/name_80067DB8.c"
+        "src/name/name_80067DB8.c",
+        "src/name/name_800681A8.c",
+        "src/name/name_800682AC.c"
       ]
     },
     {
@@ -553,6 +574,8 @@
       "relocs": "config/end.relocs.txt",
       "gp": "0x800ADEE0",
       "sources": [
+        "src/exe/end/end_80080EF8.c",
+        "src/exe/end/end_800822DC.c",
         "src/exe/end/end_80082CBC.c",
         "src/exe/end/end_800830B0.c",
         "src/exe/end/end_80083130.c",
@@ -570,6 +593,7 @@
       "relocs": "config/movie.relocs.txt",
       "gp": "0x800A9E7C",
       "sources": [
+        "src/exe/movie/movie_80080E3C.c",
         "src/exe/movie/movie_800818DC.c",
         "src/exe/movie/movie_80081964.c",
         "src/exe/movie/movie_80081630.c",

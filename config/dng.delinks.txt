@@ -1,12 +1,14 @@
-.rodata start:0x80065A84 end:0x80065C64 kind:rodata align:4
-.text start:0x80065C64 end:0x8009A88C kind:code align:4
+.rodata start:0x80065A84 end:0x80066414 kind:rodata align:4
+.text start:0x80066414 end:0x8009A88C kind:code align:4
 .data start:0x8009A88C end:0x800A1F30 kind:data align:4
 src/dng/dng_8006E998.c:
     .text start:0x8006E998 end:0x8006E9CC
 src/dng/dng_800700D4.c:
     .text start:0x800700D4 end:0x80070124
 src/dng/dng_80071168.c:
-    .text start:0x80071168 end:0x80071198
+    .text start:0x80071168 end:0x8007123C
+src/dng/dng_800712A0.c:
+    .text start:0x800712A0 end:0x80071344
 src/dng/dng_80071518.c:
     .text start:0x80071518 end:0x8007155C
 src/dng/dng_80072AC8.c:
@@ -17,6 +19,12 @@ src/dng/dng_80073774.c:
     .text start:0x80073774 end:0x800737C0
 src/dng/dng_80074730.c:
     .text start:0x80074730 end:0x80074740
+src/dng/dng_80076210.c:
+    .text start:0x80076210 end:0x8007628C
+src/dng/dng_80076428.c:
+    .text start:0x80076428 end:0x80076504
+src/dng/dng_80076584.c:
+    .text start:0x80076584 end:0x80076600
 src/dng/dng_800766A8.c:
     .text start:0x800766A8 end:0x8007670C
 src/dng/dng_800767D8.c:
@@ -36,7 +44,7 @@ src/dng/dng_800771FC.c:
 src/dng/dng_80077224.c:
     .text start:0x80077224 end:0x80077278
 src/dng/dng_80077354.c:
-    .text start:0x80077354 end:0x800773A4
+    .text start:0x800772D4 end:0x8007764C
 src/dng/dng_80077804.c:
     .text start:0x80077804 end:0x80077848
 src/dng/dng_800789BC.c:
@@ -46,7 +54,7 @@ src/dng/dng_80078A44.c:
 src/dng/dng_80078B28.c:
     .text start:0x80078B28 end:0x80078B48
 src/dng/dng_80078EB4.c:
-    .text start:0x80078EB4 end:0x80078ED8
+    .text start:0x80078E48 end:0x80078ED8
 src/dng/dng_80078ED8.c:
     .text start:0x80078ED8 end:0x80078F10
 src/dng/dng_80078F10.c:
@@ -54,7 +62,8 @@ src/dng/dng_80078F10.c:
 src/dng/dng_80079204.c:
     .text start:0x80079204 end:0x8007921C
 src/dng/dng_8007A670.c:
-    .text start:0x8007A670 end:0x8007A6D0
+    .rodata start:0x80065CCC end:0x80065CEC
+    .text start:0x8007A390 end:0x8007A6D0
 src/dng/dng_8007B748.c:
     .text start:0x8007B748 end:0x8007B79C
 src/dng/dng_8007D168.c:
@@ -66,9 +75,9 @@ src/dng/dng_80086FE8.c:
 src/dng/dng_800870A4.c:
     .text start:0x800870A4 end:0x800870F4
 src/dng/dng_8008ADE0.c:
-    .text start:0x8008ADE0 end:0x8008AE18
+    .text start:0x8008ADE0 end:0x8008B00C
 src/dng/dng_8008B07C.c:
-    .text start:0x8008B07C end:0x8008B124
+    .text start:0x8008B00C end:0x8008B124
 src/dng/dng_8008CC94.c:
     .text start:0x8008CC94 end:0x8008CCBC
 src/dng/dng_8008CEA8.c:
@@ -86,23 +95,27 @@ src/dng/dng_800917BC.c:
 src/dng/dng_80091918.c:
     .text start:0x80091918 end:0x80091958
 src/dng/dng_80091DF4.c:
-    .text start:0x80091DF4 end:0x80091E2C
+    .text start:0x80091DF4 end:0x80091EA8
 src/dng/dng_80091EA8.c:
-    .text start:0x80091EA8 end:0x80091EFC
+    .text start:0x80091EA8 end:0x80091F60
 src/dng/dng_80091F60.c:
     .text start:0x80091F60 end:0x80091FA8
 src/dng/dng_80091FA8.c:
     .text start:0x80091FA8 end:0x80092008
 src/dng/dng_80092008.c:
     .text start:0x80092008 end:0x80092060
+src/dng/dng_800922C4.c:
+    .text start:0x800922C4 end:0x8009236C
 src/dng/dng_80092A9C.c:
-    .text start:0x80092A9C end:0x80092AF8
+    .text start:0x80092A2C end:0x80092AF8
 src/dng/dng_80092E28.c:
     .text start:0x80092E28 end:0x80092E84
+src/dng/dng_800930C4.c:
+    .text start:0x800930C4 end:0x80093128
 src/dng/dng_80093264.c:
     .text start:0x80093264 end:0x80093284
 src/dng/dng_80093E9C.c:
-    .text start:0x80093E9C end:0x80093F5C
+    .text start:0x80093C04 end:0x80094048
 src/dng/dng_80094048.c:
     .text start:0x80094048 end:0x80094080
 src/dng/dng_80094080.c:
@@ -114,4 +127,9 @@ src/dng/dng_8009436C.c:
 src/dng/dng_800943A0.c:
     .text start:0x800943A0 end:0x800943B8
 src/dng/dng_80094568.c:
-    .text start:0x80094568 end:0x80094598
+    .text start:0x80094568 end:0x800945FC
+src/dng/dng_80094680.c:
+    .text start:0x80094680 end:0x800946E4
+src/dng/dng_8009A734.c:
+    .rodata start:0x8006638C end:0x80066414
+    .text start:0x8009A734 end:0x8009A880

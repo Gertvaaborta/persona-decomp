@@ -8,35 +8,95 @@ extern int D_8004F6E0;
 extern char str_80010258[];
 extern int D_80057048;
 extern int D_80057050;
-extern int D_80057028;
+extern u_char D_80057020[];
+extern volatile int D_80057028;
+extern volatile int D_8005702C;
+extern volatile int D_80057030;
+extern int D_80057034;
+extern volatile short D_80057038;
+extern u_char D_80057040[];
+extern volatile int D_80057044;
+extern int D_8005704C;
+
+typedef struct SlusUnk4 {
+    /* 0x00 */ u_char unk_00[4];
+} SlusUnk4;
+
+extern SlusUnk4 D_8005FE20[];
+
+typedef void (*SlusCallback)(u_char arg0, void *arg1);
+
+typedef struct SlusCdFile {
+    /* 0x00 */ u_char pos[4];
+    /* 0x04 */ u_long size;
+    /* 0x08 */ u_char unk_08[16];
+} SlusCdFile;
 
 typedef struct UintPair {
     /* 0x00 */ u_int lo;
     /* 0x04 */ u_int hi;
 } UintPair;
 extern u_char D_8004F4F0[][25];
+
+typedef struct SlusUnk20 {
+    /* 0x00 */ u_short flags;
+    /* 0x02 */ u_char unk_02[0x1E];
+} SlusUnk20;
+
+typedef struct SlusUnk20Value {
+    /* 0x00 */ u_int unk_00;
+    /* 0x04 */ u_char pad_04[0x1C];
+} SlusUnk20Value;
+
+extern SlusUnk20Value D_800448C4[];
+extern SlusUnk20 D_800448CA[];
 extern u_char D_800448CC[][0x20];
+extern u_short D_8005FB7C[];
 
 short func_80019AC4(int arg0, short arg1);
+void func_8001BE58(short arg0);
 void func_8001D75C(short arg0, short arg1, short arg2);
 
 void func_800119AC(void);
+void func_80011EFC(char *path, void *dest);
+void func_80011F9C(char *path, void *dest);
+void func_8001203C(u_char *arg0, int arg1, void *arg2);
+void func_80012108(u_char *arg0, int arg1, void *arg2, SlusUnk4 *arg3);
 void func_800125D0(void);
 int func_80015AFC(u_short *arg0);
 void func_80016304(void);
+double func_8001632C(double arg0, double arg1);
 double func_80017678(double arg0);
+double func_800176B0(double arg0, double arg1);
 int func_80026864(int arg0, int arg1, int arg2);
-void func_80012748(u_char arg0);
+void func_80012748(u_char arg0, void *arg1);
+void func_80012790(u_char arg0, void *arg1);
+void func_80012818(u_char arg0, void *arg1);
+void func_800128F4(void);
+void func_80012AD4(void);
 int func_80012EA0(int arg0, void *arg1, int arg2);
 int func_80016B00(UintPair arg0, UintPair arg1);
 int func_80017628(u_int arg0, u_int arg1, u_int arg2, u_int arg3);
 int func_80025650(int arg0);
 int func_80029188(int arg0, void *arg1);
-int func_80029254(int arg0);
+SlusCallback func_800265D0(SlusCallback arg0);
+SlusCallback func_80029254(SlusCallback arg0);
+void func_80018C38(short arg0, short arg1);
 void func_8001BF88(void);
 void func_8001BFD8(void);
 void func_8001CE48(void);
+void func_800121F0(int arg0, int sectors, void *buf);
 void func_800122A4(int size, void *buf);
+void func_800122FC(char *path, short arg1);
+void func_800123F0(char *path, short arg1);
+void func_80012528(int arg0);
+void func_80012684(u_char arg0, void *arg1);
+void func_80012B44(u_char arg0, void *arg1);
+void func_8001911C(u_char arg0, u_char arg1, u_char arg2);
+void func_800191B0(u_char arg0, u_char arg1, u_char arg2);
+short func_8001EF18(short arg0);
+SlusCallback func_800265E8(SlusCallback arg0);
+int func_80026B38(u_char *arg0);
 void func_8001DFC8(void);
 int func_8001EBC8(void);
 void func_80021844(void);
@@ -46,6 +106,7 @@ void func_8002549C(int arg0);
 int func_800254AC(char *arg0, int arg1);
 void func_800254CC(void);
 int func_800254D8(int arg0, void *arg1, int arg2);
+void *func_8002D834(void *arg0);
 void func_8002A468(int arg0);
 int func_8003300C(void);
 void func_80033F34(int arg0, int arg1, int arg2, int arg3);
@@ -58,6 +119,7 @@ void func_80034888(int arg0);
 void func_80015470(void);
 void func_80015CE0(void);
 void func_80016044(void);
+int func_8004184C(void);
 void func_8004185C(int arg0);
 void func_80034D54(int *arg0);
 int func_80029080(int sectors, void *buf, int mode);

@@ -81,7 +81,20 @@ u_char func_800AC3A8(u_char arg0);
 u_char func_800AC498(u_char arg0);
 
 extern short D_800BD738[];
+extern u_char D_800B99E4;
+extern u_char D_800B99E5;
+extern short D_800B99E6;
+extern short D_800B99E8;
+extern void *D_800B99EC;
+extern void *D_800B99F0;
+extern short D_800B9AA0;
+extern short D_800B9AA2;
 
+void func_800679B4(u_short arg0, u_short arg1, short arg2);
+void func_80067A68(u_short arg0, u_short arg1, short arg2);
+void func_80067AD8(void);
+void func_80067B94(void);
+void func_80067D54(void *arg0, short arg1);
 void func_80067E1C(u_short arg0);
 void func_80069288(u_char *arg0, u_short *arg1, int arg2, int arg3, u_short arg4);
 extern u_short *D_800B97CC[];
@@ -104,14 +117,10 @@ extern short D_800BD8A0;
 void func_8006C278(short arg0);
 void func_8006766C(u_char arg0, int arg1, int arg2, int arg3);
 void func_8001D964(int arg0);
+short func_80067C64(u_int arg0, u_char *arg1, u_short arg2);
+void func_800692D0(u_char *arg0, u_short *arg1, u_short arg2, u_short arg3);
 void func_80069310(u_short *dst, u_short value, u_short width, u_short height, u_short stride);
-typedef struct AdvUnk60 {
-    /* 0x00 */ u_char pad_00[0x49];
-    /* 0x49 */ u_char unk_49;
-    /* 0x4A */ u_char pad_4A[0x0E];
-    /* 0x58 */ u_char unk_58[3];
-    /* 0x5B */ u_char pad_5B[5];
-} AdvUnk60;
+extern u_char D_800BDA78[];
 
 extern AdvUnk44 D_8004B6D4[];
 
@@ -162,7 +171,20 @@ typedef struct AdvUnk8 {
     /* 0x06 */ u_short unk_06;
 } AdvUnk8;
 
+typedef struct AdvUnk34 {
+    /* 0x00 */ u_char pad_00[0x2E];
+    /* 0x2E */ u_short unk_2E;
+    /* 0x30 */ u_short unk_30;
+    /* 0x32 */ u_short unk_32;
+} AdvUnk34;
+
+#define D_80100000 ((AdvUnk34 *)0x80100000)
+
 extern u_char D_800BA8AC[];
+extern short D_800BCFAC;
+extern short D_800BD144;
+extern u_char D_800BD2EC;
+extern u_char D_80041C44[];
 
 void func_80069228(u_char *arg0, u_short *arg1, int arg2, int arg3);
 int func_8008FF24(u_short arg0);
@@ -171,15 +193,26 @@ int func_8008FF84(u_short arg0);
 void func_80069B38(void);
 void func_80069B40(void);
 void func_80069B48(void);
+int func_80083708(short arg0);
 void func_800837C4(void);
+void func_80078540(short arg0);
 void func_800785B8(short *arg0);
 void func_800785E0(short *arg0);
 void func_8007E7B8(void);
 u_char func_8007E9A4(void);
 u_char func_800845F4(u_char arg0, u_char arg1);
 void func_8007C2F4(u_short *arg0, u_char arg1);
+void func_8007C32C(u_short *arg0, short arg1, short arg2, short arg3);
+void func_8007C440(u_short *arg0, u_char arg1);
+void func_8007C4B0(u_short *arg0, u_char arg1);
+void func_8007C520(u_short *arg0, u_char arg1);
+void func_8007FC78(void);
 void func_8007FCEC(void);
 u_char *func_8007EEE8(u_char *arg0, u_char *arg1);
+void func_8007FDB0(void);
+void func_8007FE18(void);
+void func_8007FEE8(void);
+void func_800808B4(void);
 u_char func_800784FC(short arg0);
 void func_8007E790(void);
 void func_80077F3C(u_char arg0);
@@ -204,6 +237,7 @@ void func_8008F2EC(u_char *arg0, u_char arg1);
 void func_80090454(void);
 void func_800AC620(int arg0);
 void func_800AC63C(int arg0);
+void func_800AC6E4(short arg0);
 void func_80090134(void);
 int func_800A5D58(short arg0);
 void func_80090420(void);
@@ -229,6 +263,10 @@ void func_800ABC38(u_char arg0, u_char arg1, u_char arg2);
 void func_800AC328(u_char arg0);
 void func_800AC368(u_char arg0);
 void func_80090158(void);
+u_char func_8009019C(u_char arg0);
+u_char func_80090218(u_char arg0);
+void func_80090294(u_char *arg0, u_char arg1, u_char arg2);
+void func_80090320(u_char *arg0, short arg1, short arg2, u_char arg3);
 u_char func_800AF288(u_char arg0);
 u_char func_800B0EA8(void);
 void func_8008C9F4(void);
@@ -245,10 +283,13 @@ void func_800A7158(void);
 void func_800A71A8(void);
 void func_800A78D0(void);
 void func_800AC7F0(void);
+short func_800ACA1C(short arg0, short arg1);
 int func_800B1014(u_char arg0);
 int func_8008DE94(u_char arg0, u_char arg1);
 int func_8008DFF4(void);
 u_char func_8008E04C(u_char arg0);
+void func_8008EA4C(void);
+void func_8008EAB4(void);
 void func_8008EB24(void *arg0);
 void func_8008EB80(void *arg0, int arg1);
 

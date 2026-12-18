@@ -1,5 +1,6 @@
 #include "types.h"
 #include "ram.h"
+#include "slus.h"
 #include "s2d.h"
 
 void func_800999C0(int arg0) {
@@ -23,4 +24,28 @@ void func_80099A10(void) {
     }
     value = D_800A97B4;
     *D_801F15D4 = value;
+}
+
+void func_80099A60(void) {
+    func_8001D964(D_801F5390);
+    func_8001D964(D_801F5392);
+    func_8001D964(D_801F5394);
+    func_8001BE58(D_801F5390);
+    func_8001BE58(D_801F5392);
+    func_8001BE58(D_801F5394);
+    D_801F5390 = func_80019AC4(D_801D8064 + D_801D8000, D_801F535E);
+    D_801F5392 = func_80019AC4(D_801D8064 + D_801D8000, D_801F535E);
+    D_801F5394 = func_80019AC4(D_801D802C + D_801D8000, D_801F535E);
+}
+
+void func_80099B48(void) {
+    func_8001D964(D_801F5390);
+    func_8001D964(D_801F5392);
+    func_8001D964(D_801F5394);
+    func_8001BE58(D_801F5390);
+    func_8001BE58(D_801F5392);
+    func_8001BE58(D_801F5394);
+    D_801F5390 = func_80019AC4(D_801D8020 + D_801D8000, D_801F535E);
+    D_801F5392 = func_80019AC4(D_801D8024 + D_801D8000, D_801F535E);
+    D_801F5394 = func_80019AC4(D_801D8028 + D_801D8000, D_801F535E);
 }

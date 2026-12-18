@@ -1,12 +1,16 @@
 .rodata start:0x80080000 end:0x80080DF8 kind:rodata align:4
 .text start:0x80080DF8 end:0x80096A90 kind:code align:4
-.data start:0x80096A90 end:0x800AA000 kind:data align:4
+.data start:0x80096A90 end:0x800A9E7C kind:data align:4
+.sdata start:0x800A9E7C end:0x800A9E80 kind:data align:4
+.sbss start:0x800A9E80 end:0x800AA000 kind:bss align:4
 .bss start:0x800D1EA0 end:0x800F9EB0 kind:bss align:4
+src/exe/movie/movie_80080E3C.c:
+    .text start:0x80080E3C end:0x80080F04
 src/exe/movie/movie_80081630.c:
-    .text start:0x80081630 end:0x8008176C
+    .text start:0x8008153C end:0x8008176C
 src/exe/movie/movie_8008177C.c:
-    .text start:0x8008177C end:0x800817B4
+    .text start:0x8008177C end:0x800818DC
 src/exe/movie/movie_800818DC.c:
-    .text start:0x800818DC end:0x800818E8
+    .text start:0x800818DC end:0x80081964
 src/exe/movie/movie_80081964.c:
     .text start:0x80081964 end:0x80081984
