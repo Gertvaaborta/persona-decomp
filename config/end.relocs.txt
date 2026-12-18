@@ -1,3 +1,83 @@
+from:0x80082300 kind:hi to:0x8010FF5C module:end
+from:0x80082304 kind:lo to:0x8010FF5C module:end
+from:0x8008230C kind:jump to:0x800885F0 module:end
+from:0x80082320 kind:hi to:0x8010FF5C add:0xC module:end
+from:0x80082324 kind:lo to:0x8010FF5C add:0xC module:end
+from:0x80082328 kind:hi to:0x8010FF5C add:0x8 module:end
+from:0x8008232C kind:lo to:0x8010FF5C add:0x8 module:end
+from:0x80082330 kind:hi to:0x8010FF5C add:0xA module:end
+from:0x80082334 kind:lo to:0x8010FF5C add:0xA module:end
+from:0x8008233C kind:hi to:0x8010FF5C add:0x4 module:end
+from:0x80082340 kind:lo to:0x8010FF5C add:0x4 module:end
+from:0x80082348 kind:hi to:0x8010FF5C add:0x6 module:end
+from:0x8008234C kind:lo to:0x8010FF5C add:0x6 module:end
+from:0x80082354 kind:jump to:0x80084B20 module:end
+from:0x80082380 kind:hi to:0x8010FF5C add:0x18 module:end
+from:0x80082384 kind:lo to:0x8010FF5C add:0x18 module:end
+from:0x80082388 kind:hi to:0x8010FF5C add:0x14 module:end
+from:0x8008238C kind:lo to:0x8010FF5C add:0x14 module:end
+from:0x80082390 kind:hi to:0x8010FF5C add:0x16 module:end
+from:0x80082394 kind:lo to:0x8010FF5C add:0x16 module:end
+from:0x8008239C kind:hi to:0x8010FF5C add:0x10 module:end
+from:0x800823A0 kind:lo to:0x8010FF5C add:0x10 module:end
+from:0x800823A8 kind:hi to:0x8010FF5C add:0x12 module:end
+from:0x800823AC kind:lo to:0x8010FF5C add:0x12 module:end
+from:0x800823B4 kind:jump to:0x80084B20 module:end
+from:0x80082408 kind:hi to:0x8010FF5C add:0xA module:end
+from:0x8008240C kind:lo to:0x8010FF5C add:0xA module:end
+from:0x80082440 kind:hi to:0x8010FF5C add:0x10 module:end
+from:0x80082444 kind:lo to:0x8010FF5C add:0x10 module:end
+from:0x80082450 kind:hi to:0x8010FF5C add:0x12 module:end
+from:0x80082454 kind:lo to:0x8010FF5C add:0x12 module:end
+from:0x80082498 kind:jump to:0x80088214 module:end
+from:0x800824A4 kind:hi to:0x80103A20 module:end
+from:0x800824A8 kind:lo to:0x80103A20 module:end
+from:0x800824AC kind:gprel to:0x800ADF14 module:end
+from:0x800824B0 kind:jump to:0x800886D4 module:end
+from:0x800824C4 kind:hi to:0x80105EB0 module:end
+from:0x800824C8 kind:lo to:0x80105EB0 module:end
+from:0x800824D0 kind:gprel to:0x800ADF14 module:end
+from:0x800824D4 kind:hi to:0x80105BE4 module:end
+from:0x800824D8 kind:lo to:0x80105BE4 module:end
+from:0x800824E8 kind:jump to:0x8008854C module:end
+from:0x800824F4 kind:gprel to:0x800ADF54 module:end
+from:0x80082508 kind:gprel to:0x800ADF14 module:end
+from:0x8008251C kind:jump to:0x800871EC module:end
+from:0x80082530 kind:hi to:0x80105C74 module:end
+from:0x80082534 kind:lo to:0x80105C74 module:end
+from:0x80082544 kind:hi to:0x80105EB0 module:end
+from:0x80082548 kind:lo to:0x80105EB0 module:end
+from:0x80082550 kind:gprel to:0x800ADF14 module:end
+from:0x80082554 kind:hi to:0x80105CBC module:end
+from:0x80082558 kind:lo to:0x80105CBC module:end
+from:0x80082568 kind:jump to:0x800871EC module:end
+from:0x80082574 kind:gprel to:0x800ADF14 module:end
+from:0x80082588 kind:jump to:0x800871EC module:end
+from:0x80082594 kind:gprel to:0x800ADF60 module:end
+from:0x800825A8 kind:gprel to:0x800ADF14 module:end
+from:0x800825BC kind:jump to:0x800871EC module:end
+from:0x800825D0 kind:gprel to:0x800ADEF0 module:end
+from:0x800825E0 kind:hi to:0x80105B7C module:end
+from:0x800825E4 kind:lo to:0x80105B7C module:end
+from:0x800825E8 kind:gprel to:0x800ADF14 module:end
+from:0x800825FC kind:hi to:0x80105EB0 module:end
+from:0x80082600 kind:lo to:0x80105EB0 module:end
+from:0x80082604 kind:jump to:0x800871EC module:end
+from:0x8008260C kind:gprel to:0x800ADEE4 module:end
+from:0x80082614 kind:gprel to:0x800ADEE8 module:end
+from:0x80082618 kind:jump to:0x8008C934 module:end
+from:0x80082620 kind:gprel to:0x800ADEE8 module:end
+from:0x80082624 kind:gprel to:0x800ADEE4 module:end
+from:0x80082630 kind:gprel to:0x800ADEEC module:end
+from:0x80082634 kind:jump to:0x800848F8 module:end
+from:0x8008263C kind:jump to:0x8008C9C4 module:end
+from:0x80082644 kind:jump to:0x800883C8 module:end
+from:0x80082658 kind:gprel to:0x800ADF14 module:end
+from:0x8008265C kind:hi to:0x80105EB0 module:end
+from:0x80082660 kind:lo to:0x80105EB0 module:end
+from:0x80082670 kind:jump to:0x8008782C module:end
+from:0x80082678 kind:gprel to:0x800ADF14 module:end
+from:0x8008268C kind:jump to:0x80088528 module:end
 from:0x800832D0 kind:jump to:0x800832B4 add:0x30 module:end
 from:0x800832F8 kind:jump to:0x800832B4 add:0x5C module:end
 from:0x80083318 kind:jump to:0x800834D4 module:end
