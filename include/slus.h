@@ -79,6 +79,7 @@ int func_80016B00(UintPair arg0, UintPair arg1);
 int func_80017628(u_int arg0, u_int arg1, u_int arg2, u_int arg3);
 int func_80025650(int arg0);
 int func_80029188(int arg0, void *arg1);
+int func_80026590(int arg0, u_char *arg1);
 SlusCallback func_800265D0(SlusCallback arg0);
 SlusCallback func_80029254(SlusCallback arg0);
 void func_80018C38(short arg0, short arg1);

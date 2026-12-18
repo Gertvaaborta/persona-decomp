@@ -277,7 +277,7 @@ extern short D_800CD5AE;
 extern short D_800CD5B0;
 extern short D_800CD5B2;
 extern BtlEnt48 D_800EB374[];
-extern int D_800EB470;
+extern struct SlusCdFile D_800EB470;
 
 void func_80012C8C(void *arg0, char *arg1);
 void func_80026600(int arg0, void *arg1, int arg2);
@@ -505,6 +505,7 @@ void func_800807EC(void);
 
 void func_80078FA0(int arg0, int arg1);
 void func_800690CC(int arg0);
+void func_8006912C(int arg0, int arg1);
 void func_8006D800(int arg0, int arg1);
 int func_80075490(u_char *arg0);
 void func_80078EE8(int arg0);
