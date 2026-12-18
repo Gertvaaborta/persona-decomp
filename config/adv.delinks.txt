@@ -182,9 +182,7 @@ src/adv/adv_800B0DA0.c:
 src/adv/adv_800B0DE8.c:
     .text start:0x800B0DE8 end:0x800B0EA8
 src/adv/adv_800B0EA8.c:
-    .text start:0x800B0EA8 end:0x800B0EEC
-src/adv/adv_800B0F68.c:
-    .text start:0x800B0F68 end:0x800B0FC8
+    .text start:0x800B0EA8 end:0x800B0FC8
 src/adv/adv_800B0FC8.c:
     .text start:0x800B0FC8 end:0x800B1014
 src/adv/adv_800B1014.c:

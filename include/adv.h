@@ -270,6 +270,7 @@ void func_80090294(u_char *arg0, u_char arg1, u_char arg2);
 void func_80090320(u_char *arg0, short arg1, short arg2, u_char arg3);
 u_char func_800AF288(u_char arg0);
 u_char func_800B0EA8(void);
+short func_800B0EEC(u_char arg0);
 void func_8008C9F4(void);
 void func_8008CD58(short arg0);
 void func_800A70DC(void);
