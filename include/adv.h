@@ -332,6 +332,7 @@ void func_8008F1B0(short arg0, u_char arg1);
 void func_8009064C(AdvUnk8 *arg0, u_char *arg1, u_short arg2);
 void func_80090734(AdvUnk8 *arg0, u_char *arg1, int arg2);
 void func_800911CC(int arg0, u_short *arg1, int arg2, int arg3);
+void func_800AC158(void);
 int func_800AC1E8(int arg0);
 int func_800AC24C(int arg0);
 

@@ -290,5 +290,6 @@ from:0x800911F4 kind:jump to:0x800911CC add:0x4C module:adv
 from:0x80091208 kind:hi to:0x800BA8AC module:adv
 from:0x8009120C kind:lo to:0x800BA8AC module:adv
 from:0x80091218 kind:jump to:0x80069228 module:adv
+from:0x800AC1B0 kind:jump to:0x80069228 module:adv
 from:0x800AC204 kind:jump to:0x8008FF24 module:adv
 from:0x800AC268 kind:jump to:0x8008FF84 module:adv
