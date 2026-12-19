@@ -392,7 +392,7 @@ extern u_char D_8009710C[];
 extern u_char D_800971D8[];
 extern u_char D_800972A4[];
 void func_80069FD8(u_char *arg0, u_char arg1);
-void func_8006B51C(short arg0, short arg1, u_short arg2);
+void func_8006B51C(int arg0, short arg1, u_short arg2);
 void func_8006D230(short arg0, short arg1, u_char arg2, u_char arg3, u_char arg4, u_short arg5);
 int func_8006D9D8(CasinoUnk18 *arg0);
 void func_8006E9FC(void);
@@ -416,15 +416,20 @@ void func_8007135C(void);
 void func_80071F00(void);
 void func_80072018(void);
 void func_80072C28(void);
+extern u_short D_800668BC[];
 extern u_char D_80096AA8[];
-
+extern u_char *D_800A2C0C;
+extern u_char D_800A2CE0[];
 extern u_char D_800A9BE0[];
 extern u_char D_800A9BED[];
 extern u_char D_800A9C07;
 extern u_char D_800B0FB7[];
 extern u_char D_800B0FD2;
 
+void func_8006CBD0(u_char *arg0, int arg1, int arg2, int arg3, int arg4,
+                   int arg5, int arg6, int arg7, int arg8, int arg9, int arg10);
 void func_8008513C(void);
+void func_800855AC(void);
 void func_800887A0(u_char *arg0, u_char *arg1, u_char *arg2);
 void func_80088B88(u_char *arg0, u_char arg1);
 void func_800891F4(u_char *arg0);
