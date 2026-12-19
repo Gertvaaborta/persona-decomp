@@ -199,9 +199,16 @@ typedef struct BtlUnk8 {
     /* 0x06 */ u_short unk_06;
 } BtlUnk8;
 
+typedef struct BtlUnk90 {
+    /* 0x00 */ u_char pad_00[0x0C];
+    /* 0x0C */ BtlUnk8 *unk_0C;
+    /* 0x10 */ u_char pad_10[0x7C];
+    /* 0x8C */ BtlUnk8 *unk_8C;
+} BtlUnk90;
+
 typedef struct BtlUnkB8 {
     /* 0x00 */ u_int unk_00;
-    /* 0x04 */ u_char pad_04[4];
+    /* 0x04 */ BtlUnk90 *unk_04;
     /* 0x08 */ int unk_08[3];
     /* 0x14 */ u_char pad_14[0x50];
     /* 0x64 */ BtlUnk8 *unk_64;
@@ -358,6 +365,7 @@ typedef struct {
     /* 0x04 */ u_char pad_04[0xE8];
 } BtlpWordEC;
 
+extern short D_800EB274;
 extern BtlpRec26 D_800EB298[];
 extern BtlpRec48 D_800EB358[];
 extern short D_800EB278;
@@ -426,6 +434,7 @@ void func_80067874(int arg0);
 void func_80067968(void);
 void func_80069228(void);
 void func_80069248(void);
+void func_80069268(void);
 int func_80067B30(u_char *arg0);
 void func_80067B60(BtlpPartList *arg0, u_int *arg1, int arg2, int arg3);
 void func_80067C48(VECTOR *arg0, SVECTOR *arg1, VECTOR *arg2, void *arg3, u_int *arg4, int arg5,
@@ -455,6 +464,8 @@ extern void *D_800F6E18;
 
 void func_800C5DD0(void *arg0, int arg1);
 void func_800C5E08(void *arg0, int arg1);
+void func_800C5EA0(BtlUnkB8 *arg0, short arg1, short arg2, short arg3);
+void func_800C5F34(BtlUnkB8 *arg0, u_char arg1);
 
 void func_800B8514(void);
 void func_800B851C(void);
@@ -933,11 +944,18 @@ typedef struct BtlActor {
     /* 0xD4 */ u_char unk_D4;
 } BtlActor;
 
-/* Id byte of one 0xEC-stride roster record. The actor pointer is 0x22 bytes later. */
+/* One 0xEC-stride roster record. */
 typedef struct BtlRoster {
-    /* 0x00 */ u_char id;
-    /* 0x01 */ u_char pad_01[0xEB];
+    /* 0x00 */ u_char pad_00[0x3E];
+    /* 0x3E */ u_char id;
+    /* 0x3F */ u_char pad_3F[0x21];
+    /* 0x60 */ BtlUnkB8 *unk_60;
+    /* 0x64 */ u_char pad_64[0x60];
+    /* 0xC4 */ u_char unk_C4;
+    /* 0xC5 */ u_char pad_C5[0x27];
 } BtlRoster;
+
+extern BtlRoster D_8005ED38[];
 
 void func_80071890(u_char arg0);
 void func_80078F60(void);
