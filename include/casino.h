@@ -235,6 +235,7 @@ void func_80095158(void);
 void func_80095160(CasinoUnk28 *arg0);
 int func_80092BD0(u_char arg0, int *arg1);
 short func_800930EC(CasinoUnkF0 *arg0);
+short func_8009341C(CasinoUnkF0 *arg0);
 void func_8006ACE4(short arg0, short arg1, u_short *arg2);
 typedef struct CasinoRectQueue {
     /* 0x00 */ RECT *volatile rects;
