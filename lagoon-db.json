@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19 19:41",
+  "generatedAt": "2026-12-19 19:45",
   "project": {
     "name": "persona-decomp",
     "github": "https://github.com/Gertvaaborta/persona-decomp",
@@ -8,9 +8,9 @@
   },
   "stats": {
     "totalFunctions": 5509,
-    "matchedFunctions": 1020,
+    "matchedFunctions": 1029,
     "totalBytes": 1950320,
-    "matchedBytes": 106616,
+    "matchedBytes": 108480,
     "moduleCount": 11,
     "dataSymbols": 18323,
     "dataBytes": 1065176
@@ -45978,7 +45978,14 @@
       "name": "func_800131D0",
       "addr": 2147561936,
       "size": 144,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_800131D0.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6",
+        "reasoning": "unspecified"
+      }
     },
     {
       "id": "SLUS_003.39:0x80013260",
@@ -45986,7 +45993,14 @@
       "name": "func_80013260",
       "addr": 2147562080,
       "size": 148,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_800131D0.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6",
+        "reasoning": "unspecified"
+      }
     },
     {
       "id": "SLUS_003.39:0x800132F4",
@@ -45994,7 +46008,14 @@
       "name": "func_800132F4",
       "addr": 2147562228,
       "size": 148,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_800131D0.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6",
+        "reasoning": "unspecified"
+      }
     },
     {
       "id": "SLUS_003.39:0x80013388",
@@ -46002,7 +46023,14 @@
       "name": "func_80013388",
       "addr": 2147562376,
       "size": 148,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_800131D0.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6",
+        "reasoning": "unspecified"
+      }
     },
     {
       "id": "SLUS_003.39:0x8001341C",
@@ -46010,7 +46038,14 @@
       "name": "func_8001341C",
       "addr": 2147562524,
       "size": 360,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_800131D0.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6",
+        "reasoning": "unspecified"
+      }
     },
     {
       "id": "SLUS_003.39:0x80013584",
@@ -46018,7 +46053,14 @@
       "name": "func_80013584",
       "addr": 2147562884,
       "size": 184,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_800131D0.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6",
+        "reasoning": "unspecified"
+      }
     },
     {
       "id": "SLUS_003.39:0x8001363C",
@@ -46026,7 +46068,14 @@
       "name": "func_8001363C",
       "addr": 2147563068,
       "size": 232,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_800131D0.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6",
+        "reasoning": "unspecified"
+      }
     },
     {
       "id": "SLUS_003.39:0x80013724",
@@ -46194,7 +46243,14 @@
       "name": "func_8001527C",
       "addr": 2147570300,
       "size": 200,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_8001527C.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6",
+        "reasoning": "unspecified"
+      }
     },
     {
       "id": "SLUS_003.39:0x80015344",
@@ -46202,7 +46258,14 @@
       "name": "func_80015344",
       "addr": 2147570500,
       "size": 300,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_8001527C.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6",
+        "reasoning": "unspecified"
+      }
     },
     {
       "id": "SLUS_003.39:0x80015470",
@@ -196409,7 +196472,7 @@
     {
       "id": "SLUS_003.39:0x8004EC88",
       "module": "SLUS_003.39",
-      "name": "data_8004EC88",
+      "name": "D_8004EC88",
       "addr": 2147806344,
       "size": 1,
       "floor": "data"
