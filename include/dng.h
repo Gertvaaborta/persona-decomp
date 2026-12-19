@@ -191,6 +191,7 @@ void func_80079204(void);
 void func_8007920C(void);
 void func_80079214(void);
 void func_80090A6C(void);
+void func_80091708(u_char arg0, u_char arg1, u_char arg2);
 void func_800917BC(void);
 void func_800870A4(short *arg0);
 void func_800870CC(short *arg0);

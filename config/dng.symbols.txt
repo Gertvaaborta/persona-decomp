@@ -59,6 +59,7 @@ func_80079204 kind:function(size=0x8) addr:0x80079204
 func_8007920C kind:function(size=0x8) addr:0x8007920C
 func_80079214 kind:function(size=0x8) addr:0x80079214
 func_80090A6C kind:function(size=0x8) addr:0x80090A6C
+func_80091708 kind:function(size=0xB4) addr:0x80091708
 func_800917BC kind:function(size=0x8) addr:0x800917BC
 D_8009A938 kind:data(byte[1]) addr:0x8009A938
 D_8009BABC kind:data(short[1]) addr:0x8009BABC
