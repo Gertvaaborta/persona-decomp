@@ -13,7 +13,7 @@ typedef struct S2dHalfwords {
 extern int D_800A618C;
 extern short D_800ABB0E;
 extern u_char D_800B2CE0;
-extern short D_800BAECA;
+extern u_short D_800BAECA;
 
 typedef struct S2dUnk10 {
     /* 0x00 */ int unk_00;
@@ -284,6 +284,15 @@ void func_8008B064(void);
 void func_8008B07C(void);
 void func_8008B148(void);
 void func_8008B290(void);
+extern int D_800B2CCC;
+extern u_char D_800BAEC8[];
+extern int D_800BB064;
+extern int D_800BB068;
+extern int D_800BB06C;
+void func_80094C0C(int arg0);
+void func_8009B888(short arg0, void *arg1, int arg2, short arg3, short arg4, short arg5, short arg6,
+                   short arg7, short arg8, short arg9, short arg10);
+int func_8009C150(void *arg0);
 void func_80094CF8(void);
 u_int func_8009C13C(S2dHalfwords *arg0);
 void func_8009C824(int arg0, int arg1);
