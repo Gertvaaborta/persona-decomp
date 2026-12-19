@@ -4,6 +4,8 @@
 #include "types.h"
 
 extern short D_8005FC80;
+extern int D_8004C810[];
+extern int D_8004C998[];
 extern int D_8004F6E0;
 extern char str_80010258[];
 extern int D_80057048;
