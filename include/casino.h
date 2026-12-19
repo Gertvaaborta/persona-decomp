@@ -4,8 +4,6 @@
 #include "types.h"
 #include "name.h"
 
-extern int D_800AC4EC;
-
 void func_800684D4(u_char *arg0);
 extern u_char *D_800B1754;
 extern u_long D_800B5A50;
@@ -89,6 +87,46 @@ typedef struct CasinoTransform {
     /* 0x18 */ VECTOR scale;
 } CasinoTransform;
 
+typedef struct CasinoDrawEnv {
+    /* 0x00 */ RECT clip;
+    /* 0x08 */ short ofs[2];
+    /* 0x0C */ RECT tw;
+    /* 0x14 */ u_short tpage;
+    /* 0x16 */ u_char dtd;
+    /* 0x17 */ u_char dfe;
+    /* 0x18 */ u_char isbg;
+    /* 0x19 */ u_char r0;
+    /* 0x1A */ u_char g0;
+    /* 0x1B */ u_char b0;
+} CasinoDrawEnv;
+
+typedef struct CasinoDispEnv {
+    /* 0x00 */ RECT disp;
+    /* 0x08 */ RECT screen;
+    /* 0x10 */ u_char isinter;
+    /* 0x11 */ u_char isrgb24;
+    /* 0x12 */ u_char pad0;
+    /* 0x13 */ u_char pad1;
+} CasinoDispEnv;
+
+typedef struct CasinoDisplay {
+    /* 0x00 */ CasinoDrawEnv *draw0;
+    /* 0x04 */ CasinoDispEnv *disp0;
+    /* 0x08 */ u_long *unk_08;
+    /* 0x0C */ CasinoDrawEnv *draw1;
+    /* 0x10 */ CasinoDispEnv *disp1;
+    /* 0x14 */ u_long *unk_14;
+} CasinoDisplay;
+
+extern CasinoDisplay D_800AC4EC;
+
+void func_800295C8(void);
+void func_8002A448(int arg0, int arg1);
+CasinoDrawEnv *func_8002B7C8(CasinoDrawEnv *arg0, int arg1, int arg2, int arg3,
+                               int arg4);
+CasinoDispEnv *func_8002B898(CasinoDispEnv *arg0, int arg1, int arg2, int arg3,
+                               int arg4);
+
 typedef struct CasinoUnk28 {
     /* 0x00 */ u_char pad_00[2];
     /* 0x02 */ short unk_02;
@@ -130,7 +168,9 @@ void func_8007F074(u_char *arg0);
 void func_800686A0(void);
 void func_800686BC(void);
 void func_800686C4(void);
-void func_800686FC(int *arg0);
+void func_800686FC(CasinoDisplay *arg0);
+void func_80068800(void);
+void func_800689B8(void);
 void func_800697D0(void);
 void func_80069850(void);
 void func_80069B04(void);

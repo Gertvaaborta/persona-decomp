@@ -21,6 +21,8 @@ func_80068670 kind:function(size=0x28) addr:0x80068670
 func_80068698 kind:function(size=0x8) addr:0x80068698
 func_800686C4 kind:function(size=0x38) addr:0x800686C4
 func_800686FC kind:function(size=0x104) addr:0x800686FC
+func_80068800 kind:function(size=0x1B8) addr:0x80068800
+func_800689B8 kind:function(size=0xFC) addr:0x800689B8
 func_800697D0 kind:function(size=0x80) addr:0x800697D0
 func_80069850 kind:function(size=0x134) addr:0x80069850
 D_800AC4EC kind:data(word[1]) addr:0x800AC4EC

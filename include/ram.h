@@ -611,4 +611,27 @@ typedef struct DngPartySlot {
 #define D_801F29F5 (*(u_char *)0x801F29F5)
 #define D_801F2AC8 (*(u_char *)0x801F2AC8)
 
+/* Fixed non-linked image data in the low-memory mirror. CASINO.BIN materializes
+ * these as lui/ori constants, not linker relocs. */
+#define D_00139574 ((u_long *)0x00139574)
+#define D_0013A528 ((u_long *)0x0013A528)
+#define D_0013E1D4 ((u_long *)0x0013E1D4)
+#define D_001425B4 ((u_long *)0x001425B4)
+#define D_00144174 ((u_long *)0x00144174)
+#define D_00147888 ((u_long *)0x00147888)
+#define D_00148974 ((u_long *)0x00148974)
+#define D_0014A414 ((u_long *)0x0014A414)
+#define D_0014BC68 ((u_long *)0x0014BC68)
+#define D_0014DF08 ((u_long *)0x0014DF08)
+#define D_00159634 ((u_long *)0x00159634)
+#define D_0015D128 ((u_long *)0x0015D128)
+#define D_00160228 ((u_long *)0x00160228)
+#define D_00167A68 ((u_long *)0x00167A68)
+#define D_0016A048 ((u_long *)0x0016A048)
+#define D_0016A108 ((u_long *)0x0016A108)
+#define D_0016A1E8 ((u_long *)0x0016A1E8)
+#define D_0016A2A8 ((u_long *)0x0016A2A8)
+#define D_0016A368 ((u_long *)0x0016A368)
+#define D_0016A428 ((u_long *)0x0016A428)
+
 #endif /* INCLUDE_RAM_H */
