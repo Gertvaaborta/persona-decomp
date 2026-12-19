@@ -89,9 +89,8 @@ src/casino/casino_80083B10.c:
 src/casino/casino_80083C98.c:
     .text start:0x80083C98 end:0x80083D90
 src/casino/casino_80085134.c:
-    .text start:0x80085134 end:0x8008521C
-src/casino/casino_800855AC.c:
-    .text start:0x800855AC end:0x800856E8
+    .rodata start:0x800668BC end:0x800668CC
+    .text start:0x80085134 end:0x800856E8
 src/casino/casino_8008A81C.c:
     .text start:0x8008A81C end:0x8008A824
 src/casino/casino_8008DD4C.c:

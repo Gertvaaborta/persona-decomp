@@ -76,7 +76,7 @@ void func_8006EB58(void) {
 
 void func_8006EC00(void) {
     if (D_8009AEF4 == 0) {
-        func_8006D9D8((CasinoUnk18 *)D_8009AEE4);
+        func_8006D9D8(&D_8009AEE4);
     }
     if (D_800AAC78 == 0) {
         u_char *ptr;

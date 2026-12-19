@@ -381,7 +381,10 @@ typedef struct CasinoUnk18 {
     /* 0x16 */ u_char unk_16[0x02];
 } CasinoUnk18;
 
-extern u_char D_8009AEE4[];
+extern CasinoUnk18 D_8009AEE4;
+extern CasinoUnk18 D_8009AFBC[2];
+extern CasinoUnk18 D_8009AFEC;
+extern CasinoUnk18 D_8009B01C;
 extern short D_8009AEEC;
 extern short D_8009AEEE;
 extern u_char D_8009AEF4;
@@ -416,20 +419,35 @@ void func_8007135C(void);
 void func_80071F00(void);
 void func_80072018(void);
 void func_80072C28(void);
-extern u_short D_800668BC[];
 extern u_char D_80096AA8[];
 extern u_char *D_800A2C0C;
 extern u_char D_800A2CE0[];
 extern u_char D_800A9BE0[];
 extern u_char D_800A9BED[];
 extern u_char D_800A9C07;
+extern u_int D_800AA82C;
+extern u_short D_800B0EFA;
 extern u_char D_800B0FB7[];
+extern u_char D_800B0FD0;
+extern u_char D_800B0FD1;
 extern u_char D_800B0FD2;
+extern u_char D_800B0FD3;
+extern u_char D_800B0FD4;
+extern u_char D_800B0FD5;
+extern u_char D_800B0FD8;
+extern u_int D_800B2088;
 
-void func_8006CBD0(u_char *arg0, int arg1, int arg2, int arg3, int arg4,
+void func_8006CBD0(u_char *arg0, short arg1, short arg2, short arg3, short arg4,
                    int arg5, int arg6, int arg7, int arg8, int arg9, int arg10);
+void func_80070204(u_int arg0);
+void func_80070464(u_int *arg0);
 void func_8008513C(void);
+void func_8008521C(void);
+void func_800853C8(void);
 void func_800855AC(void);
+void func_800856E8(void);
+void func_80085C6C(void);
+void func_80086438(signed char arg0, u_char arg1);
 void func_800887A0(u_char *arg0, u_char *arg1, u_char *arg2);
 void func_80088B88(u_char *arg0, u_char arg1);
 void func_800891F4(u_char *arg0);
