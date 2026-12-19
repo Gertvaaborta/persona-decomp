@@ -48,7 +48,9 @@ typedef struct RamUnk44 {
     /* 0x1C */ u_char pad_1C[4];
     /* 0x20 */ u_short unk_20;
     /* 0x22 */ u_short unk_22;
-    /* 0x24 */ u_char pad_24[8];
+    /* 0x24 */ u_char pad_24[4];
+    /* 0x28 */ u_short unk_28;
+    /* 0x2A */ u_char pad_2A[2];
     /* 0x2C */ u_short unk_2C;
     /* 0x2E */ u_char unk_2E;
     /* 0x2F */ u_char unk_2F;
