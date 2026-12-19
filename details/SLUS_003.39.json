@@ -163,5 +163,30 @@
     "source": "double func_800176B0(double arg0, double arg1) {\n    DoubleBits left;\n    DoubleBits right;\n\n    left.value = arg0;\n    right.value = arg1;\n    if (((right.words.hi & 0x7FFFFFFF) == 0) && (right.words.lo == 0)) {\n        return arg0;\n    }\n    if (((left.words.hi & 0x7FFFFFFF) == 0) && (left.words.lo == 0)) {\n        return func_80017678(right.value);\n    }\n    right.words.hi ^= 0x80000000;\n    return func_8001632C(arg0, right.value);\n}",
     "srcPath": "src/slus/slus_80017678.c",
     "srcLine": 26
+  },
+  "func_80012600": {
+    "source": "void func_80012600(void) {\n    u_char mode;\n\n    func_8001911C(0, 0, 1);\n    func_800191B0(0, 0x7F, 0x7F);\n    mode = 5;\n    while (func_80026864(14, &mode, 0) == 0) {\n    }\n    func_800265E8(func_80012B44);\n    while (func_80026864(3, D_8005703C, 0) == 0) {\n    }\n}",
+    "srcPath": "src/slus/slus_800125D0.c",
+    "srcLine": 24
+  },
+  "func_80014D0C": {
+    "source": "int func_80014D0C(void) {\n    int saved_mode;\n\n    saved_mode = D_80057024;\n    D_80057024 = 2;\n    D_8005FAD0 = 0xFF;\n    while (D_8005FAD0 == 0xFF) {\n    }\n    D_80057024 = saved_mode;\n    return D_8005FAD0;\n}",
+    "srcPath": "src/slus/slus_80014D0C.c",
+    "srcLine": 4
+  },
+  "func_80014D94": {
+    "source": "void func_80014D94(void) {\n    func_80041978(D_80057064);\n    func_80041978(D_80057068);\n    func_80041978(D_8005706C);\n    func_80041978(D_80057070);\n}",
+    "srcPath": "src/slus/slus_80014D0C.c",
+    "srcLine": 16
+  },
+  "func_80014DFC": {
+    "source": "int func_80014DFC(void) {\n    while (1) {\n        if (func_80041978(D_80057054) == 1) {\n            return 0;\n        }\n        if (func_80041978(D_80057058) == 1) {\n            return 1;\n        }\n        if (func_80041978(D_8005705C) == 1) {\n            return 2;\n        }\n        if (func_80041978(D_80057060) == 1) {\n            return 3;\n        }\n    }\n}",
+    "srcPath": "src/slus/slus_80014D0C.c",
+    "srcLine": 23
+  },
+  "func_80014EE0": {
+    "source": "void func_80014EE0(void) {\n    func_80041978(D_80057054);\n    func_80041978(D_80057058);\n    func_80041978(D_8005705C);\n    func_80041978(D_80057060);\n}",
+    "srcPath": "src/slus/slus_80014D0C.c",
+    "srcLine": 40
   }
 }
