@@ -214,7 +214,9 @@ typedef struct BtlpNode {
     /* 0x10 */ int unk_10;
     /* 0x14 */ u_char pad_14[0x0C];
     /* 0x20 */ int unk_20;
-    /* 0x24 */ u_char pad_24[0x14];
+    /* 0x24 */ u_char pad_24[8];
+    /* 0x2C */ int unk_2C;
+    /* 0x30 */ u_char pad_30[8];
     /* 0x38 */ int unk_38;
     /* 0x3C */ int unk_3C;
     /* 0x40 */ int unk_40;
