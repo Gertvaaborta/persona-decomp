@@ -15,8 +15,8 @@ typedef struct DngUnk10 {
     /* 0x00 */ int unk_00;
     /* 0x04 */ int unk_04;
     /* 0x08 */ int unk_08;
-    /* 0x0C */ short unk_0C;
-    /* 0x0E */ short unk_0E;
+    /* 0x0C */ u_short unk_0C;
+    /* 0x0E */ u_short unk_0E;
 } DngUnk10;
 
 typedef struct DngUnk14 {
