@@ -6,6 +6,7 @@
 extern short D_8005FC80;
 extern int D_8004C810[];
 extern int D_8004C998[];
+extern u_char D_8004EC88[];
 extern int D_8004F6E0;
 extern char str_80010258[];
 extern int D_80057048;
@@ -131,6 +132,8 @@ int func_80014D0C(void);
 void func_80014D94(void);
 int func_80014DFC(void);
 void func_80014EE0(void);
+int func_8001527C(int fd, int offset, int origin);
+void func_80015344(int value, int offset);
 int func_80016B00(UintPair arg0, UintPair arg1);
 int func_80017628(u_int arg0, u_int arg1, u_int arg2, u_int arg3);
 int func_80025650(int arg0);
@@ -187,6 +190,7 @@ int func_80041978(int event);
 int func_80041988(int event);
 void func_80041A08(void);
 void func_80041A18(void);
+int func_80041A38(int fd, int offset, int origin);
 void func_80034D54(int *arg0);
 int func_80029080(int sectors, void *buf, int mode);
 
