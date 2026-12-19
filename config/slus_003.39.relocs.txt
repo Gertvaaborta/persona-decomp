@@ -62,6 +62,15 @@ from:0x800125A8 kind:hi to:0x80057020 module:slus
 from:0x800125AC kind:lo to:0x80057020 module:slus
 from:0x800125B0 kind:jump to:0x80026864 module:slus
 from:0x800125E0 kind:jump to:0x80026864 module:slus
+from:0x80012610 kind:jump to:0x8001911C module:slus
+from:0x80012620 kind:jump to:0x800191B0 module:slus
+from:0x80012638 kind:jump to:0x80026864 module:slus
+from:0x80012648 kind:hi to:0x80012B44 module:slus
+from:0x8001264C kind:lo to:0x80012B44 module:slus
+from:0x80012650 kind:jump to:0x800265E8 module:slus
+from:0x8001265C kind:hi to:0x8005703C module:slus
+from:0x80012660 kind:lo to:0x8005703C module:slus
+from:0x80012664 kind:jump to:0x80026864 module:slus
 from:0x8001275C kind:jump to:0x80029254 module:slus
 from:0x80012764 kind:jump to:0x80012748 add:0x30 module:slus
 from:0x80012778 kind:hi to:0x80057028 module:slus
