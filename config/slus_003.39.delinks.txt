@@ -12,6 +12,8 @@ src/slus/slus_80012748.c:
     .text start:0x80012748 end:0x800128B4
 src/slus/slus_80012EA0.c:
     .text start:0x80012EA0 end:0x80012EF4
+src/slus/slus_800131D0.c:
+    .text start:0x800131D0 end:0x80013584
 src/slus/slus_80014D0C.c:
     .text start:0x80014D0C end:0x80014F48
 src/slus/slus_80015AFC.c:

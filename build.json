@@ -21,6 +21,7 @@
         "src/slus/slus_80017678.c",
         "src/slus/slus_80012748.c",
         "src/slus/slus_80012EA0.c",
+        { "file": "src/slus/slus_800131D0.c", "optimize": "O0" },
         { "file": "src/slus/slus_80014D0C.c", "optimize": "O0" },
         "src/slus/slus_80016B00.c",
         "src/slus/slus_80017628.c",
