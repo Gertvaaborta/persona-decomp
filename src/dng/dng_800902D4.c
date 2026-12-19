@@ -68,4 +68,3 @@ u_char func_800902D4(short arg0) {
     }
     return result;
 }
-

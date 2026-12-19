@@ -31,17 +31,13 @@ void func_800674CC(void) {
     func_8001CCDC(1);
     func_8001CEF8(D_801F0000_BASE, 32, 1);
 
-    D_801F535C[0] = func_8001E430(
-        D_80140000_BASE + D_80140000_HEADER->offsets[13], -1);
-    func_8001EBD8(D_80140000_BASE + D_80140000_HEADER->offsets[14],
-                  (short)D_801F535C[0]);
+    D_801F535C[0] = func_8001E430(D_80140000_BASE + D_80140000_HEADER->offsets[13], -1);
+    func_8001EBD8(D_80140000_BASE + D_80140000_HEADER->offsets[14], (short)D_801F535C[0]);
     func_8001EF18(1);
 
     p = D_80140000_HEADER->offsets + 15;
     for (i = 0; i < 6; i++) {
-        id = func_80019AC4(
-            D_80140000_BASE + p[i],
-            (short)D_801F535C[0]);
+        id = func_80019AC4(D_80140000_BASE + p[i], (short)D_801F535C[0]);
         res = id;
         D_801F537C[i] = id;
         func_8001D75C(res, 127, 127);
@@ -52,12 +48,9 @@ void func_800674CC(void) {
     func_80025650(60);
     func_80020280(64, 64);
     func_8001D304(D_801F537C[0], 1, 0);
-    func_80067D54((u_long *)(D_80140000_BASE +
-                            D_80140000_HEADER->offsets[12]), 384, 0);
-    func_80067DB8((u_long *)(D_80140000_BASE +
-                            D_80140000_HEADER->offsets[0]), 0, 480, 3);
-    func_80067CB0((u_long *)(D_80140000_BASE +
-                            D_80140000_HEADER->offsets[11]), 0);
+    func_80067D54((u_long *)(D_80140000_BASE + D_80140000_HEADER->offsets[12]), 384, 0);
+    func_80067DB8((u_long *)(D_80140000_BASE + D_80140000_HEADER->offsets[0]), 0, 480, 3);
+    func_80067CB0((u_long *)(D_80140000_BASE + D_80140000_HEADER->offsets[11]), 0);
     func_8002D0BC(0);
 
     for (i = 0; i < 6; i++) {
@@ -75,24 +68,20 @@ void func_800674CC(void) {
     D_8007AEFC = 0;
     D_8007AEF8 = 0;
 
-    func_80067E5C(
-        (u_char *)(D_80140000_BASE + D_80140000_HEADER->offsets[3]),
-        (u_char *)(D_80140000_BASE + D_80140000_HEADER->offsets[4]),
-        &D_8007AEE8, &D_8007A224, 8, 16);
-    func_80067E5C(
-        (u_char *)(D_80140000_BASE + D_80140000_HEADER->offsets[5]),
-        (u_char *)(D_80140000_BASE + D_80140000_HEADER->offsets[6]),
-        &D_8007A7CC, &D_8007A1D0, 8, 104);
-    func_80067E5C(
-        (u_char *)(D_80140000_BASE + D_80140000_HEADER->offsets[7]),
-        (u_char *)(D_80140000_BASE + D_80140000_HEADER->offsets[8]),
-        &D_8007A1F4, &D_8006A098, 88, 120);
+    func_80067E5C((u_char *)(D_80140000_BASE + D_80140000_HEADER->offsets[3]),
+                  (u_char *)(D_80140000_BASE + D_80140000_HEADER->offsets[4]), &D_8007AEE8,
+                  &D_8007A224, 8, 16);
+    func_80067E5C((u_char *)(D_80140000_BASE + D_80140000_HEADER->offsets[5]),
+                  (u_char *)(D_80140000_BASE + D_80140000_HEADER->offsets[6]), &D_8007A7CC,
+                  &D_8007A1D0, 8, 104);
+    func_80067E5C((u_char *)(D_80140000_BASE + D_80140000_HEADER->offsets[7]),
+                  (u_char *)(D_80140000_BASE + D_80140000_HEADER->offsets[8]), &D_8007A1F4,
+                  &D_8006A098, 88, 120);
     D_8006A098.unk_00 = 0;
     D_8006A098.unk_0A = 96;
-    func_80067E5C(
-        (u_char *)(D_80140000_BASE + D_80140000_HEADER->offsets[9]),
-        (u_char *)(D_80140000_BASE + D_80140000_HEADER->offsets[10]),
-        &D_8007A204, &D_8006A0BC, 72, 120);
+    func_80067E5C((u_char *)(D_80140000_BASE + D_80140000_HEADER->offsets[9]),
+                  (u_char *)(D_80140000_BASE + D_80140000_HEADER->offsets[10]), &D_8007A204,
+                  &D_8006A0BC, 72, 120);
     D_8006A0BC.unk_00 = 0;
     D_8006A0BC.unk_0A = 96;
 

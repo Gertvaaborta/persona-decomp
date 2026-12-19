@@ -79,4 +79,3 @@ int func_80078B48(DngUnk10 *arg0) {
     arg0->unk_0E |= 1;
     return 0;
 }
-

@@ -54,4 +54,3 @@ BtlpNode *func_800B9D64(void) {
     node->unk_D2 = 0;
     return node;
 }
-

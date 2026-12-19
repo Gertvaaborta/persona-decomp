@@ -23,10 +23,12 @@ int func_800678F0(void) {
     for (i = 0; i < 50; i++) {
         if ((D_8007A108[i] & 0x80) == 0) {
             if ((D_8007A108[i] & 0x40) != 0) {
-                func_80032B10((u_long *)&D_8007A7DC[i], (u_long *)&D_8007A0E0[index], D_8007A108[i] & 0xF);
+                func_80032B10((u_long *)&D_8007A7DC[i], (u_long *)&D_8007A0E0[index],
+                              D_8007A108[i] & 0xF);
                 continue;
             }
-            func_8003301C((u_long *)&D_8007A7DC[i], (u_long *)&D_8007A0E0[index], D_8007A108[i] & 0xF);
+            func_8003301C((u_long *)&D_8007A7DC[i], (u_long *)&D_8007A0E0[index],
+                          D_8007A108[i] & 0xF);
         }
     }
     func_8002D0BC(0);

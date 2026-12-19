@@ -82,10 +82,8 @@ void func_8006EC00(void) {
         u_char *ptr;
         int *flags;
 
-        func_8006B51C(0x24E, 0xE,
-                      func_8002C43C(D_8009AEEC, D_8009AEEE));
-        func_8006B51C(0x25C, 8,
-                      func_8002C43C(D_8009AEEC, D_8009AEEE));
+        func_8006B51C(0x24E, 0xE, func_8002C43C(D_8009AEEC, D_8009AEEE));
+        func_8006B51C(0x25C, 8, func_8002C43C(D_8009AEEC, D_8009AEEE));
         flags = &D_800B1284;
         *flags = *flags | 1;
         func_80071F00();

@@ -41,8 +41,7 @@ void func_8008521C(void) {
         func_8006D9D8(&D_8009B01C);
     }
     if (D_800AAC78 == 0) {
-        func_8006B51C(0x219, 0x15,
-                      func_8002C43C(D_8009AFEC.unk_08, D_8009AFEC.unk_0A));
+        func_8006B51C(0x219, 0x15, func_8002C43C(D_8009AFEC.unk_08, D_8009AFEC.unk_0A));
         D_800B0FD3 = 1;
         D_800B0EFA = 0;
         D_800B0FD1 = 0;
@@ -115,7 +114,7 @@ void func_800853C8(void) {
 }
 
 void func_800855AC(void) {
-    u_short colors[7] = { 0x7CA9, 0x7D29, 0x7DA9, 0x7E29, 0x7EA9, 0x7F29, 0x7FA9 };
+    u_short colors[7] = {0x7CA9, 0x7D29, 0x7DA9, 0x7E29, 0x7EA9, 0x7F29, 0x7FA9};
     u_short *color;
     int pos;
     int i;

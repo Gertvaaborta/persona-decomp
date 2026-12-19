@@ -133,4 +133,3 @@ int func_80073D68(u_char *arg0, u_char *arg1) {
     }
     return 1;
 }
-

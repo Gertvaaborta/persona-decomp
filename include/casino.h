@@ -133,10 +133,8 @@ typedef struct CasinoGlyphLine {
 
 void func_800295C8(void);
 void func_8002A448(int arg0, int arg1);
-CasinoDrawEnv *func_8002B7C8(CasinoDrawEnv *arg0, int arg1, int arg2, int arg3,
-                               int arg4);
-CasinoDispEnv *func_8002B898(CasinoDispEnv *arg0, int arg1, int arg2, int arg3,
-                               int arg4);
+CasinoDrawEnv *func_8002B7C8(CasinoDrawEnv *arg0, int arg1, int arg2, int arg3, int arg4);
+CasinoDispEnv *func_8002B898(CasinoDispEnv *arg0, int arg1, int arg2, int arg3, int arg4);
 
 typedef struct CasinoUnk28 {
     /* 0x00 */ u_char pad_00[2];
@@ -483,8 +481,8 @@ extern u_char D_800B0FD5;
 extern u_char D_800B0FD8;
 extern u_int D_800B2088;
 
-void func_8006CBD0(CasinoGroup *arg0, short arg1, short arg2, short arg3, short arg4,
-                   int arg5, int arg6, int arg7, int arg8, int arg9, int arg10);
+void func_8006CBD0(CasinoGroup *arg0, short arg1, short arg2, short arg3, short arg4, int arg5,
+                   int arg6, int arg7, int arg8, int arg9, int arg10);
 void func_80070204(u_int arg0);
 void func_80070464(u_int *arg0);
 void func_8008513C(void);
