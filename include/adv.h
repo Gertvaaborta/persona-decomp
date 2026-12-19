@@ -310,6 +310,7 @@ void func_800A78D0(void);
 void func_800AC7F0(void);
 short func_800ACA1C(short arg0, short arg1);
 int func_800B1014(u_char arg0);
+void func_8008DE18(u_char arg0);
 int func_8008DE94(u_char arg0, u_char arg1);
 int func_8008DFF4(void);
 u_char func_8008E04C(u_char arg0);
