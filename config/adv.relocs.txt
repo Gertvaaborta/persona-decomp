@@ -238,6 +238,15 @@ from:0x8008C518 kind:jump to:0x800340C4 module:slus
 from:0x8008C544 kind:jump to:0x80034D54 module:slus
 from:0x8008C54C kind:jump to:0x80033F24 module:slus
 from:0x8008E00C kind:jump to:0x8008E04C module:adv
+from:0x8008E1C0 kind:hi to:0x800B9FFC module:adv
+from:0x8008E1C4 kind:lo to:0x800B9FFC module:adv
+from:0x8008E1F0 kind:hi to:0x800BD0F0 module:adv
+from:0x8008E1F4 kind:lo to:0x800BD0F0 module:adv
+from:0x8008E24C kind:jump to:0x80067540 module:adv
+from:0x8008E264 kind:hi to:0x800BD0F0 module:adv
+from:0x8008E268 kind:lo to:0x800BD0F0 module:adv
+from:0x8008E340 kind:hi to:0x800BD130 module:adv
+from:0x8008E344 kind:lo to:0x800BD130 module:adv
 from:0x800808C4 kind:jump to:0x80083708 module:adv
 from:0x800808F4 kind:jump to:0x800808B4 add:0x50 module:adv
 from:0x80080904 kind:hi to:0x800BD2EC module:adv
