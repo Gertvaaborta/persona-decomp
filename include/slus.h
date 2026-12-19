@@ -17,6 +17,8 @@ extern volatile short D_80057038;
 extern u_char D_80057040[];
 extern volatile int D_80057044;
 extern int D_8005704C;
+extern u_char D_8005FD38[4];
+extern int D_8005FD3C;
 
 typedef struct SlusUnk4 {
     /* 0x00 */ u_char unk_00[4];

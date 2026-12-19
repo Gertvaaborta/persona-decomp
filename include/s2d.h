@@ -4,6 +4,57 @@
 #include "types.h"
 #include "name.h"
 
+typedef struct SVECTOR {
+    /* 0x00 */ short vx;
+    /* 0x02 */ short vy;
+    /* 0x04 */ short vz;
+    /* 0x06 */ short pad;
+} SVECTOR;
+
+typedef struct VECTOR {
+    /* 0x00 */ long vx;
+    /* 0x04 */ long vy;
+    /* 0x08 */ long vz;
+    /* 0x0C */ long pad;
+} VECTOR;
+
+typedef struct MATRIX {
+    /* 0x00 */ short m[3][3];
+    /* 0x14 */ long t[3];
+} MATRIX;
+
+typedef struct POLY_FT4 {
+    /* 0x00 */ u_long tag;
+    /* 0x04 */ u_char r0;
+    /* 0x05 */ u_char g0;
+    /* 0x06 */ u_char b0;
+    /* 0x07 */ u_char code;
+    /* 0x08 */ u_int xy0;
+    /* 0x0C */ u_char u0;
+    /* 0x0D */ u_char v0;
+    /* 0x0E */ u_short clut;
+    /* 0x10 */ u_int xy1;
+    /* 0x14 */ u_char u1;
+    /* 0x15 */ u_char v1;
+    /* 0x16 */ u_short tpage;
+    /* 0x18 */ u_int xy2;
+    /* 0x1C */ u_char u2;
+    /* 0x1D */ u_char v2;
+    /* 0x1E */ u_short pad1;
+    /* 0x20 */ u_int xy3;
+    /* 0x24 */ u_char u3;
+    /* 0x25 */ u_char v3;
+    /* 0x26 */ u_short pad2;
+} POLY_FT4;
+
+typedef struct TIM_IMAGE {
+    /* 0x00 */ u_long mode;
+    /* 0x04 */ RECT *crect;
+    /* 0x08 */ u_long *caddr;
+    /* 0x0C */ RECT *prect;
+    /* 0x10 */ u_long *paddr;
+} TIM_IMAGE;
+
 typedef struct S2dHalfwords {
     /* 0x00 */ u_short unk_00;
     /* 0x02 */ u_short unk_02;
@@ -257,6 +308,7 @@ extern int D_8009F070;
 extern u_char D_800BA178;
 extern u_char D_800BA1E8;
 extern S2dUnk10 *D_800BA1F4;
+extern u_char *D_800BA1F8;
 extern u_char D_800BA228;
 
 void func_8006A3E4(void);
@@ -342,6 +394,28 @@ void func_8008B114(void);
 void func_8009C9DC(void);
 void func_8009D6F0(int arg0);
 void func_8009D724(void);
+void func_8009D754(void);
+void func_8009D84C(void *arg0);
+void func_8009DA50(int arg0);
+void func_8009506C(void);
+void func_8002C704(POLY_FT4 *arg0);
+void func_8002C650(POLY_FT4 *arg0, int arg1);
+void func_8002C678(POLY_FT4 *arg0, int arg1);
+int func_8002C43C(int arg0, int arg1);
+int func_8002C374(int arg0, int arg1, int arg2, int arg3);
+void func_8002A428(int *arg0, int *arg1);
+void func_8002A448(int arg0, int arg1);
+void func_8002A9A8(SVECTOR *arg0, MATRIX *arg1);
+void func_8002A258(MATRIX *arg0, VECTOR *arg1);
+void func_8002A288(MATRIX *arg0, VECTOR *arg1);
+void func_8002A3B8(MATRIX *arg0);
+void func_8002A3E8(MATRIX *arg0);
+int func_8002A748(SVECTOR *arg0, SVECTOR *arg1, SVECTOR *arg2, SVECTOR *arg3, u_int *arg4,
+                  u_int *arg5, u_int *arg6, u_int *arg7, long *arg8, long *arg9);
+void func_8003294C(POLY_FT4 *arg0, void *arg1, int arg2);
+void func_80015D8C(int arg0, int arg1, int arg2);
+void func_8002F96C(void *arg0);
+void func_8002F97C(TIM_IMAGE *arg0);
 void func_80082374(void);
 void func_80082460(void);
 void func_80082498(u_char arg0);

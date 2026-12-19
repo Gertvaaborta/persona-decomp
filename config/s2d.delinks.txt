@@ -219,4 +219,4 @@ src/s2d/s2d_8009CFDC.c:
 src/s2d/s2d_8009D00C.c:
     .text start:0x8009D00C end:0x8009D034
 src/s2d/s2d_8009D6F0.c:
-    .text start:0x8009D6F0 end:0x8009D754
+    .text start:0x8009D6F0 end:0x8009DB24
