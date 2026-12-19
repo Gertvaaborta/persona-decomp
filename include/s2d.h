@@ -297,6 +297,8 @@ void func_8007B58C(u_short *arg0, u_char arg1);
 u_char *func_8007D9A0(u_char *dst, u_char *src);
 int func_80080F28(u_char arg0, u_char arg1);
 u_char func_80077568(short arg0);
+void func_80076C78(void);
+void func_80076D50(void);
 void func_80076FA8(u_char arg0);
 void func_8006B80C(short index);
 void func_8007D75C(int arg0, int arg1, int arg2);

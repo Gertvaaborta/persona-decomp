@@ -190,6 +190,12 @@ typedef struct UnkRec44 {
  * (compile-time constant, not a linker reloc). */
 #define D_801F2AC6 (*(u_char *)0x801F2AC6)
 
+/* Fixed non-linked high-RAM bytes. S2D.BIN accesses them with lui+lbu/sb
+ * (compile-time constants, not linker relocs). */
+#define D_801F2AC9 (*(u_char *)0x801F2AC9)
+#define D_801F2ACA (*(u_char *)0x801F2ACA)
+#define D_801F2AEB (*(u_char *)0x801F2AEB)
+
 /* Fixed non-linked bitset. BTLP 0x80068BB0 materializes 0x801F2A68 with lui+ori
  * (compile-time constant, not a linker reloc). */
 
