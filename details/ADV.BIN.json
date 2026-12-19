@@ -107,7 +107,7 @@
   "func_80077F3C": {
     "source": "void func_80077F3C(u_char arg0) {\n    switch (arg0) {\n    case 0:\n        D_800EB680 = 5;\n        D_800EB684 = 10;\n        break;\n    case 1:\n        D_800EB680 = 8;\n        D_800EB684 = 2;\n        break;\n    }\n}",
     "srcPath": "src/adv/adv_80077F3C.c",
-    "srcLine": 4
+    "srcLine": 69
   },
   "func_800784FC": {
     "source": "u_char func_800784FC(short arg0) {\n    RamUnk1DAC *entry;\n    int i;\n\n    /* Fixed non-linked 0x801F1DAC work RAM (see include/ram.h). */\n    entry = &D_801F1DAC[arg0];\n    for (i = 6; i >= 0; i--) {\n        if (entry->unk_2D[i] != 0) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
@@ -217,7 +217,7 @@
   "func_8008D6D0": {
     "source": "void func_8008D6D0(void) {\n}",
     "srcPath": "src/adv/adv_8008D6D0.c",
-    "srcLine": 4
+    "srcLine": 21
   },
   "func_8008D82C": {
     "source": "void func_8008D82C(void) {\n    u_char i;\n\n    for (i = 0; i < 16; i++) {\n        func_8008D86C(i);\n    }\n}",
@@ -227,7 +227,7 @@
   "func_8008DE94": {
     "source": "int func_8008DE94(u_char arg0, u_char arg1) {\n    u_char i;\n    u_char *table;\n\n    /* Fixed non-linked 0x800EB380 work RAM (see include/ram.h). */\n    table = D_800EB380;\n    for (i = 0; i < 5; i++) {\n        if (table[i] == arg1 && i != arg0) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
     "srcPath": "src/adv/adv_8008DE94.c",
-    "srcLine": 5
+    "srcLine": 17
   },
   "func_8008DEE8": {
     "source": "void func_8008DEE8(void) {\n    u_char i;\n    u_char *base;\n\n    /* Fixed non-linked 0x800EB380 work RAM (see include/ram.h). */\n    base = D_800EB380;\n    for (i = 0; i < 5; i++) {\n        base[i] = func_8008DF4C(i);\n    }\n}",
@@ -270,7 +270,7 @@
     "srcLine": 4
   },
   "func_8008FF24": {
-    "source": "int func_8008FF24(u_short arg0) {\n    u_short *table;\n    short i;\n\n    /* Fixed non-linked 0x801F267C halfword table (see include/ram.h). */\n    table = D_801F267C;\n    for (i = 0; i < 383; i++) {\n        if ((table[i] & 0x1FF) == arg0) {\n            return i;\n        }\n    }\n    return -1;\n}",
+    "source": "short func_8008FF24(u_short arg0) {\n    u_short *table;\n    short i;\n\n    /* Fixed non-linked 0x801F267C halfword table (see include/ram.h). */\n    table = D_801F267C;\n    for (i = 0; i < 383; i++) {\n        if ((table[i] & 0x1FF) == arg0) {\n            return i;\n        }\n    }\n    return -1;\n}",
     "srcPath": "src/adv/adv_8008FF24.c",
     "srcLine": 5
   },
@@ -387,12 +387,12 @@
   "func_800AC1E8": {
     "source": "int func_800AC1E8(int arg0) {\n    int result;\n    u_short *table;\n    short index;\n\n    /* D_801F267C is fixed non-linked high RAM (see include/ram.h). */\n    result = 0;\n    table = D_801F267C;\n    index = func_8008FF24(arg0);\n    if (index != -1) {\n        result = (u_int)table[index] >> 9;\n    }\n    return result;\n}",
     "srcPath": "src/adv/adv_800AC1E8.c",
-    "srcLine": 5
+    "srcLine": 16
   },
   "func_800AC24C": {
     "source": "int func_800AC24C(int arg0) {\n    int result;\n    u_short *table;\n    short index;\n\n    /* D_800EAE4C is a fixed buffer outside ADV.BIN's linked image. */\n    result = 0;\n    table = D_800EAE4C;\n    index = func_8008FF84(arg0);\n    if (index != -1) {\n        result = (u_int)table[index] >> 9;\n    }\n    return result;\n}",
     "srcPath": "src/adv/adv_800AC1E8.c",
-    "srcLine": 20
+    "srcLine": 31
   },
   "func_800AC2B0": {
     "source": "u_char func_800AC2B0(u_int arg0) {\n    u_int value;\n\n    /* Fixed non-linked 0x801F2674 counter (see include/ram.h). */\n    value = D_801F2674 / arg0;\n    if (value >= 100) {\n        value = 99;\n    }\n    return value;\n}",
@@ -467,7 +467,7 @@
   "func_800B0DA0": {
     "source": "int func_800B0DA0(u_char arg0) {\n    u_char i;\n    u_char *table;\n\n    /* Fixed non-linked 0x801F297C byte table (see include/ram.h). */\n    table = D_801F297C;\n    for (i = 0; i < 15; i++) {\n        if (table[i] == arg0) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
     "srcPath": "src/adv/adv_800B0DA0.c",
-    "srcLine": 5
+    "srcLine": 27
   },
   "func_800B0DE8": {
     "source": "void func_800B0DE8(int arg0) {\n    /* Fixed non-linked 0x801F297C slot table (see include/ram.h). */\n    D_801F297C[func_800B0EA8()] = arg0;\n}",
@@ -481,8 +481,8 @@
   },
   "func_800B0F68": {
     "source": "u_char func_800B0F68(u_char arg0) {\n    short i;\n\n    /* D_801F1BE8 is fixed non-linked high RAM; the id byte is at 0x22 (0x801F1C0A). */\n    for (i = 0; i < 5; i++) {\n        if (D_801F1BE8[i].unk_22 == arg0) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
-    "srcPath": "src/adv/adv_800B0F68.c",
-    "srcLine": 5
+    "srcPath": "src/adv/adv_800B0EA8.c",
+    "srcLine": 32
   },
   "func_800B0FC8": {
     "source": "int func_800B0FC8(void) {\n    u_char i;\n\n    /* D_801F1C00 is fixed high RAM outside ADV.BIN (see include/ram.h). */\n    for (i = 0; i < 5; i++) {\n        if (D_801F1C00[i].unk_0A == 0) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
@@ -502,7 +502,7 @@
   "func_800B1A74": {
     "source": "u_char func_800B1A74(u_char arg0) {\n    AdvUnk60 *slot;\n    u_char i;\n\n    /* Fixed non-linked 0x801F1BCC shared RAM table (see include/ram.h). */\n    slot = &D_801F1BCC[arg0];\n    for (i = 0; i < 3; i++) {\n        if (slot->unk_58[i] == 0xFF) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
     "srcPath": "src/adv/adv_800B1A74.c",
-    "srcLine": 5
+    "srcLine": 6
   },
   "func_800B1FE8": {
     "source": "void func_800B1FE8(u_char bit) {\n    u_char *byte;\n    u_char value;\n\n    /* Fixed non-linked 0x801F2A68 shared RAM bitset (see include/ram.h). */\n    byte = &D_801F2A68[bit >> 3];\n    value = *byte;\n    value |= 1 << (bit & 7);\n    *byte = value;\n}",
@@ -613,5 +613,140 @@
     "source": "short func_800ACA1C(short arg0, short arg1) {\n    int i;\n    u_char *record;\n\n    record = D_80041C44 + arg0 * 0x38;\n    for (i = 0; i < 5; i++) {\n        if (*(record + i + 0x2E) == arg1) {\n            return i;\n        }\n    }\n    return -1;\n}",
     "srcPath": "src/adv/adv_800ACA1C.c",
     "srcLine": 4
+  },
+  "func_80077C0C": {
+    "source": "void func_80077C0C(void) {\n    AdvUnk3E0 *state;\n\n    state = D_800BD100;\n    switch (state->unk_1D0) {\n    case 0:\n        func_800693F4(&state->unk_3D0, D_801F2AC9, 0, 1, 0x1A);\n        break;\n    case 1:\n        func_800693F4(&state->unk_3D0, D_801F2ACA, 0, 2, 0x1A);\n        break;\n    case 2:\n        func_800693F4(&state->unk_3D0, D_801F2AEB, 0, 1, 0x1A);\n        break;\n    case 3:\n        func_800693F4(&state->unk_3D0, 0, 0, 0, 0);\n        break;\n    }\n}",
+    "srcPath": "src/adv/adv_80077F3C.c",
+    "srcLine": 5
+  },
+  "func_80077CE4": {
+    "source": "void func_80077CE4(void) {\n    AdvUnk3E0 *state;\n    int value;\n\n    state = D_800BD100;\n    switch (state->unk_1D0) {\n    case 0:\n        value = state->unk_3D0.unk_00;\n        D_801F2AC9 = value;\n        break;\n    case 1:\n        value = state->unk_3D0.unk_00;\n        D_801F2ACA = value;\n        break;\n    case 2:\n        value = state->unk_3D0.unk_00;\n        D_801F2AEB = value;\n        break;\n    }\n}",
+    "srcPath": "src/adv/adv_80077F3C.c",
+    "srcLine": 25
+  },
+  "func_80077D68": {
+    "source": "void func_80077D68(void) {\n    int i;\n\n    func_8009046C(0x11);\n    func_80069310(D_800EE180, 0, 0x28, 0x40, 0x28);\n    func_80069310(D_800EF580, 0, 0x28, 0x40, 0x28);\n    func_8007C034(D_800EE180 + 3, 0x1A, 0xD, 0x28);\n    func_8007C2F4(D_800EE180 + 0x56, 6);\n    func_8007C2F4(D_800EE180 + 0x5D, 6);\n    func_8007C2F4(D_800EE180 + 0x64, 6);\n    for (i = 0; i < 7; i++) {\n        func_8007C2F4(D_800EE180 + (i + 4) * 40 + 5, 10);\n        func_8007C2F4(D_800EE180 + (i + 4) * 40 + 17, 10);\n    }\n    func_8006737C();\n    func_80067540(D_800B3354, 0x3C, 0x300, 0x18, 0x18);\n    func_80067540(D_800B397C, 0x2D, 0x2FF, 0, 0x10);\n    func_800678E4(0x2D, 0, 0, 0, 0x30, 0x24, 0, 0);\n    func_80067540(D_800B27CC, 1, 0x42, 0, 0);\n    func_8006766C(1, 0x42, (short)(D_800BD100->unk_1F0 * 56 + 0x60), 0x24);\n    func_80067834(1, 1);\n}",
+    "srcPath": "src/adv/adv_80077F3C.c",
+    "srcLine": 46
+  },
+  "func_80077F88": {
+    "source": "void func_80077F88(void) {\n    func_8009046C(0);\n    func_8006737C();\n    func_80069310(D_800EE180, 0, 0x28, 0x40, 0x28);\n    func_80069310(D_800EF580, 0, 0x28, 0x40, 0x28);\n    func_80069310(D_800F0980, 0, 0x28, 0x40, 0x28);\n    func_8007CF5C();\n    func_80067540(D_800B3354, 0x3C, 0x300, 0xA0, 0x48);\n    func_80067540(D_800B397C, 0x2D, 0x2FF, 0x88, 0x41);\n    func_80067540(D_800B37D4, 0x2F, 0x380, 0, 0);\n    D_800BD3C8 = 0;\n    D_800BD3CC = 0;\n}",
+    "srcPath": "src/adv/adv_80077F3C.c",
+    "srcLine": 82
+  },
+  "func_800782BC": {
+    "source": "short func_800782BC(void) {\n    u_char *slots;\n    u_char val;\n    int i;\n    int j;\n\n    slots = D_801F297C;\n    for (i = 0; i < 12; i++) {\n        if (slots[i] == 0) {\n            for (j = i + 1; j < 12; j++) {\n                val = slots[j];\n                if (val != 0) {\n                    slots[i] = val;\n                    slots[j] = 0;\n                    break;\n                }\n            }\n        }\n    }\n    for (i = 11; i >= 0; i--) {\n        if (slots[i] != 0) {\n            return i;\n        }\n    }\n    return -1;\n}",
+    "srcPath": "src/adv/adv_800782BC.c",
+    "srcLine": 5
+  },
+  "func_80083CFC": {
+    "source": "void func_80083CFC(void) {\n    u_char i;\n\n    for (i = 0; i < 8; i++) {\n        D_800BD0F0 = &D_800DC10C[i];\n        if (D_800DC10C[i].flags & 0x4000) {\n            D_800DC10C[i].unk_28 = 0xFFF;\n        } else {\n            D_800DC10C[i].unk_28 = 0x1000;\n        }\n    }\n}",
+    "srcPath": "src/adv/adv_80083CFC.c",
+    "srcLine": 5
+  },
+  "func_8008D61C": {
+    "source": "void func_8008D61C(u_char arg0, u_char arg1, u_char arg2) {\n    RamUnk44 *record;\n    u_char i;\n\n    for (i = arg0; arg1 >= i; i++) {\n        record = &D_800DC10C[i];\n        if (i == arg2) {\n            func_8006780C(i, 0x80);\n            record->unk_18 = 2;\n        } else {\n            func_8006780C(i, 0x40);\n            record->unk_18 = 0;\n        }\n    }\n}",
+    "srcPath": "src/adv/adv_8008D6D0.c",
+    "srcLine": 5
+  },
+  "func_8008D6D8": {
+    "source": "void func_8008D6D8(u_char arg0) {\n    /* Retail reserves a 0x70-byte work area despite having no stack accesses. */\n    u_char unused[0x70];\n\n    D_801F2A88 = D_800BA010[arg0][0];\n    D_801F2A8C = D_800BA010[arg0][1];\n    D_801F2A90 = D_800BA010[arg0][2];\n    D_801F2A94 = D_800BA010[arg0][3];\n    D_801F2A98 = D_800BA010[arg0][4];\n    D_801F2A9C = D_800BA010[arg0][5];\n    D_801F2AA0 = D_800BA010[arg0][6];\n    D_801F2AA4 = D_800BA010[arg0][7];\n    D_801F2AA8 = D_800BA010[arg0][8];\n    D_801F2AAC = D_800BA010[arg0][9];\n    D_801F2AB0 = D_800BA010[arg0][10];\n    D_801F2AB4 = D_800BA010[arg0][11];\n    D_801F2AB8 = D_800BA010[arg0][12];\n    D_801F2ABC = D_800BA010[arg0][13];\n    D_801F2AC0 = D_800BA010[arg0][14];\n}",
+    "srcPath": "src/adv/adv_8008D6D0.c",
+    "srcLine": 24
+  },
+  "func_8008DE18": {
+    "source": "void func_8008DE18(u_char arg0) {\n    u_char *table;\n    u_char i;\n\n    /* Fixed non-linked 0x800EB380 byte table (see include/ram.h). */\n    table = D_800EB380;\n    for (i = 0; i < 5; i++) {\n        table[i] = func_8008DF94(i, arg0);\n    }\n    func_8008E1A4();\n}",
+    "srcPath": "src/adv/adv_8008DE94.c",
+    "srcLine": 5
+  },
+  "func_8008E2B4": {
+    "source": "short func_8008E2B4(u_char arg0) {\n    u_char *row;\n    u_char value;\n    short max;\n    short count;\n    short i;\n\n    max = 0;\n    count = -1;\n    row = D_801F2584 + (arg0 * 25);\n    for (i = 0; i < 25; i++) {\n        value = row[i];\n        if (value != 0xFF) {\n            count++;\n            if (max < value) {\n                max = value;\n            }\n        }\n    }\n    if (count == -1) {\n        return -1;\n    }\n    return count == D_800BD130;\n}",
+    "srcPath": "src/adv/adv_8008E2B4.c",
+    "srcLine": 5
+  },
+  "func_8008E550": {
+    "source": "void func_8008E550(u_char arg0, u_char arg1, u_short arg2) {\n    AdvUnk60 *slot;\n\n    slot = &D_801F1BCC[arg0];\n    switch (arg1) {\n    case 0:\n        slot->unk_20 = arg2;\n        break;\n    case 1:\n        slot->unk_22 = arg2;\n        break;\n    case 2:\n        slot->unk_24 = arg2;\n        break;\n    case 3:\n        slot->unk_26 = arg2;\n        break;\n    case 4:\n        slot->unk_28 = arg2;\n        break;\n    case 5:\n        slot->unk_2A = arg2;\n        break;\n    case 6:\n        slot->unk_2C = arg2;\n        break;\n    }\n    if ((arg2 & 0x1FF) != 0) {\n        func_8008FEB0(arg2 & 0x1FF, 1);\n    }\n}",
+    "srcPath": "src/adv/adv_8008E550.c",
+    "srcLine": 5
+  },
+  "func_8008E5F4": {
+    "source": "void func_8008E5F4(u_char arg0, u_char arg1) {\n    AdvUnk60 *slot;\n    u_short value;\n\n    slot = &D_801F1BCC[arg0];\n    switch (arg1) {\n    case 0:\n        value = slot->unk_20;\n        slot->unk_20 = 0;\n        break;\n    case 1:\n        value = slot->unk_22;\n        slot->unk_22 = 0;\n        break;\n    case 2:\n        value = slot->unk_24;\n        slot->unk_24 = 0;\n        break;\n    case 3:\n        value = slot->unk_26;\n        slot->unk_26 = 0;\n        break;\n    case 4:\n        value = slot->unk_28;\n        slot->unk_28 = 0;\n        break;\n    case 5:\n        value = slot->unk_2A;\n        slot->unk_2A = 0;\n        break;\n    case 6:\n        value = slot->unk_2C;\n        slot->unk_2C = 0;\n        break;\n    }\n    if ((value & 0x1FF) != 0) {\n        func_8008FDE0(value & 0x1FF, 1);\n    }\n}",
+    "srcPath": "src/adv/adv_8008E550.c",
+    "srcLine": 37
+  },
+  "func_8008E6B4": {
+    "source": "int func_8008E6B4(u_char arg0, u_char arg1, u_short arg2, u_short arg3) {\n    AdvUnk60 *slot;\n    u_short value;\n    int result;\n\n    slot = &D_801F1BCC[arg0];\n    result = 1;\n    switch (arg1) {\n    case 0:\n        value = slot->unk_20;\n        break;\n    case 1:\n        value = slot->unk_22;\n        break;\n    case 2:\n        value = slot->unk_24;\n        break;\n    case 3:\n        value = slot->unk_26;\n        break;\n    case 4:\n        value = slot->unk_28;\n        break;\n    case 5:\n        value = slot->unk_2A;\n        break;\n    case 6:\n        value = slot->unk_2C;\n        break;\n    default:\n        value = arg3;\n        break;\n    }\n    if ((value & 0x1FF) == (arg2 & 0x1FF)) {\n        result = 0;\n    }\n    return result;\n}",
+    "srcPath": "src/adv/adv_8008E6B4.c",
+    "srcLine": 5
+  },
+  "func_8008E768": {
+    "source": "void func_8008E768(void) {\n    AdvUnk60 *slots;\n    int i;\n\n    slots = D_801F1BCC;\n    for (i = 0; i <= D_800BD130; i++) {\n        func_8008E7F8(i, slots[D_801F256C[i]].unk_3E - 1);\n    }\n}",
+    "srcPath": "src/adv/adv_8008E6B4.c",
+    "srcLine": 44
+  },
+  "func_800ABC78": {
+    "source": "void func_800ABC78(short arg0) {\n    u_char count;\n    u_char start;\n    u_char i;\n    u_short *dst;\n    /* Retail keeps an 8-byte frame despite having no stack accesses. */\n    u_char unused[8];\n\n    dst = D_800EB590;\n    count = D_800BB740[arg0].count;\n    start = D_800BB740[arg0].start;\n    for (i = 0; i < count; i++) {\n        dst[i] = D_800BB420[start + i];\n    }\n}",
+    "srcPath": "src/adv/adv_800ABC38.c",
+    "srcLine": 12
+  },
+  "func_800ABCF8": {
+    "source": "void func_800ABCF8(short arg0) {\n    u_char count;\n    u_char start;\n    u_char i;\n    u_int *dst;\n    /* Retail keeps an 8-byte frame despite having no stack accesses. */\n    u_char unused[8];\n\n    dst = D_800EB5D0;\n    count = D_800BB740[arg0].count;\n    start = D_800BB740[arg0].start;\n    for (i = 0; i < count; i++) {\n        dst[i] = D_800BAEE4[start + i];\n    }\n}",
+    "srcPath": "src/adv/adv_800ABC38.c",
+    "srcLine": 28
+  },
+  "func_800ABD78": {
+    "source": "void func_800ABD78(short arg0) {\n    u_char count;\n    u_char start;\n    u_char i;\n    u_short *dst;\n    /* Retail keeps an 8-byte frame despite having no stack accesses. */\n    u_char unused[8];\n\n    dst = D_800EB590;\n    count = D_800BB764[arg0].count;\n    start = D_800BB764[arg0].start;\n    for (i = 0; i < count; i++) {\n        dst[i] = D_800BB584[start + i];\n    }\n}",
+    "srcPath": "src/adv/adv_800ABC38.c",
+    "srcLine": 44
+  },
+  "func_800ABDF8": {
+    "source": "void func_800ABDF8(short arg0) {\n    u_char count;\n    u_char start;\n    u_char i;\n    u_int *dst;\n    /* Retail keeps an 8-byte frame despite having no stack accesses. */\n    u_char unused[8];\n\n    dst = D_800EB5D0;\n    count = D_800BB764[arg0].count;\n    start = D_800BB764[arg0].start;\n    for (i = 0; i < count; i++) {\n        dst[i] = D_800BB1AC[start + i];\n    }\n}",
+    "srcPath": "src/adv/adv_800ABC38.c",
+    "srcLine": 60
+  },
+  "func_800AC158": {
+    "source": "void func_800AC158(void) {\n    AdvUnk60 *slot;\n    u_char i;\n\n    /* Fixed non-linked shared RAM tables (see include/ram.h). */\n    for (i = 0; i < 5; i++) {\n        slot = &D_801F1BCC[i];\n        func_80069228(slot->pad_3F, D_800F0980 + (i + 2) * 40 + 3, 0, 8);\n    }\n}",
+    "srcPath": "src/adv/adv_800AC1E8.c",
+    "srcLine": 5
+  },
+  "func_800B0D28": {
+    "source": "void func_800B0D28(void) {\n    u_char *slots;\n    u_char i;\n    u_char j;\n    u_char val;\n\n    /* Fixed non-linked 0x801F297C slot table (see include/ram.h). */\n    slots = D_801F297C;\n    for (i = 0; i < 15; i++) {\n        if (slots[i] == 0) {\n            for (j = i + 1; j < 15; j++) {\n                val = slots[j];\n                if (val != 0) {\n                    slots[i] = val;\n                    slots[j] = 0;\n                    break;\n                }\n            }\n        }\n    }\n}",
+    "srcPath": "src/adv/adv_800B0DA0.c",
+    "srcLine": 5
+  },
+  "func_800B0E20": {
+    "source": "void func_800B0E20(int arg0) {\n    u_char slot;\n    u_char *slots;\n    u_char i;\n    u_char j;\n    u_char val;\n\n    /* Fixed non-linked 0x801F297C slot table (see include/ram.h). */\n    /* Retail reads slot before initializing it. */\n    D_801F297C[slot] = arg0;\n    slots = D_801F297C;\n    for (i = 0; i < 15; i++) {\n        if (slots[i] == 0) {\n            for (j = i + 1; j < 15; j++) {\n                val = slots[j];\n                if (val != 0) {\n                    slots[i] = val;\n                    slots[j] = 0;\n                    break;\n                }\n            }\n        }\n    }\n}",
+    "srcPath": "src/adv/adv_800B0DE8.c",
+    "srcLine": 10
+  },
+  "func_800B0EEC": {
+    "source": "short func_800B0EEC(u_char arg0) {\n    short i;\n    u_char slot;\n\n    for (i = 0; i < 5; i++) {\n        slot = D_801F256C[i];\n        if (slot != 0xFF && D_801F1BE8[slot].unk_22 == arg0) {\n            return i;\n        }\n    }\n    return -1;\n}",
+    "srcPath": "src/adv/adv_800B0EA8.c",
+    "srcLine": 19
+  },
+  "func_800B1AD0": {
+    "source": "void func_800B1AD0(u_char arg0, u_char arg1) {\n    RamUnk1DAC *dst;\n    SlusUnk2C *src;\n    u_char i;\n\n    /* Fixed non-linked 0x801F1DAC record table (see include/ram.h). */\n    dst = &D_801F1DAC[arg0];\n    src = &D_8004B6B4[arg1];\n    dst->unk_00 = src->unk_00;\n    dst->unk_04 = 0;\n    dst->unk_08 = 0;\n    dst->unk_10 = src->unk_04;\n    dst->unk_12 = src->unk_06;\n    dst->unk_14 = 0;\n    dst->unk_16 = 0;\n    dst->unk_18 = arg1;\n    for (i = 0; i < 10; i++) {\n        dst->unk_19[i] = src->unk_08[i];\n    }\n    dst->unk_23[0] = src->unk_12[0];\n    dst->unk_23[1] = src->unk_12[1];\n    dst->unk_23[2] = src->unk_12[2];\n    dst->unk_23[3] = src->unk_12[3];\n    dst->unk_23[4] = src->unk_12[4];\n    dst->unk_23[5] = src->unk_12[5];\n    dst->unk_23[6] = src->unk_12[6];\n    dst->unk_23[7] = src->unk_12[7];\n    dst->unk_23[8] = src->unk_12[8];\n    dst->unk_2C = 1;\n    dst->unk_0C = src->unk_1C;\n    dst->unk_34[0] = src->unk_20[0];\n    dst->unk_34[1] = src->unk_20[1];\n    dst->unk_34[2] = src->unk_20[2];\n    dst->unk_34[3] = src->unk_20[3];\n    dst->unk_34[4] = src->unk_20[4];\n    dst->unk_34[5] = src->unk_20[5];\n    dst->unk_3A = 0;\n    dst->unk_2D[0] = dst->unk_34[0];\n    dst->unk_2D[1] = 0;\n    dst->unk_2D[2] = 0;\n    dst->unk_2D[3] = 0;\n    dst->unk_2D[4] = 0;\n    dst->unk_2D[5] = 0;\n    dst->unk_2D[6] = 0;\n    dst->unk_3B = src->unk_26;\n    dst->unk_3C = 0;\n    dst->unk_3D = 0;\n    dst->unk_3F = 0xFF;\n}",
+    "srcPath": "src/adv/adv_800B1A74.c",
+    "srcLine": 20
+  },
+  "func_800B1C9C": {
+    "source": "u_char func_800B1C9C(u_char arg0, u_char arg1, u_char arg2) {\n    AdvUnk60 *slot;\n\n    /* Fixed non-linked 0x801F1BCC shared RAM table (see include/ram.h). */\n    slot = &D_801F1BCC[arg0];\n    switch (arg1) {\n    case 0:\n        arg2 = slot->unk_4C[0];\n        break;\n    case 1:\n        arg2 = slot->unk_4C[1];\n        break;\n    case 2:\n        arg2 = slot->unk_4C[2];\n        break;\n    case 3:\n        arg2 = slot->unk_4C[3];\n        break;\n    case 4:\n        arg2 = slot->unk_4C[4];\n        break;\n    }\n    return arg2;\n}",
+    "srcPath": "src/adv/adv_800B1A74.c",
+    "srcLine": 70
+  },
+  "func_800B1D20": {
+    "source": "void func_800B1D20(u_char arg0, u_char arg1, int arg2, u_char arg3) {\n    AdvUnk60 *slot;\n\n    /* Fixed non-linked 0x801F1BCC shared RAM table (see include/ram.h). */\n    slot = &D_801F1BCC[arg0];\n    if (arg3 != 0) {\n        switch (arg1) {\n        case 0:\n            slot->unk_4C[0] -= arg2;\n            slot->unk_51[0] -= arg2;\n            break;\n        case 1:\n            slot->unk_4C[1] -= arg2;\n            slot->unk_51[1] -= arg2;\n            break;\n        case 2:\n            slot->unk_4C[2] -= arg2;\n            slot->unk_51[2] -= arg2;\n            break;\n        case 3:\n            slot->unk_4C[3] -= arg2;\n            slot->unk_51[3] -= arg2;\n            break;\n        case 4:\n            slot->unk_4C[4] -= arg2;\n            slot->unk_51[4] -= arg2;\n            break;\n        }\n    } else {\n        switch (arg1) {\n        case 0:\n            slot->unk_4C[0] = slot->unk_4C[0] + arg2;\n            slot->unk_51[0] = slot->unk_51[0] + arg2;\n            break;\n        case 1:\n            slot->unk_4C[1] = slot->unk_4C[1] + arg2;\n            slot->unk_51[1] = slot->unk_51[1] + arg2;\n            break;\n        case 2:\n            slot->unk_4C[2] = slot->unk_4C[2] + arg2;\n            slot->unk_51[2] = slot->unk_51[2] + arg2;\n            break;\n        case 3:\n            slot->unk_4C[3] = slot->unk_4C[3] + arg2;\n            slot->unk_51[3] = slot->unk_51[3] + arg2;\n            break;\n        case 4:\n            slot->unk_4C[4] = slot->unk_4C[4] + arg2;\n            slot->unk_51[4] = slot->unk_51[4] + arg2;\n            break;\n        }\n    }\n}",
+    "srcPath": "src/adv/adv_800B1A74.c",
+    "srcLine": 95
+  },
+  "func_800B1E88": {
+    "source": "void func_800B1E88(int arg0, int arg1) {\n    u_short *table;\n    short index;\n    u_short bits;\n    short count;\n    int packed;\n    int id;\n\n    /* Fixed non-linked 0x801F267C halfword table (see include/ram.h). */\n    table = D_801F267C;\n    func_80090158();\n    index = func_8008FF24(arg0 & 0xFFFF);\n    if (index == -1) {\n        do {\n            index++;\n            bits = table[index];\n        } while ((bits >> 9) != 0 && (bits & 0x1FF) != 0);\n        table[index] = 0;\n    }\n    id = arg0 & 0x1FF;\n    count = arg1 + (table[index] >> 9);\n    if (count >= 100) {\n        count = 99;\n    }\n    packed = count << 9;\n    table[index] = id + packed;\n    func_80090158();\n}",
+    "srcPath": "src/adv/adv_800B1A74.c",
+    "srcLine": 149
+  },
+  "func_800B1F68": {
+    "source": "void func_800B1F68(int arg0, int arg1) {\n    u_short *table;\n    short index;\n    int count;\n    int packed;\n    u_short id;\n\n    /* Fixed non-linked 0x801F267C halfword table (see include/ram.h). */\n    id = arg0;\n    table = D_801F267C;\n    func_80090158();\n    index = func_8008FF24(id);\n    count = (table[index] >> 9) - arg1;\n    packed = (short)count << 9;\n    table[index] = (arg0 & 0x1FF) + packed;\n    func_80090158();\n}",
+    "srcPath": "src/adv/adv_800B1A74.c",
+    "srcLine": 178
   }
 }
