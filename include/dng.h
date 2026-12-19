@@ -144,27 +144,24 @@ int func_80025600(int arg0);
 
 void func_800772D4(short arg0, int arg1, int arg2, int arg3, u_char arg4, u_char arg5, u_short arg6,
                    u_short arg7);
-typedef struct DngEffectPtr {
-    /* 0x00 */ void *unk_00;
-    /* 0x04 */ u_char pad_04[16];
-} DngEffectPtr;
+typedef struct DngSeqEntry {
+    /* 0x00 */ int *command;
+    /* 0x04 */ void *data;
+    /* 0x08 */ int delay;
+    /* 0x0C */ u_short x;
+    /* 0x0E */ u_short y;
+    /* 0x10 */ u_short w;
+    /* 0x12 */ u_short h;
+} DngSeqEntry;
 
-typedef struct DngEffectWord {
-    /* 0x00 */ int unk_00;
-    /* 0x04 */ u_char pad_04[16];
-} DngEffectWord;
+typedef struct DngLoadQueueEntry {
+    /* 0x00 */ void *data;
+    /* 0x04 */ RECT rect;
+} DngLoadQueueEntry;
 
-typedef struct DngEffectHalf {
-    /* 0x00 */ u_short unk_00;
-    /* 0x02 */ u_char pad_02[18];
-} DngEffectHalf;
-
-extern DngEffectPtr D_800A1994[16];
-extern DngEffectWord D_800A199C[16];
-extern DngEffectHalf D_800A19A0[16];
-extern DngEffectHalf D_800A19A2[16];
-extern DngEffectHalf D_800A19A4[16];
-extern DngEffectHalf D_800A19A6[16];
+extern int D_800A1498;
+extern DngLoadQueueEntry D_800A14EC[];
+extern DngSeqEntry D_800A1994[16];
 
 void func_8006706C(void);
 void func_80076108(u_short arg0);
@@ -172,7 +169,10 @@ void func_80076428(int arg0);
 void func_80076584(u_char *arg0, u_char arg1);
 int func_800766A8(u_char arg0);
 void func_80076DA4(u_char arg0);
-void func_80078F10(int arg0, void *arg1, u_short arg2, u_short arg3, u_short arg4, u_short arg5);
+void func_80078F10(int index, int arg1, int arg2, int arg3, u_short arg4, u_short arg5);
+void func_80078F74(void);
+void func_80079104(RECT *rect, void *data);
+void func_8007917C(void);
 void func_80079204(void);
 void func_8007920C(void);
 void func_80079214(void);
