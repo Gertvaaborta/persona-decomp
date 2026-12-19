@@ -17,7 +17,7 @@ void func_80069268(void) {
 
     roster = D_8005ED38;
     for (i = 0; i < 5; i++) {
-        if (roster->id != 0) {
+        if (roster->unk_3E != 0) {
             if (i == D_800EB274) {
                 func_800C5EA0(roster->unk_60, 0x80, 0x80, 0x80);
                 func_800C5F34(roster->unk_60, 0x10);

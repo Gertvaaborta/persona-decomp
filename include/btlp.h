@@ -77,11 +77,26 @@ typedef struct BtlpUnk04 {
     /* 0x04 */ short unk_04;
 } BtlpUnk04;
 
-typedef struct BtlpUnk49 {
-    /* 0x00 */ u_char pad_00[0x49];
+struct BtlpNode;
+
+typedef struct BtlpUnkEC {
+    /* 0x00 */ u_char pad_00[0x3E];
+    /* 0x3E */ u_char unk_3E;
+    /* 0x3F */ u_char pad_3F[0x0A];
     /* 0x49 */ signed char unk_49;
     /* 0x4A */ signed char unk_4A;
-} BtlpUnk49;
+    /* 0x4B */ u_char pad_4B[0x15];
+    /* 0x60 */ struct BtlpNode *unk_60;
+    /* 0x64 */ u_int unk_64;
+    /* 0x68 */ u_char pad_68[0x4F];
+    /* 0xB7 */ u_char unk_B7;
+    /* 0xB8 */ u_char unk_B8;
+    /* 0xB9 */ u_char pad_B9[0x0B];
+    /* 0xC4 */ u_char unk_C4;
+    /* 0xC5 */ u_char pad_C5[0x27];
+} BtlpUnkEC;
+
+typedef BtlpUnkEC BtlpUnk49;
 
 extern int D_800CD90C;
 extern u_int D_800CF6EC[];
@@ -752,6 +767,8 @@ short func_8007ADAC(void);
 void func_8007CDEC(void);
 void func_8007F19C(void);
 int func_800953A4(BtlpUnk49 *arg0);
+void func_800953D0(void);
+void func_800ADD08(int arg0, int arg1, int arg2);
 void func_800C1534(void);
 void func_800C155C(void);
 void func_800C15DC(void);
@@ -936,15 +953,7 @@ typedef struct BtlTimer {
 typedef BtlpNode BtlActor;
 
 /* One 0xEC-stride roster record. */
-typedef struct BtlRoster {
-    /* 0x00 */ u_char pad_00[0x3E];
-    /* 0x3E */ u_char id;
-    /* 0x3F */ u_char pad_3F[0x21];
-    /* 0x60 */ BtlUnkB8 *unk_60;
-    /* 0x64 */ u_char pad_64[0x60];
-    /* 0xC4 */ u_char unk_C4;
-    /* 0xC5 */ u_char pad_C5[0x27];
-} BtlRoster;
+typedef BtlpUnkEC BtlRoster;
 
 extern BtlRoster D_8005ED38[];
 
@@ -1018,16 +1027,6 @@ void func_800C5E38(void *arg0, int arg1);
 
 void func_800775C0(int arg0);
 void func_80087020(void *arg0);
-
-typedef struct BtlpUnkEC {
-    /* 0x00 */ u_char pad_00[0x3E];
-    /* 0x3E */ u_char unk_3E;
-    /* 0x3F */ u_char pad_3F[0x0A];
-    /* 0x49 */ signed char unk_49;
-    /* 0x4A */ u_char pad_4A[0x6D];
-    /* 0xB7 */ u_char unk_B7;
-    /* 0xB8 */ u_char pad_B8[0x34];
-} BtlpUnkEC;
 
 extern int D_800CD120[];
 extern BtlpUnkEC *D_800CEDC8;
