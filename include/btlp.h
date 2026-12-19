@@ -260,6 +260,7 @@ typedef struct UnkBtlp82728 {
 
 extern UnkBtlp82728 D_800D272C;
 extern BtlUnk8 *D_800D2730;
+extern u_char D_800D2738[];
 extern int D_800D2754[][2];
 extern BtlUnk8 **D_800F83B0;
 
@@ -483,7 +484,8 @@ extern char D_80065A88[];
 extern u_char D_800EB04C[][32];
 extern void *D_800F6E18;
 
-void func_800C5DD0(void *arg0, int arg1);
+void func_800C5D64(BtlpNode *arg0, int arg1);
+void func_800C5DD0(void *arg0, short arg1);
 void func_800C5E08(void *arg0, int arg1);
 void func_800C5EA0(BtlUnkB8 *arg0, short arg1, short arg2, short arg3);
 void func_800C5F34(BtlUnkB8 *arg0, u_char arg1);
@@ -662,8 +664,9 @@ void func_80080C9C(void);
 void func_800B9684(void);
 void func_800B96A4(void);
 void func_800B99E0(void);
-void func_800B9CBC(void);
+BtlpNode *func_800B9CBC(void);
 void func_800B9D44(void);
+BtlpNode *func_800B9D64(void);
 void func_800B9DF8(void);
 void func_800B9F90(void);
 void func_800BA318(void);
