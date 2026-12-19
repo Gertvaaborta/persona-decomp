@@ -116,6 +116,36 @@ from:0x8007EF18 kind:jump to:0x8007EEE8 add:0x8 module:adv
 from:0x8008D668 kind:jump to:0x8006780C module:adv
 from:0x8008D67C kind:jump to:0x8008D61C add:0x80 module:adv
 from:0x8008D684 kind:jump to:0x8006780C module:adv
+from:0x8008D6F0 kind:hi to:0x800BA010 module:adv
+from:0x8008D6F8 kind:lo to:0x800BA010 module:adv
+from:0x8008D6FC kind:hi to:0x800BA010 add:0x2 module:adv
+from:0x8008D704 kind:lo to:0x800BA010 add:0x2 module:adv
+from:0x8008D708 kind:hi to:0x800BA010 add:0x4 module:adv
+from:0x8008D710 kind:lo to:0x800BA010 add:0x4 module:adv
+from:0x8008D714 kind:hi to:0x800BA010 add:0x6 module:adv
+from:0x8008D71C kind:lo to:0x800BA010 add:0x6 module:adv
+from:0x8008D720 kind:hi to:0x800BA010 add:0x8 module:adv
+from:0x8008D728 kind:lo to:0x800BA010 add:0x8 module:adv
+from:0x8008D72C kind:hi to:0x800BA010 add:0xA module:adv
+from:0x8008D734 kind:lo to:0x800BA010 add:0xA module:adv
+from:0x8008D738 kind:hi to:0x800BA010 add:0xC module:adv
+from:0x8008D740 kind:lo to:0x800BA010 add:0xC module:adv
+from:0x8008D744 kind:hi to:0x800BA010 add:0xE module:adv
+from:0x8008D74C kind:lo to:0x800BA010 add:0xE module:adv
+from:0x8008D750 kind:hi to:0x800BA010 add:0x10 module:adv
+from:0x8008D758 kind:lo to:0x800BA010 add:0x10 module:adv
+from:0x8008D75C kind:hi to:0x800BA010 add:0x12 module:adv
+from:0x8008D764 kind:lo to:0x800BA010 add:0x12 module:adv
+from:0x8008D768 kind:hi to:0x800BA010 add:0x14 module:adv
+from:0x8008D770 kind:lo to:0x800BA010 add:0x14 module:adv
+from:0x8008D774 kind:hi to:0x800BA010 add:0x16 module:adv
+from:0x8008D77C kind:lo to:0x800BA010 add:0x16 module:adv
+from:0x8008D780 kind:hi to:0x800BA010 add:0x18 module:adv
+from:0x8008D788 kind:lo to:0x800BA010 add:0x18 module:adv
+from:0x8008D78C kind:hi to:0x800BA010 add:0x1A module:adv
+from:0x8008D794 kind:lo to:0x800BA010 add:0x1A module:adv
+from:0x8008D798 kind:hi to:0x800BA010 add:0x1C module:adv
+from:0x8008D7A0 kind:lo to:0x800BA010 add:0x1C module:adv
 from:0x8008D83C kind:jump to:0x8008D86C module:adv
 from:0x800AF1AC kind:jump to:0x800AF288 module:adv
 from:0x800B2038 kind:jump to:0x800B2018 add:0x34 module:adv

@@ -102,6 +102,7 @@ extern u_short *D_800B97CC[];
 
 void func_80068018(void);
 extern AdvUnk10 D_800BD018;
+extern u_short D_800BA010[2][15];
 extern u_short D_800EB680;
 extern u_short D_800EB684;
 
@@ -249,6 +250,7 @@ void func_8008C510(void);
 void func_8008C988(void);
 void func_8008D61C(u_char arg0, u_char arg1, u_char arg2);
 void func_8008D6D0(void);
+void func_8008D6D8(u_char arg0);
 void func_8008F2EC(u_char *arg0, u_char arg1);
 void func_80090454(void);
 void func_800AC620(int arg0);
