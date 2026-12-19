@@ -185,7 +185,7 @@ src/btlp/btlp_800B7200.c:
 src/btlp/btlp_800B8514.c:
     .text start:0x800B8514 end:0x800B856C
 src/btlp/btlp_800B8A50.c:
-    .text start:0x800B8A50 end:0x800B8A98
+    .text start:0x800B8A50 end:0x800B8E64
 src/btlp/btlp_800B8FE0.c:
     .text start:0x800B8FE0 end:0x800B9050
 src/btlp/btlp_800B9684.c:

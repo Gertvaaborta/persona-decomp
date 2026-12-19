@@ -38,7 +38,7 @@ BtlUnkB8 *func_80082728(BtlUnkB8 *arg0) {
 
     local.unk_00 = 0;
     local.unk_04 = arg0->unk_64;
-    obj = func_80082440(&local, arg0->unk_CF, arg0, arg0->unk_D0, 0, arg0->unk_08, arg0->unk_CD,
+    obj = func_80082440(&local, arg0->unk_CF, arg0, arg0->unk_D0, 0, &arg0->unk_08, arg0->unk_CD,
                         arg0->unk_CE);
     obj->unk_68 = arg0->unk_68;
     return obj;
