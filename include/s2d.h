@@ -2,6 +2,7 @@
 #define INCLUDE_S2D_H
 
 #include "types.h"
+#include "name.h"
 
 typedef struct S2dHalfwords {
     /* 0x00 */ u_short unk_00;
@@ -158,7 +159,7 @@ extern S2dMapEntry D_800B2D9D[];
 extern char D_800A9A9E[];
 extern char D_800B7B04[];
 
-void func_8001D304(short arg0, int arg1, int arg2);
+void func_8001D304(short arg0, u_char arg1, short arg2);
 void func_8001D75C(short arg0, short arg1, short arg2);
 void func_8001D964(short arg0);
 void func_80012C8C(char *dst, char *src);
@@ -192,15 +193,24 @@ typedef struct S2dSeqHalf {
     /* 0x02 */ u_char pad_02[0x12];
 } S2dSeqHalf;
 
+typedef struct S2dLoadQueueEntry {
+    /* 0x00 */ void *data;
+    /* 0x04 */ RECT rect;
+} S2dLoadQueueEntry;
+
 extern S2dSeqWord D_800BACE4[];
 extern S2dSeqWord D_800BACEC[];
 extern S2dSeqHalf D_800BACF0[];
 extern S2dSeqHalf D_800BACF2[];
 extern S2dSeqHalf D_800BACF4[];
 extern S2dSeqHalf D_800BACF6[];
+extern int D_800BA7E0;
+extern S2dLoadQueueEntry D_800BA834[];
 
 void func_80066EA4(u_char index);
 void func_80068FD4(int index, int arg1, int arg2, int arg3, u_short arg4, u_short arg5);
+void func_800691C8(RECT *rect, void *data);
+void func_80069240(void);
 typedef struct S2dCell {
     /* 0x00 */ u_char unk_00;
     /* 0x01 */ u_char unk_01;
