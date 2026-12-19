@@ -150,7 +150,7 @@ src/s2d/s2d_800902E4.c:
 src/s2d/s2d_8009117C.c:
     .text start:0x8009117C end:0x800911D8
 src/s2d/s2d_800949A4.c:
-    .text start:0x800949A4 end:0x800949E4
+    .text start:0x800949A4 end:0x80094C0C
 src/s2d/s2d_80094CF8.c:
     .text start:0x80094CF8 end:0x80094D10
 src/s2d/s2d_80096014.c:

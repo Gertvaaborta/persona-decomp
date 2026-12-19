@@ -231,6 +231,9 @@ typedef struct UnkRec44 {
  * func_8009B48C and func_8009B524 pass it as lui 0x800D with no %lo addiu. */
 #define D_800D0000 ((void *)0x800D0000)
 
+/* Fixed per-index 64 KiB image banks outside S2D.BIN's linked image. */
+#define D_80190000 ((u_char *)0x80190000)
+
 /* Fixed non-linked high-RAM byte table. DNG.BIN func_800908C8 indexes it with
  * lui 0x801F + lbu 0x256C (compile-time constant, not a linker reloc). */
 
