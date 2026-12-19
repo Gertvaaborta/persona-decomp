@@ -193,6 +193,6 @@ src/adv/adv_800B1A74.c:
     .rodata start:0x80066DD4 end:0x80066E18
     .text start:0x800B1A74 end:0x800B1E88
 src/adv/adv_800B1FE8.c:
-    .text start:0x800B1FE8 end:0x800B2018
+    .text start:0x800B1F68 end:0x800B2018
 src/adv/adv_800B2018.c:
     .text start:0x800B2018 end:0x800B2054

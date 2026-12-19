@@ -111,6 +111,7 @@ D_800BD0F8 kind:data(short[1]) addr:0x800BD0F8
 D_800BD0FC kind:data(short[1]) addr:0x800BD0FC
 D_800BD104 kind:data(short[1]) addr:0x800BD104
 func_800AF748 kind:function(size=0x30) addr:0x800AF748
+func_800B1F68 kind:function(size=0x80) addr:0x800B1F68
 func_800B1FE8 kind:function(size=0x30) addr:0x800B1FE8
 func_800900FC kind:function(size=0x38) addr:0x800900FC
 func_800960F4 kind:function(size=0x3C) addr:0x800960F4

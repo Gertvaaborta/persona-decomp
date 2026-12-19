@@ -91,6 +91,9 @@ from:0x800B0E70 kind:jump to:0x800B0E20 add:0x6C module:adv
 from:0x8007EF18 kind:jump to:0x8007EEE8 add:0x8 module:adv
 from:0x8008D83C kind:jump to:0x8008D86C module:adv
 from:0x800AF1AC kind:jump to:0x800AF288 module:adv
+from:0x800B1F88 kind:jump to:0x80090158 module:adv
+from:0x800B1F94 kind:jump to:0x8008FF24 module:adv
+from:0x800B1FC4 kind:jump to:0x80090158 module:adv
 from:0x800B2038 kind:jump to:0x800B2018 add:0x34 module:adv
 from:0x800A19C0 kind:jump to:0x800A19A0 add:0x38 module:adv
 from:0x800AC330 kind:jump to:0x800AC3A8 module:adv

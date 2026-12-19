@@ -258,6 +258,7 @@ u_int func_800A7124(void);
 void func_800AC5EC(u_int amount);
 void func_800AF1D8(u_char arg0);
 void func_800AF748(void);
+void func_800B1F68(u_short arg0, int arg1);
 void func_800B1FE8(u_char bit);
 void func_800900FC(u_short *src, u_short *dst, u_short count);
 int func_800960F4(u_char arg0, u_char arg1);
