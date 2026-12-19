@@ -23,6 +23,9 @@ extern u_short D_800A194A;
 extern u_int D_800A1AD8;
 extern u_char D_800A1B68[];
 extern int D_800A10F4;
+extern u_int D_8009B4B8;
+extern u_int D_8009C040;
+extern u_int D_8009C668;
 
 void func_80074730(void);
 typedef struct DngUnk10 {
@@ -151,7 +154,7 @@ typedef struct DngSlot {
     /* 0x18 */ u_char unk_18[0x2C];
 } DngSlot;
 
-void func_8007705C(u_char arg0, int arg1, short arg2, short arg3);
+void func_8007705C(u_char arg0, int arg1, int arg2, short arg3);
 void func_80078A44(u_short *dst, u_short value, u_short width, u_short height, u_short stride);
 void func_80092A2C(void);
 void func_80092AF8(void *arg0, int arg1);
@@ -223,6 +226,9 @@ u_char func_80086FE8(short arg0);
 void func_800940A4(void);
 void func_80090AD8(void);
 void func_80090E44(short arg0);
+void func_80086700(void);
+void func_800867D8(void);
+void func_8008685C(void);
 void func_80086A28(u_char arg0);
 int func_80091F60(u_char arg0);
 void func_8007B748(short arg0);
@@ -266,6 +272,7 @@ short func_80093E9C(u_short arg0);
 short func_80093EFC(u_short arg0);
 void func_80093F5C(void);
 
+void func_8008AB20(u_short *arg0, u_char arg1, u_char arg2, u_char arg3);
 void func_8008ADE0(short *dst, u_char count);
 void func_8008AE18(u_short *arg0, short arg1, short arg2, short arg3);
 void func_8008AF2C(u_short *arg0, u_char arg1);
