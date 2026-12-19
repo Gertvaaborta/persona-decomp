@@ -90,6 +90,7 @@ D_8005ED77 kind:bss(size=1) addr:0x8005ED77
 D_800448C4 kind:data(word[1]) addr:0x800448C4
 D_800448CA kind:data(byte[2]) addr:0x800448CA
 D_800448CC kind:data(byte[326]) addr:0x800448CC
+D_80048204 kind:data addr:0x80048204
 D_8005FB7C kind:bss(size=160) addr:0x8005FB7C
 D_8005FC80 kind:bss(size=2) addr:0x8005FC80
 D_8005FD38 kind:data addr:0x8005FD38

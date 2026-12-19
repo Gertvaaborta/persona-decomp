@@ -2,6 +2,7 @@
 #define INCLUDE_BTLP_H
 
 #include "types.h"
+#include "slus.h"
 
 typedef struct SVECTOR {
     /* 0x00 */ short vx;
@@ -277,6 +278,13 @@ extern UnkBtlp82728 D_800D272C;
 extern BtlUnk8 *D_800D2730;
 extern u_char D_800D2738[];
 extern int D_800D2754[][2];
+
+typedef struct BtlpUnk10 {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ u_char pad_04[0xC];
+} BtlpUnk10;
+
+extern BtlpUnk10 D_800D2784[];
 extern BtlUnk8 **D_800F83B0;
 
 BtlUnkB8 *func_80082440(UnkBtlp82728 *arg0, u_char arg1, BtlUnkB8 *arg2, u_char arg3, int arg4,
@@ -455,9 +463,7 @@ typedef struct BtlpUnkDD748 {
     /* 0x0B */ u_char pad_0B;
 } BtlpUnkDD748;
 
-typedef struct BtlpUnk10Bytes {
-    /* 0x00 */ u_char unk_00[10];
-} BtlpUnk10Bytes;
+typedef SlusUnkA BtlpUnk10Bytes;
 
 extern int D_800C79A4;
 extern int D_800C79A8;

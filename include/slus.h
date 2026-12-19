@@ -28,6 +28,17 @@ typedef struct SlusUnk4 {
 
 extern SlusUnk4 D_8005FE20[];
 
+typedef struct SlusUnkA {
+    /* 0x00 */ u_char unk_00[0xA];
+} SlusUnkA;
+
+typedef struct SlusUnk14 {
+    /* 0x00 */ SlusUnkA unk_00;
+    /* 0x0A */ u_char unk_0A[0xA];
+} SlusUnk14;
+
+extern SlusUnk14 D_80048204[];
+
 typedef void (*SlusCallback)(u_char arg0, void *arg1);
 
 typedef struct SlusCdFile {

@@ -85,3 +85,40 @@ void func_800AD090(void) {
     D_800D23AC = 0;
     func_800A985C(D_800F71C8);
 }
+
+void func_800AD0C0(int arg0) {
+    SlusUnkA *dst;
+    u_char *flags;
+    BtlpUnkDD748 *first;
+    BtlpUnkDD748 *second;
+    int i;
+    int index;
+
+    dst = D_800F7E88;
+    flags = D_800F7A20[0];
+    first = &D_800DD748[0];
+    second = &D_800DD748[12];
+    for (i = 0, index = arg0; i < 12; i++, index++) {
+        *dst = D_80048204[index].unk_00;
+        if (D_800D2784[index].unk_00 == 0) {
+            first->unk_09 = 0x23;
+        } else {
+            first->unk_09 = 0x20;
+        }
+        flags[0] = 0xFF;
+        if (i < 10) {
+            first->unk_0A = 0xC;
+        } else {
+            first->unk_0A = 0;
+        }
+        if (i < 10) {
+            second->unk_0A = 0xC;
+        } else {
+            second->unk_0A = 0;
+        }
+        dst++;
+        flags += 3;
+        first++;
+        second++;
+    }
+}
