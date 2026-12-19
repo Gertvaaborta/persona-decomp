@@ -655,6 +655,9 @@ typedef struct DngPartySlot {
 #define D_801F29EC (*(u_char *)0x801F29EC)
 #define D_801F29F5 (*(u_char *)0x801F29F5)
 #define D_801F2AC8 (*(u_char *)0x801F2AC8)
+#define D_801F2AC9 (*(u_char *)0x801F2AC9)
+#define D_801F2ACA (*(u_char *)0x801F2ACA)
+#define D_801F2AEB (*(u_char *)0x801F2AEB)
 
 /* Fixed non-linked image data in the low-memory mirror. CASINO.BIN materializes
  * these as lui/ori constants, not linker relocs. */

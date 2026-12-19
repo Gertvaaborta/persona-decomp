@@ -28,6 +28,7 @@ typedef struct AdvCellMap {
 extern AdvCellMap *D_800BD2E8;
 
 void func_8006780C(u_char arg0, u_char arg1);
+void func_80067834(u_char arg0, u_char arg1);
 typedef struct AdvSlot {
     /* 0x00 */ int unk_00;
     /* 0x04 */ int unk_04;
@@ -50,6 +51,9 @@ extern short D_800B9A98;
 extern short D_800B9A9A;
 extern short D_800B9A9C;
 extern short D_800B9A9E;
+extern u_char D_800B27CC[];
+extern u_char D_800B3354[];
+extern u_char D_800B397C[];
 extern u_short D_800B7988;
 extern u_short D_800BD0F8;
 extern u_short D_800BD0FC;
@@ -69,6 +73,17 @@ typedef struct AdvUnk10 {
     /* 0x0C */ short unk_0C;
     /* 0x0E */ short unk_0E;
 } AdvUnk10;
+
+typedef struct AdvUnk3E0 {
+    /* 0x000 */ u_char pad_000[0x1D0];
+    /* 0x1D0 */ int unk_1D0;
+    /* 0x1D4 */ u_char pad_1D4[0x1C];
+    /* 0x1F0 */ int unk_1F0;
+    /* 0x1F4 */ u_char pad_1F4[0x1DC];
+    /* 0x3D0 */ AdvUnk10 unk_3D0;
+} AdvUnk3E0;
+
+extern AdvUnk3E0 *D_800BD100;
 
 typedef struct AdvUnk44 {
     /* 0x00 */ u_char unk_00[6];
@@ -217,6 +232,7 @@ void func_800785E0(short *arg0);
 void func_8007E7B8(void);
 u_char func_8007E9A4(void);
 u_char func_800845F4(u_char arg0, u_char arg1);
+void func_8007C034(u_short *arg0, u_char arg1, u_char arg2, u_char arg3);
 void func_8007C2F4(u_short *arg0, u_char arg1);
 void func_8007C32C(u_short *arg0, short arg1, short arg2, short arg3);
 void func_8007C440(u_short *arg0, u_char arg1);
@@ -231,6 +247,9 @@ void func_8007FEE8(void);
 void func_800808B4(void);
 u_char func_800784FC(short arg0);
 void func_8007E790(void);
+void func_80077C0C(void);
+void func_80077CE4(void);
+void func_80077D68(void);
 void func_80077F3C(u_char arg0);
 void func_8007C590(u_short *arg0, u_char arg1);
 void func_8007C5E4(u_short *arg0, u_char arg1);
@@ -252,6 +271,7 @@ void func_8008D61C(u_char arg0, u_char arg1, u_char arg2);
 void func_8008D6D0(void);
 void func_8008D6D8(u_char arg0);
 void func_8008F2EC(u_char *arg0, u_char arg1);
+void func_8009046C(short arg0);
 void func_80090454(void);
 void func_800AC620(int arg0);
 void func_800AC63C(int arg0);

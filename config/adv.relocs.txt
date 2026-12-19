@@ -197,6 +197,44 @@ from:0x800A70E0 kind:jump to:0x800A70DC add:0x14 module:adv
 from:0x800A70E8 kind:jump to:0x80068018 module:adv
 from:0x800A70F0 kind:jump to:0x8007E790 module:adv
 from:0x800A710C kind:jump to:0x8007E790 module:adv
+from:0x80077C0C kind:hi to:0x800BD100 module:adv
+from:0x80077C10 kind:lo to:0x800BD100 module:adv
+from:0x80077C3C kind:jump to:0x80077C0C add:0xC8 module:adv
+from:0x80077C58 kind:jump to:0x80077C0C add:0xC8 module:adv
+from:0x80077C74 kind:jump to:0x80077C0C add:0xC0 module:adv
+from:0x80077C94 kind:jump to:0x80077C0C add:0xC0 module:adv
+from:0x80077CB4 kind:jump to:0x80077C0C add:0xC0 module:adv
+from:0x80077CCC kind:jump to:0x800693F4 module:adv
+from:0x80077CE4 kind:hi to:0x800BD100 module:adv
+from:0x80077CE8 kind:lo to:0x800BD100 module:adv
+from:0x80077D10 kind:jump to:0x80077CE4 add:0x7C module:adv
+from:0x80077D24 kind:jump to:0x80077CE4 add:0x7C module:adv
+from:0x80077D38 kind:jump to:0x80077CE4 add:0x7C module:adv
+from:0x80077D4C kind:jump to:0x80077CE4 add:0x7C module:adv
+from:0x80077D80 kind:jump to:0x8009046C module:adv
+from:0x80077DA0 kind:jump to:0x80069310 module:adv
+from:0x80077DBC kind:jump to:0x80069310 module:adv
+from:0x80077DD4 kind:jump to:0x8007C034 module:adv
+from:0x80077DE4 kind:jump to:0x8007C2F4 module:adv
+from:0x80077DF4 kind:jump to:0x8007C2F4 module:adv
+from:0x80077E04 kind:jump to:0x8007C2F4 module:adv
+from:0x80077E28 kind:jump to:0x8007C2F4 module:adv
+from:0x80077E34 kind:jump to:0x8007C2F4 module:adv
+from:0x80077E4C kind:jump to:0x8006737C module:adv
+from:0x80077E54 kind:hi to:0x800B3354 module:adv
+from:0x80077E58 kind:lo to:0x800B3354 module:adv
+from:0x80077E6C kind:jump to:0x80067540 module:adv
+from:0x80077E74 kind:hi to:0x800B397C module:adv
+from:0x80077E78 kind:lo to:0x800B397C module:adv
+from:0x80077E8C kind:jump to:0x80067540 module:adv
+from:0x80077EB8 kind:jump to:0x800678E4 module:adv
+from:0x80077EC0 kind:hi to:0x800B27CC module:adv
+from:0x80077EC4 kind:lo to:0x800B27CC module:adv
+from:0x80077ED4 kind:jump to:0x80067540 module:adv
+from:0x80077EE0 kind:hi to:0x800BD100 module:adv
+from:0x80077EE4 kind:lo to:0x800BD100 module:adv
+from:0x80077F08 kind:jump to:0x8006766C module:adv
+from:0x80077F14 kind:jump to:0x80067834 module:adv
 from:0x80077F54 kind:jump to:0x80077F3C add:0x44 module:adv
 from:0x80077F5C kind:hi to:0x800EB680 module:adv
 from:0x80077F60 kind:lo to:0x800EB680 module:adv
