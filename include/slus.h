@@ -123,6 +123,7 @@ int func_800254AC(char *arg0, int arg1);
 void func_800254CC(void);
 int func_800254D8(int arg0, void *arg1, int arg2);
 int func_8002BF94(char *arg0, ...);
+int func_8002C43C(int arg0, int arg1);
 void *func_8002D834(void *arg0);
 void func_8002A468(int arg0);
 int func_8003300C(void);
