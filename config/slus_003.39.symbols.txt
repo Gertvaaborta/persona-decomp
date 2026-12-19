@@ -69,6 +69,7 @@ func_800347FC kind:function(size=0xC) addr:0x800347FC
 func_80034870 kind:function(size=0xC) addr:0x80034870
 func_8003487C kind:function(size=0xC) addr:0x8003487C
 func_80034888 kind:function(size=0xC) addr:0x80034888
+D_8004B6B4 kind:data addr:0x8004B6B4
 D_8004B6D4 kind:data(byte[385]) addr:0x8004B6D4
 D_8004F6E0 kind:data(word[1]) addr:0x8004F6E0
 D_80057048 kind:data(word[1]) addr:0x80057048

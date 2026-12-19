@@ -48,6 +48,20 @@ typedef struct SlusUnk20Value {
     /* 0x04 */ u_char pad_04[0x1C];
 } SlusUnk20Value;
 
+typedef struct SlusUnk2C {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ u_short unk_04;
+    /* 0x06 */ u_short unk_06;
+    /* 0x08 */ u_char unk_08[10];
+    /* 0x12 */ u_char unk_12[9];
+    /* 0x1B */ u_char pad_1B;
+    /* 0x1C */ int unk_1C;
+    /* 0x20 */ u_char unk_20[6];
+    /* 0x26 */ u_char unk_26;
+    /* 0x27 */ u_char pad_27[5];
+} SlusUnk2C;
+
+extern SlusUnk2C D_8004B6B4[];
 extern SlusUnk20Value D_800448C4[];
 extern SlusUnk20 D_800448CA[];
 extern u_char D_800448CC[][0x20];

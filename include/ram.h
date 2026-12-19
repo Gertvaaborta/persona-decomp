@@ -28,7 +28,10 @@ typedef struct AdvUnk60 {
     /* 0x3E */ u_char unk_3E;
     /* 0x3F */ u_char pad_3F[0x0A];
     /* 0x49 */ u_char unk_49;
-    /* 0x4A */ u_char pad_4A[0x0E];
+    /* 0x4A */ u_char pad_4A[2];
+    /* 0x4C */ u_char unk_4C[5];
+    /* 0x51 */ u_char unk_51[5];
+    /* 0x56 */ u_char pad_56[2];
     /* 0x58 */ u_char unk_58[3];
     /* 0x5B */ u_char pad_5B[5];
 } AdvUnk60;
@@ -59,9 +62,26 @@ typedef struct RamUnk44 {
 } RamUnk44;
 
 typedef struct RamUnk1DAC {
-    /* 0x00 */ u_char pad_00[0x2D];
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ int unk_04;
+    /* 0x08 */ int unk_08;
+    /* 0x0C */ int unk_0C;
+    /* 0x10 */ u_short unk_10;
+    /* 0x12 */ u_short unk_12;
+    /* 0x14 */ u_short unk_14;
+    /* 0x16 */ u_short unk_16;
+    /* 0x18 */ u_char unk_18;
+    /* 0x19 */ u_char unk_19[10];
+    /* 0x23 */ u_char unk_23[9];
+    /* 0x2C */ u_char unk_2C;
     /* 0x2D */ u_char unk_2D[7];
-    /* 0x34 */ u_char pad_34[0x0C];
+    /* 0x34 */ u_char unk_34[6];
+    /* 0x3A */ u_char unk_3A;
+    /* 0x3B */ u_char unk_3B;
+    /* 0x3C */ u_char unk_3C;
+    /* 0x3D */ u_char unk_3D;
+    /* 0x3E */ u_char pad_3E;
+    /* 0x3F */ u_char unk_3F;
 } RamUnk1DAC;
 
 struct S2dSlot24;
