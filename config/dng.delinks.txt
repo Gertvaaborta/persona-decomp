@@ -19,6 +19,8 @@ src/dng/dng_80073774.c:
     .text start:0x80073774 end:0x800737C0
 src/dng/dng_800739E4.c:
     .text start:0x800739E4 end:0x80073A4C
+src/dng/dng_80073D4C.c:
+    .text start:0x80073D4C end:0x80073E48
 src/dng/dng_80074730.c:
     .text start:0x80074730 end:0x80074740
 src/dng/dng_80076210.c:
