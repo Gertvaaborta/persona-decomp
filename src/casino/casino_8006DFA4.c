@@ -65,3 +65,37 @@ void func_8006E1CC(void) {
     D_800A9C7C = func_8006E6D8(0x125AFC, *ptr, 0x7F, 0x7F);
     D_800A9C7E = func_8006E6D8(0x125B24, *ptr, 0x7F, 0x7F);
 }
+
+void func_8006E378(void) {
+    short *ptr;
+
+    ptr = &D_800B124A;
+    func_8006E614(0x1180A0, 0x1198C0, ptr);
+    if (D_800AC36C == 0) {
+        func_80018BA0(1);
+    }
+    D_800A9C6C = func_8006E6D8(0x12F5C0, D_800B1248, 0x7F, 0x7F);
+    D_800A9C6E = func_8006E6D8(0x12F598, D_800B1248, 0x7F, 0x7F);
+    D_800A9C74 = func_8006E6D8(0x12F4F0, D_800B1248, 0x7F, 0x7F);
+    D_800A9C70 = func_8006E6D8(0x12F5C0, D_800B1248, 0x7F, 0x7F);
+    D_800A9C76 = func_8006E6D8(0x12E84C, *ptr, 0x7F, 0x7F);
+    D_800A9C78 = func_8006E6D8(0x12E874, *ptr, 0x7F, 0x7F);
+}
+
+void func_8006E4A4(void) {
+    short *ptr;
+
+    ptr = &D_800B124A;
+    func_8006E614(0x118108, 0x119D28, ptr);
+    if (D_800AC36C == 0) {
+        func_80018BA0(1);
+    }
+    D_800A9C6C = func_8006E6D8(0x13B260, D_800B1248, 0x7F, 0x7F);
+    D_800A9C6E = func_8006E6D8(0x13B1D0, D_800B1248, 0x7F, 0x7F);
+    D_800A9C70 = func_8006E6D8(0x13B120, D_800B1248, 0x7F, 0x7F);
+    D_800A9C72 = func_8006E6D8(0x13B148, D_800B1248, 0x7F, 0x7F);
+    D_800A9C7A = func_8006E6D8(0x13B1A8, D_800B1248, 0x7F, 0x7F);
+    D_800A9C74 = func_8006E6D8(0x13AF2C, *ptr, 0x7F, 0x7F);
+    D_800A9C76 = func_8006E6D8(0x13AF7C, *ptr, 0x7F, 0x7F);
+    D_800A9C78 = func_8006E6D8(0x13B044, *ptr, 0x7F, 0x7F);
+}

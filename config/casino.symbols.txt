@@ -5,6 +5,8 @@ func_8006DFA4 kind:function(size=0x68) addr:0x8006DFA4
 func_8006E00C kind:function(size=0xE0) addr:0x8006E00C
 func_8006E0EC kind:function(size=0xE0) addr:0x8006E0EC
 func_8006E1CC kind:function(size=0x1AC) addr:0x8006E1CC
+func_8006E378 kind:function(size=0x12C) addr:0x8006E378
+func_8006E4A4 kind:function(size=0x170) addr:0x8006E4A4
 func_8006E6D8 kind:function(size=0x68) addr:0x8006E6D8
 D_800A9C82 kind:data(short[1]) addr:0x800A9C82
 D_800AA934 kind:data(byte[1]) addr:0x800AA934
