@@ -93,3 +93,45 @@ void func_800B8DB4(void) {
     D_8005ED98[index].actor->unk_CC = 1;
     func_800B91C4(index, 0);
 }
+
+BtlpNode *func_800B8E64(void) {
+    int i;
+    int end;
+    int start;
+    int order;
+    BtlpNode *first;
+    BtlpNode *prev;
+    BtlpNode *node;
+
+    if (D_800D1F04 < 5) {
+        start = 5;
+        end = 14;
+    } else {
+        start = 0;
+        end = 5;
+    }
+    i = start;
+    order = 0;
+    prev = NULL;
+    while (i < end) {
+        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != 0x11 &&
+            !(D_8005ED9C[i].unk_00 & 0x4000)) {
+            D_8005ED98[i].actor->unk_C6 = 0;
+            D_8005ED98[i].actor->unk_C8 = 0x80;
+            D_8005ED98[i].actor->unk_CA = 0xFF;
+            D_8005ED98[i].actor->unk_CC = 1;
+            node = func_800B91C4(i, order * 2);
+            if (prev != NULL) {
+                prev->unk_4C = node;
+                node->unk_D2 = 0x11;
+            } else {
+                node->unk_D2 = 0x10;
+                first = node;
+            }
+            prev = func_800827EC(node);
+            order++;
+        }
+        i++;
+    }
+    return first;
+}
