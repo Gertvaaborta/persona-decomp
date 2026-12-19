@@ -306,8 +306,8 @@ void func_8006A604(CasinoGlyphLine *arg0);
 void func_8007EAE8(void);
 void func_8008DC44(CasinoGlyphLine *arg0, u_char *arg1);
 void func_8008DD4C(u_short *arg0, int arg1);
-void func_8008DD8C(u_short *arg0, int arg1);
-void func_8008DE80(u_short *arg0, int arg1);
+void func_8008DD8C(u_short *arg0, u_short arg1);
+void func_8008DE80(u_short *arg0, u_short arg1);
 void func_8008EC80(void);
 void func_8008ED04(void);
 
