@@ -120,6 +120,17 @@ typedef struct CasinoDisplay {
 
 extern CasinoDisplay D_800AC4EC;
 
+typedef struct CasinoGlyphLine {
+    /* 0x00 */ short unk_00;
+    /* 0x02 */ short unk_02;
+    /* 0x04 */ short unk_04;
+    /* 0x06 */ short unk_06;
+    /* 0x08 */ void *unk_08;
+    /* 0x0C */ void *unk_0C;
+    /* 0x10 */ short *unk_10;
+    /* 0x14 */ u_short *unk_14;
+} CasinoGlyphLine;
+
 void func_800295C8(void);
 void func_8002A448(int arg0, int arg1);
 CasinoDrawEnv *func_8002B7C8(CasinoDrawEnv *arg0, int arg1, int arg2, int arg3,
@@ -291,8 +302,12 @@ extern u_char D_800AA264;
 extern u_char D_800B1288;
 
 u_char func_800900A8(void);
+void func_8006A604(CasinoGlyphLine *arg0);
 void func_8007EAE8(void);
+void func_8008DC44(CasinoGlyphLine *arg0, u_char *arg1);
 void func_8008DD4C(u_short *arg0, int arg1);
+void func_8008DD8C(u_short *arg0, int arg1);
+void func_8008DE80(u_short *arg0, int arg1);
 void func_8008EC80(void);
 void func_8008ED04(void);
 
