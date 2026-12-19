@@ -251,6 +251,8 @@ void func_8006BAEC(void);
 void func_8006BBA0(CasinoGroup *arg0, short arg1, short arg2, u_char arg3);
 void func_8006C16C(CasinoTransform *arg0);
 void func_80092488(void);
+void func_800924D8(u_char arg0);
+void func_80092544(u_char arg0);
 void func_8006E668(short *arg0, int arg1, short arg2);
 void func_80072F4C(void);
 void func_8008E5CC(u_short arg0, u_short arg1);
