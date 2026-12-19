@@ -11,9 +11,8 @@ typedef struct MovieRect {
 } MovieRect;
 
 typedef struct MovieUnk {
-    /* 0x00 */ u_char *unk_00;
-    /* 0x04 */ u_char *unk_04;
-    /* 0x08 */ int unk_08;
+    /* 0x00 */ u_char *buffers[2];
+    /* 0x08 */ int buffer_index;
     /* 0x0C */ u_char *unk_0C;
     /* 0x10 */ MovieRect unk_10[2];
     /* 0x20 */ int unk_20;
@@ -51,6 +50,8 @@ extern u_long D_80096C7C;
 extern MovieBlock128 D_80096C80;
 
 void func_800819E8(int arg0);
+void func_8008272C(u_char *frame, u_char *buffer);
+void func_80089EEC(u_char *frame);
 void func_80082A90(int arg0);
 void func_80082E90(int arg0);
 int func_80086BEC(void);
@@ -68,6 +69,7 @@ void func_8008BB5C(int arg0, int arg1, int arg2);
 
 void func_80080E3C(void);
 int func_80080F04(void);
+void func_800814B4(MovieUnk *movie);
 u_char *func_8008153C(void);
 void func_800815B8(MovieUnk *arg0);
 void func_80081630(MovieUnk *arg0, int arg1, int arg2, int arg3, int arg4);
