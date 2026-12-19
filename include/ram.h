@@ -520,6 +520,9 @@ struct AdvUnk60;
 #define D_8010E180 ((u_short *)0x8010E180)
 #define D_8010F580 ((u_short *)0x8010F580)
 #define D_80110980 ((u_short *)0x80110980)
+#define D_8010F58C ((u_short *)0x8010F58C)
+#define D_8010F67C ((u_short *)0x8010F67C)
+#define D_801F2AF0 ((u_char *)0x801F2AF0)
 
 /* Fixed non-linked 0x801F2584 byte table. ADV.BIN loads it with lui+ori, not a reloc. */
 

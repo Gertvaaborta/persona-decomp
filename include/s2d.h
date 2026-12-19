@@ -270,6 +270,7 @@ typedef struct S2dCell {
 extern u_char D_800A090C[];
 
 extern u_char D_8009E69C[];
+extern u_char D_8009E6B4[];
 extern short D_8009FB1C;
 extern short D_8009FB1E;
 extern short D_8009FB20;
@@ -441,6 +442,7 @@ void func_8009B48C(void);
 void func_8009B524(void);
 void func_80081F78(void);
 void func_80081FB8(int arg0);
+void func_80082290(u_char arg0);
 void func_800949A4(int *arg0, int *arg1, int arg2);
 void func_800949E4(void);
 void func_80094A9C(void);

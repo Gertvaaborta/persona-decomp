@@ -74,9 +74,9 @@ src/s2d/s2d_800814EC.c:
 src/s2d/s2d_80081E1C.c:
     .text start:0x80081D68 end:0x80081F78
 src/s2d/s2d_80081F78.c:
-    .text start:0x80081F78 end:0x80081FB8
+    .text start:0x80081F78 end:0x80082068
 src/s2d/s2d_80082460.c:
-    .text start:0x80082374 end:0x80082514
+    .text start:0x80082290 end:0x80082514
 src/s2d/s2d_80082514.c:
     .text start:0x80082514 end:0x80082568
 src/s2d/s2d_80082568.c:
