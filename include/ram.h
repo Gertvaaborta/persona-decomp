@@ -33,7 +33,9 @@ typedef struct AdvUnk60 {
     /* 0x51 */ u_char unk_51[5];
     /* 0x56 */ u_char pad_56[2];
     /* 0x58 */ u_char unk_58[3];
-    /* 0x5B */ u_char pad_5B[5];
+    /* 0x5B */ u_char pad_5B[3];
+    /* 0x5E */ u_char unk_5E;
+    /* 0x5F */ u_char pad_5F;
 } AdvUnk60;
 
 typedef struct RamUnk44 {

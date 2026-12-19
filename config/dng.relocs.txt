@@ -469,6 +469,39 @@ from:0x80086D38 kind:jump to:0x80078A44 module:dng
 from:0x80086D58 kind:jump to:0x80078A44 module:dng
 from:0x80086DFC kind:jump to:0x80086DA8 add:0x6C module:dng
 from:0x80086E3C kind:jump to:0x80086DA8 add:0xAC module:dng
+from:0x80086E60 kind:hi to:0x8009BB24 module:dng
+from:0x80086E64 kind:lo to:0x8009BB24 module:dng
+from:0x80086E6C kind:jump to:0x8007773C module:dng
+from:0x80086E74 kind:hi to:0x8009C1F0 module:dng
+from:0x80086E78 kind:lo to:0x8009C1F0 module:dng
+from:0x80086E84 kind:hi to:0x8009CF48 module:dng
+from:0x80086E88 kind:lo to:0x8009CF48 module:dng
+from:0x80086E90 kind:hi to:0x8009CF4A module:dng
+from:0x80086E94 kind:lo to:0x8009CF4A module:dng
+from:0x80086E9C kind:hi to:0x8009CF4C module:dng
+from:0x80086EA0 kind:lo to:0x8009CF4C module:dng
+from:0x80086EB0 kind:hi to:0x8009CF4E module:dng
+from:0x80086EB4 kind:lo to:0x8009CF4E module:dng
+from:0x80086EB8 kind:hi to:0x800A1AD8 module:dng
+from:0x80086EBC kind:lo to:0x800A1AD8 module:dng
+from:0x80086EC8 kind:hi to:0x800A1AD8 module:dng
+from:0x80086ECC kind:lo to:0x800A1AD8 module:dng
+from:0x80086ED0 kind:jump to:0x80076F30 module:dng
+from:0x80086ED8 kind:jump to:0x80076DA4 module:dng
+from:0x80086EE0 kind:jump to:0x80076DA4 module:dng
+from:0x80086EE8 kind:jump to:0x80076DA4 module:dng
+from:0x80086EF0 kind:jump to:0x80076DA4 module:dng
+from:0x80086EF8 kind:jump to:0x80076DA4 module:dng
+from:0x80086F00 kind:jump to:0x80076DA4 module:dng
+from:0x80086F08 kind:jump to:0x80076DA4 module:dng
+from:0x80086F10 kind:jump to:0x80076DA4 module:dng
+from:0x80086F18 kind:jump to:0x80076DA4 module:dng
+from:0x80086F20 kind:jump to:0x80086E5C add:0xD4 module:dng
+from:0x80086F28 kind:jump to:0x8007798C module:dng
+from:0x80086F30 kind:jump to:0x8008CC94 module:dng
+from:0x80086F4C kind:jump to:0x8008CC94 module:dng
+from:0x80086FA4 kind:jump to:0x80086F64 add:0x7C module:dng
+from:0x80086FAC kind:jump to:0x80086F64 add:0x7C module:dng
 from:0x80073358 kind:hi to:0x800A1EE4 module:dng
 from:0x8007335C kind:lo to:0x800A1EE4 module:dng
 from:0x80073378 kind:jump to:0x800733AC module:dng

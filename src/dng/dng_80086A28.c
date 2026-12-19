@@ -143,3 +143,44 @@ short func_80086DA8(void) {
     }
     return -1;
 }
+
+void func_80086E5C(void) {
+    func_8007773C(D_8009BB24, 0);
+    D_8009CF48 = 0x38;
+    D_8009CF4A = 0x7A;
+    D_8009CF4C = 0xF0;
+    D_8009CF4E = 0x10;
+    D_800A1AD8 |= 0x10;
+    func_80076F30(&D_8009C1F0, 0x2E, 0x24, 0x36, 0x78);
+    func_80076DA4(1);
+    func_80076DA4(2);
+    func_80076DA4(3);
+    func_80076DA4(8);
+    func_80076DA4(9);
+    func_80076DA4(10);
+    func_80076DA4(11);
+    func_80076DA4(12);
+    func_80076DA4(13);
+    func_8008CC94();
+    while (D_800DC004 == 0) {
+        func_8007798C();
+        func_8008CC94();
+    }
+    func_8008CC94();
+}
+
+u_char func_80086F64(short arg0) {
+    AdvUnk60 *slot;
+    int i;
+
+    slot = &D_801F1BCC[D_801F256C[arg0]];
+    if (slot->unk_5E != 0) {
+        return 0xFF;
+    }
+    for (i = 2; i >= 0; i--) {
+        if (slot->unk_58[i] != 0xFF) {
+            return i;
+        }
+    }
+    return 0xFF;
+}
