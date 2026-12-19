@@ -73,3 +73,63 @@ void func_80073D38(u_char *arg0) {
     arg0[7] = 1;
     arg0[8] = 1;
 }
+
+int func_80073D68(u_char *arg0, u_char *arg1) {
+    int count;
+    u_char shift;
+    u_char offset;
+    u_char first;
+    int i;
+    int shifted;
+    int expected;
+    int next;
+
+    count = 0;
+    shift = 0;
+    offset = 0;
+    func_80074020(5, arg1);
+    first = arg1[0];
+    if (first == 0) {
+        arg0[3] = arg1[1];
+        if ((u_int)(arg1[1] - 9) >= 2) {
+            return 1;
+        }
+        offset = 8;
+    } else {
+        if (first == 9 && arg0[0] != 0) {
+            arg0[3] = first;
+        }
+    }
+
+    for (i = 1; i < 5; i++) {
+        expected = arg1[0] + i;
+        shifted = shift;
+        if (expected + shifted == arg1[i] - offset) {
+            count++;
+        } else {
+            if (arg0[0] == 0) {
+                return 1;
+            }
+            next = shifted + 1;
+            if (expected + next == arg1[i] - offset) {
+                shift++;
+                count++;
+                if ((u_char)shift >= 2) {
+                    return 1;
+                }
+            } else {
+                if (i != 4) {
+                    return 1;
+                }
+                if (arg1[4] != 0xFF) {
+                    return 1;
+                }
+                count++;
+            }
+        }
+    }
+    if (count == 4) {
+        arg0[2] = 1;
+    }
+    return 1;
+}

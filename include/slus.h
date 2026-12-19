@@ -4,6 +4,8 @@
 #include "types.h"
 
 extern short D_8005FC80;
+extern int D_8004C810[];
+extern int D_8004C998[];
 extern int D_8004F6E0;
 extern char str_80010258[];
 extern int D_80057048;
@@ -17,12 +19,25 @@ extern volatile short D_80057038;
 extern u_char D_80057040[];
 extern volatile int D_80057044;
 extern int D_8005704C;
+extern u_char D_8005FD38[4];
+extern int D_8005FD3C;
 
 typedef struct SlusUnk4 {
     /* 0x00 */ u_char unk_00[4];
 } SlusUnk4;
 
 extern SlusUnk4 D_8005FE20[];
+
+typedef struct SlusUnkA {
+    /* 0x00 */ u_char unk_00[0xA];
+} SlusUnkA;
+
+typedef struct SlusUnk14 {
+    /* 0x00 */ SlusUnkA unk_00;
+    /* 0x0A */ u_char unk_0A[0xA];
+} SlusUnk14;
+
+extern SlusUnk14 D_80048204[];
 
 typedef void (*SlusCallback)(u_char arg0, void *arg1);
 
@@ -48,9 +63,25 @@ typedef struct SlusUnk20Value {
     /* 0x04 */ u_char pad_04[0x1C];
 } SlusUnk20Value;
 
+typedef struct SlusUnk2C {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ u_short unk_04;
+    /* 0x06 */ u_short unk_06;
+    /* 0x08 */ u_char unk_08[10];
+    /* 0x12 */ u_char unk_12[9];
+    /* 0x1B */ u_char pad_1B;
+    /* 0x1C */ int unk_1C;
+    /* 0x20 */ u_char unk_20[6];
+    /* 0x26 */ u_char unk_26;
+    /* 0x27 */ u_char pad_27[5];
+} SlusUnk2C;
+
+extern SlusUnk2C D_8004B6B4[];
 extern SlusUnk20Value D_800448C4[];
 extern SlusUnk20 D_800448CA[];
 extern u_char D_800448CC[][0x20];
+extern u_char D_80041C6A[];
+extern u_char D_80041C6B[];
 extern u_short D_8005FB7C[];
 
 short func_80019AC4(int arg0, short arg1);
@@ -79,8 +110,10 @@ int func_80016B00(UintPair arg0, UintPair arg1);
 int func_80017628(u_int arg0, u_int arg1, u_int arg2, u_int arg3);
 int func_80025650(int arg0);
 int func_80029188(int arg0, void *arg1);
+int func_80026590(int arg0, u_char *arg1);
 SlusCallback func_800265D0(SlusCallback arg0);
 SlusCallback func_80029254(SlusCallback arg0);
+void func_80018BA0(int arg0);
 void func_80018C38(short arg0, short arg1);
 void func_8001BF88(void);
 void func_8001BFD8(void);
@@ -106,6 +139,8 @@ void func_8002549C(int arg0);
 int func_800254AC(char *arg0, int arg1);
 void func_800254CC(void);
 int func_800254D8(int arg0, void *arg1, int arg2);
+int func_8002BF94(char *arg0, ...);
+int func_8002C43C(int arg0, int arg1);
 void *func_8002D834(void *arg0);
 void func_8002A468(int arg0);
 int func_8003300C(void);

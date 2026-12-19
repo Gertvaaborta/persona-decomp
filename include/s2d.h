@@ -2,6 +2,58 @@
 #define INCLUDE_S2D_H
 
 #include "types.h"
+#include "name.h"
+
+typedef struct SVECTOR {
+    /* 0x00 */ short vx;
+    /* 0x02 */ short vy;
+    /* 0x04 */ short vz;
+    /* 0x06 */ short pad;
+} SVECTOR;
+
+typedef struct VECTOR {
+    /* 0x00 */ long vx;
+    /* 0x04 */ long vy;
+    /* 0x08 */ long vz;
+    /* 0x0C */ long pad;
+} VECTOR;
+
+typedef struct MATRIX {
+    /* 0x00 */ short m[3][3];
+    /* 0x14 */ long t[3];
+} MATRIX;
+
+typedef struct POLY_FT4 {
+    /* 0x00 */ u_long tag;
+    /* 0x04 */ u_char r0;
+    /* 0x05 */ u_char g0;
+    /* 0x06 */ u_char b0;
+    /* 0x07 */ u_char code;
+    /* 0x08 */ u_int xy0;
+    /* 0x0C */ u_char u0;
+    /* 0x0D */ u_char v0;
+    /* 0x0E */ u_short clut;
+    /* 0x10 */ u_int xy1;
+    /* 0x14 */ u_char u1;
+    /* 0x15 */ u_char v1;
+    /* 0x16 */ u_short tpage;
+    /* 0x18 */ u_int xy2;
+    /* 0x1C */ u_char u2;
+    /* 0x1D */ u_char v2;
+    /* 0x1E */ u_short pad1;
+    /* 0x20 */ u_int xy3;
+    /* 0x24 */ u_char u3;
+    /* 0x25 */ u_char v3;
+    /* 0x26 */ u_short pad2;
+} POLY_FT4;
+
+typedef struct TIM_IMAGE {
+    /* 0x00 */ u_long mode;
+    /* 0x04 */ RECT *crect;
+    /* 0x08 */ u_long *caddr;
+    /* 0x0C */ RECT *prect;
+    /* 0x10 */ u_long *paddr;
+} TIM_IMAGE;
 
 typedef struct S2dHalfwords {
     /* 0x00 */ u_short unk_00;
@@ -9,16 +61,17 @@ typedef struct S2dHalfwords {
     /* 0x04 */ u_short unk_04;
 } S2dHalfwords;
 
+extern u_short D_800A0070[2][15];
 extern int D_800A618C;
 extern short D_800ABB0E;
 extern u_char D_800B2CE0;
-extern short D_800BAECA;
+extern u_short D_800BAECA;
 
 typedef struct S2dUnk10 {
     /* 0x00 */ int unk_00;
     /* 0x04 */ int unk_04;
     /* 0x08 */ int unk_08;
-    /* 0x0C */ short unk_0C;
+    /* 0x0C */ u_short unk_0C;
     /* 0x0E */ u_short unk_0E;
 } S2dUnk10;
 
@@ -158,7 +211,7 @@ extern S2dMapEntry D_800B2D9D[];
 extern char D_800A9A9E[];
 extern char D_800B7B04[];
 
-void func_8001D304(short arg0, int arg1, int arg2);
+void func_8001D304(short arg0, u_char arg1, short arg2);
 void func_8001D75C(short arg0, short arg1, short arg2);
 void func_8001D964(short arg0);
 void func_80012C8C(char *dst, char *src);
@@ -182,25 +235,30 @@ extern int D_800B2724;
 extern int D_800B2728;
 extern int D_800B4B30;
 
-typedef struct S2dSeqWord {
-    /* 0x00 */ int value;
-    /* 0x04 */ u_char pad_04[0x10];
-} S2dSeqWord;
+typedef struct S2dSeqEntry {
+    /* 0x00 */ int *command;
+    /* 0x04 */ void *data;
+    /* 0x08 */ int delay;
+    /* 0x0C */ u_short x;
+    /* 0x0E */ u_short y;
+    /* 0x10 */ u_short w;
+    /* 0x12 */ u_short h;
+} S2dSeqEntry;
 
-typedef struct S2dSeqHalf {
-    /* 0x00 */ short value;
-    /* 0x02 */ u_char pad_02[0x12];
-} S2dSeqHalf;
+typedef struct S2dLoadQueueEntry {
+    /* 0x00 */ void *data;
+    /* 0x04 */ RECT rect;
+} S2dLoadQueueEntry;
 
-extern S2dSeqWord D_800BACE4[];
-extern S2dSeqWord D_800BACEC[];
-extern S2dSeqHalf D_800BACF0[];
-extern S2dSeqHalf D_800BACF2[];
-extern S2dSeqHalf D_800BACF4[];
-extern S2dSeqHalf D_800BACF6[];
+extern S2dSeqEntry D_800BACE4[];
+extern int D_800BA7E0;
+extern S2dLoadQueueEntry D_800BA834[];
 
 void func_80066EA4(u_char index);
 void func_80068FD4(int index, int arg1, int arg2, int arg3, u_short arg4, u_short arg5);
+void func_80069038(void);
+void func_800691C8(RECT *rect, void *data);
+void func_80069240(void);
 typedef struct S2dCell {
     /* 0x00 */ u_char unk_00;
     /* 0x01 */ u_char unk_01;
@@ -210,6 +268,23 @@ typedef struct S2dCell {
 } S2dCell;
 
 extern u_char D_800A090C[];
+
+extern u_char D_8009E69C[];
+extern u_char D_8009E6B4[];
+extern u_char D_8009E7D8[];
+extern u_char D_8009E6D4[];
+extern int D_8009EDA0;
+extern short D_8009FB1C;
+extern short D_8009FB1E;
+extern short D_8009FB20;
+extern short D_8009FB22;
+extern short D_800BA186;
+extern u_short D_800BAC48[];
+extern short D_800BAC62;
+extern u_short D_800BAC82[];
+extern short D_800BAC86;
+extern int D_800BAE28;
+extern u_char D_800BAEAC[];
 
 void func_80068A20(u_char *arg0, u_short *arg1, u_short arg2, u_short arg3);
 void func_800692C8(void);
@@ -225,7 +300,13 @@ void func_8007B398(u_short *arg0, short arg1, short arg2, short arg3);
 void func_8007B58C(u_short *arg0, u_char arg1);
 u_char *func_8007D9A0(u_char *dst, u_char *src);
 int func_80080F28(u_char arg0, u_char arg1);
+void func_800677EC(void *arg0, short arg1);
+void func_80067A3C(void);
+void func_800773DC(void);
+u_char func_800774E4(short arg0);
 u_char func_80077568(short arg0);
+void func_80076C78(void);
+void func_80076D50(void);
 void func_80076FA8(u_char arg0);
 void func_8006B80C(short index);
 void func_8007D75C(int arg0, int arg1, int arg2);
@@ -234,11 +315,16 @@ void func_8007B5FC(u_short *arg0, u_char arg1);
 void func_8007B650(u_short *arg0, u_char arg1);
 extern short D_8009E66C;
 extern short D_8009E66E;
+extern u_int D_8009EBF0;
 extern int D_8009F070;
+extern u_int D_8009F218;
 extern u_char D_800BA178;
 extern u_char D_800BA1E8;
 extern S2dUnk10 *D_800BA1F4;
+extern u_char *D_800BA1F8;
 extern u_char D_800BA228;
+extern short D_800BA7B0;
+extern short D_800BA7B4;
 
 void func_8006A3E4(void);
 void func_8006A454(void);
@@ -256,12 +342,16 @@ void func_8006D368(void);
 int func_80068C0C(S2dUnk10 *arg0);
 void func_80067030(void *arg0, u_char arg1, int arg2, short arg3, u_short arg4);
 void func_80076FF4(void);
+void func_800770EC(void);
+short func_80077328(void);
 void func_80077674(void);
 void func_80078154(void);
 void func_8007866C(int arg0, int arg1);
 void func_80079798(int arg0);
 void func_8007BE90(void);
 void func_8007D04C(void);
+void func_8007D140(void);
+short func_800676FC(u_int value, u_char *dst, int width);
 int func_80084764(u_char arg0);
 int func_800847E0(u_char arg0);
 void func_80084A34(short arg0);
@@ -270,7 +360,9 @@ void func_800810CC(void);
 void func_80081138(void);
 void func_800814A4(short arg0);
 void func_800814EC(void);
+void func_80081D68(u_char arg0, u_char arg1, u_char arg2);
 void func_80081E1C(void);
+void func_80081E24(u_char arg0);
 void func_8009C8A0(void);
 u_short func_8009C9CC(void);
 void func_80084A1C(void);
@@ -278,6 +370,15 @@ void func_8008B064(void);
 void func_8008B07C(void);
 void func_8008B148(void);
 void func_8008B290(void);
+extern int D_800B2CCC;
+extern u_char D_800BAEC8[];
+extern int D_800BB064;
+extern int D_800BB068;
+extern int D_800BB06C;
+void func_80094C0C(int arg0);
+void func_8009B888(short arg0, void *arg1, int arg2, short arg3, short arg4, short arg5, short arg6,
+                   short arg7, short arg8, short arg9, short arg10);
+int func_8009C150(void *arg0);
 void func_80094CF8(void);
 u_int func_8009C13C(S2dHalfwords *arg0);
 void func_8009C824(int arg0, int arg1);
@@ -312,6 +413,28 @@ void func_8008B114(void);
 void func_8009C9DC(void);
 void func_8009D6F0(int arg0);
 void func_8009D724(void);
+void func_8009D754(void);
+void func_8009D84C(void *arg0);
+void func_8009DA50(int arg0);
+void func_8009506C(void);
+void func_8002C704(POLY_FT4 *arg0);
+void func_8002C650(POLY_FT4 *arg0, int arg1);
+void func_8002C678(POLY_FT4 *arg0, int arg1);
+int func_8002C43C(int arg0, int arg1);
+int func_8002C374(int arg0, int arg1, int arg2, int arg3);
+void func_8002A428(int *arg0, int *arg1);
+void func_8002A448(int arg0, int arg1);
+void func_8002A9A8(SVECTOR *arg0, MATRIX *arg1);
+void func_8002A258(MATRIX *arg0, VECTOR *arg1);
+void func_8002A288(MATRIX *arg0, VECTOR *arg1);
+void func_8002A3B8(MATRIX *arg0);
+void func_8002A3E8(MATRIX *arg0);
+int func_8002A748(SVECTOR *arg0, SVECTOR *arg1, SVECTOR *arg2, SVECTOR *arg3, u_int *arg4,
+                  u_int *arg5, u_int *arg6, u_int *arg7, long *arg8, long *arg9);
+void func_8003294C(POLY_FT4 *arg0, void *arg1, int arg2);
+void func_80015D8C(int arg0, int arg1, int arg2);
+void func_8002F96C(void *arg0);
+void func_8002F97C(TIM_IMAGE *arg0);
 void func_80082374(void);
 void func_80082460(void);
 void func_80082498(u_char arg0);
@@ -320,6 +443,11 @@ int func_80082CA8(u_char arg0, u_char arg1, u_short arg2, u_short arg3);
 void func_80082D5C(void);
 void func_80082DEC(u_char arg0, u_char arg1);
 void func_800846C4(u_short *src, u_short *dst, u_short count);
+extern u_char D_8009F384[8];
+extern u_char D_800BACA8;
+void func_8007BD48(short arg0, u_short *arg1, u_short arg2);
+void func_8008AD74(void);
+short func_8008AE40(short arg0);
 void func_8008AEC0(void);
 void func_8009093C(void);
 void func_80090A20(void);
@@ -327,7 +455,17 @@ void func_8009B48C(void);
 void func_8009B524(void);
 void func_80081F78(void);
 void func_80081FB8(int arg0);
+void func_80082290(u_char arg0);
 void func_800949A4(int *arg0, int *arg1, int arg2);
+void func_800949E4(void);
+void func_80094A9C(void);
+void func_80094B54(void);
+void func_80098968(short arg0, short arg1, short arg2, short arg3, void *arg4);
+void func_8009899C(short arg0, short arg1, short arg2, short arg3, void *arg4);
+extern int D_800A654C;
+extern u_char D_800A6550[];
+extern short D_800BAEC0;
+extern u_short D_800BB230;
 u_char *func_8009BDF8(u_char *arg0, u_short *arg1);
 void func_80084720(void);
 void func_8009029C(short arg0, short arg1, int arg2);
@@ -364,6 +502,7 @@ int func_80096504(u_short arg0, u_short arg1);
 void func_8009B4C8(void);
 int func_80082614(u_char arg0, u_char arg1);
 int func_80025600(int arg0);
+void func_80084280(void);
 void func_800843D4(int arg0, int arg1);
 void func_800844A4(int arg0, int arg1);
 short func_80084518(u_short arg0);

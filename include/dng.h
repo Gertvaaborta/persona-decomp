@@ -9,14 +9,34 @@ extern short D_8009BABC;
 extern short D_8009BABE;
 extern u_int D_8009C4C0;
 extern u_char D_8009C7D4[];
+extern u_char D_8009BAEC[];
+extern u_char D_8009BB24[];
+extern u_char D_8009BC28[];
+extern u_short D_8009CF6C;
+extern u_short D_8009CF6E;
+extern u_short D_8009CF70;
+extern u_short D_8009CF72;
+extern u_short D_8009D4C0[2][15];
+extern u_short D_800A1102;
+extern u_short D_800A190C[];
+extern u_short D_800A1926;
+extern u_short D_800A1946;
+extern u_short D_800A194A;
+extern u_int D_800A1AD8;
+extern u_char D_800A1B68[];
+extern int D_800A10F4;
+extern u_int D_8009B4B8;
+extern u_int D_8009C040;
+extern u_int D_8009C1F0;
+extern u_int D_8009C668;
 
 void func_80074730(void);
 typedef struct DngUnk10 {
     /* 0x00 */ int unk_00;
     /* 0x04 */ int unk_04;
     /* 0x08 */ int unk_08;
-    /* 0x0C */ short unk_0C;
-    /* 0x0E */ short unk_0E;
+    /* 0x0C */ u_short unk_0C;
+    /* 0x0E */ u_short unk_0E;
 } DngUnk10;
 
 typedef struct DngUnk14 {
@@ -66,6 +86,7 @@ void func_8006E998(void);
 u_long *func_80071168(u_long *arg0);
 void func_80071198(u_long *image, int arg1);
 void func_800712A0(u_long *arg0, short arg1, short arg2, short arg3);
+void func_80071344(int arg0, int arg1, int arg2, int arg3, int arg4, int arg5, int arg6, int arg7);
 void func_800767D8(u_int arg0);
 void func_80076D6C(void);
 void func_800770B4(void);
@@ -80,14 +101,21 @@ extern u_short D_800A1808[];
 extern u_char D_800A196C;
 
 void func_80071518(u_short *arg0, u_short arg1);
+int func_8007764C(u_int arg0, u_char *arg1, u_short arg2);
+void func_8007773C(void *arg0, short arg1);
 void func_80077804(u_short arg0);
+void func_8007798C(void);
 void func_80072AC8(int arg0);
 void func_80072B10(int arg0);
 void func_8007895C(u_char *arg0, u_short *arg1, short arg2, u_short arg3);
+void func_80078A04(u_char *arg0, u_short *arg1, short arg2, int arg3);
 void func_800789BC(u_char *arg0, u_short *arg1, int arg2, int arg3, u_short arg4);
 void func_800700D4(void);
 void func_80073774(void);
 void func_800737C0(void);
+void func_800739E4(void);
+void func_80073D4C(void);
+void func_80068F28(int arg0);
 typedef struct DngUnkC {
     /* 0x00 */ short unk_00;
     /* 0x02 */ short unk_02;
@@ -98,16 +126,13 @@ typedef struct DngUnkC {
     /* 0x0C */ u_int *unk_0C;
 } DngUnkC;
 
-typedef struct DngStride24 {
-    /* 0x00 */ u_char pad_00[0x14];
-    /* 0x14 */ u_char unk_14;
-    /* 0x15 */ u_char unk_15;
-    /* 0x16 */ u_char unk_16;
-    /* 0x17 */ u_char pad_17[0x6E9E5];
+typedef struct DngMemory {
+    /* 0x00000 */ NameEntry unk_00000[160];
+    /* 0x01680 */ u_char pad_01680[0x6D37C];
     /* 0x6E9FC */ DngUnkC unk_6E9FC;
-} DngStride24;
+} DngMemory;
 
-extern DngStride24 *D_800A1EE4;
+extern DngMemory *D_800A1EE4;
 
 void func_8001D304(short arg0, u_char arg1, short arg2);
 void func_8001D964(short arg0);
@@ -133,7 +158,7 @@ typedef struct DngSlot {
     /* 0x18 */ u_char unk_18[0x2C];
 } DngSlot;
 
-void func_8007705C(u_char arg0, int arg1, short arg2, short arg3);
+void func_8007705C(u_char arg0, int arg1, int arg2, short arg3);
 void func_80078A44(u_short *dst, u_short value, u_short width, u_short height, u_short stride);
 void func_80092A2C(void);
 void func_80092AF8(void *arg0, int arg1);
@@ -144,27 +169,26 @@ int func_80025600(int arg0);
 
 void func_800772D4(short arg0, int arg1, int arg2, int arg3, u_char arg4, u_char arg5, u_short arg6,
                    u_short arg7);
-typedef struct DngEffectPtr {
-    /* 0x00 */ void *unk_00;
-    /* 0x04 */ u_char pad_04[16];
-} DngEffectPtr;
+typedef struct DngSeqEntry {
+    /* 0x00 */ int *command;
+    /* 0x04 */ void *data;
+    /* 0x08 */ int delay;
+    /* 0x0C */ u_short x;
+    /* 0x0E */ u_short y;
+    /* 0x10 */ u_short w;
+    /* 0x12 */ u_short h;
+} DngSeqEntry;
 
-typedef struct DngEffectWord {
-    /* 0x00 */ int unk_00;
-    /* 0x04 */ u_char pad_04[16];
-} DngEffectWord;
+typedef struct DngLoadQueueEntry {
+    /* 0x00 */ void *data;
+    /* 0x04 */ RECT rect;
+} DngLoadQueueEntry;
 
-typedef struct DngEffectHalf {
-    /* 0x00 */ u_short unk_00;
-    /* 0x02 */ u_char pad_02[18];
-} DngEffectHalf;
-
-extern DngEffectPtr D_800A1994[16];
-extern DngEffectWord D_800A199C[16];
-extern DngEffectHalf D_800A19A0[16];
-extern DngEffectHalf D_800A19A2[16];
-extern DngEffectHalf D_800A19A4[16];
-extern DngEffectHalf D_800A19A6[16];
+extern short D_800A147C;
+extern short D_800A1480;
+extern int D_800A1498;
+extern DngLoadQueueEntry D_800A14EC[];
+extern DngSeqEntry D_800A1994[16];
 
 void func_8006706C(void);
 void func_80076108(u_short arg0);
@@ -172,12 +196,17 @@ void func_80076428(int arg0);
 void func_80076584(u_char *arg0, u_char arg1);
 int func_800766A8(u_char arg0);
 void func_80076DA4(u_char arg0);
-void func_80078F10(int arg0, void *arg1, u_short arg2, u_short arg3, u_short arg4, u_short arg5);
+void func_80078F10(int index, int arg1, int arg2, int arg3, u_short arg4, u_short arg5);
+void func_80078F74(void);
+void func_80079104(RECT *rect, void *data);
+void func_8007917C(void);
 void func_80079204(void);
 void func_8007920C(void);
 void func_80079214(void);
 void func_80090A6C(void);
+void func_80091708(u_char arg0, u_char arg1, u_char arg2);
 void func_800917BC(void);
+void func_800917C4(u_char arg0);
 void func_800870A4(short *arg0);
 void func_800870CC(short *arg0);
 void func_800930C4(short arg0);
@@ -185,19 +214,29 @@ void func_80093128(short arg0, int arg1);
 void func_80093264(short *arg0, u_char arg1);
 void func_80094080(void);
 void func_800943A0(void);
+void func_8008CB8C(void);
 void func_8008CC94(void);
 int func_8008CEA8(void);
 void func_8009436C(void);
 void func_80094568(DngPair8 *arg0, u_char arg1);
 void func_80094598(DngPair8 *arg0, u_char *arg1, u_short arg2);
 void func_80094680(DngPair8 *arg0, u_char *arg1, u_short arg2);
+u_char func_800902D4(short arg0);
+int func_80090790(short arg0);
+int func_80090844(u_char arg0);
 int func_800908C8(u_char arg0, u_char arg1);
+int func_80090904(u_char arg0);
 void func_80091918(void);
 void func_80091958(u_char arg0);
+void func_80086E5C(void);
+u_char func_80086F64(short arg0);
 u_char func_80086FE8(short arg0);
 void func_800940A4(void);
 void func_80090AD8(void);
 void func_80090E44(short arg0);
+void func_80086700(void);
+void func_800867D8(void);
+void func_8008685C(void);
 void func_80086A28(u_char arg0);
 int func_80091F60(u_char arg0);
 void func_8007B748(short arg0);
@@ -205,6 +244,9 @@ void func_8008B07C(u_short *arg0, u_char arg1);
 void func_8008B7BC(short arg0, u_short *arg1, short arg2);
 void func_8008B0D0(u_short *arg0, u_char arg1);
 void func_8008D1A8(int arg0, int arg1, int arg2);
+u_char *func_8008D42C(u_char *arg0, int arg1, int arg2);
+int func_8008D4E0(u_char arg0, int arg1, int arg2);
+u_char func_8008D588(short arg0);
 int func_80091EA8(u_char arg0, u_char arg1);
 u_char func_80092008(void);
 u_char func_80092060(u_char arg0);
@@ -230,6 +272,8 @@ int func_80094164(u_char arg0);
 void func_800943B8(short arg0);
 void func_8007D168(void);
 void func_80086A74(void);
+void func_80086B6C(void);
+short func_80086DA8(void);
 void func_800880EC(int arg0, int arg1);
 void func_8008A7CC(u_char arg0, u_char arg1);
 void func_80090E8C(void);
@@ -241,6 +285,7 @@ short func_80093E9C(u_short arg0);
 short func_80093EFC(u_short arg0);
 void func_80093F5C(void);
 
+void func_8008AB20(u_short *arg0, u_char arg1, u_char arg2, u_char arg3);
 void func_8008ADE0(short *dst, u_char count);
 void func_8008AE18(u_short *arg0, short arg1, short arg2, short arg3);
 void func_8008AF2C(u_short *arg0, u_char arg1);
@@ -253,7 +298,9 @@ void func_80091E2C(u_char arg0);
 void func_80091EFC(void);
 void func_800921B8(void);
 short func_800922C4(u_char arg0);
+int func_80092638(u_char arg0, u_char arg1, u_short arg2, u_short arg3);
 void func_800926EC(void);
+void func_8009277C(u_char arg0, u_char arg1);
 
 void func_8009A734(void);
 short func_8009A800(short arg0);

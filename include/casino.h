@@ -4,8 +4,6 @@
 #include "types.h"
 #include "name.h"
 
-extern int D_800AC4EC;
-
 void func_800684D4(u_char *arg0);
 extern u_char *D_800B1754;
 extern u_long D_800B5A50;
@@ -89,11 +87,84 @@ typedef struct CasinoTransform {
     /* 0x18 */ VECTOR scale;
 } CasinoTransform;
 
+typedef struct CasinoDrawEnv {
+    /* 0x00 */ RECT clip;
+    /* 0x08 */ short ofs[2];
+    /* 0x0C */ RECT tw;
+    /* 0x14 */ u_short tpage;
+    /* 0x16 */ u_char dtd;
+    /* 0x17 */ u_char dfe;
+    /* 0x18 */ u_char isbg;
+    /* 0x19 */ u_char r0;
+    /* 0x1A */ u_char g0;
+    /* 0x1B */ u_char b0;
+} CasinoDrawEnv;
+
+typedef struct CasinoDispEnv {
+    /* 0x00 */ RECT disp;
+    /* 0x08 */ RECT screen;
+    /* 0x10 */ u_char isinter;
+    /* 0x11 */ u_char isrgb24;
+    /* 0x12 */ u_char pad0;
+    /* 0x13 */ u_char pad1;
+} CasinoDispEnv;
+
+typedef struct CasinoDisplay {
+    /* 0x00 */ CasinoDrawEnv *draw0;
+    /* 0x04 */ CasinoDispEnv *disp0;
+    /* 0x08 */ u_long *unk_08;
+    /* 0x0C */ CasinoDrawEnv *draw1;
+    /* 0x10 */ CasinoDispEnv *disp1;
+    /* 0x14 */ u_long *unk_14;
+} CasinoDisplay;
+
+extern CasinoDisplay D_800AC4EC;
+
+typedef struct CasinoGlyphLine {
+    /* 0x00 */ short unk_00;
+    /* 0x02 */ short unk_02;
+    /* 0x04 */ short unk_04;
+    /* 0x06 */ short unk_06;
+    /* 0x08 */ void *unk_08;
+    /* 0x0C */ void *unk_0C;
+    /* 0x10 */ short *unk_10;
+    /* 0x14 */ u_short *unk_14;
+} CasinoGlyphLine;
+
+void func_800295C8(void);
+void func_8002A448(int arg0, int arg1);
+CasinoDrawEnv *func_8002B7C8(CasinoDrawEnv *arg0, int arg1, int arg2, int arg3, int arg4);
+CasinoDispEnv *func_8002B898(CasinoDispEnv *arg0, int arg1, int arg2, int arg3, int arg4);
+
 typedef struct CasinoUnk28 {
     /* 0x00 */ u_char pad_00[2];
     /* 0x02 */ short unk_02;
     /* 0x04 */ u_char pad_04[0x24];
 } CasinoUnk28;
+
+typedef struct CasinoUnkF0 {
+    /* 0x00 */ u_char unk_00[0x50];
+    /* 0x50 */ double unk_50;
+    /* 0x58 */ double unk_58;
+    /* 0x60 */ u_char unk_60[0x08];
+    /* 0x68 */ double unk_68;
+    /* 0x70 */ double unk_70;
+    /* 0x78 */ double unk_78;
+    /* 0x80 */ u_char unk_80[0x18];
+    /* 0x98 */ double unk_98;
+    /* 0xA0 */ double unk_A0;
+    /* 0xA8 */ u_char unk_A8[0x08];
+    /* 0xB0 */ double unk_B0;
+    /* 0xB8 */ double unk_B8;
+    /* 0xC0 */ double unk_C0;
+    /* 0xC8 */ u_char unk_C8[0x18];
+    /* 0xE0 */ u_char unk_E0;
+    /* 0xE1 */ u_char unk_E1;
+    /* 0xE2 */ u_char unk_E2;
+    /* 0xE3 */ u_char unk_E3;
+    /* 0xE4 */ u_char unk_E4;
+    /* 0xE5 */ u_char unk_E5[0x0B];
+} CasinoUnkF0;
 
 void func_8002A258(MATRIX *arg0, VECTOR *arg1);
 void func_8002A288(MATRIX *arg0, VECTOR *arg1);
@@ -108,10 +179,17 @@ extern u_char D_800AA934;
 extern u_char D_800B5C78;
 extern u_short D_800B1248;
 extern u_char D_800B1CA0;
+extern u_char D_800B5510;
 
 void func_8006DFA4(void);
+void func_8006E00C(void);
+void func_8006E0EC(void);
+void func_8006E1CC(void);
+void func_8006E378(void);
+void func_8006E4A4(void);
 short func_8006E6D8(int arg0, short arg1, short arg2, short arg3);
 
+void func_800681E8(u_char *arg0, u_char arg1, short arg2);
 void func_800685B4(void);
 void func_800685BC(void);
 void func_800685C4(void);
@@ -123,7 +201,14 @@ void func_8007F074(u_char *arg0);
 void func_800686A0(void);
 void func_800686BC(void);
 void func_800686C4(void);
-void func_800686FC(int *arg0);
+void func_800686FC(CasinoDisplay *arg0);
+void func_80068800(void);
+void func_800689B8(void);
+void func_80068AB4(void);
+void func_80068BAC(void);
+void func_80068CC8(void);
+void func_80068DE0(void);
+void func_80068EF8(void);
 void func_800697D0(void);
 void func_80069850(void);
 void func_80069B04(void);
@@ -131,6 +216,17 @@ void func_8007184C(int arg0, u_char *arg1, int arg2);
 void func_80073340(void);
 int func_80073BDC(u_char *arg0);
 void func_80073D38(u_char *arg0);
+int func_80073D68(u_char *arg0, u_char *arg1);
+int func_80073F80(u_char *arg0, u_char arg1);
+void func_80074020(int arg0, u_char *arg1);
+void func_800740BC(int arg0, u_char *arg1, int arg2, int arg3);
+void func_80074130(u_char arg0);
+int func_80074274(u_char arg0);
+void func_80074354(void);
+void func_800743EC(void);
+void func_80075D38(void);
+void func_80077784(void);
+void func_80078CAC(void);
 void func_800752FC(void);
 void func_80078C4C(void);
 void func_80079834(void);
@@ -147,6 +243,8 @@ void func_8008ED44(void);
 void func_80095158(void);
 void func_80095160(CasinoUnk28 *arg0);
 int func_80092BD0(u_char arg0, int *arg1);
+short func_800930EC(CasinoUnkF0 *arg0);
+short func_8009341C(CasinoUnkF0 *arg0);
 void func_8006ACE4(short arg0, short arg1, u_short *arg2);
 typedef struct CasinoRectQueue {
     /* 0x00 */ RECT *volatile rects;
@@ -161,15 +259,34 @@ void func_8006BA64(u_long *arg0, RECT *arg1);
 void func_8006BAEC(void);
 void func_8006BBA0(CasinoGroup *arg0, short arg1, short arg2, u_char arg3);
 void func_8006C16C(CasinoTransform *arg0);
+extern CasinoCardSet D_800A7604[3];
+
 void func_80092488(void);
+void func_800924D8(u_char arg0);
+void func_80092544(u_char arg0);
+void func_80092B30(u_char arg0);
 void func_8006E668(short *arg0, int arg1, short arg2);
 void func_80072F4C(void);
 void func_8008E5CC(u_short arg0, u_short arg1);
 void func_8008E624(u_short arg0);
+void func_8008EB24(void);
 void func_800914B0(void);
+void func_80091508(void);
+void func_80091788(u_int *arg0);
+void func_80091C48(void);
+void func_800923C0(void);
 
 extern short D_800A9C64;
 extern short D_800A9C6C;
+extern short D_800A9C6E;
+extern short D_800A9C70;
+extern short D_800A9C72;
+extern short D_800A9C74;
+extern short D_800A9C76;
+extern short D_800A9C78;
+extern short D_800A9C7A;
+extern short D_800A9C7C;
+extern short D_800A9C7E;
 extern u_char D_800A9CF0;
 extern u_char D_800A9E68;
 extern u_char D_800AA278;
@@ -183,8 +300,13 @@ extern u_char D_800AA264;
 extern u_char D_800B1288;
 
 u_char func_800900A8(void);
+void func_8006A604(CasinoGlyphLine *arg0);
 void func_8007EAE8(void);
+void func_8008DC44(CasinoGlyphLine *arg0, u_char *arg1);
 void func_8008DD4C(u_short *arg0, int arg1);
+void func_8008DD8C(u_short *arg0, u_short arg1);
+void func_8008DE80(u_short *arg0, u_short arg1);
+void func_8008EC80(void);
 void func_8008ED04(void);
 
 extern u_char D_800A9D78;
@@ -229,6 +351,19 @@ extern u_char D_800A9C5C;
 extern u_char D_800A9CF4;
 extern u_char D_800A9D50[];
 extern int D_800AAC78;
+extern u_char *D_800A6C8C;
+extern u_char *D_800A6E18;
+extern u_char *D_800A6E74;
+extern u_char *D_800A6ED0;
+extern u_char D_800A9B98;
+extern u_char D_800AA254[];
+extern u_char D_800B0D20[];
+extern int D_800B1284;
+extern u_char D_800B212F;
+extern u_int D_800AAC8C[11];
+extern u_char D_800AC36C;
+extern u_char D_800AC480;
+extern u_char D_800AC481;
 extern u_int D_800B175C;
 extern u_char D_800B1D04[];
 extern u_char D_800B2208;
@@ -277,5 +412,88 @@ void func_80083BE4(u_char arg0, short arg1);
 void func_8006B130(short arg0, short arg1, short arg2, short arg3, u_short arg4, u_short arg5,
                    int arg6);
 void func_8006BE80(CasinoCardSet *arg0);
+
+typedef struct CasinoUnk18 {
+    /* 0x00 */ u_char unk_00[0x08];
+    /* 0x08 */ short unk_08;
+    /* 0x0A */ short unk_0A;
+    /* 0x0C */ u_char unk_0C[0x04];
+    /* 0x10 */ u_char unk_10;
+    /* 0x11 */ u_char unk_11;
+    /* 0x12 */ u_short unk_12;
+    /* 0x14 */ u_short unk_14;
+    /* 0x16 */ u_char unk_16[0x02];
+} CasinoUnk18;
+
+extern CasinoUnk18 D_8009AEE4;
+extern CasinoUnk18 D_8009AFBC[2];
+extern CasinoUnk18 D_8009AFEC;
+extern CasinoUnk18 D_8009B01C;
+extern short D_8009AEEC;
+extern short D_8009AEEE;
+extern u_char D_8009AEF4;
+extern u_char *D_80096C18;
+extern u_char *D_80096C70;
+extern u_char D_80097074[];
+extern u_char D_8009710C[];
+extern u_char D_800971D8[];
+extern u_char D_800972A4[];
+void func_80069FD8(u_char *arg0, u_char arg1);
+void func_8006B51C(int arg0, short arg1, u_short arg2);
+void func_8006D230(short arg0, short arg1, u_char arg2, u_char arg3, u_char arg4, u_short arg5);
+int func_8006D9D8(CasinoUnk18 *arg0);
+void func_8006E9FC(void);
+void func_8006EB58(void);
+void func_8006EC00(void);
+void func_8006EDCC(void);
+void func_8006EF64(void);
+void func_8006F068(void);
+void func_8006F1C8(void);
+void func_8006F33C(void);
+void func_8006F530(void);
+void func_8006F6CC(void);
+void func_8006F800(void);
+void func_8006FCA0(void);
+void func_8006FFA0(void);
+void func_800705E0(void);
+void func_800706C4(void);
+void func_80070934(void);
+void func_800712B8(void);
+void func_8007135C(void);
+void func_80071F00(void);
+void func_80072018(void);
+void func_80072C28(void);
+extern u_char D_80096AA8[];
+extern u_char *D_800A2C0C;
+extern CasinoGroup D_800A2CE0[];
+extern u_char D_800A9BE0[];
+extern u_char D_800A9BED[];
+extern u_char D_800A9C07;
+extern u_int D_800AA82C;
+extern u_short D_800B0EFA;
+extern u_char D_800B0FB7[];
+extern u_char D_800B0FD0;
+extern u_char D_800B0FD1;
+extern u_char D_800B0FD2;
+extern u_char D_800B0FD3;
+extern u_char D_800B0FD4;
+extern u_char D_800B0FD5;
+extern u_char D_800B0FD8;
+extern u_int D_800B2088;
+
+void func_8006CBD0(CasinoGroup *arg0, short arg1, short arg2, short arg3, short arg4, int arg5,
+                   int arg6, int arg7, int arg8, int arg9, int arg10);
+void func_80070204(u_int arg0);
+void func_80070464(u_int *arg0);
+void func_8008513C(void);
+void func_8008521C(void);
+void func_800853C8(void);
+void func_800855AC(void);
+void func_800856E8(void);
+void func_80085C6C(void);
+void func_80086438(signed char arg0, u_char arg1);
+void func_800887A0(u_char *arg0, u_char *arg1, u_char *arg2);
+void func_80088B88(u_char *arg0, u_char arg1);
+void func_800891F4(u_char *arg0);
 
 #endif /* INCLUDE_CASINO_H */

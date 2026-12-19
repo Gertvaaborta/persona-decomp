@@ -2,6 +2,50 @@
 #include "ram.h"
 #include "s2d.h"
 
+void func_80084280(void) {
+    u_short *table;
+    u_short first;
+    u_short second;
+    u_short count;
+    u_short bits;
+    u_short i;
+    u_short j;
+
+    table = D_8010AE4C;
+    for (i = 0; i < 383; i++) {
+        for (j = i + 1; j < 383; j++) {
+            first = table[i];
+            second = table[j];
+            if ((first & 0x1FF) == (second & 0x1FF)) {
+                count = (first >> 9) + (second >> 9);
+                if (count >= 100) {
+                    count = 99;
+                }
+                table[i] = (count << 9) + (first & 0x1FF);
+                table[j] = 0;
+            }
+        }
+    }
+    for (i = 0; i < 383; i++) {
+        bits = table[i];
+        if ((bits >> 9) == 0 || (bits & 0x1FF) == 0) {
+            table[i] = 0;
+        }
+    }
+    for (i = 0; i < 383; i++) {
+        if (table[i] == 0) {
+            for (j = i + 1; j < 383; j++) {
+                bits = table[j];
+                if (bits != 0) {
+                    table[i] = bits;
+                    table[j] = 0;
+                    break;
+                }
+            }
+        }
+    }
+}
+
 void func_800843D4(int arg0, int arg1) {
     u_short *table;
     short index;

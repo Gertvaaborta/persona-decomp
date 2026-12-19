@@ -28,6 +28,7 @@ typedef struct AdvCellMap {
 extern AdvCellMap *D_800BD2E8;
 
 void func_8006780C(u_char arg0, u_char arg1);
+void func_80067834(u_char arg0, u_char arg1);
 typedef struct AdvSlot {
     /* 0x00 */ int unk_00;
     /* 0x04 */ int unk_04;
@@ -50,6 +51,10 @@ extern short D_800B9A98;
 extern short D_800B9A9A;
 extern short D_800B9A9C;
 extern short D_800B9A9E;
+extern u_char D_800B27CC[];
+extern u_char D_800B3354[];
+extern u_char D_800B37D4[];
+extern u_char D_800B397C[];
 extern u_short D_800B7988;
 extern u_short D_800BD0F8;
 extern u_short D_800BD0FC;
@@ -70,6 +75,17 @@ typedef struct AdvUnk10 {
     /* 0x0E */ short unk_0E;
 } AdvUnk10;
 
+typedef struct AdvUnk3E0 {
+    /* 0x000 */ u_char pad_000[0x1D0];
+    /* 0x1D0 */ int unk_1D0;
+    /* 0x1D4 */ u_char pad_1D4[0x1C];
+    /* 0x1F0 */ int unk_1F0;
+    /* 0x1F4 */ u_char pad_1F4[0x1DC];
+    /* 0x3D0 */ AdvUnk10 unk_3D0;
+} AdvUnk3E0;
+
+extern AdvUnk3E0 *D_800BD100;
+
 typedef struct AdvUnk44 {
     /* 0x00 */ u_char unk_00[6];
     /* 0x06 */ u_char unk_06[0x26];
@@ -89,6 +105,7 @@ extern void *D_800B99EC;
 extern void *D_800B99F0;
 extern short D_800B9AA0;
 extern short D_800B9AA2;
+extern void *D_800B9FFC[];
 
 void func_800679B4(u_short arg0, u_short arg1, short arg2);
 void func_80067A68(u_short arg0, u_short arg1, short arg2);
@@ -101,6 +118,7 @@ extern u_short *D_800B97CC[];
 
 void func_80068018(void);
 extern AdvUnk10 D_800BD018;
+extern u_short D_800BA010[2][15];
 extern u_short D_800EB680;
 extern u_short D_800EB684;
 
@@ -161,6 +179,7 @@ extern AdvShort20 D_800BD8C8[];
 extern AdvShort20 D_800BD8CA[];
 
 void func_800673B4(u_char arg0);
+void func_80067540(void *arg0, u_char arg1, u_short arg2, short arg3, u_short arg4);
 void func_80069844(int arg0, int arg1, short arg2, short arg3, u_short arg4, u_short arg5);
 
 typedef struct AdvUnk8 {
@@ -170,6 +189,18 @@ typedef struct AdvUnk8 {
     /* 0x04 */ u_short unk_04;
     /* 0x06 */ u_short unk_06;
 } AdvUnk8;
+
+typedef struct AdvCopyRange {
+    /* 0x00 */ u_char count;
+    /* 0x01 */ u_char start;
+} AdvCopyRange;
+
+extern u_int D_800BAEE4[];
+extern u_int D_800BB1AC[];
+extern u_short D_800BB420[];
+extern u_short D_800BB584[];
+extern AdvCopyRange D_800BB740[];
+extern AdvCopyRange D_800BB764[];
 
 typedef struct AdvUnk34 {
     /* 0x00 */ u_char pad_00[0x2E];
@@ -185,9 +216,11 @@ extern short D_800BCFAC;
 extern short D_800BD144;
 extern u_char D_800BD2EC;
 extern u_char D_80041C44[];
+extern short D_800BD3C8;
+extern short D_800BD3CC;
 
 void func_80069228(u_char *arg0, u_short *arg1, int arg2, int arg3);
-int func_8008FF24(u_short arg0);
+short func_8008FF24(u_short arg0);
 int func_8008FF84(u_short arg0);
 
 void func_80069B38(void);
@@ -195,12 +228,14 @@ void func_80069B40(void);
 void func_80069B48(void);
 int func_80083708(short arg0);
 void func_800837C4(void);
+void func_80083CFC(void);
 void func_80078540(short arg0);
 void func_800785B8(short *arg0);
 void func_800785E0(short *arg0);
 void func_8007E7B8(void);
 u_char func_8007E9A4(void);
 u_char func_800845F4(u_char arg0, u_char arg1);
+void func_8007C034(u_short *arg0, u_char arg1, u_char arg2, u_char arg3);
 void func_8007C2F4(u_short *arg0, u_char arg1);
 void func_8007C32C(u_short *arg0, short arg1, short arg2, short arg3);
 void func_8007C440(u_short *arg0, u_char arg1);
@@ -215,6 +250,9 @@ void func_8007FEE8(void);
 void func_800808B4(void);
 u_char func_800784FC(short arg0);
 void func_8007E790(void);
+void func_80077C0C(void);
+void func_80077CE4(void);
+void func_80077D68(void);
 void func_80077F3C(u_char arg0);
 void func_8007C590(u_short *arg0, u_char arg1);
 void func_8007C5E4(u_short *arg0, u_char arg1);
@@ -232,8 +270,11 @@ void func_80089DA0(void);
 void func_8008A354(void);
 void func_8008C510(void);
 void func_8008C988(void);
+void func_8008D61C(u_char arg0, u_char arg1, u_char arg2);
 void func_8008D6D0(void);
+void func_8008D6D8(u_char arg0);
 void func_8008F2EC(u_char *arg0, u_char arg1);
+void func_8009046C(short arg0);
 void func_80090454(void);
 void func_800AC620(int arg0);
 void func_800AC63C(int arg0);
@@ -253,6 +294,7 @@ int func_800A3CA8(short arg0);
 void func_800A9820(void);
 u_char func_800AC2B0(u_int arg0);
 void func_800B0DE8(int arg0);
+void func_800B0E20(int arg0);
 void func_8008D82C(void);
 void func_8008D86C(u_char arg0);
 u_char func_800AC2EC(u_int arg0);
@@ -260,6 +302,10 @@ void func_800AF19C(int arg0);
 short func_800B2018(void);
 short func_800A19A0(void);
 void func_800ABC38(u_char arg0, u_char arg1, u_char arg2);
+void func_800ABC78(short arg0);
+void func_800ABCF8(short arg0);
+void func_800ABD78(short arg0);
+void func_800ABDF8(short arg0);
 void func_800AC328(u_char arg0);
 void func_800AC368(u_char arg0);
 void func_80090158(void);
@@ -269,11 +315,13 @@ void func_80090294(u_char *arg0, u_char arg1, u_char arg2);
 void func_80090320(u_char *arg0, short arg1, short arg2, u_char arg3);
 u_char func_800AF288(u_char arg0);
 u_char func_800B0EA8(void);
+short func_800B0EEC(u_char arg0);
 void func_8008C9F4(void);
 void func_8008CD58(short arg0);
 void func_800A70DC(void);
 short func_800AC5D0(short arg0);
 void func_800AC588(short arg0);
+void func_800B0D28(void);
 int func_800B0DA0(u_char arg0);
 int func_800B0FC8(void);
 void func_800A6430(void);
@@ -285,24 +333,42 @@ void func_800A78D0(void);
 void func_800AC7F0(void);
 short func_800ACA1C(short arg0, short arg1);
 int func_800B1014(u_char arg0);
+void func_8008DE18(u_char arg0);
 int func_8008DE94(u_char arg0, u_char arg1);
 int func_8008DFF4(void);
 u_char func_8008E04C(u_char arg0);
+void func_8008E1A4(void);
+short func_8008E2B4(u_char arg0);
+void func_8008E550(u_char arg0, u_char arg1, u_short arg2);
+void func_8008E5F4(u_char arg0, u_char arg1);
+void func_8008FDE0(int arg0, int arg1);
+void func_8008FEB0(int arg0, int arg1);
+int func_8008E6B4(u_char arg0, u_char arg1, u_short arg2, u_short arg3);
+void func_8008E768(void);
+void func_8008E7F8(u_char arg0, u_char arg1);
 void func_8008EA4C(void);
 void func_8008EAB4(void);
 void func_8008EB24(void *arg0);
 void func_8008EB80(void *arg0, int arg1);
 
+extern u_char D_800BD130;
 extern u_short D_800BD134;
 void func_8008EEB0(void *arg0);
 void func_8008EF0C(void *arg0, int arg1);
 int func_800A3420(short arg0, short arg1);
 u_char func_800B19D4(u_char arg0, u_char arg1);
 u_char func_800B1A74(u_char arg0);
+void func_800B1AD0(u_char arg0, u_char arg1);
+u_char func_800B1C9C(u_char arg0, u_char arg1, u_char arg2);
+void func_800B1D20(u_char arg0, u_char arg1, int arg2, u_char arg3);
+void func_800B1E88(int arg0, int arg1);
+void func_800B1F68(int arg0, int arg1);
 void func_8008CDA0(void);
 void func_800678E4(short arg0, short arg1, short arg2, u_char arg3, u_char arg4, u_char arg5,
                    u_short arg6, u_short arg7);
 void func_80077F88(void);
+short func_800782BC(void);
+void func_8007CF5C(void);
 void func_80079FE0(int arg0, int arg1);
 void func_8007BDEC(u_char arg0, u_char arg1);
 int func_8008DF94(u_char arg0, u_char arg1);
@@ -315,6 +381,7 @@ void func_8008F1B0(short arg0, u_char arg1);
 void func_8009064C(AdvUnk8 *arg0, u_char *arg1, u_short arg2);
 void func_80090734(AdvUnk8 *arg0, u_char *arg1, int arg2);
 void func_800911CC(int arg0, u_short *arg1, int arg2, int arg3);
+void func_800AC158(void);
 int func_800AC1E8(int arg0);
 int func_800AC24C(int arg0);
 

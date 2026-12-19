@@ -7,6 +7,7 @@
  * Fixed high-RAM work region (0x801F0000-0x801FFFFF) shared between SLUS_003.39
  * and overlays outside all linked module sections.
  */
+#define D_801F0000_BASE 0x801F0000
 
 struct AdvUnk44;
 struct AdvUnk60;
@@ -27,9 +28,14 @@ typedef struct AdvUnk60 {
     /* 0x3E */ u_char unk_3E;
     /* 0x3F */ u_char pad_3F[0x0A];
     /* 0x49 */ u_char unk_49;
-    /* 0x4A */ u_char pad_4A[0x0E];
+    /* 0x4A */ u_char pad_4A[2];
+    /* 0x4C */ u_char unk_4C[5];
+    /* 0x51 */ u_char unk_51[5];
+    /* 0x56 */ u_char pad_56[2];
     /* 0x58 */ u_char unk_58[3];
-    /* 0x5B */ u_char pad_5B[5];
+    /* 0x5B */ u_char pad_5B[3];
+    /* 0x5E */ u_char unk_5E;
+    /* 0x5F */ u_char pad_5F;
 } AdvUnk60;
 
 typedef struct RamUnk44 {
@@ -44,7 +50,9 @@ typedef struct RamUnk44 {
     /* 0x1C */ u_char pad_1C[4];
     /* 0x20 */ u_short unk_20;
     /* 0x22 */ u_short unk_22;
-    /* 0x24 */ u_char pad_24[8];
+    /* 0x24 */ u_char pad_24[4];
+    /* 0x28 */ u_short unk_28;
+    /* 0x2A */ u_char pad_2A[2];
     /* 0x2C */ u_short unk_2C;
     /* 0x2E */ u_char unk_2E;
     /* 0x2F */ u_char unk_2F;
@@ -58,9 +66,26 @@ typedef struct RamUnk44 {
 } RamUnk44;
 
 typedef struct RamUnk1DAC {
-    /* 0x00 */ u_char pad_00[0x2D];
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ int unk_04;
+    /* 0x08 */ int unk_08;
+    /* 0x0C */ int unk_0C;
+    /* 0x10 */ u_short unk_10;
+    /* 0x12 */ u_short unk_12;
+    /* 0x14 */ u_short unk_14;
+    /* 0x16 */ u_short unk_16;
+    /* 0x18 */ u_char unk_18;
+    /* 0x19 */ u_char unk_19[10];
+    /* 0x23 */ u_char unk_23[9];
+    /* 0x2C */ u_char unk_2C;
     /* 0x2D */ u_char unk_2D[7];
-    /* 0x34 */ u_char pad_34[0x0C];
+    /* 0x34 */ u_char unk_34[6];
+    /* 0x3A */ u_char unk_3A;
+    /* 0x3B */ u_char unk_3B;
+    /* 0x3C */ u_char unk_3C;
+    /* 0x3D */ u_char unk_3D;
+    /* 0x3E */ u_char pad_3E;
+    /* 0x3F */ u_char unk_3F;
 } RamUnk1DAC;
 
 struct S2dSlot24;
@@ -138,6 +163,7 @@ typedef struct UnkRec44 {
 /* Fixed non-linked staging buffer. SLUS_003.39 at 0x80016318 passes it as lui 0x8014
  * (compile-time constant, not a linker reloc). */
 #define D_80140000 ((void *)0x80140000)
+#define D_80140000_BASE 0x80140000
 
 /* Fixed non-linked high-RAM address outside DNG.BIN sections; func_8008CEA8 indexes
  * bytes at 0x801F256C via lui+lbu (compile-time constant, not a linker reloc). */
@@ -165,6 +191,13 @@ typedef struct UnkRec44 {
 /* Fixed non-linked high-RAM byte. S2D.BIN func_8009CF74 reads it with lui+lbu
  * (compile-time constant, not a linker reloc). */
 #define D_801F2AC6 (*(u_char *)0x801F2AC6)
+
+/* Fixed non-linked high-RAM bytes. S2D.BIN accesses them with lui+lbu/sb
+ * (compile-time constants, not linker relocs). */
+#define D_801F2AC9 (*(u_char *)0x801F2AC9)
+#define D_801F2ACA (*(u_char *)0x801F2ACA)
+#define D_801F2AEB (*(u_char *)0x801F2AEB)
+/* Fixed non-linked high-RAM bytes addressed by DNG.BIN with lui+lbu/sb. */
 
 /* Fixed non-linked bitset. BTLP 0x80068BB0 materializes 0x801F2A68 with lui+ori
  * (compile-time constant, not a linker reloc). */
@@ -228,6 +261,9 @@ typedef struct UnkRec44 {
 /* Fixed file-load buffer outside the S2D image, which ends at 0x800BB244.
  * func_8009B48C and func_8009B524 pass it as lui 0x800D with no %lo addiu. */
 #define D_800D0000 ((void *)0x800D0000)
+
+/* Fixed per-index 64 KiB image banks outside S2D.BIN's linked image. */
+#define D_80190000 ((u_char *)0x80190000)
 
 /* Fixed non-linked high-RAM byte table. DNG.BIN func_800908C8 indexes it with
  * lui 0x801F + lbu 0x256C (compile-time constant, not a linker reloc). */
@@ -486,6 +522,9 @@ struct AdvUnk60;
 #define D_8010E180 ((u_short *)0x8010E180)
 #define D_8010F580 ((u_short *)0x8010F580)
 #define D_80110980 ((u_short *)0x80110980)
+#define D_8010F58C ((u_short *)0x8010F58C)
+#define D_8010F67C ((u_short *)0x8010F67C)
+#define D_801F2AF0 ((u_char *)0x801F2AF0)
 
 /* Fixed non-linked 0x801F2584 byte table. ADV.BIN loads it with lui+ori, not a reloc. */
 
@@ -542,6 +581,8 @@ typedef struct DngPartySlot {
  * func_8008DEE8 loads it with lui+ori and no relocation. The OR keeps the low
  * half unsigned so CC1PSX emits ori rather than a sign-adjusted addiu. */
 #define D_800EB380 ((u_char *)(0x800E0000 | 0xB380))
+#define D_800EB590 ((u_short *)(0x800E0000 | 0xB590))
+#define D_800EB5D0 ((u_int *)(0x800E0000 | 0xB5D0))
 
 /* Fixed non-linked high-RAM values used by S2D.BIN. The OR form keeps
  * 0x801D8000 an unadjusted lui+ori constant. */
@@ -569,6 +610,19 @@ typedef struct DngPartySlot {
 /* Fixed non-linked work RAM used by ADV.BIN; all are compile-time constants. */
 #define D_801F2A88 (*(u_short *)0x801F2A88)
 #define D_801F2A8C (*(u_short *)0x801F2A8C)
+#define D_801F2A90 (*(u_short *)0x801F2A90)
+#define D_801F2A94 (*(u_short *)0x801F2A94)
+#define D_801F2A98 (*(u_short *)0x801F2A98)
+#define D_801F2A9C (*(u_short *)0x801F2A9C)
+#define D_801F2AA0 (*(u_short *)0x801F2AA0)
+#define D_801F2AA4 (*(u_short *)0x801F2AA4)
+#define D_801F2AA8 (*(u_short *)0x801F2AA8)
+#define D_801F2AAC (*(u_short *)0x801F2AAC)
+#define D_801F2AB0 (*(u_short *)0x801F2AB0)
+#define D_801F2AB4 (*(u_short *)0x801F2AB4)
+#define D_801F2AB8 (*(u_short *)0x801F2AB8)
+#define D_801F2ABC (*(u_short *)0x801F2ABC)
+#define D_801F2AC0 (*(u_short *)0x801F2AC0)
 #define D_80118000 0x80118000
 #define D_80118020 ((int *)0x80118020)
 #define D_80130000 ((u_char *)0x80130000)
@@ -606,5 +660,68 @@ typedef struct DngPartySlot {
 #define D_801F29EC (*(u_char *)0x801F29EC)
 #define D_801F29F5 (*(u_char *)0x801F29F5)
 #define D_801F2AC8 (*(u_char *)0x801F2AC8)
+#define D_801F2AC9 (*(u_char *)0x801F2AC9)
+#define D_801F2ACA (*(u_char *)0x801F2ACA)
+#define D_801F2AEB (*(u_char *)0x801F2AEB)
+
+/* Fixed non-linked image data in the low-memory mirror. CASINO.BIN materializes
+ * these as lui/ori constants, not linker relocs. */
+#define D_001266B0 ((u_long *)0x001266B0)
+#define D_001268F0 ((u_long *)0x001268F0)
+#define D_00126B30 ((u_long *)0x00126B30)
+#define D_00126D70 ((u_long *)0x00126D70)
+#define D_00126FB0 ((u_long *)0x00126FB0)
+#define D_001271F0 ((u_long *)0x001271F0)
+#define D_00127690 ((u_long *)0x00127690)
+#define D_00127DF0 ((u_long *)0x00127DF0)
+#define D_001390D4 ((u_long *)0x001390D4)
+#define D_00139194 ((u_long *)0x00139194)
+#define D_00139274 ((u_long *)0x00139274)
+#define D_00139334 ((u_long *)0x00139334)
+#define D_001393F4 ((u_long *)0x001393F4)
+#define D_001394B4 ((u_long *)0x001394B4)
+#define D_00139574 ((u_long *)0x00139574)
+#define D_0013A528 ((u_long *)0x0013A528)
+#define D_0013E1D4 ((u_long *)0x0013E1D4)
+#define D_0013F150 ((u_long *)0x0013F150)
+#define D_00140DD0 ((u_long *)0x00140DD0)
+#define D_001425B4 ((u_long *)0x001425B4)
+#define D_00143B10 ((u_long *)0x00143B10)
+#define D_00143E70 ((u_long *)0x00143E70)
+#define D_00143FD0 ((u_long *)0x00143FD0)
+#define D_00144130 ((u_long *)0x00144130)
+#define D_00144174 ((u_long *)0x00144174)
+#define D_00144290 ((u_long *)0x00144290)
+#define D_001443F0 ((u_long *)0x001443F0)
+#define D_00144550 ((u_long *)0x00144550)
+#define D_001446B0 ((u_long *)0x001446B0)
+#define D_00144810 ((u_long *)0x00144810)
+#define D_00144D50 ((u_long *)0x00144D50)
+#define D_00145BD0 ((u_long *)0x00145BD0)
+#define D_00145F30 ((u_long *)0x00145F30)
+#define D_00145FF0 ((u_long *)0x00145FF0)
+#define D_001460B0 ((u_long *)0x001460B0)
+#define D_00146170 ((u_long *)0x00146170)
+#define D_00146230 ((u_long *)0x00146230)
+#define D_001462F0 ((u_long *)0x001462F0)
+#define D_001463B0 ((u_long *)0x001463B0)
+#define D_00146470 ((u_long *)0x00146470)
+#define D_00146530 ((u_long *)0x00146530)
+#define D_00147888 ((u_long *)0x00147888)
+#define D_00148974 ((u_long *)0x00148974)
+#define D_0014A414 ((u_long *)0x0014A414)
+#define D_0014BC68 ((u_long *)0x0014BC68)
+#define D_0014DF08 ((u_long *)0x0014DF08)
+#define D_00159634 ((u_long *)0x00159634)
+#define D_0015D128 ((u_long *)0x0015D128)
+#define D_00160228 ((u_long *)0x00160228)
+#define D_00160E74 ((u_long *)0x00160E74)
+#define D_00167A68 ((u_long *)0x00167A68)
+#define D_0016A048 ((u_long *)0x0016A048)
+#define D_0016A108 ((u_long *)0x0016A108)
+#define D_0016A1E8 ((u_long *)0x0016A1E8)
+#define D_0016A2A8 ((u_long *)0x0016A2A8)
+#define D_0016A368 ((u_long *)0x0016A368)
+#define D_0016A428 ((u_long *)0x0016A428)
 
 #endif /* INCLUDE_RAM_H */
