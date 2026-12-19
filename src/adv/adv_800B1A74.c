@@ -145,3 +145,50 @@ void func_800B1D20(u_char arg0, u_char arg1, int arg2, u_char arg3) {
         }
     }
 }
+
+void func_800B1E88(int arg0, int arg1) {
+    u_short *table;
+    short index;
+    u_short bits;
+    short count;
+    int packed;
+    int id;
+
+    /* Fixed non-linked 0x801F267C halfword table (see include/ram.h). */
+    table = D_801F267C;
+    func_80090158();
+    index = func_8008FF24(arg0 & 0xFFFF);
+    if (index == -1) {
+        do {
+            index++;
+            bits = table[index];
+        } while ((bits >> 9) != 0 && (bits & 0x1FF) != 0);
+        table[index] = 0;
+    }
+    id = arg0 & 0x1FF;
+    count = arg1 + (table[index] >> 9);
+    if (count >= 100) {
+        count = 99;
+    }
+    packed = count << 9;
+    table[index] = id + packed;
+    func_80090158();
+}
+
+void func_800B1F68(int arg0, int arg1) {
+    u_short *table;
+    short index;
+    int count;
+    int packed;
+    u_short id;
+
+    /* Fixed non-linked 0x801F267C halfword table (see include/ram.h). */
+    id = arg0;
+    table = D_801F267C;
+    func_80090158();
+    index = func_8008FF24(id);
+    count = (table[index] >> 9) - arg1;
+    packed = (short)count << 9;
+    table[index] = (arg0 & 0x1FF) + packed;
+    func_80090158();
+}

@@ -2,7 +2,7 @@
 #include "ram.h"
 #include "adv.h"
 
-int func_8008FF24(u_short arg0) {
+short func_8008FF24(u_short arg0) {
     u_short *table;
     short i;
 

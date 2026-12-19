@@ -199,7 +199,7 @@ extern u_char D_800BD2EC;
 extern u_char D_80041C44[];
 
 void func_80069228(u_char *arg0, u_short *arg1, int arg2, int arg3);
-int func_8008FF24(u_short arg0);
+short func_8008FF24(u_short arg0);
 int func_8008FF84(u_short arg0);
 
 void func_80069B38(void);
@@ -258,7 +258,6 @@ u_int func_800A7124(void);
 void func_800AC5EC(u_int amount);
 void func_800AF1D8(u_char arg0);
 void func_800AF748(void);
-void func_800B1F68(u_short arg0, int arg1);
 void func_800B1FE8(u_char bit);
 void func_800900FC(u_short *src, u_short *dst, u_short count);
 int func_800960F4(u_char arg0, u_char arg1);
@@ -322,6 +321,8 @@ u_char func_800B1A74(u_char arg0);
 void func_800B1AD0(u_char arg0, u_char arg1);
 u_char func_800B1C9C(u_char arg0, u_char arg1, u_char arg2);
 void func_800B1D20(u_char arg0, u_char arg1, int arg2, u_char arg3);
+void func_800B1E88(int arg0, int arg1);
+void func_800B1F68(int arg0, int arg1);
 void func_8008CDA0(void);
 void func_800678E4(short arg0, short arg1, short arg2, u_char arg3, u_char arg4, u_char arg5,
                    u_short arg6, u_short arg7);
