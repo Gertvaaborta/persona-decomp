@@ -25,5 +25,5 @@ void func_80068F0C(S2dUnk10 *arg0) {
 }
 
 void func_80068F78(int arg0) {
-    D_800BACE4[arg0].value = -1;
+    D_800BACE4[arg0].command = (int *)-1;
 }

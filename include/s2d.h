@@ -183,32 +183,28 @@ extern int D_800B2724;
 extern int D_800B2728;
 extern int D_800B4B30;
 
-typedef struct S2dSeqWord {
-    /* 0x00 */ int value;
-    /* 0x04 */ u_char pad_04[0x10];
-} S2dSeqWord;
-
-typedef struct S2dSeqHalf {
-    /* 0x00 */ short value;
-    /* 0x02 */ u_char pad_02[0x12];
-} S2dSeqHalf;
+typedef struct S2dSeqEntry {
+    /* 0x00 */ int *command;
+    /* 0x04 */ void *data;
+    /* 0x08 */ int delay;
+    /* 0x0C */ u_short x;
+    /* 0x0E */ u_short y;
+    /* 0x10 */ u_short w;
+    /* 0x12 */ u_short h;
+} S2dSeqEntry;
 
 typedef struct S2dLoadQueueEntry {
     /* 0x00 */ void *data;
     /* 0x04 */ RECT rect;
 } S2dLoadQueueEntry;
 
-extern S2dSeqWord D_800BACE4[];
-extern S2dSeqWord D_800BACEC[];
-extern S2dSeqHalf D_800BACF0[];
-extern S2dSeqHalf D_800BACF2[];
-extern S2dSeqHalf D_800BACF4[];
-extern S2dSeqHalf D_800BACF6[];
+extern S2dSeqEntry D_800BACE4[];
 extern int D_800BA7E0;
 extern S2dLoadQueueEntry D_800BA834[];
 
 void func_80066EA4(u_char index);
 void func_80068FD4(int index, int arg1, int arg2, int arg3, u_short arg4, u_short arg5);
+void func_80069038(void);
 void func_800691C8(RECT *rect, void *data);
 void func_80069240(void);
 typedef struct S2dCell {
