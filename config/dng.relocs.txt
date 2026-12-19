@@ -333,6 +333,14 @@ from:0x800700E4 kind:jump to:0x8001BFD8 module:slus
 from:0x800700EC kind:jump to:0x8001BF88 module:slus
 from:0x8007378C kind:jump to:0x80033F34 module:slus
 from:0x80073798 kind:jump to:0x800737C0 module:dng
+from:0x800739EC kind:jump to:0x8006706C module:dng
+from:0x800739F4 kind:jump to:0x8006706C module:dng
+from:0x800739FC kind:hi to:0x800A10F4 module:dng
+from:0x80073A00 kind:lo to:0x800A10F4 module:dng
+from:0x80073A10 kind:jump to:0x80073D4C module:dng
+from:0x80073A18 kind:jump to:0x80025650 module:slus
+from:0x80073A20 kind:jump to:0x80068F28 module:dng
+from:0x80073A34 kind:jump to:0x80033F34 module:slus
 from:0x80086A40 kind:jump to:0x80086A28 add:0x44 module:dng
 from:0x80086A50 kind:jump to:0x80086A28 add:0x3C module:dng
 from:0x80073358 kind:hi to:0x800A1EE4 module:dng
