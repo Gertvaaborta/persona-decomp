@@ -61,6 +61,7 @@ typedef struct S2dHalfwords {
     /* 0x04 */ u_short unk_04;
 } S2dHalfwords;
 
+extern u_short D_800A0070[2][15];
 extern int D_800A618C;
 extern short D_800ABB0E;
 extern u_char D_800B2CE0;
@@ -345,6 +346,7 @@ void func_800814A4(short arg0);
 void func_800814EC(void);
 void func_80081D68(u_char arg0, u_char arg1, u_char arg2);
 void func_80081E1C(void);
+void func_80081E24(u_char arg0);
 void func_8009C8A0(void);
 u_short func_8009C9CC(void);
 void func_80084A1C(void);
