@@ -133,6 +133,30 @@ typedef struct CasinoUnk28 {
     /* 0x04 */ u_char pad_04[0x24];
 } CasinoUnk28;
 
+typedef struct CasinoUnkF0 {
+    /* 0x00 */ u_char unk_00[0x50];
+    /* 0x50 */ double unk_50;
+    /* 0x58 */ double unk_58;
+    /* 0x60 */ u_char unk_60[0x08];
+    /* 0x68 */ double unk_68;
+    /* 0x70 */ double unk_70;
+    /* 0x78 */ double unk_78;
+    /* 0x80 */ u_char unk_80[0x18];
+    /* 0x98 */ double unk_98;
+    /* 0xA0 */ double unk_A0;
+    /* 0xA8 */ u_char unk_A8[0x08];
+    /* 0xB0 */ double unk_B0;
+    /* 0xB8 */ double unk_B8;
+    /* 0xC0 */ double unk_C0;
+    /* 0xC8 */ u_char unk_C8[0x18];
+    /* 0xE0 */ u_char unk_E0;
+    /* 0xE1 */ u_char unk_E1;
+    /* 0xE2 */ u_char unk_E2;
+    /* 0xE3 */ u_char unk_E3;
+    /* 0xE4 */ u_char unk_E4;
+    /* 0xE5 */ u_char unk_E5[0x0B];
+} CasinoUnkF0;
+
 void func_8002A258(MATRIX *arg0, VECTOR *arg1);
 void func_8002A288(MATRIX *arg0, VECTOR *arg1);
 void func_8002A3B8(MATRIX *arg0);
@@ -210,6 +234,7 @@ void func_8008ED44(void);
 void func_80095158(void);
 void func_80095160(CasinoUnk28 *arg0);
 int func_80092BD0(u_char arg0, int *arg1);
+short func_800930EC(CasinoUnkF0 *arg0);
 void func_8006ACE4(short arg0, short arg1, u_short *arg2);
 typedef struct CasinoRectQueue {
     /* 0x00 */ RECT *volatile rects;
