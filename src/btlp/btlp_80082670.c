@@ -60,7 +60,7 @@ int func_80082798(BtlUnkB8 *arg0, BtlUnk8 *arg1) {
     return 1;
 }
 
-UnkBtlp827EC *func_800827EC(UnkBtlp827EC *arg0) {
+BtlpNode *func_800827EC(BtlpNode *arg0) {
     D_800F7E1C = arg0;
     while (arg0->unk_4C != NULL) {
         D_800F7E1C = arg0;

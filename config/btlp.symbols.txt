@@ -348,6 +348,7 @@ D_800F6E24 kind:data(word[1]) addr:0x800F6E24
 D_800F6E28 kind:data(word[1]) addr:0x800F6E28
 D_800F6E34 kind:data(word[1]) addr:0x800F6E34
 func_800AE468 kind:function(size=0x38) addr:0x800AE468
+func_800B8E64 kind:function(size=0x17C) addr:0x800B8E64
 func_800B8FE0 kind:function(size=0x38) addr:0x800B8FE0
 func_800B9018 kind:function(size=0x38) addr:0x800B9018
 func_800B9C08 kind:function(size=0x38) addr:0x800B9C08
