@@ -10,6 +10,7 @@ extern short D_8009BABE;
 extern u_int D_8009C4C0;
 extern u_char D_8009C7D4[];
 extern u_char D_8009BAEC[];
+extern u_char D_8009BC28[];
 extern u_short D_8009CF6C;
 extern u_short D_8009CF6E;
 extern u_short D_8009CF70;
@@ -180,6 +181,8 @@ typedef struct DngLoadQueueEntry {
     /* 0x04 */ RECT rect;
 } DngLoadQueueEntry;
 
+extern short D_800A147C;
+extern short D_800A1480;
 extern int D_800A1498;
 extern DngLoadQueueEntry D_800A14EC[];
 extern DngSeqEntry D_800A1994[16];
@@ -261,6 +264,8 @@ int func_80094164(u_char arg0);
 void func_800943B8(short arg0);
 void func_8007D168(void);
 void func_80086A74(void);
+void func_80086B6C(void);
+short func_80086DA8(void);
 void func_800880EC(int arg0, int arg1);
 void func_8008A7CC(u_char arg0, u_char arg1);
 void func_80090E8C(void);

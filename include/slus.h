@@ -67,6 +67,8 @@ extern SlusUnk2C D_8004B6B4[];
 extern SlusUnk20Value D_800448C4[];
 extern SlusUnk20 D_800448CA[];
 extern u_char D_800448CC[][0x20];
+extern u_char D_80041C6A[];
+extern u_char D_80041C6B[];
 extern u_short D_8005FB7C[];
 
 short func_80019AC4(int arg0, short arg1);

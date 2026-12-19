@@ -1,5 +1,6 @@
 #include "types.h"
 #include "ram.h"
+#include "slus.h"
 #include "dng.h"
 
 void func_80086700(void) {
@@ -73,4 +74,72 @@ void func_80086A28(u_char arg0) {
         DNG_800EB684 = 2;
         break;
     }
+}
+
+void func_80086A74(void) {
+    func_800943B8(0);
+    func_80076D6C();
+    func_80078A44(D_800EE180, 0, 0x28, 0x40, 0x28);
+    func_80078A44(D_800EF580, 0, 0x28, 0x40, 0x28);
+    func_80078A44(D_800F0980, 0, 0x28, 0x40, 0x28);
+    func_8008B90C();
+    func_80076F30(&D_8009C040, 0x3C, 0x300, 0xA0, 0x48);
+    func_80076F30(&D_8009C668, 0x2D, 0x2FF, 0x88, 0x41);
+    func_80076F30(&D_8009C4C0, 0x2F, 0x380, 0, 0);
+    D_800A147C = 0;
+    D_800A1480 = 0;
+}
+
+void func_80086B6C(void) {
+    int i;
+    int digits;
+    int id;
+
+    func_80078A44(D_800EF580 + 1, 0, 10, 12, 40);
+    func_80078A44(D_800EF580 + 11, 0, 4, 12, 40);
+    func_80078A44(D_800EF580 + 16, 0, 10, 12, 40);
+    for (i = 0; i < 12; i++) {
+        id = D_801F297C[i];
+        if (id != 0) {
+            D_800EF580[i * 40] = 0x418 + i;
+            func_8008B7BC(id, D_800EF580 + i * 40 + 1, 0);
+            digits = func_8007764C(D_80041C6A[id * 0x38], D_800A1B68, 2);
+            func_80078A04(D_800A1B68, D_800EF580 + i * 40 + 15, 0xC0, digits);
+            func_8007895C(D_8009BC28 + (D_80041C6B[id * 0x38] - 1) * 6, D_800EF580 + i * 40 + 17, 0,
+                          6);
+            func_8007895C(D_8009BAEC, D_800EF580 + i * 40 + 12, 0x383, 2);
+        } else {
+            func_80078A44(D_800EF580 + i * 40, 0x1A3, 1, 1, 40);
+            func_80078A44(D_800EF580 + i * 40 + 2, 0x1A3, 8, 1, 40);
+            func_80078A44(D_800EF580 + i * 40 + 12, 0x1A3, 4, 1, 40);
+            func_80078A44(D_800EF580 + i * 40 + 17, 0x1A3, 6, 1, 40);
+        }
+    }
+}
+
+short func_80086DA8(void) {
+    u_char *slots;
+    u_char val;
+    int i;
+    int j;
+
+    slots = D_801F297C;
+    for (i = 0; i < 12; i++) {
+        if (slots[i] == 0) {
+            for (j = i + 1; j < 12; j++) {
+                val = slots[j];
+                if (val != 0) {
+                    slots[i] = val;
+                    slots[j] = 0;
+                    break;
+                }
+            }
+        }
+    }
+    for (i = 11; i >= 0; i--) {
+        if (slots[i] != 0) {
+            return (short)i;
+        }
+    }
+    return -1;
 }

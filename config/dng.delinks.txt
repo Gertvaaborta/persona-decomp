@@ -73,7 +73,7 @@ src/dng/dng_8007B748.c:
 src/dng/dng_8007D168.c:
     .text start:0x8007D168 end:0x8007D1C8
 src/dng/dng_80086A28.c:
-    .text start:0x80086700 end:0x80086A74
+    .text start:0x80086700 end:0x80086E5C
 src/dng/dng_80086FE8.c:
     .text start:0x80086FE8 end:0x8008702C
 src/dng/dng_800870A4.c:
