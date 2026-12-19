@@ -113,6 +113,9 @@ from:0x800B0DF4 kind:jump to:0x800B0EA8 module:adv
 from:0x800B0E54 kind:jump to:0x800B0E20 add:0x5C module:adv
 from:0x800B0E70 kind:jump to:0x800B0E20 add:0x6C module:adv
 from:0x8007EF18 kind:jump to:0x8007EEE8 add:0x8 module:adv
+from:0x8008D668 kind:jump to:0x8006780C module:adv
+from:0x8008D67C kind:jump to:0x8008D61C add:0x80 module:adv
+from:0x8008D684 kind:jump to:0x8006780C module:adv
 from:0x8008D83C kind:jump to:0x8008D86C module:adv
 from:0x800AF1AC kind:jump to:0x800AF288 module:adv
 from:0x800B2038 kind:jump to:0x800B2018 add:0x34 module:adv
