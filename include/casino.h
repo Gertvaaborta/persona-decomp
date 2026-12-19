@@ -391,7 +391,6 @@ extern u_char D_80097074[];
 extern u_char D_8009710C[];
 extern u_char D_800971D8[];
 extern u_char D_800972A4[];
-
 void func_80069FD8(u_char *arg0, u_char arg1);
 void func_8006B51C(short arg0, short arg1, u_short arg2);
 void func_8006D230(short arg0, short arg1, u_char arg2, u_char arg3, u_char arg4, u_short arg5);
@@ -417,5 +416,5 @@ void func_8007135C(void);
 void func_80071F00(void);
 void func_80072018(void);
 void func_80072C28(void);
-
+extern u_char D_80096AA8[];
 #endif /* INCLUDE_CASINO_H */

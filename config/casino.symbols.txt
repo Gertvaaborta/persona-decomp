@@ -207,6 +207,7 @@ func_80078190 kind:function(size=0x64) addr:0x80078190
 func_80079774 kind:function(size=0xC0) addr:0x80079774
 func_8007D710 kind:function(size=0x64) addr:0x8007D710
 func_8008124C kind:function(size=0xBC) addr:0x8008124C
+D_80096AA8 kind:data(byte[8]) addr:0x80096AA8
 D_80097B00 kind:data(byte[8]) addr:0x80097B00
 D_80097C44 kind:data(byte[8]) addr:0x80097C44
 D_80097CDC kind:data(byte[8]) addr:0x80097CDC
