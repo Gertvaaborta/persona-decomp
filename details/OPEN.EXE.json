@@ -198,5 +198,20 @@
     "source": "int func_80087684(u_char slot) {\n    char *devices[] = {D_800B4170, D_800B4178};\n    int success;\n    int attempt;\n\n    for (attempt = 0; attempt < 5; attempt++) {\n        if ((success = func_800899B4(devices[slot]) == 1)) {\n            break;\n        }\n    }\n    return success;\n}",
     "srcPath": "src/exe/open/open_80086BE8.c",
     "srcLine": 135
+  },
+  "func_80080EF4": {
+    "source": "void func_80080EF4(void) {\n    func_800898BC();\n    func_80093934();\n    func_80086E34();\n    func_80087054();\n    func_8008BAD0(0);\n    while (func_8008F620() == 0) {\n    }\n    func_8008B6D0(0);\n    func_80093660(0);\n    func_80089AA8(1);\n    func_80089AB8();\n    func_800898D4();\n    while (1) {\n        if (func_80081018(func_80088E0C()) == -1) {\n            break;\n        }\n    }\n    func_8008BAD0(0);\n    func_8008BB6C(0);\n    func_80086F9C();\n    func_800936E0();\n    func_8008B6D0(0);\n    func_80093A28();\n}",
+    "srcPath": "src/exe/open/open_80080EF4.c",
+    "srcLine": 4
+  },
+  "func_8008297C": {
+    "source": "void func_8008297C(int index) {\n    func_80097D2C(D_800B41A0[index], 0, 1);\n}",
+    "srcPath": "src/exe/open/open_8008297C.c",
+    "srcLine": 4
+  },
+  "func_800829E0": {
+    "source": "void func_800829E0(u_long *tim, int skip_palette) {\n    OpenRect rect;\n    OpenTimImage image;\n\n    func_8008F38C(tim + 1, &image);\n    rect.x = image.pixels.x;\n    rect.y = image.pixels.y;\n    rect.w = image.pixels.w;\n    rect.h = image.pixels.h;\n    func_8008BD94(&rect, image.pixel_data);\n    if (skip_palette == 0 && ((image.mode >> 3) & 1)) {\n        rect.x = image.palette.x;\n        rect.y = image.palette.y;\n        rect.w = image.palette.w;\n        rect.h = image.palette.h;\n        func_8008BD94(&rect, image.palette_data);\n    }\n}",
+    "srcPath": "src/exe/open/open_8008297C.c",
+    "srcLine": 8
   }
 }
