@@ -2,7 +2,7 @@
   "func_800119AC": {
     "source": "void func_800119AC(void) {\n}",
     "srcPath": "src/slus/slus_800119AC.c",
-    "srcLine": 4
+    "srcLine": 30
   },
   "func_800122A4": {
     "source": "void func_800122A4(int size, void *buf) {\n    int sectors;\n\n    sectors = (size + 0x7FF) / 0x800;\n    while (func_80029080(sectors, buf, 0x80) == 0) {\n    }\n}",
@@ -268,5 +268,15 @@
     "source": "int func_80013C6C(u_char slot) {\n    char *devices[] = {D_80056FF0, D_80056FF8};\n    int success;\n    int attempt;\n\n    for (attempt = 0; attempt < 5; attempt++) {\n        if ((success = func_80041A78(devices[slot]) == 1)) {\n            break;\n        }\n    }\n    return success;\n}",
     "srcPath": "src/slus/slus_800131D0.c",
     "srcLine": 135
+  },
+  "func_800118C0": {
+    "source": "void func_800118C0(char *path, u_char mode, u_char restart) {\n    SlusExec exec;\n\n    while (func_80012D4C(path, &exec, mode) != 0) {\n    }\n    func_8002D0BC(0);\n    func_8002CC20(0);\n    func_80025630();\n    func_80025928();\n    exec.stack_addr = 0x801FBFF0;\n    exec.stack_size = 0;\n    func_80041A08();\n    func_800418F8(&exec, 1, NULL);\n    if (restart != 0) {\n        func_80012EF4();\n        func_80012FB4();\n    }\n    func_80025834();\n    while (func_8002633C() == 0) {\n    }\n    func_800255B0(0);\n    func_8001CE48();\n    func_8001BFD8();\n    func_8001BF88();\n}",
+    "srcPath": "src/slus/slus_800119AC.c",
+    "srcLine": 4
+  },
+  "func_80015760": {
+    "source": "void func_80015760(short value, char *end, short digits) {\n    short i;\n    short nibble;\n\n    for (i = 0; i < digits; i++) {\n        nibble = value % 16;\n        value /= 16;\n        if (nibble < 10) {\n            *end = nibble + '0';\n        } else {\n            *end = nibble + 'A' - 10;\n        }\n        end--;\n    }\n}",
+    "srcPath": "src/slus/slus_80015760.c",
+    "srcLine": 4
   }
 }
