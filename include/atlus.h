@@ -10,6 +10,12 @@ typedef struct AtlusRect {
     /* 0x06 */ short h;
 } AtlusRect;
 
+typedef struct AtlusCdFile {
+    /* 0x00 */ u_char pos[4];
+    /* 0x04 */ u_long size;
+    /* 0x08 */ char name[16];
+} AtlusCdFile;
+
 typedef struct AtlusFrameInfo {
     /* 0x00 */ u_int unk_00;
     /* 0x04 */ u_int unk_04;
@@ -33,6 +39,36 @@ extern u_long D_800F9EE0[];
 extern int D_800A9EC8;
 extern int D_800FF950;
 extern AtlusMovie D_800FFAE8;
+
+extern const char str_80080000[]; /* \STR0\ATLUS.STR;1 */
+extern u_char D_800A9EDC[];
+extern u_long D_800FFB1C[];
+
+void func_80080E3C(void);
+void func_80081B0C(void (*callback)(void));
+void func_80082BB4(int mode);
+void func_80082FB4(int enabled);
+void func_800831E4(AtlusRect *rect, int r, int g, int b);
+void func_80085944(int width, int height, int arg2, int arg3, int arg4);
+void func_800869A4(void);
+void func_80086A64(u_short x0, u_short y0, u_short x1, u_short y1);
+void func_80086CE0(u_long *buffer, int sectors);
+int func_80086D10(void);
+void func_80086FCC(int arg0);
+void func_800873D4(int arg0);
+AtlusCdFile *func_80088CEC(AtlusCdFile *file, const char *path);
+void func_80089F88(int arg0, int arg1, int arg2, int arg3, int arg4);
+void func_8008AD50(int arg0);
+int func_8008ADA0(int arg0);
+void func_8008ADD0(void);
+void func_8008AE30(int arg0);
+void func_8008B118(void);
+void func_8008BBEC(int arg0, int arg1, int arg2);
+void func_8008BC80(int arg0, int arg1, int arg2);
+void func_8008BD7C(void);
+void func_8008BE94(void);
+void func_8008BEB4(void);
+void func_8008F03C(void);
 
 void func_8008122C(void);
 void func_800813D8(AtlusMovie *movie);

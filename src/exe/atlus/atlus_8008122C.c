@@ -3,6 +3,80 @@
 
 int D_800A9EC8 = 0;
 
+void func_80080E3C(void) {
+    AtlusCdFile file;
+    u_char mode[16];
+    AtlusRect screen;
+
+    func_80081888();
+    func_8008B024();
+    func_80082FB4(0);
+    while (func_80086D10() == 0) {
+    }
+    func_80082BB4(0);
+    func_8008AD50(0);
+    func_8008BEB4();
+    func_8008BE94();
+    func_8008BD7C();
+    func_8008F03C();
+    func_8008BBEC(0, 0, 1);
+    func_8008BC80(0, 0x7FFF, 0x7FFF);
+    screen.x = 0;
+    screen.y = 0;
+    screen.w = 0x3FF;
+    screen.h = 0x1FF;
+    func_800831E4(&screen, 0, 0, 0);
+    D_800FFAE8.buffer_index = 0;
+    D_800FFAE8.rect_index = 0;
+    D_800FFAE8.frame_ready = 0;
+    D_800A9EC8 = 0;
+
+    while (func_80088CEC(&file, str_80080000) == NULL) {
+    }
+    D_800A9EDC[0] = file.pos[0];
+    D_800A9EDC[1] = file.pos[1];
+    D_800A9EDC[2] = file.pos[2];
+    func_800818A0(0);
+    func_80081B0C(func_8008122C);
+    func_80086CE0(D_800FFB1C, 20);
+    func_80089F88(1, 1, -1, 0, 0);
+    func_8008167C(&D_800FFAE8, 0, 0, 0, 240);
+    func_80085944(320, 240, 4, 0, 1);
+    func_80086A64(D_800FFAE8.rects[0].x, D_800FFAE8.rects[0].y, D_800FFAE8.rects[1].x,
+                  D_800FFAE8.rects[1].y);
+    func_80081808(D_800A9EDC);
+    func_800813D8(&D_800FFAE8);
+    while (1) {
+        func_80081A0C((u_long *)D_800FFAE8.buffers[D_800FFAE8.buffer_index], 1);
+        func_80081A88(D_800FFAE8.pixels, D_800FFAE8.slice.w * D_800FFAE8.slice.h / 2);
+        func_800813D8(&D_800FFAE8);
+        func_80081574(&D_800FFAE8);
+        func_8008AE30(0);
+        func_80082BB4(1);
+        func_800869A4();
+        func_80082FB4(1);
+        if (D_800A9EC8 == 1) {
+            break;
+        }
+        if (func_8008ADA0(1) & 0x840) {
+            break;
+        }
+    }
+
+    func_80082FB4(0);
+    func_8008BC80(0, 0, 0);
+    mode[0] = 0x80;
+    func_80087248(14, mode, 0);
+    func_80081B0C(NULL);
+    func_800873D4(0);
+    func_80086FCC(0);
+    func_80087248(9, NULL, 0);
+    func_80083050(0);
+    func_80082BB4(0);
+    func_8008ADD0();
+    func_8008B118();
+}
+
 void func_8008122C(void) {
     if (D_800FF950 != 0) {
         func_8008A1F0();
