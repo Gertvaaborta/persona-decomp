@@ -504,3 +504,8 @@ from:0x80011970 kind:jump to:0x800255B0 module:slus
 from:0x80011978 kind:jump to:0x8001CE48 module:slus
 from:0x80011980 kind:jump to:0x8001BFD8 module:slus
 from:0x80011988 kind:jump to:0x8001BF88 module:slus
+from:0x800128C4 kind:hi to:0x80057028 module:slus
+from:0x800128C8 kind:lo to:0x80057028 module:slus
+from:0x800128CC kind:jump to:0x800128B4 add:0x34 module:slus
+from:0x800128E0 kind:hi to:0x80057028 module:slus
+from:0x800128E4 kind:lo to:0x80057028 module:slus

@@ -145,6 +145,7 @@ int func_80026864(int arg0, void *arg1, int arg2);
 void func_80012748(u_char arg0, void *arg1);
 void func_80012790(u_char arg0, void *arg1);
 void func_80012818(u_char arg0, void *arg1);
+void func_800128B4(u_char event, void *result);
 void func_800128F4(void);
 void func_80012AD4(void);
 int func_80012EA0(int arg0, void *arg1, int arg2);
