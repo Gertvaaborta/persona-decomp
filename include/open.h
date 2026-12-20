@@ -10,6 +10,12 @@ typedef struct OpenRect {
     /* 0x06 */ short h;
 } OpenRect;
 
+typedef struct OpenCdFile {
+    /* 0x00 */ u_char pos[4];
+    /* 0x04 */ u_long size;
+    /* 0x08 */ char name[16];
+} OpenCdFile;
+
 typedef struct OpenFrameInfo {
     /* 0x00 */ u_int unk_00;
     /* 0x04 */ u_int unk_04;
@@ -33,6 +39,35 @@ extern u_long D_801041FC[];
 extern int D_800B4154;
 extern int D_8011205C;
 extern OpenMovie D_8011573C;
+
+extern const char str_80080014[]; /* \STR1\MV1C.STR;1 */
+extern int D_800B4190;
+extern u_char D_800B41BC[];
+extern u_long D_80115798[];
+
+int func_80088E0C(void);
+void func_80089D8C(void (*callback)(void));
+void func_8008B6D0(int mode);
+void func_8008BAD0(int enabled);
+void func_8008BD00(OpenRect *rect, int r, int g, int b);
+void func_8008E9B0(int width, int height, int arg2, int arg3, int arg4);
+void func_8008F164(void);
+void func_8008F224(u_short x0, u_short y0, u_short x1, u_short y1);
+void func_8008F5F0(u_long *buffer, int sectors);
+int func_8008F620(void);
+void func_8008F8DC(int arg0);
+void func_8008FCE4(int arg0);
+OpenCdFile *func_800915FC(OpenCdFile *file, const char *path);
+void func_80092898(int arg0, int arg1, int arg2, int arg3, int arg4);
+void func_80093660(int arg0);
+int func_800936B0(int arg0);
+void func_80093740(int arg0);
+void func_8009454C(int arg0, int arg1, int arg2);
+void func_800945E0(int arg0, int arg1, int arg2);
+void func_80096B00(void);
+void func_80096B30(void);
+void func_80097A9C(void);
+void func_80098274(void);
 
 void func_80089260(void);
 void func_8008940C(OpenMovie *movie);
