@@ -3,6 +3,54 @@
 
 #include "types.h"
 
+typedef struct OpenRect {
+    /* 0x00 */ short x;
+    /* 0x02 */ short y;
+    /* 0x04 */ short w;
+    /* 0x06 */ short h;
+} OpenRect;
+
+typedef struct OpenFrameInfo {
+    /* 0x00 */ u_int unk_00;
+    /* 0x04 */ u_int unk_04;
+    /* 0x08 */ u_int frame_number;
+} OpenFrameInfo;
+
+typedef struct OpenMovie {
+    /* 0x00 */ u_char *buffers[2];
+    /* 0x08 */ int buffer_index;
+    /* 0x0C */ u_long *pixels;
+    /* 0x10 */ OpenRect rects[2];
+    /* 0x20 */ int rect_index;
+    /* 0x24 */ OpenRect slice;
+    /* 0x2C */ volatile int frame_ready;
+} OpenMovie;
+
+extern u_char D_800B41FC[];
+extern u_char D_800DC1FC[];
+extern u_long D_801041FC[];
+
+extern int D_800B4154;
+extern int D_8011205C;
+extern OpenMovie D_8011573C;
+
+void func_80089260(void);
+void func_8008940C(OpenMovie *movie);
+u_char *func_800894F4(void);
+void func_8008AAC0(u_char *frame, u_char *buffer);
+int func_8008BB6C(int mode);
+int func_8008BD94(OpenRect *rect, u_long *pixels);
+void func_80092920(u_char *frame);
+int func_80092A1C(u_char **frame, OpenFrameInfo **info);
+void func_80092B00(void);
+int func_8008FB58(int command, u_char *param, int arg2);
+int func_80092694(int mode);
+void func_800895A8(OpenMovie *movie);
+void func_800896B0(OpenMovie *movie, int x0, int y0, int x1, int y1);
+void func_8008983C(u_char *pos);
+
+void func_80089D08(u_long *buf, int size);
+
 typedef struct OpenBlock64 {
     u_long word[16];
 } OpenBlock64;
