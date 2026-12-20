@@ -646,6 +646,13 @@ typedef struct DngPartySlot {
  * linker reloc). */
 #define D_801E001F ((u_char *)0x801E001F)
 
+/* MOVIE reads the selected movie ID and writes the next scene in shared RAM. */
+#define D_801F15C2_U8 (*(u_char *)0x801F15C2)
+#define D_801F29D2 (*(u_char *)0x801F29D2)
+#define D_801F5352 (*(u_char *)0x801F5352)
+#define D_801F5353 (*(u_char *)0x801F5353)
+#define D_801F5354 (*(u_char *)0x801F5354)
+
 /* Fixed non-linked END work RAM and staging buffers. */
 #define D_80180000 ((u_char *)0x80180000)
 #define D_80180004 ((void *)0x80180004)

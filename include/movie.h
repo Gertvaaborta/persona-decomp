@@ -3,6 +3,22 @@
 
 #include "types.h"
 
+typedef struct MovieCdFile {
+    /* 0x00 */ u_char pos[4];
+    /* 0x04 */ u_long size;
+    /* 0x08 */ char name[16];
+} MovieCdFile;
+
+typedef struct MovieTransition {
+    /* 0x00 */ int mode;
+    /* 0x04 */ u_short scene;
+    /* 0x06 */ u_char unk_06;
+    /* 0x07 */ u_char unk_07;
+    /* 0x08 */ u_char unk_08;
+    /* 0x09 */ u_char unk_09;
+    /* 0x0A */ u_char pad_0A[2];
+} MovieTransition;
+
 typedef struct MovieRect {
     /* 0x00 */ short x;
     /* 0x02 */ short y;
@@ -34,40 +50,60 @@ typedef struct MovieMdecTables {
     /* 0x80 */ MovieBlock128 scale;
 } MovieMdecTables;
 
-extern u_char D_800A9E80;
 extern int D_800A9E7C;
+extern u_char D_800A9E80;
+extern u_char D_800A9E81;
+extern u_char D_800A9E82;
+extern int D_800A9E94;
+extern u_char D_800A9E9C[4];
 extern u_char D_800A9EA0[];
 extern u_char D_800D1EA0[];
 extern u_long D_800F9EA0[];
 extern int D_80100310;
 extern MovieUnk D_801004A8;
+extern u_long D_80100504[];
 extern u_short D_80096A64[];
+extern MovieTransition D_80096AB4[];
 extern u_long D_80096BF8;
 extern MovieBlock64 D_80096BFC;
 extern MovieBlock64 D_80096C3C;
 extern u_long D_80096C7C;
 extern MovieBlock128 D_80096C80;
 
-void func_800819E8(int arg0);
+void func_800819E8(void (*callback)(void));
 void func_8008272C(u_char *frame, u_char *buffer);
 void func_80082A90(int arg0);
 void func_80082E90(int arg0);
 int func_80082F2C(int mode);
+void func_800830C0(MovieRect *rect, int r, int g, int b);
 int func_80083154(MovieRect *rect, u_long *pixels);
+void func_80085820(int width, int height, int arg2, int arg3, int arg4);
+void func_80086880(void);
+void func_80086940(u_short x0, u_short y0, u_short x1, u_short y1);
+void func_80086BBC(u_long *buffer, int sectors);
 int func_80086BEC(void);
 int func_80086EA8(int arg0);
 int func_80087124(int arg0, u_char *arg1, int arg2);
 void func_800872B0(int arg0);
+MovieCdFile *func_80088BC8(MovieCdFile *file, char *path);
 int func_80089C60(int arg0);
+void func_80089E64(int arg0, int arg1, int arg2, int arg3, int arg4);
 void func_80089EEC(u_char *frame);
 int func_80089FE8(u_char **arg0, u_int **arg1);
 void func_8008A0CC(void);
 void func_8008AC2C(int arg0);
+void func_8008AC7C(int arg0);
 void func_8008ACAC(void);
+void func_8008AD0C(int arg0);
 void func_8008AF00(void);
 void func_80081A0C(int arg0);
 void func_8008AFF4(void);
+void func_8008BAC8(int arg0, int arg1, int arg2);
 void func_8008BB5C(int arg0, int arg1, int arg2);
+void func_8008BC58(void);
+void func_8008BD70(void);
+void func_8008EEE4(void);
+void func_8008EEF8(void);
 
 void func_80080E3C(void);
 int func_80080F04(void);
