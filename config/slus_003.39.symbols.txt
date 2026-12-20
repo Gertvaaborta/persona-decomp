@@ -216,3 +216,10 @@ func_8001527C kind:function(size=0xC8) addr:0x8001527C
 func_80015344 kind:function(size=0x12C) addr:0x80015344
 func_80041A38 kind:function(size=0x10) addr:0x80041A38
 D_8004EC88 kind:data addr:0x8004EC88
+func_80014F48 kind:function(size=0xC4) addr:0x80014F48
+func_8001500C kind:function(size=0xE0) addr:0x8001500C
+func_800150EC kind:function(size=0x190) addr:0x800150EC
+func_80041A28 kind:function(size=0x10) addr:0x80041A28
+func_80041A48 kind:function(size=0x10) addr:0x80041A48
+func_80041A58 kind:function(size=0x10) addr:0x80041A58
+func_80041A68 kind:function(size=0x10) addr:0x80041A68
