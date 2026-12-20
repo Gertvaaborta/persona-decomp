@@ -63,5 +63,35 @@
     "source": "void func_80089C8C(u_long *arg0, int arg1) {\n    if (arg1 & 1) {\n        *arg0 &= 0xF7FFFFFF;\n    } else {\n        *arg0 |= 0x08000000;\n    }\n    if (arg1 & 2) {\n        *arg0 |= 0x02000000;\n    } else {\n        *arg0 &= 0xFDFFFFFF;\n    }\n    func_80089EAC(arg0, *(u_short *)arg0);\n}",
     "srcPath": "src/exe/open/open_80089C80.c",
     "srcLine": 8
+  },
+  "func_80089260": {
+    "source": "void func_80089260(void) {\n    if (D_8011205C != 0) {\n        func_80092B00();\n        D_8011205C = 0;\n    }\n    func_8008BD94(&D_8011573C.slice, D_8011573C.pixels);\n    D_8011573C.slice.x += D_8011573C.slice.w;\n    if (D_8011573C.slice.x <\n        D_8011573C.rects[D_8011573C.rect_index].x + D_8011573C.rects[D_8011573C.rect_index].w) {\n        func_8008BB6C(0);\n        func_80089D08(D_8011573C.pixels, D_8011573C.slice.w * D_8011573C.slice.h / 2);\n    } else {\n        D_8011573C.frame_ready = 1;\n        D_8011573C.rect_index = D_8011573C.rect_index == 0;\n        D_8011573C.slice.x = D_8011573C.rects[D_8011573C.rect_index].x;\n        D_8011573C.slice.y = D_8011573C.rects[D_8011573C.rect_index].y;\n    }\n}",
+    "srcPath": "src/exe/open/open_80089260.c",
+    "srcLine": 6
+  },
+  "func_8008940C": {
+    "source": "void func_8008940C(OpenMovie *movie) {\n    int timeout;\n    u_char *frame;\n\n    timeout = 0x800000;\n    while ((frame = func_800894F4()) == NULL) {\n        if (--timeout == 0) {\n            return;\n        }\n    }\n    movie->buffer_index = movie->buffer_index == 0;\n    func_8008AAC0(frame, movie->buffers[movie->buffer_index]);\n    func_80092920(frame);\n    return;\n}",
+    "srcPath": "src/exe/open/open_80089260.c",
+    "srcLine": 25
+  },
+  "func_800894F4": {
+    "source": "u_char *func_800894F4(void) {\n    u_char *frame;\n    OpenFrameInfo *info;\n    int timeout;\n\n    timeout = 0x800000;\n    while (func_80092A1C(&frame, &info) != 0) {\n        if (--timeout == 0) {\n            return NULL;\n        }\n    }\n    if (info->frame_number >= 2085) {\n        D_800B4154 = 1;\n    }\n    return frame;\n}",
+    "srcPath": "src/exe/open/open_80089260.c",
+    "srcLine": 41
+  },
+  "func_800895A8": {
+    "source": "void func_800895A8(OpenMovie *movie) {\n    int timeout;\n\n    timeout = 0x800000;\n    while (movie->frame_ready == 0) {\n        if (--timeout == 0) {\n            movie->frame_ready = 1;\n            movie->rect_index = movie->rect_index == 0;\n            movie->slice.x = movie->rects[movie->rect_index].x;\n            movie->slice.y = movie->rects[movie->rect_index].y;\n        }\n    }\n    movie->frame_ready = 0;\n}",
+    "srcPath": "src/exe/open/open_80089260.c",
+    "srcLine": 58
+  },
+  "func_800896B0": {
+    "source": "void func_800896B0(OpenMovie *movie, int x0, int y0, int x1, int y1) {\n    movie->buffers[0] = D_800B41FC;\n    movie->buffers[1] = D_800DC1FC;\n    movie->buffer_index = 0;\n    movie->pixels = D_801041FC;\n    movie->rect_index = 0;\n    movie->frame_ready = 0;\n    SET_RECT(&movie->rects[0], x0, y0, 480, 240);\n    SET_RECT(&movie->rects[1], x1, y1, 480, 240);\n    SET_RECT(&movie->slice, x0, y0, 24, 240);\n}",
+    "srcPath": "src/exe/open/open_80089260.c",
+    "srcLine": 76
+  },
+  "func_8008983C": {
+    "source": "void func_8008983C(u_char *pos) {\n    while (func_8008FB58(0x15, pos, 0) == 0) {\n    }\n    while (func_80092694(0x1C0) == 0) {\n    }\n}",
+    "srcPath": "src/exe/open/open_80089260.c",
+    "srcLine": 88
   }
 }
