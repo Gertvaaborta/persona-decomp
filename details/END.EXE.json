@@ -1,6 +1,6 @@
 {
   "func_80082CBC": {
-    "source": "void func_80082CBC(Unk80082CBC *arg0, short arg1, short arg2, short arg3, int arg4) {\n    arg0->unk_00 = D_800ADF6C;\n    arg0->unk_04 = D_800D5F6C;\n    arg0->unk_0C = D_800FDF6C;\n    arg0->unk_08 = 0;\n    arg0->unk_20 = 0;\n    arg0->unk_2C = 0;\n    arg0->rects[0].x = arg1;\n    arg0->rects[0].y = arg2;\n    arg0->rects[0].w = 480;\n    arg0->rects[0].h = 240;\n    arg0->rects[1].x = arg3;\n    arg0->rects[1].w = 480;\n    arg0->rects[1].h = 240;\n    arg0->unk_24 = arg1;\n    arg0->unk_26 = arg2;\n    arg0->unk_28 = 24;\n    arg0->unk_2A = 240;\n    arg0->rects[1].y = arg4;\n}",
+    "source": "void func_80082CBC(Unk80082CBC *arg0, short arg1, short arg2, short arg3, int arg4) {\n    arg0->buffers[0] = D_800ADF6C;\n    arg0->buffers[1] = D_800D5F6C;\n    arg0->unk_0C = D_800FDF6C;\n    arg0->buffer_index = 0;\n    arg0->unk_20 = 0;\n    arg0->unk_2C = 0;\n    arg0->rects[0].x = arg1;\n    arg0->rects[0].y = arg2;\n    arg0->rects[0].w = 480;\n    arg0->rects[0].h = 240;\n    arg0->rects[1].x = arg3;\n    arg0->rects[1].w = 480;\n    arg0->rects[1].h = 240;\n    arg0->unk_24 = arg1;\n    arg0->unk_26 = arg2;\n    arg0->unk_28 = 24;\n    arg0->unk_2A = 240;\n    arg0->rects[1].y = arg4;\n}",
     "srcPath": "src/exe/end/end_80082CBC.c",
     "srcLine": 40
   },
@@ -103,5 +103,10 @@
     "source": "void func_800832B4(u_long *arg0, int arg1) {\n    if (arg1 & 1) {\n        *arg0 &= 0xF7FFFFFF;\n    } else {\n        *arg0 |= 0x08000000;\n    }\n    if (arg1 & 2) {\n        *arg0 |= 0x02000000;\n    } else {\n        *arg0 &= 0xFDFFFFFF;\n    }\n    func_800834D4(arg0, *(u_short *)arg0);\n}",
     "srcPath": "src/exe/end/end_800832A8.c",
     "srcLine": 8
+  },
+  "func_80082B40": {
+    "source": "void func_80082B40(Unk80082CBC *movie) {\n    u_char *frame;\n    int timeout;\n\n    timeout = 0x800000;\n    while ((frame = func_80082BC8()) == NULL) {\n        if (--timeout == 0) {\n            return;\n        }\n    }\n    movie->buffer_index = movie->buffer_index == 0;\n    func_800840F8(frame, movie->buffers[movie->buffer_index]);\n    func_8008BBA4(frame);\n}",
+    "srcPath": "src/exe/end/end_80082B40.c",
+    "srcLine": 4
   }
 }
