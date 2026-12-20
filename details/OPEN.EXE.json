@@ -178,5 +178,25 @@
     "source": "void func_80087054(void) {\n    D_80112000[1] = 2;\n    D_80112000[0] = D_80112000[1];\n    D_801156CC[1] = 2;\n    D_801156CC[0] = D_801156CC[1];\n    D_800B4194 = 0;\n    func_80089914(D_800B41EC);\n    func_80089914(D_800B41F0);\n    func_80089914(D_800B41F4);\n    func_80089914(D_800B41F8);\n    func_80089914(D_800B41DC);\n    func_80089914(D_800B41E0);\n    func_80089914(D_800B41E4);\n    func_80089914(D_800B41E8);\n}",
     "srcPath": "src/exe/open/open_80086BE8.c",
     "srcLine": 50
+  },
+  "func_8008713C": {
+    "source": "int func_8008713C(int mask0, int mask1) {\n    int result;\n    int masks[2];\n\n    result = 0;\n    masks[0] = mask0;\n    masks[1] = mask1;\n    if (D_801156CC[D_800B4194] != 0xFF) {\n        if (D_801156CC[D_800B4194] != 2 && D_80112000[D_800B4194] == 2) {\n            result = (masks[D_800B4194] & 0x7F) ? 1 << D_800B4194 : 0;\n        } else if ((masks[D_800B4194] & 0x80) && D_80112000[D_800B4194] == 3) {\n            func_80089AC8(D_800B4194 * 16);\n            result = 4 << D_800B4194;\n        }\n        D_800B4194 ^= 1;\n        D_801156CC[D_800B4194] = 0xFF;\n        func_80088730();\n        while (func_80089A88(D_800B4194 * 16) == 0) {\n        }\n    }\n    return result;\n}",
+    "srcPath": "src/exe/open/open_80086BE8.c",
+    "srcLine": 66
+  },
+  "func_800873A0": {
+    "source": "int func_800873A0(u_char slot) {\n    int status;\n    int attempt;\n\n    for (attempt = 0; attempt < 5; attempt++) {\n        func_80088730();\n        while (func_80089A88(slot * 16) == 0) {\n        }\n        status = func_800886A8();\n        /* The original tests the same status against both values. */\n        if (status == 1 && status == 2) {\n            continue;\n        } else if (status == 3) {\n            func_8008887C();\n            func_80089AC8(slot * 16);\n            func_80088798();\n        }\n        func_80088730();\n        func_80089A98(slot * 16);\n        status = func_800886A8();\n        if (status == 3) {\n            return 4;\n        }\n        if (status == 0) {\n            break;\n        }\n    }\n    D_801156CC[slot] = D_80112000[slot];\n    return D_80112000[slot] = status;\n}",
+    "srcPath": "src/exe/open/open_80086BE8.c",
+    "srcLine": 89
+  },
+  "func_800875AC": {
+    "source": "int func_800875AC(u_char slot) {\n    int fd;\n    char path[32];\n\n    func_80089A44(path, str_80080000);\n    path[2] = slot + '0';\n    path[18] = '9';\n    fd = func_800888E4(path, 0x20200);\n    if (fd != -1) {\n        func_800899A4(fd);\n        func_800899D4(path);\n    }\n    return fd == -1 ? -1 : 0;\n}",
+    "srcPath": "src/exe/open/open_80086BE8.c",
+    "srcLine": 120
+  },
+  "func_80087684": {
+    "source": "int func_80087684(u_char slot) {\n    char *devices[] = {D_800B4170, D_800B4178};\n    int success;\n    int attempt;\n\n    for (attempt = 0; attempt < 5; attempt++) {\n        if ((success = func_800899B4(devices[slot]) == 1)) {\n            break;\n        }\n    }\n    return success;\n}",
+    "srcPath": "src/exe/open/open_80086BE8.c",
+    "srcLine": 135
   }
 }
