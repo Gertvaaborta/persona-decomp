@@ -59,6 +59,19 @@ int func_80089984(int fd, u_char *buffer, u_int size);
 long func_80089994(int fd, u_char *buffer, int size);
 int func_800899A4(int fd);
 
+extern u_char D_800A0C9C[];
+extern int D_800B4158;
+extern int D_800B415C;
+extern int D_800B4160;
+extern u_char D_800B41C8;
+extern int D_8011F8A8[];
+
+void func_80084134(void);
+void func_8008417C(int arg0);
+void func_800849D8(int arg0);
+void func_80085628(void);
+void func_80085C10(short arg0, short arg1, short arg2, short arg3, u_char *arg4);
+
 typedef struct OpenSprite {
     /* 0x00 */ u_int attribute;
     /* 0x04 */ short x;
