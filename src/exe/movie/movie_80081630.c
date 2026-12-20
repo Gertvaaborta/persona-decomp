@@ -37,10 +37,10 @@ void func_800815B8(MovieUnk *arg0) {
 }
 
 void func_80081630(MovieUnk *arg0, int arg1, int arg2, int arg3, int arg4) {
-    arg0->unk_00 = D_800A9EA0;
-    arg0->unk_04 = D_800D1EA0;
+    arg0->buffers[0] = D_800A9EA0;
+    arg0->buffers[1] = D_800D1EA0;
     arg0->unk_0C = D_800F9EA0;
-    arg0->unk_08 = 0;
+    arg0->buffer_index = 0;
     arg0->unk_20 = 0;
     arg0->unk_2C = 0;
     arg0->unk_10[0].unk_00 = arg1;

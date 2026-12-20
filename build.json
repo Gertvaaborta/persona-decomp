@@ -21,6 +21,9 @@
         "src/slus/slus_80017678.c",
         "src/slus/slus_80012748.c",
         "src/slus/slus_80012EA0.c",
+        { "file": "src/slus/slus_800131D0.c", "optimize": "O0" },
+        { "file": "src/slus/slus_80014D0C.c", "optimize": "O0" },
+        { "file": "src/slus/slus_8001527C.c", "optimize": "O0" },
         "src/slus/slus_80016B00.c",
         "src/slus/slus_80017628.c",
         "src/slus/slus_800122A4.c",
@@ -617,6 +620,7 @@
       "gp": "0x800A9E7C",
       "sources": [
         "src/exe/movie/movie_80080E3C.c",
+          "src/exe/movie/movie_800814B4.c",
         "src/exe/movie/movie_800818DC.c",
         "src/exe/movie/movie_80081964.c",
         "src/exe/movie/movie_80081630.c",
