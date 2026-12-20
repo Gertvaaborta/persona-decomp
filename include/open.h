@@ -15,6 +15,21 @@ extern int D_800B41F4;
 extern int D_800B41F8;
 extern volatile int D_80112008;
 
+extern int D_80112000[];
+extern int D_801156CC[];
+void func_80086BE8(void);
+void func_80086C78(void);
+void func_80086D0C(void);
+void func_80086DA0(void);
+void func_80086E34(void);
+void func_80086F9C(void);
+void func_80087054(void);
+int func_800898E4(u_int event, int spec, int mode, void (*callback)(void));
+int func_800898F4(int event);
+int func_80089914(int event);
+void func_80089944(void);
+void func_80089954(void);
+
 int func_800886A8(void);
 void func_80088730(void);
 int func_80088798(void);
