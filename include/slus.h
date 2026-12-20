@@ -102,7 +102,34 @@ short func_80019AC4(int arg0, short arg1);
 void func_8001BE58(short arg0);
 void func_8001D75C(short arg0, short arg1, short arg2);
 
+typedef struct SlusExec {
+    /* 0x00 */ u_long pc0;
+    /* 0x04 */ u_long gp0;
+    /* 0x08 */ u_long text_addr;
+    /* 0x0C */ u_long text_size;
+    /* 0x10 */ u_long data_addr;
+    /* 0x14 */ u_long data_size;
+    /* 0x18 */ u_long bss_addr;
+    /* 0x1C */ u_long bss_size;
+    /* 0x20 */ u_long stack_addr;
+    /* 0x24 */ u_long stack_size;
+    /* 0x28 */ u_long saved_regs[5];
+} SlusExec;
+
+void func_800118C0(char *path, u_char mode, u_char restart);
 void func_800119AC(void);
+int func_80012D4C(char *path, SlusExec *exec, u_char mode);
+void func_80012EF4(void);
+void func_80012FB4(void);
+void func_80015760(short value, char *end, short digits);
+void func_800255B0(int mode);
+void func_80025630(void);
+void func_80025834(void);
+void func_80025928(void);
+int func_8002633C(void);
+void func_8002CC20(int mode);
+void func_8002D0BC(int mode);
+int func_800418F8(SlusExec *exec, int argc, char **argv);
 void func_80011EFC(char *path, void *dest);
 void func_80011F9C(char *path, void *dest);
 void func_8001203C(u_char *arg0, int arg1, void *arg2);
