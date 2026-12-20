@@ -4,23 +4,20 @@
 #include "types.h"
 
 typedef struct MovieRect {
-    /* 0x00 */ short unk_00;
-    /* 0x02 */ short unk_02;
-    /* 0x04 */ short unk_04;
-    /* 0x06 */ short unk_06;
+    /* 0x00 */ short x;
+    /* 0x02 */ short y;
+    /* 0x04 */ short w;
+    /* 0x06 */ short h;
 } MovieRect;
 
 typedef struct MovieUnk {
     /* 0x00 */ u_char *buffers[2];
     /* 0x08 */ int buffer_index;
-    /* 0x0C */ u_char *unk_0C;
-    /* 0x10 */ MovieRect unk_10[2];
-    /* 0x20 */ int unk_20;
-    /* 0x24 */ short unk_24;
-    /* 0x26 */ short unk_26;
-    /* 0x28 */ short unk_28;
-    /* 0x2A */ short unk_2A;
-    /* 0x2C */ int unk_2C;
+    /* 0x0C */ u_long *pixels;
+    /* 0x10 */ MovieRect rects[2];
+    /* 0x20 */ int rect_index;
+    /* 0x24 */ MovieRect slice;
+    /* 0x2C */ int frame_ready;
 } MovieUnk;
 
 typedef struct MovieBlock64 {
@@ -41,7 +38,9 @@ extern u_char D_800A9E80;
 extern int D_800A9E7C;
 extern u_char D_800A9EA0[];
 extern u_char D_800D1EA0[];
-extern u_char D_800F9EA0[];
+extern u_long D_800F9EA0[];
+extern int D_80100310;
+extern MovieUnk D_801004A8;
 extern u_short D_80096A64[];
 extern u_long D_80096BF8;
 extern MovieBlock64 D_80096BFC;
@@ -51,15 +50,18 @@ extern MovieBlock128 D_80096C80;
 
 void func_800819E8(int arg0);
 void func_8008272C(u_char *frame, u_char *buffer);
-void func_80089EEC(u_char *frame);
 void func_80082A90(int arg0);
 void func_80082E90(int arg0);
+int func_80082F2C(int mode);
+int func_80083154(MovieRect *rect, u_long *pixels);
 int func_80086BEC(void);
 int func_80086EA8(int arg0);
 int func_80087124(int arg0, u_char *arg1, int arg2);
 void func_800872B0(int arg0);
 int func_80089C60(int arg0);
+void func_80089EEC(u_char *frame);
 int func_80089FE8(u_char **arg0, u_int **arg1);
+void func_8008A0CC(void);
 void func_8008AC2C(int arg0);
 void func_8008ACAC(void);
 void func_8008AF00(void);
@@ -69,6 +71,7 @@ void func_8008BB5C(int arg0, int arg1, int arg2);
 
 void func_80080E3C(void);
 int func_80080F04(void);
+void func_80081388(void);
 void func_800814B4(MovieUnk *movie);
 u_char *func_8008153C(void);
 void func_800815B8(MovieUnk *arg0);

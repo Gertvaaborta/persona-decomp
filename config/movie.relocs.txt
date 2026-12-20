@@ -54,3 +54,40 @@ from:0x800816BC kind:jump to:0x80087124 module:movie
 from:0x800816CC kind:jump to:0x80089C60 module:movie
 from:0x80081790 kind:jump to:0x8008AF00 module:movie
 from:0x80081798 kind:jump to:0x80081A0C module:movie
+from:0x80081388 kind:hi to:0x80100310 module:movie
+from:0x8008138C kind:lo to:0x80100310 module:movie
+from:0x800813A0 kind:jump to:0x8008A0CC module:movie
+from:0x800813A8 kind:hi to:0x80100310 module:movie
+from:0x800813AC kind:lo to:0x80100310 module:movie
+from:0x800813B0 kind:hi to:0x801004A8 add:0x24 module:movie
+from:0x800813B4 kind:lo to:0x801004A8 add:0x24 module:movie
+from:0x800813B8 kind:hi to:0x801004A8 add:0xC module:movie
+from:0x800813BC kind:lo to:0x801004A8 add:0xC module:movie
+from:0x800813C0 kind:jump to:0x80083154 module:movie
+from:0x800813CC kind:hi to:0x801004A8 add:0x28 module:movie
+from:0x800813D0 kind:lo to:0x801004A8 add:0x28 module:movie
+from:0x800813E0 kind:hi to:0x801004A8 add:0x20 module:movie
+from:0x800813E4 kind:lo to:0x801004A8 add:0x20 module:movie
+from:0x800813F0 kind:hi to:0x801004A8 add:0x10 module:movie
+from:0x800813F8 kind:lo to:0x801004A8 add:0x10 module:movie
+from:0x800813FC kind:hi to:0x801004A8 add:0x14 module:movie
+from:0x80081404 kind:lo to:0x801004A8 add:0x14 module:movie
+from:0x8008141C kind:jump to:0x80082F2C module:movie
+from:0x80081424 kind:hi to:0x801004A8 add:0x28 module:movie
+from:0x80081428 kind:lo to:0x801004A8 add:0x28 module:movie
+from:0x8008142C kind:hi to:0x801004A8 add:0x2A module:movie
+from:0x80081430 kind:lo to:0x801004A8 add:0x2A module:movie
+from:0x8008143C kind:hi to:0x801004A8 add:0xC module:movie
+from:0x80081440 kind:lo to:0x801004A8 add:0xC module:movie
+from:0x80081450 kind:jump to:0x80081964 module:movie
+from:0x80081458 kind:jump to:0x80081388 add:0x118 module:movie
+from:0x80081460 kind:hi to:0x801004A8 add:0x2C module:movie
+from:0x80081464 kind:lo to:0x801004A8 add:0x2C module:movie
+from:0x8008146C kind:hi to:0x801004A8 add:0x20 module:movie
+from:0x80081470 kind:lo to:0x801004A8 add:0x20 module:movie
+from:0x80081478 kind:hi to:0x801004A8 add:0x10 module:movie
+from:0x80081480 kind:lo to:0x801004A8 add:0x10 module:movie
+from:0x8008148C kind:hi to:0x801004A8 add:0x12 module:movie
+from:0x80081494 kind:lo to:0x801004A8 add:0x12 module:movie
+from:0x80081498 kind:hi to:0x801004A8 add:0x26 module:movie
+from:0x8008149C kind:lo to:0x801004A8 add:0x26 module:movie

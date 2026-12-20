@@ -25,36 +25,36 @@ void func_800815B8(MovieUnk *arg0) {
     int i;
 
     i = 0x800000;
-    while (arg0->unk_2C == 0) {
+    while (arg0->frame_ready == 0) {
         if (--i == 0) {
-            arg0->unk_2C = 1;
-            arg0->unk_20 = arg0->unk_20 == 0;
-            arg0->unk_24 = arg0->unk_10[arg0->unk_20].unk_00;
-            arg0->unk_26 = arg0->unk_10[arg0->unk_20].unk_02;
+            arg0->frame_ready = 1;
+            arg0->rect_index = arg0->rect_index == 0;
+            arg0->slice.x = arg0->rects[arg0->rect_index].x;
+            arg0->slice.y = arg0->rects[arg0->rect_index].y;
         }
     }
-    arg0->unk_2C = 0;
+    arg0->frame_ready = 0;
 }
 
 void func_80081630(MovieUnk *arg0, int arg1, int arg2, int arg3, int arg4) {
     arg0->buffers[0] = D_800A9EA0;
     arg0->buffers[1] = D_800D1EA0;
-    arg0->unk_0C = D_800F9EA0;
+    arg0->pixels = D_800F9EA0;
     arg0->buffer_index = 0;
-    arg0->unk_20 = 0;
-    arg0->unk_2C = 0;
-    arg0->unk_10[0].unk_00 = arg1;
-    arg0->unk_10[0].unk_02 = arg2;
-    arg0->unk_10[0].unk_04 = 0x1E0;
-    arg0->unk_10[0].unk_06 = 0xF0;
-    arg0->unk_10[1].unk_00 = arg3;
-    arg0->unk_10[1].unk_04 = 0x1E0;
-    arg0->unk_10[1].unk_06 = 0xF0;
-    arg0->unk_24 = arg1;
-    arg0->unk_26 = arg2;
-    arg0->unk_28 = 0x18;
-    arg0->unk_2A = 0xF0;
-    arg0->unk_10[1].unk_02 = arg4;
+    arg0->rect_index = 0;
+    arg0->frame_ready = 0;
+    arg0->rects[0].x = arg1;
+    arg0->rects[0].y = arg2;
+    arg0->rects[0].w = 0x1E0;
+    arg0->rects[0].h = 0xF0;
+    arg0->rects[1].x = arg3;
+    arg0->rects[1].w = 0x1E0;
+    arg0->rects[1].h = 0xF0;
+    arg0->slice.x = arg1;
+    arg0->slice.y = arg2;
+    arg0->slice.w = 0x18;
+    arg0->slice.h = 0xF0;
+    arg0->rects[1].y = arg4;
 }
 
 void func_800816A4(u_char *arg0) {
