@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20 01:52",
+  "generatedAt": "2026-12-20 01:53",
   "project": {
     "name": "persona-decomp",
     "github": "https://github.com/Gertvaaborta/persona-decomp",
@@ -8,9 +8,9 @@
   },
   "stats": {
     "totalFunctions": 5509,
-    "matchedFunctions": 1036,
+    "matchedFunctions": 1037,
     "totalBytes": 1950320,
-    "matchedBytes": 110200,
+    "matchedBytes": 110380,
     "moduleCount": 11,
     "dataSymbols": 18323,
     "dataBytes": 1065176
@@ -5972,7 +5972,13 @@
       "name": "func_800814C0",
       "addr": 2148013248,
       "size": 180,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/atlus/atlus_8008122C.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6"
+      }
     },
     {
       "id": "ATLUS.EXE:0x80081574",
