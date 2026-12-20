@@ -213,5 +213,25 @@
     "source": "void func_800829E0(u_long *tim, int skip_palette) {\n    OpenRect rect;\n    OpenTimImage image;\n\n    func_8008F38C(tim + 1, &image);\n    rect.x = image.pixels.x;\n    rect.y = image.pixels.y;\n    rect.w = image.pixels.w;\n    rect.h = image.pixels.h;\n    func_8008BD94(&rect, image.pixel_data);\n    if (skip_palette == 0 && ((image.mode >> 3) & 1)) {\n        rect.x = image.palette.x;\n        rect.y = image.palette.y;\n        rect.w = image.palette.w;\n        rect.h = image.palette.h;\n        func_8008BD94(&rect, image.palette_data);\n    }\n}",
     "srcPath": "src/exe/open/open_8008297C.c",
     "srcLine": 8
+  },
+  "func_80082AD8": {
+    "source": "void func_80082AD8(u_short index, u_short width, u_short height, u_short tpage, u_short u,\n                   u_short v, u_short cx, u_short cy) {\n    D_801120A4[index].attribute = 0x1000000;\n    D_801120A4[index].w = width;\n    D_801120A4[index].h = height;\n    D_801120A4[index].mx = width / 2;\n    D_801120A4[index].my = height / 2;\n    D_801120A4[index].tpage = tpage;\n    D_801120A4[index].u = u;\n    D_801120A4[index].v = v;\n    D_801120A4[index].cx = cx;\n    D_801120A4[index].cy = cy;\n    D_801120A4[index].r = 0x80;\n    D_801120A4[index].g = 0x80;\n    D_801120A4[index].b = 0x80;\n    D_801120A4[index].angle = 0;\n    D_801120A4[index].scale_x = 0x1000;\n    D_801120A4[index].scale_y = 0x1000;\n}",
+    "srcPath": "src/exe/open/open_8008297C.c",
+    "srcLine": 27
+  },
+  "func_800858D8": {
+    "source": "void func_800858D8(int row, u_char *text) {\n    int i;\n\n    for (i = 0; i < 8; i++) {\n        if (*text == 0xFF) {\n            break;\n        }\n        func_80085B88(row * 34 + (i + 25), (*text % 31) * 8, (*text / 31) * 12);\n        text++;\n    }\n}",
+    "srcPath": "src/exe/open/open_800858D8.c",
+    "srcLine": 4
+  },
+  "func_80085A38": {
+    "source": "void func_80085A38(int row, int value, int column) {\n    if (value / 10 != 0 || column == 32) {\n        func_80085B88(row * 34 + (column + 24), (value / 10) * 8 + 48, 72);\n    }\n    func_80085B88(row * 34 + (column + 25), (value % 10) * 8 + 48, 72);\n}",
+    "srcPath": "src/exe/open/open_800858D8.c",
+    "srcLine": 16
+  },
+  "func_80085B88": {
+    "source": "void func_80085B88(index, u, v) u_short index, u, v;\n{\n    D_801120A4[index].u = u;\n    D_801120A4[index].v = v;\n}",
+    "srcPath": "src/exe/open/open_800858D8.c",
+    "srcLine": 24
   }
 }
