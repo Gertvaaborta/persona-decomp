@@ -66,6 +66,28 @@ typedef struct OpenRect {
     /* 0x06 */ short h;
 } OpenRect;
 
+typedef struct OpenTimImage {
+    /* 0x00 */ u_int mode;
+    /* 0x04 */ OpenRect pixels;
+    /* 0x0C */ u_long *pixel_data;
+    /* 0x10 */ OpenRect palette;
+    /* 0x18 */ u_long *palette_data;
+} OpenTimImage;
+
+extern short D_800B41A0[];
+
+void func_80080EF4(void);
+int func_80081018(int skipped);
+void func_8008297C(int index);
+void func_800829E0(u_long *tim, int skip_palette);
+void func_800898D4(void);
+void func_80089AA8(int arg0);
+void func_80089AB8(void);
+void func_8008F38C(u_long *tim, OpenTimImage *image);
+void func_800936E0(void);
+void func_80093A28(void);
+void func_80097D2C(int id, int arg1, int arg2);
+
 typedef struct OpenCdFile {
     /* 0x00 */ u_char pos[4];
     /* 0x04 */ u_long size;
