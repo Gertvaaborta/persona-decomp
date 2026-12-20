@@ -43,5 +43,15 @@
     "source": "void func_80081808(u_char *pos) {\n    while (func_80087248(0x15, pos, 0) == 0) {\n    }\n    while (func_80089D84(0x1C0) == 0) {\n    }\n}",
     "srcPath": "src/exe/atlus/atlus_80081574.c",
     "srcLine": 34
+  },
+  "func_8008122C": {
+    "source": "void func_8008122C(void) {\n    if (D_800FF950 != 0) {\n        func_8008A1F0();\n        D_800FF950 = 0;\n    }\n    func_80083278(&D_800FFAE8.slice, D_800FFAE8.pixels);\n    D_800FFAE8.slice.x += D_800FFAE8.slice.w;\n    if (D_800FFAE8.slice.x <\n        D_800FFAE8.rects[D_800FFAE8.rect_index].x + D_800FFAE8.rects[D_800FFAE8.rect_index].w) {\n        func_80083050(0);\n        func_80081A88(D_800FFAE8.pixels, D_800FFAE8.slice.w * D_800FFAE8.slice.h / 2);\n    } else {\n        D_800FFAE8.frame_ready = 1;\n        D_800FFAE8.rect_index = D_800FFAE8.rect_index == 0;\n        D_800FFAE8.slice.x = D_800FFAE8.rects[D_800FFAE8.rect_index].x;\n        D_800FFAE8.slice.y = D_800FFAE8.rects[D_800FFAE8.rect_index].y;\n    }\n}",
+    "srcPath": "src/exe/atlus/atlus_8008122C.c",
+    "srcLine": 4
+  },
+  "func_800813D8": {
+    "source": "void func_800813D8(AtlusMovie *movie) {\n    int timeout;\n    u_char *frame;\n\n    timeout = 0x800000;\n    while ((frame = func_800814C0()) == NULL) {\n        if (--timeout == 0) {\n            return;\n        }\n    }\n    movie->buffer_index = movie->buffer_index == 0;\n    func_80082850(frame, movie->buffers[movie->buffer_index]);\n    func_8008A010(frame);\n    return;\n}",
+    "srcPath": "src/exe/atlus/atlus_8008122C.c",
+    "srcLine": 23
   }
 }
