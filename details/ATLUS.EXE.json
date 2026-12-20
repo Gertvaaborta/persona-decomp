@@ -28,5 +28,20 @@
     "source": "AtlusMdecTables *func_80081964(AtlusMdecTables *arg0) {\n    u_long *src;\n    u_long *dst;\n    int i;\n\n    dst = D_80096C48.word;\n    src = arg0->quant_y.word;\n    for (i = 15; i != -1; i -= 1) {\n        *dst = *src;\n        src += 1;\n        dst += 1;\n    }\n\n    dst = D_80096C88.word;\n    src = arg0->quant_c.word;\n    for (i = 15; i != -1; i -= 1) {\n        *dst = *src;\n        src += 1;\n        dst += 1;\n    }\n\n    func_80081C2C(&D_80096C44, 0x20);\n    func_80081C2C(&D_80096CC8, 0x20);\n    return arg0;\n}",
     "srcPath": "src/exe/atlus/atlus_800818D8.c",
     "srcLine": 37
+  },
+  "func_80081574": {
+    "source": "void func_80081574(AtlusMovie *movie) {\n    int timeout;\n\n    timeout = 0x800000;\n    while (movie->frame_ready == 0) {\n        if (--timeout == 0) {\n            movie->frame_ready = 1;\n            movie->rect_index = movie->rect_index == 0;\n            movie->slice.x = movie->rects[movie->rect_index].x;\n            movie->slice.y = movie->rects[movie->rect_index].y;\n        }\n    }\n    movie->frame_ready = 0;\n}",
+    "srcPath": "src/exe/atlus/atlus_80081574.c",
+    "srcLine": 4
+  },
+  "func_8008167C": {
+    "source": "void func_8008167C(AtlusMovie *movie, int x0, int y0, int x1, int y1) {\n    movie->buffers[0] = D_800A9EE0;\n    movie->buffers[1] = D_800D1EE0;\n    movie->buffer_index = 0;\n    movie->pixels = D_800F9EE0;\n    movie->rect_index = 0;\n    movie->frame_ready = 0;\n    SET_RECT(&movie->rects[0], x0, y0, 480, 240);\n    SET_RECT(&movie->rects[1], x1, y1, 480, 240);\n    SET_RECT(&movie->slice, x0, y0, 24, 240);\n}",
+    "srcPath": "src/exe/atlus/atlus_80081574.c",
+    "srcLine": 22
+  },
+  "func_80081808": {
+    "source": "void func_80081808(u_char *pos) {\n    while (func_80087248(0x15, pos, 0) == 0) {\n    }\n    while (func_80089D84(0x1C0) == 0) {\n    }\n}",
+    "srcPath": "src/exe/atlus/atlus_80081574.c",
+    "srcLine": 34
   }
 }
