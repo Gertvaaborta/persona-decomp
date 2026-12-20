@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20 02:02",
+  "generatedAt": "2026-12-20 02:06",
   "project": {
     "name": "persona-decomp",
     "github": "https://github.com/Gertvaaborta/persona-decomp",
@@ -8,9 +8,9 @@
   },
   "stats": {
     "totalFunctions": 5509,
-    "matchedFunctions": 1064,
+    "matchedFunctions": 1068,
     "totalBytes": 1950320,
-    "matchedBytes": 118200,
+    "matchedBytes": 119780,
     "moduleCount": 11,
     "dataSymbols": 18323,
     "dataBytes": 1065176
@@ -46275,7 +46275,13 @@
       "name": "func_80013724",
       "addr": 2147563300,
       "size": 612,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_800131D0.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6"
+      }
     },
     {
       "id": "SLUS_003.39:0x80013988",
@@ -46283,7 +46289,13 @@
       "name": "func_80013988",
       "addr": 2147563912,
       "size": 524,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_800131D0.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6"
+      }
     },
     {
       "id": "SLUS_003.39:0x80013B94",
@@ -46291,7 +46303,13 @@
       "name": "func_80013B94",
       "addr": 2147564436,
       "size": 216,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_800131D0.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6"
+      }
     },
     {
       "id": "SLUS_003.39:0x80013C6C",
@@ -46299,7 +46317,13 @@
       "name": "func_80013C6C",
       "addr": 2147564652,
       "size": 228,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/slus/slus_800131D0.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6"
+      }
     },
     {
       "id": "SLUS_003.39:0x80013D50",
