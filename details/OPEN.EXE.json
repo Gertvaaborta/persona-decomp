@@ -143,5 +143,40 @@
     "source": "void func_80088CE0(int value, int offset) {\n    /* The save title uses full-width digits and a space for a leading zero. */\n    if (value / 10 != 0) {\n        D_800A0B20[offset] = 0x82;\n        D_800A0B20[offset + 1] = value / 10 + 0x4F;\n    } else {\n        D_800A0B20[offset] = 0x81;\n        D_800A0B20[offset + 1] = 0x40;\n    }\n    D_800A0B20[offset + 3] = value % 10 + 0x4F;\n}",
     "srcPath": "src/exe/open/open_800886A8.c",
     "srcLine": 119
+  },
+  "func_80086BE8": {
+    "source": "void func_80086BE8(void) {\n    D_801156CC[D_800B4194] = D_80112000[D_800B4194];\n    D_80112000[D_800B4194] = 0;\n}",
+    "srcPath": "src/exe/open/open_80086BE8.c",
+    "srcLine": 4
+  },
+  "func_80086C78": {
+    "source": "void func_80086C78(void) {\n    D_801156CC[D_800B4194] = D_80112000[D_800B4194];\n    D_80112000[D_800B4194] = 1;\n}",
+    "srcPath": "src/exe/open/open_80086BE8.c",
+    "srcLine": 9
+  },
+  "func_80086D0C": {
+    "source": "void func_80086D0C(void) {\n    D_801156CC[D_800B4194] = D_80112000[D_800B4194];\n    D_80112000[D_800B4194] = 2;\n}",
+    "srcPath": "src/exe/open/open_80086BE8.c",
+    "srcLine": 14
+  },
+  "func_80086DA0": {
+    "source": "void func_80086DA0(void) {\n    D_801156CC[D_800B4194] = D_80112000[D_800B4194];\n    D_80112000[D_800B4194] = 3;\n}",
+    "srcPath": "src/exe/open/open_80086BE8.c",
+    "srcLine": 19
+  },
+  "func_80086E34": {
+    "source": "void func_80086E34(void) {\n    func_80089944();\n    D_800B41EC = func_800898E4(0xF4000001, 0x4, 0x1000, func_80086BE8);\n    D_800B41F0 = func_800898E4(0xF4000001, 0x8000, 0x1000, func_80086C78);\n    D_800B41F4 = func_800898E4(0xF4000001, 0x100, 0x1000, func_80086D0C);\n    D_800B41F8 = func_800898E4(0xF4000001, 0x2000, 0x1000, func_80086DA0);\n    D_800B41DC = func_800898E4(0xF0000011, 0x4, 0x2000, NULL);\n    D_800B41E0 = func_800898E4(0xF0000011, 0x8000, 0x2000, NULL);\n    D_800B41E4 = func_800898E4(0xF0000011, 0x100, 0x2000, NULL);\n    D_800B41E8 = func_800898E4(0xF0000011, 0x2000, 0x2000, NULL);\n    func_80089954();\n}",
+    "srcPath": "src/exe/open/open_80086BE8.c",
+    "srcLine": 24
+  },
+  "func_80086F9C": {
+    "source": "void func_80086F9C(void) {\n    func_80089944();\n    func_800898F4(D_800B41EC);\n    func_800898F4(D_800B41F0);\n    func_800898F4(D_800B41F4);\n    func_800898F4(D_800B41F8);\n    func_800898F4(D_800B41DC);\n    func_800898F4(D_800B41E0);\n    func_800898F4(D_800B41E4);\n    func_800898F4(D_800B41E8);\n    func_80089954();\n}",
+    "srcPath": "src/exe/open/open_80086BE8.c",
+    "srcLine": 37
+  },
+  "func_80087054": {
+    "source": "void func_80087054(void) {\n    D_80112000[1] = 2;\n    D_80112000[0] = D_80112000[1];\n    D_801156CC[1] = 2;\n    D_801156CC[0] = D_801156CC[1];\n    D_800B4194 = 0;\n    func_80089914(D_800B41EC);\n    func_80089914(D_800B41F0);\n    func_80089914(D_800B41F4);\n    func_80089914(D_800B41F8);\n    func_80089914(D_800B41DC);\n    func_80089914(D_800B41E0);\n    func_80089914(D_800B41E4);\n    func_80089914(D_800B41E8);\n}",
+    "srcPath": "src/exe/open/open_80086BE8.c",
+    "srcLine": 50
   }
 }

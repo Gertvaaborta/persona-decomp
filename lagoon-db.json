@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20 02:01",
+  "generatedAt": "2026-12-20 02:02",
   "project": {
     "name": "persona-decomp",
     "github": "https://github.com/Gertvaaborta/persona-decomp",
@@ -8,9 +8,9 @@
   },
   "stats": {
     "totalFunctions": 5509,
-    "matchedFunctions": 1057,
+    "matchedFunctions": 1064,
     "totalBytes": 1950320,
-    "matchedBytes": 116836,
+    "matchedBytes": 118200,
     "moduleCount": 11,
     "dataSymbols": 18323,
     "dataBytes": 1065176
@@ -36262,7 +36262,13 @@
       "name": "func_80086BE8",
       "addr": 2148035560,
       "size": 144,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/open/open_80086BE8.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6"
+      }
     },
     {
       "id": "OPEN.EXE:0x80086C78",
@@ -36270,7 +36276,13 @@
       "name": "func_80086C78",
       "addr": 2148035704,
       "size": 148,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/open/open_80086BE8.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6"
+      }
     },
     {
       "id": "OPEN.EXE:0x80086D0C",
@@ -36278,7 +36290,13 @@
       "name": "func_80086D0C",
       "addr": 2148035852,
       "size": 148,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/open/open_80086BE8.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6"
+      }
     },
     {
       "id": "OPEN.EXE:0x80086DA0",
@@ -36286,7 +36304,13 @@
       "name": "func_80086DA0",
       "addr": 2148036000,
       "size": 148,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/open/open_80086BE8.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6"
+      }
     },
     {
       "id": "OPEN.EXE:0x80086E34",
@@ -36294,7 +36318,13 @@
       "name": "func_80086E34",
       "addr": 2148036148,
       "size": 360,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/open/open_80086BE8.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6"
+      }
     },
     {
       "id": "OPEN.EXE:0x80086F9C",
@@ -36302,7 +36332,13 @@
       "name": "func_80086F9C",
       "addr": 2148036508,
       "size": 184,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/open/open_80086BE8.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6"
+      }
     },
     {
       "id": "OPEN.EXE:0x80087054",
@@ -36310,7 +36346,13 @@
       "name": "func_80087054",
       "addr": 2148036692,
       "size": 232,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/open/open_80086BE8.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6"
+      }
     },
     {
       "id": "OPEN.EXE:0x8008713C",
