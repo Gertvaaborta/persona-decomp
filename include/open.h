@@ -15,7 +15,7 @@ extern int D_800B41F4;
 extern int D_800B41F8;
 extern volatile int D_80112008;
 
-extern int D_80112000[];
+extern volatile int D_80112000[];
 extern int D_801156CC[];
 void func_80086BE8(void);
 void func_80086C78(void);
@@ -29,6 +29,19 @@ int func_800898F4(int event);
 int func_80089914(int event);
 void func_80089944(void);
 void func_80089954(void);
+
+extern char str_80080000[];
+extern char D_800B4170[];
+extern char D_800B4178[];
+
+int func_8008713C(int mask0, int mask1);
+int func_800873A0(u_char slot);
+int func_800875AC(u_char slot);
+int func_80087684(u_char slot);
+int func_80089A88(int port);
+int func_80089A98(int port);
+int func_800899B4(char *device);
+int func_800899D4(char *path);
 
 int func_800886A8(void);
 void func_80088730(void);
