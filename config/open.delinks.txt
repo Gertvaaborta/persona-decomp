@@ -4,6 +4,8 @@
 .sdata start:0x800B4154 end:0x800B4180 kind:data align:4
 .sbss start:0x800B4180 end:0x800B41FC kind:bss align:4
 .bss start:0x800B41FC end:0x8011579C kind:bss align:4
+src/exe/open/open_800886A8.c:
+    .text start:0x800886A8 end:0x80088E0C
 src/exe/open/open_80089260.c:
     .text start:0x80088E0C end:0x800898BC
     .sdata start:0x800B4154 end:0x800B4158

@@ -3,6 +3,34 @@
 
 #include "types.h"
 
+extern u_char D_800A0B20[];
+extern int D_800B4194;
+extern int D_800B41DC;
+extern int D_800B41E0;
+extern int D_800B41E4;
+extern int D_800B41E8;
+extern int D_800B41EC;
+extern int D_800B41F0;
+extern int D_800B41F4;
+extern int D_800B41F8;
+extern volatile int D_80112008;
+
+int func_800886A8(void);
+void func_80088730(void);
+int func_80088798(void);
+void func_8008887C(void);
+int func_800888E4(char *path, int flags);
+int func_800889A8(int fd, u_char *buffer, int size);
+int func_80088A88(int fd, u_char *buffer, u_int size);
+int func_80088C18(int fd, int offset, int origin);
+void func_80088CE0(int value, int offset);
+int func_80089904(int event);
+long func_80089964(char *path, int flags);
+int func_80089974(int fd, int offset, int origin);
+int func_80089984(int fd, u_char *buffer, u_int size);
+long func_80089994(int fd, u_char *buffer, int size);
+int func_800899A4(int fd);
+
 typedef struct OpenRect {
     /* 0x00 */ short x;
     /* 0x02 */ short y;

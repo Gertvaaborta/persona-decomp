@@ -638,6 +638,7 @@
       "relocs": "config/open.relocs.txt",
       "gp": "0x800B4154",
       "sources": [
+        { "file": "src/exe/open/open_800886A8.c", "optimize": "O0" },
         { "file": "src/exe/open/open_80089260.c", "optimize": "O0" },
         "src/exe/open/open_800898BC.c",
         "src/exe/open/open_800899E4.c",
