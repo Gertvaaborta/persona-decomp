@@ -3,6 +3,33 @@
 
 #include "types.h"
 
+typedef struct AtlusRect {
+    /* 0x00 */ short x;
+    /* 0x02 */ short y;
+    /* 0x04 */ short w;
+    /* 0x06 */ short h;
+} AtlusRect;
+
+typedef struct AtlusMovie {
+    /* 0x00 */ u_char *buffers[2];
+    /* 0x08 */ int buffer_index;
+    /* 0x0C */ u_long *pixels;
+    /* 0x10 */ AtlusRect rects[2];
+    /* 0x20 */ int rect_index;
+    /* 0x24 */ AtlusRect slice;
+    /* 0x2C */ volatile int frame_ready;
+} AtlusMovie;
+
+extern u_char D_800A9EE0[];
+extern u_char D_800D1EE0[];
+extern u_long D_800F9EE0[];
+
+int func_80087248(int command, u_char *param, int arg2);
+int func_80089D84(int mode);
+void func_80081574(AtlusMovie *movie);
+void func_8008167C(AtlusMovie *movie, int x0, int y0, int x1, int y1);
+void func_80081808(u_char *pos);
+
 typedef struct AtlusBlock64 {
     u_long word[16];
 } AtlusBlock64;
