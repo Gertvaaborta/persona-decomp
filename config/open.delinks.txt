@@ -7,7 +7,9 @@
 src/exe/open/open_80080EF4.c:
     .text start:0x80080EF4 end:0x80081018
 src/exe/open/open_8008297C.c:
-    .text start:0x8008297C end:0x80082AD8
+    .text start:0x8008297C end:0x80082DC4
+src/exe/open/open_800858D8.c:
+    .text start:0x800858D8 end:0x80085C10
 src/exe/open/open_80086BE8.c:
     .text start:0x80086BE8 end:0x80087768
 src/exe/open/open_800886A8.c:

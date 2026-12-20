@@ -59,6 +59,34 @@ int func_80089984(int fd, u_char *buffer, u_int size);
 long func_80089994(int fd, u_char *buffer, int size);
 int func_800899A4(int fd);
 
+typedef struct OpenSprite {
+    /* 0x00 */ u_int attribute;
+    /* 0x04 */ short x;
+    /* 0x06 */ short y;
+    /* 0x08 */ u_short w;
+    /* 0x0A */ u_short h;
+    /* 0x0C */ u_short tpage;
+    /* 0x0E */ u_char u;
+    /* 0x0F */ u_char v;
+    /* 0x10 */ short cx;
+    /* 0x12 */ short cy;
+    /* 0x14 */ u_char r;
+    /* 0x15 */ u_char g;
+    /* 0x16 */ u_char b;
+    /* 0x17 */ u_char pad_17;
+    /* 0x18 */ short mx;
+    /* 0x1A */ short my;
+    /* 0x1C */ short scale_x;
+    /* 0x1E */ short scale_y;
+    /* 0x20 */ int angle;
+} OpenSprite;
+
+extern OpenSprite D_801120A4[];
+
+void func_800858D8(int row, u_char *text);
+void func_80085A38(int row, int value, int column);
+void func_80085B88(int index, int u, int v);
+
 typedef struct OpenRect {
     /* 0x00 */ short x;
     /* 0x02 */ short y;
@@ -80,6 +108,8 @@ void func_80080EF4(void);
 int func_80081018(int skipped);
 void func_8008297C(int index);
 void func_800829E0(u_long *tim, int skip_palette);
+void func_80082AD8(u_short index, u_short width, u_short height, u_short tpage, u_short u,
+                   u_short v, u_short cx, u_short cy);
 void func_800898D4(void);
 void func_80089AA8(int arg0);
 void func_80089AB8(void);
