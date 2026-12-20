@@ -585,6 +585,7 @@
       "relocs": "config/atlus.relocs.txt",
       "gp": "0x800A9EC8",
       "sources": [
+        { "file": "src/exe/atlus/atlus_8008122C.c", "optimize": "O0" },
         { "file": "src/exe/atlus/atlus_80081574.c", "optimize": "O0" },
         "src/exe/atlus/atlus_80081888.c",
         "src/exe/atlus/atlus_80081A00.c",

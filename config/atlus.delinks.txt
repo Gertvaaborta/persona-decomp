@@ -1,7 +1,9 @@
 .rodata start:0x80080000 end:0x80080DF8 kind:rodata align:4
 .text start:0x80080DF8 end:0x80096C44 kind:code align:4
 .data start:0x80096C44 end:0x800A9EE0 kind:data align:4
-.bss start:0x800A9EE0 end:0x800FCBE0 kind:bss align:4
+.bss start:0x800A9EE0 end:0x800FFB18 kind:bss align:4
+src/exe/atlus/atlus_8008122C.c:
+    .text start:0x8008122C end:0x800814C0
 src/exe/atlus/atlus_80081574.c:
     .text start:0x80081574 end:0x80081888
 src/exe/atlus/atlus_80081888.c:

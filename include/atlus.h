@@ -24,6 +24,17 @@ extern u_char D_800A9EE0[];
 extern u_char D_800D1EE0[];
 extern u_long D_800F9EE0[];
 
+extern int D_800FF950;
+extern AtlusMovie D_800FFAE8;
+
+void func_8008122C(void);
+void func_800813D8(AtlusMovie *movie);
+u_char *func_800814C0(void);
+void func_80082850(u_char *frame, u_char *buffer);
+int func_80083050(int mode);
+int func_80083278(AtlusRect *rect, u_long *pixels);
+void func_8008A010(u_char *frame);
+void func_8008A1F0(void);
 int func_80087248(int command, u_char *param, int arg2);
 int func_80089D84(int mode);
 void func_80081574(AtlusMovie *movie);
