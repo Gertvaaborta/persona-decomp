@@ -94,3 +94,9 @@ from:0x8008143C kind:jump to:0x800813D8 add:0x1C module:atlus
 from:0x8008148C kind:jump to:0x80082850 module:atlus
 from:0x80081498 kind:jump to:0x8008A010 module:atlus
 from:0x800814A0 kind:jump to:0x800813D8 add:0xD0 module:atlus
+from:0x800814E4 kind:jump to:0x8008A10C module:atlus
+from:0x800814F4 kind:jump to:0x800814C0 add:0x6C module:atlus
+from:0x8008151C kind:jump to:0x800814C0 add:0x9C module:atlus
+from:0x80081524 kind:jump to:0x800814C0 add:0x18 module:atlus
+from:0x8008154C kind:gprel to:0x800A9EC8 module:atlus
+from:0x80081554 kind:jump to:0x800814C0 add:0x9C module:atlus

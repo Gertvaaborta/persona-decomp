@@ -1,6 +1,8 @@
 #include "types.h"
 #include "atlus.h"
 
+int D_800A9EC8 = 0;
+
 void func_8008122C(void) {
     if (D_800FF950 != 0) {
         func_8008A1F0();
@@ -34,4 +36,21 @@ void func_800813D8(AtlusMovie *movie) {
     func_80082850(frame, movie->buffers[movie->buffer_index]);
     func_8008A010(frame);
     return;
+}
+
+u_char *func_800814C0(void) {
+    u_char *frame;
+    AtlusFrameInfo *info;
+    int timeout;
+
+    timeout = 0x800000;
+    while (func_8008A10C(&frame, &info) != 0) {
+        if (--timeout == 0) {
+            return NULL;
+        }
+    }
+    if (info->frame_number >= 196) {
+        D_800A9EC8 = 1;
+    }
+    return frame;
 }
