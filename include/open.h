@@ -246,4 +246,7 @@ void func_8008B164(GpuPacketHeader *packet);
 void func_8008B178(GpuPacketHeader *packet);
 void func_8008B18C(GpuPacketHeader *packet);
 
+void func_8008B1A0(GpuPacketHeader *packet);
+void func_8008B1B4(GpuPacketHeader *packet);
+
 #endif /* INCLUDE_OPEN_H */
