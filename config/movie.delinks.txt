@@ -30,5 +30,7 @@ src/exe/movie/movie_800861EC.c:
     .text start:0x800861EC end:0x80086228
 src/exe/movie/movie_80086228.c:
     .text start:0x80086228 end:0x80086264
+src/exe/movie/movie_80086264.c:
+    .text start:0x80086264 end:0x800862A0
 src/exe/movie/movie_80086D04.c:
     .text start:0x80086D04 end:0x80086D34
