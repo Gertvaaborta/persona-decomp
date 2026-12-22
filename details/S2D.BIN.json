@@ -848,5 +848,20 @@
     "source": "void func_8009DA50(int arg0) {\n    TIM_IMAGE tim;\n\n    func_80015D8C(3, arg0, 0);\n    func_8001203C(D_8005FD38, D_8005FD3C, D_800BA1F8);\n    if (D_80057028 != -1) {\n        do {\n            func_8009506C();\n        } while (D_80057028 != -1);\n    }\n    func_8002F96C(D_800BA1F8 + 8);\n    func_8002F97C(&tim);\n    func_80099E18(tim.caddr, 0x200, 0xF3, 0x100, 1);\n    func_80099E18(tim.paddr, 0x280, 0x180, 0x2C, 0x60);\n}",
     "srcPath": "src/s2d/s2d_8009D6F0.c",
     "srcLine": 117
+  },
+  "func_80098968": {
+    "source": "void func_80098968(short x, short y, short w, short h, void *data) {\n    RECT rect;\n\n    rect.x = x;\n    rect.y = y;\n    rect.w = w;\n    rect.h = h;\n    func_8002D348(&rect, data);\n}",
+    "srcPath": "src/s2d/s2d_80098968.c",
+    "srcLine": 4
+  },
+  "func_8009899C": {
+    "source": "void func_8009899C(short x, short y, short w, short h, void *data) {\n    RECT rect;\n\n    rect.x = x;\n    rect.y = y;\n    rect.w = w;\n    rect.h = h;\n    func_8002D2E4(&rect, data);\n}",
+    "srcPath": "src/s2d/s2d_80098968.c",
+    "srcLine": 14
+  },
+  "func_800989D0": {
+    "source": "void func_800989D0(short x, short y, short w, short h, int dst_x, int dst_y) {\n    RECT rect;\n\n    rect.x = x;\n    rect.y = y;\n    rect.w = w;\n    rect.h = h;\n    func_8002D3AC(&rect, dst_x, dst_y);\n}",
+    "srcPath": "src/s2d/s2d_80098968.c",
+    "srcLine": 24
   }
 }
