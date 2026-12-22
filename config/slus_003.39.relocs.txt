@@ -513,3 +513,9 @@ from:0x8001EFEC kind:hi to:0x8005FC1C module:slus
 from:0x8001EFF0 kind:lo to:0x8005FC1C module:slus
 from:0x8001F4BC kind:hi to:0x8005FA24 module:slus
 from:0x8001F4C0 kind:lo to:0x8005FA24 module:slus
+from:0x80026444 kind:hi to:0x800511E0 module:slus
+from:0x80026448 kind:lo to:0x800511E0 module:slus
+from:0x80026454 kind:hi to:0x800511F0 module:slus
+from:0x80026458 kind:lo to:0x800511F0 module:slus
+from:0x80026464 kind:hi to:0x800511F1 module:slus
+from:0x80026468 kind:lo to:0x800511F1 module:slus

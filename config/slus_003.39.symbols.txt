@@ -251,3 +251,9 @@ func_8001EFEC kind:function(size=0x10) addr:0x8001EFEC
 D_8005FC1C kind:bss(size=2) addr:0x8005FC1C
 func_8001F4BC kind:function(size=0x10) addr:0x8001F4BC
 D_8005FA24 kind:bss(size=2) addr:0x8005FA24
+func_80026444 kind:function(size=0x10) addr:0x80026444
+func_80026454 kind:function(size=0x10) addr:0x80026454
+func_80026464 kind:function(size=0x10) addr:0x80026464
+D_800511E0 kind:data(byte[1]) addr:0x800511E0
+D_800511F0 kind:data(byte[1]) addr:0x800511F0
+D_800511F1 kind:data(byte[1]) addr:0x800511F1

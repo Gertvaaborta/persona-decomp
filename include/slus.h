@@ -252,4 +252,11 @@ void func_8001EFEC(void);
 extern short D_8005FA24;
 short func_8001F4BC(void);
 
+extern u_char D_800511E0;
+u_char func_80026444(void);
+extern u_char D_800511F0;
+u_char func_80026454(void);
+extern u_char D_800511F1;
+u_char func_80026464(void);
+
 #endif /* INCLUDE_SLUS_H */
