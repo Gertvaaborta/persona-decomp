@@ -2,6 +2,7 @@
 #define INCLUDE_OPEN_H
 
 #include "types.h"
+#include "gpupkt.h"
 
 extern u_char D_800A0B20[];
 extern int D_800B4194;
@@ -238,5 +239,8 @@ extern u_char D_800B20D8;
 u_char func_8008BA54(void);
 extern u_char D_800B20DA;
 u_char func_8008BA64(void);
+
+void func_8008B150(GpuPacketHeader *packet);
+void func_8008B164(GpuPacketHeader *packet);
 
 #endif /* INCLUDE_OPEN_H */

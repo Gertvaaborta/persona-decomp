@@ -141,3 +141,5 @@ func_8008BA54 kind:function(size=0x10) addr:0x8008BA54
 func_8008BA64 kind:function(size=0x10) addr:0x8008BA64
 D_800B20D8 kind:data(byte[1]) addr:0x800B20D8
 D_800B20DA kind:data(byte[1]) addr:0x800B20DA
+func_8008B150 kind:function(size=0x14) addr:0x8008B150
+func_8008B164 kind:function(size=0x14) addr:0x8008B164
