@@ -2,6 +2,7 @@
 #define INCLUDE_MOVIE_H
 
 #include "types.h"
+#include "gpupkt.h"
 
 typedef struct MovieRect {
     /* 0x00 */ short unk_00;
@@ -96,5 +97,8 @@ extern u_char D_800A7FE8;
 u_char func_80086D14(void);
 extern u_char D_800A7FE9;
 u_char func_80086D24(void);
+
+void func_8008614C(GpuPacketHeader *packet);
+void func_80086160(GpuPacketHeader *packet);
 
 #endif /* INCLUDE_MOVIE_H */
