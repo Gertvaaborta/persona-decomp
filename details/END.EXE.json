@@ -108,5 +108,30 @@
     "source": "void func_80082B40(Unk80082CBC *movie) {\n    u_char *frame;\n    int timeout;\n\n    timeout = 0x800000;\n    while ((frame = func_80082BC8()) == NULL) {\n        if (--timeout == 0) {\n            return;\n        }\n    }\n    movie->buffer_index = movie->buffer_index == 0;\n    func_800840F8(frame, movie->buffers[movie->buffer_index]);\n    func_8008BBA4(frame);\n}",
     "srcPath": "src/exe/end/end_80082B40.c",
     "srcLine": 4
+  },
+  "func_800847E0": {
+    "source": "u_char func_800847E0(void) {\n    return D_800ABE64;\n}",
+    "srcPath": "src/exe/end/end_800847E0.c",
+    "srcLine": 4
+  },
+  "func_800847F0": {
+    "source": "u_char func_800847F0(void) {\n    return D_800ABE66;\n}",
+    "srcPath": "src/exe/end/end_800847E0.c",
+    "srcLine": 8
+  },
+  "func_800889BC": {
+    "source": "u_char func_800889BC(void) {\n    return D_800AC03C;\n}",
+    "srcPath": "src/exe/end/end_800889BC.c",
+    "srcLine": 4
+  },
+  "func_800889CC": {
+    "source": "u_char func_800889CC(void) {\n    return D_800AC04C;\n}",
+    "srcPath": "src/exe/end/end_800889BC.c",
+    "srcLine": 8
+  },
+  "func_800889DC": {
+    "source": "u_char func_800889DC(void) {\n    return D_800AC04D;\n}",
+    "srcPath": "src/exe/end/end_800889BC.c",
+    "srcLine": 12
   }
 }

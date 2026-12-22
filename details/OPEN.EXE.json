@@ -233,5 +233,15 @@
     "source": "void func_80085B88(index, u, v) u_short index, u, v;\n{\n    D_801120A4[index].u = u;\n    D_801120A4[index].v = v;\n}",
     "srcPath": "src/exe/open/open_800858D8.c",
     "srcLine": 24
+  },
+  "func_8008BA54": {
+    "source": "u_char func_8008BA54(void) {\n    return D_800B20D8;\n}",
+    "srcPath": "src/exe/open/open_8008BA54.c",
+    "srcLine": 4
+  },
+  "func_8008BA64": {
+    "source": "u_char func_8008BA64(void) {\n    return D_800B20DA;\n}",
+    "srcPath": "src/exe/open/open_8008BA54.c",
+    "srcLine": 8
   }
 }

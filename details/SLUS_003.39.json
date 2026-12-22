@@ -283,5 +283,40 @@
     "source": "void func_800128B4(u_char event, void *result) {\n    /* The original callback reserves 16 bytes without accessing them. */\n    u_char pad_00[0x10];\n\n    (void)pad_00;\n    if (event == 2) {\n        (void)D_80057028;\n    } else if (event == 5) {\n        D_80057028 = -3;\n    }\n}",
     "srcPath": "src/slus/slus_80012748.c",
     "srcLine": 46
+  },
+  "func_8001EFEC": {
+    "source": "void func_8001EFEC(void) {\n    D_8005FC1C = 0;\n}",
+    "srcPath": "src/slus/slus_8001EFEC.c",
+    "srcLine": 4
+  },
+  "func_8001F4BC": {
+    "source": "short func_8001F4BC(void) {\n    return D_8005FA24;\n}",
+    "srcPath": "src/slus/slus_8001F4BC.c",
+    "srcLine": 4
+  },
+  "func_80025988": {
+    "source": "u_short func_80025988(void) {\n    return D_80050062;\n}",
+    "srcPath": "src/slus/slus_80025988.c",
+    "srcLine": 4
+  },
+  "func_8002632C": {
+    "source": "int func_8002632C(void) {\n    return D_8005114C;\n}",
+    "srcPath": "src/slus/slus_8002632C.c",
+    "srcLine": 4
+  },
+  "func_80026444": {
+    "source": "u_char func_80026444(void) {\n    return D_800511E0;\n}",
+    "srcPath": "src/slus/slus_80026444.c",
+    "srcLine": 4
+  },
+  "func_80026454": {
+    "source": "u_char func_80026454(void) {\n    return D_800511F0;\n}",
+    "srcPath": "src/slus/slus_80026444.c",
+    "srcLine": 8
+  },
+  "func_80026464": {
+    "source": "u_char func_80026464(void) {\n    return D_800511F1;\n}",
+    "srcPath": "src/slus/slus_80026444.c",
+    "srcLine": 12
   }
 }
