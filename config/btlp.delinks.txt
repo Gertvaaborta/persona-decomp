@@ -71,7 +71,7 @@ src/btlp/btlp_80078C6C.c:
 src/btlp/btlp_80078EB4.c:
     .text start:0x80078EB4 end:0x80079000
 src/btlp/btlp_800790AC.c:
-    .text start:0x800790AC end:0x80079124
+    .text start:0x800790AC end:0x80079190
 src/btlp/btlp_80079240.c:
     .text start:0x80079240 end:0x80079280
 src/btlp/btlp_800796B4.c:

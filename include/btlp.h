@@ -591,6 +591,8 @@ void func_8007D6C4(void);
 void func_8007E4A4(void);
 int func_800790AC(UnkBtlp790AC *arg0);
 int func_800790E8(UnkBtlp790AC *arg0);
+int func_80079124(UnkBtlp790AC *arg0);
+int func_80079160(UnkBtlp790AC *arg0);
 void func_800796B4(UnkBtlp796B4 *arg0);
 void func_8007CDB0(int arg0);
 void func_8007D688(void);
