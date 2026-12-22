@@ -114,4 +114,8 @@ void func_800861EC(GpuPacketHeader *packet);
 void func_80086200(GpuPacketHeader *packet);
 void func_80086214(GpuPacketHeader *packet);
 
+void func_80086228(GpuPacketHeader *packet);
+void func_8008623C(GpuPacketHeader *packet);
+void func_80086250(GpuPacketHeader *packet);
+
 #endif /* INCLUDE_MOVIE_H */
