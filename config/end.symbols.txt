@@ -150,3 +150,5 @@ D_800AC04C kind:data(byte[1]) addr:0x800AC04C
 D_800AC04D kind:data(byte[1]) addr:0x800AC04D
 func_80087C94 kind:function(size=0x14) addr:0x80087C94
 func_80087CA8 kind:function(size=0x14) addr:0x80087CA8
+func_80087CBC kind:function(size=0x14) addr:0x80087CBC
+func_80087CD0 kind:function(size=0x14) addr:0x80087CD0

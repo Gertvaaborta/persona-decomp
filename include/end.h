@@ -250,4 +250,7 @@ u_char func_800889DC(void);
 void func_80087C94(GpuPacketHeader *packet);
 void func_80087CA8(GpuPacketHeader *packet);
 
+void func_80087CBC(GpuPacketHeader *packet);
+void func_80087CD0(GpuPacketHeader *packet);
+
 #endif /* INCLUDE_END_H */
