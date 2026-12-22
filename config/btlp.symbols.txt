@@ -635,3 +635,5 @@ func_800868B0 kind:function(size=0x484) addr:0x800868B0
 func_800A1250 kind:function(size=0x20) addr:0x800A1250
 func_800BE1F0 kind:function(size=0x24) addr:0x800BE1F0
 func_800BEBA4 kind:function(size=0x74) addr:0x800BEBA4
+func_80079124 kind:function(size=0x3C) addr:0x80079124
+func_80079160 kind:function(size=0x30) addr:0x80079160
