@@ -43,3 +43,7 @@ D_800A9E80 kind:bss(size=1) addr:0x800A9E80
 D_800A9EA0 kind:bss(size=352) addr:0x800A9EA0
 D_800D1EA0 kind:bss(size=16) addr:0x800D1EA0
 D_800F9EA0 kind:bss(size=16) addr:0x800F9EA0
+func_80082E14 kind:function(size=0x10) addr:0x80082E14
+func_80082E24 kind:function(size=0x10) addr:0x80082E24
+D_800A7E08 kind:data(byte[1]) addr:0x800A7E08
+D_800A7E0A kind:data(byte[1]) addr:0x800A7E0A

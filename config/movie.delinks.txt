@@ -16,3 +16,5 @@ src/exe/movie/movie_800818DC.c:
     .text start:0x800818DC end:0x80081964
 src/exe/movie/movie_80081964.c:
     .text start:0x80081964 end:0x80081984
+src/exe/movie/movie_80082E14.c:
+    .text start:0x80082E14 end:0x80082E34

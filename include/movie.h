@@ -85,4 +85,9 @@ void func_80081964(u_long *arg0, int arg1);
 void func_80081B08(u_long *arg0, int arg1);
 void func_80081B9C(u_long *arg0, int arg1);
 
+extern u_char D_800A7E08;
+u_char func_80082E14(void);
+extern u_char D_800A7E0A;
+u_char func_80082E24(void);
+
 #endif /* INCLUDE_MOVIE_H */
