@@ -55,3 +55,5 @@ D_800A7FE8 kind:data(byte[1]) addr:0x800A7FE8
 D_800A7FE9 kind:data(byte[1]) addr:0x800A7FE9
 func_8008614C kind:function(size=0x14) addr:0x8008614C
 func_80086160 kind:function(size=0x14) addr:0x80086160
+func_80086174 kind:function(size=0x14) addr:0x80086174
+func_80086188 kind:function(size=0x14) addr:0x80086188
