@@ -519,3 +519,7 @@ from:0x80026454 kind:hi to:0x800511F0 module:slus
 from:0x80026458 kind:lo to:0x800511F0 module:slus
 from:0x80026464 kind:hi to:0x800511F1 module:slus
 from:0x80026468 kind:lo to:0x800511F1 module:slus
+from:0x80025988 kind:hi to:0x80050062 module:slus
+from:0x8002598C kind:lo to:0x80050062 module:slus
+from:0x8002632C kind:hi to:0x8005114C module:slus
+from:0x80026330 kind:lo to:0x8005114C module:slus

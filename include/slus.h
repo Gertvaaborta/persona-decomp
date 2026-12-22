@@ -259,4 +259,10 @@ u_char func_80026454(void);
 extern u_char D_800511F1;
 u_char func_80026464(void);
 
+extern u_short D_80050062;
+u_short func_80025988(void);
+
+extern int D_8005114C;
+int func_8002632C(void);
+
 #endif /* INCLUDE_SLUS_H */

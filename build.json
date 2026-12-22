@@ -35,6 +35,8 @@
         "src/slus/slus_80021844.c",
         "src/slus/slus_80023788.c",
         "src/slus/slus_800254CC.c",
+        "src/slus/slus_80025988.c",
+        "src/slus/slus_8002632C.c",
         "src/slus/slus_80026444.c",
         "src/slus/slus_8002A468.c",
         "src/slus/slus_8003300C.c",

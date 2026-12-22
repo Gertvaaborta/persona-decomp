@@ -44,6 +44,10 @@ src/slus/slus_80023788.c:
     .text start:0x80023788 end:0x80023790
 src/slus/slus_800254CC.c:
     .text start:0x800254CC end:0x800254D8
+src/slus/slus_80025988.c:
+    .text start:0x80025988 end:0x80025998
+src/slus/slus_8002632C.c:
+    .text start:0x8002632C end:0x8002633C
 src/slus/slus_80026444.c:
     .text start:0x80026444 end:0x80026474
 src/slus/slus_8002A468.c:
