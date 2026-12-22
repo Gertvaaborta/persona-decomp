@@ -61,3 +61,6 @@ func_8008619C kind:function(size=0x14) addr:0x8008619C
 func_800861B0 kind:function(size=0x14) addr:0x800861B0
 func_800861C4 kind:function(size=0x14) addr:0x800861C4
 func_800861D8 kind:function(size=0x14) addr:0x800861D8
+func_800861EC kind:function(size=0x14) addr:0x800861EC
+func_80086200 kind:function(size=0x14) addr:0x80086200
+func_80086214 kind:function(size=0x14) addr:0x80086214
