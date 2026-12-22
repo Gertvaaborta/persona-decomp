@@ -234,4 +234,9 @@ void func_8009C27C(void);
 void func_8009A338(void);
 void func_8009A340(void);
 
+extern u_char D_800B20D8;
+u_char func_8008BA54(void);
+extern u_char D_800B20DA;
+u_char func_8008BA64(void);
+
 #endif /* INCLUDE_OPEN_H */

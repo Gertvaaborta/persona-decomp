@@ -615,3 +615,7 @@ from:0x80082D7C kind:hi to:0x801120A4 add:0x1C module:open
 from:0x80082D84 kind:lo to:0x801120A4 add:0x1C module:open
 from:0x80082DA4 kind:hi to:0x801120A4 add:0x1E module:open
 from:0x80082DAC kind:lo to:0x801120A4 add:0x1E module:open
+from:0x8008BA54 kind:hi to:0x800B20D8 module:open
+from:0x8008BA58 kind:lo to:0x800B20D8 module:open
+from:0x8008BA64 kind:hi to:0x800B20DA module:open
+from:0x8008BA68 kind:lo to:0x800B20DA module:open
