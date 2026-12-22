@@ -16,6 +16,7 @@
       "sources": [
         "src/slus/slus_800119AC.c",
         "src/slus/slus_800125D0.c",
+        "src/slus/slus_80015760.c",
         "src/slus/slus_80015AFC.c",
         "src/slus/slus_80016304.c",
         "src/slus/slus_80017678.c",
@@ -340,7 +341,9 @@
         "src/adv/adv_8008EB24.c",
         "src/adv/adv_8008EEB0.c",
         "src/adv/adv_800A3420.c",
+        "src/adv/adv_800B198C.c",
         "src/adv/adv_800B19D4.c",
+        "src/adv/adv_800B1A30.c",
         "src/adv/adv_800B1A74.c",
         "src/adv/adv_8008CDA0.c",
         "src/adv/adv_8008DF94.c",
@@ -585,6 +588,8 @@
       "relocs": "config/atlus.relocs.txt",
       "gp": "0x800A9EC8",
       "sources": [
+        { "file": "src/exe/atlus/atlus_8008122C.c", "optimize": "O0" },
+        { "file": "src/exe/atlus/atlus_80081574.c", "optimize": "O0" },
         "src/exe/atlus/atlus_80081888.c",
         "src/exe/atlus/atlus_80081A00.c",
         "src/exe/atlus/atlus_80081A88.c",
@@ -602,6 +607,7 @@
       "sources": [
         "src/exe/end/end_80080EF8.c",
         "src/exe/end/end_800822DC.c",
+        "src/exe/end/end_80082B40.c",
         "src/exe/end/end_80082CBC.c",
         "src/exe/end/end_800830B0.c",
         "src/exe/end/end_80083130.c",
@@ -635,6 +641,12 @@
       "relocs": "config/open.relocs.txt",
       "gp": "0x800B4154",
       "sources": [
+        { "file": "src/exe/open/open_80080EF4.c", "optimize": "O0" },
+        { "file": "src/exe/open/open_8008297C.c", "optimize": "O0" },
+        { "file": "src/exe/open/open_800858D8.c", "optimize": "O0" },
+        { "file": "src/exe/open/open_80086BE8.c", "optimize": "O0" },
+        { "file": "src/exe/open/open_800886A8.c", "optimize": "O0" },
+        { "file": "src/exe/open/open_80089260.c", "optimize": "O0" },
         "src/exe/open/open_800898BC.c",
         "src/exe/open/open_800899E4.c",
         "src/exe/open/open_80089AC8.c",

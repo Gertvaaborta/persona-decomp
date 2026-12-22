@@ -38,10 +38,10 @@ void func_80082C44(Unk80082CBC *arg0) {
 }
 
 void func_80082CBC(Unk80082CBC *arg0, short arg1, short arg2, short arg3, int arg4) {
-    arg0->unk_00 = D_800ADF6C;
-    arg0->unk_04 = D_800D5F6C;
+    arg0->buffers[0] = D_800ADF6C;
+    arg0->buffers[1] = D_800D5F6C;
     arg0->unk_0C = D_800FDF6C;
-    arg0->unk_08 = 0;
+    arg0->buffer_index = 0;
     arg0->unk_20 = 0;
     arg0->unk_2C = 0;
     arg0->rects[0].x = arg1;
