@@ -239,4 +239,11 @@ u_char func_800847E0(void);
 extern u_char D_800ABE66;
 u_char func_800847F0(void);
 
+extern u_char D_800AC03C;
+u_char func_800889BC(void);
+extern u_char D_800AC04C;
+u_char func_800889CC(void);
+extern u_char D_800AC04D;
+u_char func_800889DC(void);
+
 #endif /* INCLUDE_END_H */

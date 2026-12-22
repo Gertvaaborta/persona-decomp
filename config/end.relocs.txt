@@ -542,3 +542,9 @@ from:0x800847E0 kind:hi to:0x800ABE64 module:end
 from:0x800847E4 kind:lo to:0x800ABE64 module:end
 from:0x800847F0 kind:hi to:0x800ABE66 module:end
 from:0x800847F4 kind:lo to:0x800ABE66 module:end
+from:0x800889BC kind:hi to:0x800AC03C module:end
+from:0x800889C0 kind:lo to:0x800AC03C module:end
+from:0x800889CC kind:hi to:0x800AC04C module:end
+from:0x800889D0 kind:lo to:0x800AC04C module:end
+from:0x800889DC kind:hi to:0x800AC04D module:end
+from:0x800889E0 kind:lo to:0x800AC04D module:end

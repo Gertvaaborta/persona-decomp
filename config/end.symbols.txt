@@ -142,3 +142,9 @@ func_800847E0 kind:function(size=0x10) addr:0x800847E0
 func_800847F0 kind:function(size=0x10) addr:0x800847F0
 D_800ABE64 kind:data(byte[1]) addr:0x800ABE64
 D_800ABE66 kind:data(byte[1]) addr:0x800ABE66
+func_800889BC kind:function(size=0x10) addr:0x800889BC
+func_800889CC kind:function(size=0x10) addr:0x800889CC
+func_800889DC kind:function(size=0x10) addr:0x800889DC
+D_800AC03C kind:data(byte[1]) addr:0x800AC03C
+D_800AC04C kind:data(byte[1]) addr:0x800AC04C
+D_800AC04D kind:data(byte[1]) addr:0x800AC04D
