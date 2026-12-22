@@ -24,5 +24,7 @@ src/exe/movie/movie_80086174.c:
     .text start:0x80086174 end:0x8008619C
 src/exe/movie/movie_8008619C.c:
     .text start:0x8008619C end:0x800861C4
+src/exe/movie/movie_800861C4.c:
+    .text start:0x800861C4 end:0x800861EC
 src/exe/movie/movie_80086D04.c:
     .text start:0x80086D04 end:0x80086D34
