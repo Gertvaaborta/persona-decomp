@@ -29,6 +29,8 @@ src/exe/end/end_80087C94.c:
     .text start:0x80087C94 end:0x80087CBC
 src/exe/end/end_80087CBC.c:
     .text start:0x80087CBC end:0x80087CE4
+src/exe/end/end_80087CE4.c:
+    .text start:0x80087CE4 end:0x80087D0C
 src/exe/end/end_800889BC.c:
     .text start:0x800889BC end:0x800889EC
 src/exe/end/end_8009588C.c:

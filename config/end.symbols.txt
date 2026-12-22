@@ -152,3 +152,5 @@ func_80087C94 kind:function(size=0x14) addr:0x80087C94
 func_80087CA8 kind:function(size=0x14) addr:0x80087CA8
 func_80087CBC kind:function(size=0x14) addr:0x80087CBC
 func_80087CD0 kind:function(size=0x14) addr:0x80087CD0
+func_80087CE4 kind:function(size=0x14) addr:0x80087CE4
+func_80087CF8 kind:function(size=0x14) addr:0x80087CF8
