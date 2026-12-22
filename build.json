@@ -625,6 +625,7 @@
         "src/exe/end/end_80087CE4.c",
         "src/exe/end/end_80087D0C.c",
         "src/exe/end/end_80087D34.c",
+        "src/exe/end/end_80087D70.c",
         "src/exe/end/end_800889BC.c",
         "src/exe/end/end_8009588C.c"
       ]
