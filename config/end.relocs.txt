@@ -538,3 +538,7 @@ from:0x800832F8 kind:jump to:0x800832B4 add:0x5C module:end
 from:0x80083318 kind:jump to:0x800834D4 module:end
 from:0x80083338 kind:jump to:0x80083568 module:end
 from:0x80083358 kind:jump to:0x800835F8 module:end
+from:0x800847E0 kind:hi to:0x800ABE64 module:end
+from:0x800847E4 kind:lo to:0x800ABE64 module:end
+from:0x800847F0 kind:hi to:0x800ABE66 module:end
+from:0x800847F4 kind:lo to:0x800ABE66 module:end

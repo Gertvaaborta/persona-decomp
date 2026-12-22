@@ -138,3 +138,7 @@ D_80105EB4 kind:bss(size=4) addr:0x80105EB4
 D_80105EC4 kind:bss(size=4) addr:0x80105EC4
 D_80105EC8 kind:bss(size=4) addr:0x80105EC8
 D_8010FF5C kind:bss(size=0x1C) addr:0x8010FF5C
+func_800847E0 kind:function(size=0x10) addr:0x800847E0
+func_800847F0 kind:function(size=0x10) addr:0x800847F0
+D_800ABE64 kind:data(byte[1]) addr:0x800ABE64
+D_800ABE66 kind:data(byte[1]) addr:0x800ABE66

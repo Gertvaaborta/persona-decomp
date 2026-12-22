@@ -234,4 +234,9 @@ void func_80092250(int arg0);
 void func_80092304(void);
 void func_80092384(int arg0, int arg1);
 
+extern u_char D_800ABE64;
+u_char func_800847E0(void);
+extern u_char D_800ABE66;
+u_char func_800847F0(void);
+
 #endif /* INCLUDE_END_H */
