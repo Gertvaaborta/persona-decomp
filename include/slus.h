@@ -246,4 +246,10 @@ int func_80029080(int sectors, void *buf, int mode);
 
 void func_80011C38(char *path, void *dest);
 
+extern short D_8005FC1C;
+void func_8001EFEC(void);
+
+extern short D_8005FA24;
+short func_8001F4BC(void);
+
 #endif /* INCLUDE_SLUS_H */

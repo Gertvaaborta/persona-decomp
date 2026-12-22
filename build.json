@@ -30,6 +30,8 @@
         "src/slus/slus_800122A4.c",
         "src/slus/slus_8001DFC8.c",
         "src/slus/slus_8001EBC8.c",
+        "src/slus/slus_8001EFEC.c",
+        "src/slus/slus_8001F4BC.c",
         "src/slus/slus_80021844.c",
         "src/slus/slus_80023788.c",
         "src/slus/slus_800254CC.c",
