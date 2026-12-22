@@ -1332,3 +1332,6 @@ from:0x800B9DB4 kind:jump to:0x800827EC module:btlp
 from:0x800C5D80 kind:jump to:0x800C5D64 module:btlp
 from:0x800C5E20 kind:jump to:0x800C5E08 module:btlp
 from:0x800C5E54 kind:jump to:0x800C5E38 module:btlp
+from:0x800C5DF0 kind:jump to:0x800C5DD0 module:btlp
+from:0x800C5E88 kind:jump to:0x800C5E6C module:btlp
+from:0x800C5F50 kind:jump to:0x800C5F34 module:btlp
