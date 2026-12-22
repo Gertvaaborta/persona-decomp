@@ -247,3 +247,5 @@ func_8002633C kind:function(size=0x90) addr:0x8002633C
 func_800418F8 kind:function(size=0x10) addr:0x800418F8
 func_80015760 kind:function(size=0x74) addr:0x80015760
 func_800128B4 kind:function(size=0x40) addr:0x800128B4
+func_8002D348 kind:function(size=0x64) addr:0x8002D348
+func_8002D3AC kind:function(size=0xC4) addr:0x8002D3AC

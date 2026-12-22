@@ -480,6 +480,7 @@
         "src/s2d/s2d_80098358.c",
         "src/s2d/s2d_8007D45C.c",
         "src/s2d/s2d_8008B264.c",
+        { "file": "src/s2d/s2d_80098968.c", "optimize": "O1" },
         "src/s2d/s2d_80098A34.c",
         "src/s2d/s2d_80099228.c",
         "src/s2d/s2d_8009B560.c",
