@@ -519,9 +519,9 @@ extern char D_80065A88[];
 extern u_char D_800EB04C[][32];
 extern void *D_800F6E18;
 
-void func_800C5D64(BtlpNode *arg0, int arg1);
+void func_800C5D64(BtlpNode *node, int mask);
 void func_800C5DD0(void *arg0, short arg1);
-void func_800C5E08(void *arg0, int arg1);
+void func_800C5E08(BtlpNode *node, int value);
 void func_800C5EA0(BtlUnkB8 *arg0, short arg1, short arg2, short arg3);
 void func_800C5F34(BtlUnkB8 *arg0, u_char arg1);
 
@@ -1051,7 +1051,7 @@ extern short D_800CEE1C;
 
 void func_80082F90(int arg0);
 void func_800C5D20(void *arg0, int arg1);
-void func_800C5E38(void *arg0, int arg1);
+void func_800C5E38(BtlpNode *node, u_char value);
 
 void func_800775C0(int arg0);
 void func_80087020(void *arg0);
