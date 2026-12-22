@@ -58,3 +58,9 @@ from:0x80082E14 kind:hi to:0x800A7E08 module:movie
 from:0x80082E18 kind:lo to:0x800A7E08 module:movie
 from:0x80082E24 kind:hi to:0x800A7E0A module:movie
 from:0x80082E28 kind:lo to:0x800A7E0A module:movie
+from:0x80086D04 kind:hi to:0x800A7FD8 module:movie
+from:0x80086D08 kind:lo to:0x800A7FD8 module:movie
+from:0x80086D14 kind:hi to:0x800A7FE8 module:movie
+from:0x80086D18 kind:lo to:0x800A7FE8 module:movie
+from:0x80086D24 kind:hi to:0x800A7FE9 module:movie
+from:0x80086D28 kind:lo to:0x800A7FE9 module:movie

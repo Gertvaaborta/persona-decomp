@@ -90,4 +90,11 @@ u_char func_80082E14(void);
 extern u_char D_800A7E0A;
 u_char func_80082E24(void);
 
+extern u_char D_800A7FD8;
+u_char func_80086D04(void);
+extern u_char D_800A7FE8;
+u_char func_80086D14(void);
+extern u_char D_800A7FE9;
+u_char func_80086D24(void);
+
 #endif /* INCLUDE_MOVIE_H */
