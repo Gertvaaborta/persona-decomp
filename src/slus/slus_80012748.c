@@ -47,7 +47,6 @@ void func_800128B4(u_char event, void *result) {
     /* The original callback reserves 16 bytes without accessing them. */
     u_char pad_00[0x10];
 
-    (void)pad_00;
     if (event == 2) {
         (void)D_80057028;
     } else if (event == 5) {

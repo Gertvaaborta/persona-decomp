@@ -11,7 +11,6 @@ int func_80088E0C(void) {
     /* The original stack frame reserves 0x4C..0xCF without accessing it. */
     u_char pad_50[0x80];
 
-    (void)pad_50;
     func_80093934();
     while (func_8008F620() == 0) {
     }
@@ -52,7 +51,7 @@ int func_80088E0C(void) {
         func_8008983C(D_800B41BC);
         func_8008940C(&D_8011573C);
         while (1) {
-            func_80089C8C((u_long *)D_8011573C.buffers[D_8011573C.buffer_index], 1);
+            func_80089C8C(D_8011573C.buffers[D_8011573C.buffer_index], 1);
             func_80089D08(D_8011573C.pixels, D_8011573C.slice.w * D_8011573C.slice.h / 2);
             func_8008940C(&D_8011573C);
             D_800B4190++;
@@ -155,9 +154,6 @@ void func_800895A8(OpenMovie *movie) {
     movie->frame_ready = 0;
 }
 
-#define SET_RECT(rect, left, top, width, height) \
-    ((rect)->x = (left), (rect)->y = (top), (rect)->w = (width), (rect)->h = (height))
-
 void func_800896B0(OpenMovie *movie, int x0, int y0, int x1, int y1) {
     movie->buffers[0] = D_800B41FC;
     movie->buffers[1] = D_800DC1FC;
@@ -165,9 +161,18 @@ void func_800896B0(OpenMovie *movie, int x0, int y0, int x1, int y1) {
     movie->pixels = D_801041FC;
     movie->rect_index = 0;
     movie->frame_ready = 0;
-    SET_RECT(&movie->rects[0], x0, y0, 480, 240);
-    SET_RECT(&movie->rects[1], x1, y1, 480, 240);
-    SET_RECT(&movie->slice, x0, y0, 24, 240);
+    (&movie->rects[0])->x = x0;
+    (&movie->rects[0])->y = y0;
+    (&movie->rects[0])->w = 480;
+    (&movie->rects[0])->h = 240;
+    (&movie->rects[1])->x = x1;
+    (&movie->rects[1])->y = y1;
+    (&movie->rects[1])->w = 480;
+    (&movie->rects[1])->h = 240;
+    (&movie->slice)->x = x0;
+    (&movie->slice)->y = y0;
+    (&movie->slice)->w = 24;
+    (&movie->slice)->h = 240;
 }
 
 void func_8008983C(u_char *pos) {

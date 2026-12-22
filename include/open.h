@@ -132,7 +132,7 @@ typedef struct OpenFrameInfo {
 } OpenFrameInfo;
 
 typedef struct OpenMovie {
-    /* 0x00 */ u_char *buffers[2];
+    /* 0x00 */ u_long *buffers[2];
     /* 0x08 */ int buffer_index;
     /* 0x0C */ u_long *pixels;
     /* 0x10 */ OpenRect rects[2];
@@ -141,8 +141,8 @@ typedef struct OpenMovie {
     /* 0x2C */ volatile int frame_ready;
 } OpenMovie;
 
-extern u_char D_800B41FC[];
-extern u_char D_800DC1FC[];
+extern u_long D_800B41FC[];
+extern u_long D_800DC1FC[];
 extern u_long D_801041FC[];
 
 extern int D_800B4154;
@@ -181,7 +181,7 @@ void func_80098274(void);
 void func_80089260(void);
 void func_8008940C(OpenMovie *movie);
 u_char *func_800894F4(void);
-void func_8008AAC0(u_char *frame, u_char *buffer);
+void func_8008AAC0(u_char *frame, u_long *buffer);
 int func_8008BB6C(int mode);
 int func_8008BD94(OpenRect *rect, u_long *pixels);
 void func_80092920(u_char *frame);
