@@ -2,7 +2,15 @@
   "functions": [
     {
       "name": "probe",
-      "changes": "Unsigned division by 10. CC1PSX.EXE from PsyQ 3.5 shifts the same register that mfhi wrote. CC1PSX.EXE from PsyQ 3.6 writes mfhi to one register and shifts a different register. The split is the same at -O1 -G8 and at -O2 -G8."
+      "changes": "Unsigned division by 10 (-O1/-O2 -G8). GCC 2.6.0 shifts the same register mfhi wrote (Sony SDK libs); GCC 2.7.2 shifts a different register (Atlus game code)."
+    },
+    {
+      "name": "func_80068410 (BTLP.BIN)",
+      "changes": "Signed division by 100. Retail emits mfhi $a1 then sra $v1, $a1, 5; standard GCC 2.7.2 matches, GCC 2.6.0 reuses the same register."
+    },
+    {
+      "name": "func_80068BB0 (BTLP.BIN)",
+      "changes": "Bitset helper (-O2 -G8). Retail emits ori $v0, $zero, 0x1 (ASPSX 2.34; 2.56+ emits addiu) and a 1-instruction gap between lbu and or (standard GCC 2.7.2; 2.7.2.SN.1 hoists lbu to a 3-instruction gap)."
     }
   ]
 }

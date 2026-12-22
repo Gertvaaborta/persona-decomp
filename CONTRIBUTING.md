@@ -32,19 +32,15 @@ That writes `functions.txt` and `data.txt` in each directory. A line is the addr
 
 ## PsyQ toolchain (`tools/bin/psd.json`)
 
-The C preprocessor is `CPPPSX.EXE`, the C compiler is `CC1PSX.EXE`, the assembler is `ASPSX.EXE`, and the linker is `PSYLINK.EXE`, all from the PsyQ 3.5 SDK or from the PsyQ 3.6 SDK. DOS `CPPPSX.EXE` and `CC1PSX.EXE` also need `GO32.EXE` in the same PsyQ directory, and a DOS emulator to run them. psd does not include any of these files.
+The C preprocessor (`CPPPSX.EXE`) and C compiler (`CC1PSX.EXE`) are standard `GNU C 2.7.2` (not `2.7.2.SN.1`), and the assembler (`ASPSX.EXE` `2.34`) and linker (`PSYLINK.EXE` `2.37`) are from PsyQ 3.5. DOS `CPPPSX.EXE` and `CC1PSX.EXE` also need `GO32.EXE` in the same directory and a DOS emulator to run them. `psd` does not include any of these files.
 
-Put `psd.json` in `tools/bin`, next to the psd executable. Set `psyq` to your PsyQ directory and `dosbox` to your DOS emulator. Use optional `compilers` profiles when keeping PsyQ 3.5 and PsyQ 3.6 side by side. You can also set `"toolchain": "psyq40"` and `"psyq40"` to a PsyQ 4.0+ directory to run Windows `ASPSX.EXE` and `PSYLINK.EXE` directly (or with Wine on Linux and macOS) while still compiling C with `psyq35` or `psyq36` profiles.
+Put `psd.json` in `tools/bin`, next to the `psd` executable. Set `psyq` to your toolchain directory and `dosbox` to your DOS emulator:
 
 ```json
 {
   "toolchain": "psyq",
   "psyq": "C:/psyq35",
-  "dosbox": "C:/DOSBox-X/dosbox-x.exe",
-  "compilers": {
-    "psyq35": { "toolchain": "psyq", "psyq": "C:/psyq35" },
-    "psyq36": { "toolchain": "psyq", "psyq": "C:/psyq36" }
-  }
+  "dosbox": "C:/DOSBox-X/dosbox-x.exe"
 }
 ```
 
@@ -60,7 +56,7 @@ Run `tools/bin/psd exe check -a asm extracted/files/SLUS_003.39 extracted/files/
    `tools/bin/psd exe delink extracted/files/SLUS_003.39 -o build/delinks --delinks config/slus_003.39.delinks.txt --symbols config/slus_003.39.symbols.txt --relocs config/slus_003.39.relocs.txt --name slus`
    Verify a delink split with `tools/bin/psd exe check --delinks ...` (or `-c <config.json>`).
 2. **Compile** a single C file to a PsyQ `.obj` with `CPPPSX.EXE`, `CC1PSX.EXE`, and `ASPSX.EXE`:
-   `tools/bin/psd exe compile src/<unit>.c -o build/<unit>.obj -O2 -G8 --compiler psyq35`
+   `tools/bin/psd exe compile src/<unit>.c -o build/<unit>.obj -O2 -G8`
 3. **Diff** a compiled `.obj` against the delinked target `.obj` (instructions and relocations):
    `tools/bin/psd exe diff build/delinks/src/<unit>.obj build/<unit>.obj --symbol <func>`
 4. **Link and repack** into a PS-X EXE (preserving and validating the 2048-byte header) or raw overlay and check byte-for-byte against the retail binary:
@@ -74,7 +70,7 @@ Run `tools/bin/psd exe check -a asm extracted/files/SLUS_003.39 extracted/files/
 
 ## Compiler differences
 
-When one function compiles to different instructions under PsyQ 3.5 and PsyQ 3.6 `CC1PSX.EXE`, add it to `docs/compiler-diffs.json`. `name` is the function name. `changes` says what differs between the two programs.
+When a function compiles to different instructions across tested PSX compilers, record it in `docs/compiler-diffs.json`. `name` is the function name, and `changes` says what differs.
 
 ## Progress atlas (`lagoon-db.json`)
 
