@@ -254,7 +254,10 @@ typedef struct BtlpNode {
     /* 0xBA */ u_short unk_BA;
     /* 0xBC */ u_char pad_BC[2];
     /* 0xBE */ short unk_BE;
-    /* 0xC0 */ u_int unk_C0;
+    /* 0xC0 */ union {
+        u_int packed;
+        short halves[2];
+    } unk_C0;
     /* 0xC4 */ short unk_C4;
     /* 0xC6 */ short unk_C6;
     /* 0xC8 */ short unk_C8;
@@ -527,7 +530,8 @@ void func_800C5D64(BtlpNode *node, int mask);
 void func_800C5DD0(BtlpNode *node, short value);
 void func_800C5E08(BtlpNode *node, int value);
 void func_800C5E6C(BtlpNode *node, int arg1, int arg2, int arg3);
-void func_800C5EA0(BtlUnkB8 *arg0, short arg1, short arg2, short arg3);
+void func_800C5EA0(BtlpNode *node, short arg1, short arg2, short arg3);
+void func_800C5EE8(BtlpNode *node, short arg1, short arg2, short arg3);
 void func_800C5F34(BtlUnkB8 *arg0, u_char arg1);
 
 void func_800B8514(void);
