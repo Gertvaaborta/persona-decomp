@@ -267,4 +267,8 @@ void func_80087D70(GpuPacketHeader *packet);
 void func_80087D84(GpuPacketHeader *packet);
 void func_80087D98(GpuPacketHeader *packet);
 
+void func_80087DAC(GpuPacketHeader *packet);
+void func_80087DC0(GpuPacketHeader *packet);
+void func_80087DD4(GpuPacketHeader *packet);
+
 #endif /* INCLUDE_END_H */

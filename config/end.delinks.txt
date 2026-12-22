@@ -37,6 +37,8 @@ src/exe/end/end_80087D34.c:
     .text start:0x80087D34 end:0x80087D70
 src/exe/end/end_80087D70.c:
     .text start:0x80087D70 end:0x80087DAC
+src/exe/end/end_80087DAC.c:
+    .text start:0x80087DAC end:0x80087DE8
 src/exe/end/end_800889BC.c:
     .text start:0x800889BC end:0x800889EC
 src/exe/end/end_8009588C.c:

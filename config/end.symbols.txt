@@ -162,3 +162,6 @@ func_80087D5C kind:function(size=0x14) addr:0x80087D5C
 func_80087D70 kind:function(size=0x14) addr:0x80087D70
 func_80087D84 kind:function(size=0x14) addr:0x80087D84
 func_80087D98 kind:function(size=0x14) addr:0x80087D98
+func_80087DAC kind:function(size=0x14) addr:0x80087DAC
+func_80087DC0 kind:function(size=0x14) addr:0x80087DC0
+func_80087DD4 kind:function(size=0x14) addr:0x80087DD4
