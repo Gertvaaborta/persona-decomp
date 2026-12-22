@@ -335,3 +335,4 @@ D_800B2C94 kind:data(word[1]) addr:0x800B2C94
 D_800B2C98 kind:data(word[1]) addr:0x800B2C98
 D_800B3B20 kind:data(word[1]) addr:0x800B3B20
 D_800A090C kind:data(byte[148]) addr:0x800A090C
+func_800989D0 kind:function(size=0x38) addr:0x800989D0

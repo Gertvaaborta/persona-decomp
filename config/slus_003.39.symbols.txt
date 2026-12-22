@@ -261,3 +261,5 @@ func_80025988 kind:function(size=0x10) addr:0x80025988
 D_80050062 kind:data(short[1]) addr:0x80050062
 func_8002632C kind:function(size=0x10) addr:0x8002632C
 D_8005114C kind:data(word[1]) addr:0x8005114C
+func_8002D348 kind:function(size=0x64) addr:0x8002D348
+func_8002D3AC kind:function(size=0xC4) addr:0x8002D3AC
