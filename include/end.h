@@ -2,6 +2,7 @@
 #define INCLUDE_END_H
 
 #include "types.h"
+#include "gpupkt.h"
 
 void func_800834D4(u_long *arg0, int arg1);
 void func_80083568(u_long *arg0, int arg1);
@@ -245,5 +246,8 @@ extern u_char D_800AC04C;
 u_char func_800889CC(void);
 extern u_char D_800AC04D;
 u_char func_800889DC(void);
+
+void func_80087C94(GpuPacketHeader *packet);
+void func_80087CA8(GpuPacketHeader *packet);
 
 #endif /* INCLUDE_END_H */
