@@ -143,5 +143,35 @@
     "source": "u_char func_80086D24(void) {\n    return D_800A7FE9;\n}",
     "srcPath": "src/exe/movie/movie_80086D04.c",
     "srcLine": 12
+  },
+  "func_80086228": {
+    "source": "void func_80086228(GpuPacketHeader *packet) {\n    packet->length = 2;\n    packet->code = 0x68;\n}",
+    "srcPath": "src/exe/movie/movie_80086228.c",
+    "srcLine": 4
+  },
+  "func_8008623C": {
+    "source": "void func_8008623C(GpuPacketHeader *packet) {\n    packet->length = 2;\n    packet->code = 0x70;\n}",
+    "srcPath": "src/exe/movie/movie_80086228.c",
+    "srcLine": 9
+  },
+  "func_80086250": {
+    "source": "void func_80086250(GpuPacketHeader *packet) {\n    packet->length = 2;\n    packet->code = 0x78;\n}",
+    "srcPath": "src/exe/movie/movie_80086228.c",
+    "srcLine": 14
+  },
+  "func_80086264": {
+    "source": "void func_80086264(GpuPacketHeader *packet) {\n    packet->length = 3;\n    packet->code = 0x60;\n}",
+    "srcPath": "src/exe/movie/movie_80086264.c",
+    "srcLine": 4
+  },
+  "func_80086278": {
+    "source": "void func_80086278(GpuPacketHeader *packet) {\n    packet->length = 3;\n    packet->code = 0x40;\n}",
+    "srcPath": "src/exe/movie/movie_80086264.c",
+    "srcLine": 9
+  },
+  "func_8008628C": {
+    "source": "void func_8008628C(GpuPacketHeader *packet) {\n    packet->length = 4;\n    packet->code = 0x50;\n}",
+    "srcPath": "src/exe/movie/movie_80086264.c",
+    "srcLine": 14
   }
 }
