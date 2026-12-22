@@ -47,7 +47,7 @@ void func_80080E3C(void) {
     func_80081808(D_800A9EDC);
     func_800813D8(&D_800FFAE8);
     while (1) {
-        func_80081A0C((u_long *)D_800FFAE8.buffers[D_800FFAE8.buffer_index], 1);
+        func_80081A0C(D_800FFAE8.buffers[D_800FFAE8.buffer_index], 1);
         func_80081A88(D_800FFAE8.pixels, D_800FFAE8.slice.w * D_800FFAE8.slice.h / 2);
         func_800813D8(&D_800FFAE8);
         func_80081574(&D_800FFAE8);
@@ -127,4 +127,47 @@ u_char *func_800814C0(void) {
         D_800A9EC8 = 1;
     }
     return frame;
+}
+
+void func_80081574(AtlusMovie *movie) {
+    int timeout;
+
+    timeout = 0x800000;
+    while (movie->frame_ready == 0) {
+        if (--timeout == 0) {
+            movie->frame_ready = 1;
+            movie->rect_index = movie->rect_index == 0;
+            movie->slice.x = movie->rects[movie->rect_index].x;
+            movie->slice.y = movie->rects[movie->rect_index].y;
+        }
+    }
+    movie->frame_ready = 0;
+}
+
+void func_8008167C(AtlusMovie *movie, int x0, int y0, int x1, int y1) {
+    movie->buffers[0] = D_800A9EE0;
+    movie->buffers[1] = D_800D1EE0;
+    movie->buffer_index = 0;
+    movie->pixels = D_800F9EE0;
+    movie->rect_index = 0;
+    movie->frame_ready = 0;
+    (&movie->rects[0])->x = x0;
+    (&movie->rects[0])->y = y0;
+    (&movie->rects[0])->w = 480;
+    (&movie->rects[0])->h = 240;
+    (&movie->rects[1])->x = x1;
+    (&movie->rects[1])->y = y1;
+    (&movie->rects[1])->w = 480;
+    (&movie->rects[1])->h = 240;
+    (&movie->slice)->x = x0;
+    (&movie->slice)->y = y0;
+    (&movie->slice)->w = 24;
+    (&movie->slice)->h = 240;
+}
+
+void func_80081808(u_char *pos) {
+    while (func_80087248(0x15, pos, 0) == 0) {
+    }
+    while (func_80089D84(0x1C0) == 0) {
+    }
 }

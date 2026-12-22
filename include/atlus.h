@@ -23,7 +23,7 @@ typedef struct AtlusFrameInfo {
 } AtlusFrameInfo;
 
 typedef struct AtlusMovie {
-    /* 0x00 */ u_char *buffers[2];
+    /* 0x00 */ u_long *buffers[2];
     /* 0x08 */ int buffer_index;
     /* 0x0C */ u_long *pixels;
     /* 0x10 */ AtlusRect rects[2];
@@ -32,8 +32,8 @@ typedef struct AtlusMovie {
     /* 0x2C */ volatile int frame_ready;
 } AtlusMovie;
 
-extern u_char D_800A9EE0[];
-extern u_char D_800D1EE0[];
+extern u_long D_800A9EE0[];
+extern u_long D_800D1EE0[];
 extern u_long D_800F9EE0[];
 
 extern int D_800A9EC8;
@@ -73,7 +73,7 @@ void func_8008F03C(void);
 void func_8008122C(void);
 void func_800813D8(AtlusMovie *movie);
 u_char *func_800814C0(void);
-void func_80082850(u_char *frame, u_char *buffer);
+void func_80082850(u_char *frame, u_long *buffer);
 int func_80083050(int mode);
 int func_80083278(AtlusRect *rect, u_long *pixels);
 void func_8008A010(u_char *frame);

@@ -4,11 +4,9 @@
 .sdata start:0x800A9EC8 end:0x800A9ECC kind:data align:4
 .sbss start:0x800A9ECC end:0x800A9EE0 kind:bss align:4
 .bss start:0x800A9EE0 end:0x800FFB20 kind:bss align:4
-src/exe/atlus/atlus_8008122C.c:
-    .text start:0x80080E3C end:0x80081574
+src/exe/atlus/atlus_80080E3C.c:
+    .text start:0x80080E3C end:0x80081888
     .sdata start:0x800A9EC8 end:0x800A9ECC
-src/exe/atlus/atlus_80081574.c:
-    .text start:0x80081574 end:0x80081888
 src/exe/atlus/atlus_80081888.c:
     .text start:0x80081888 end:0x80081890
 src/exe/atlus/atlus_800818A0.c:

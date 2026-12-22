@@ -532,7 +532,7 @@ void func_800C5E08(BtlpNode *node, int value);
 void func_800C5E6C(BtlpNode *node, int arg1, int arg2, int arg3);
 void func_800C5EA0(BtlpNode *node, short arg1, short arg2, short arg3);
 void func_800C5EE8(BtlpNode *node, short arg1, short arg2, short arg3);
-void func_800C5F34(BtlUnkB8 *arg0, u_char arg1);
+void func_800C5F34(BtlpNode *node, u_char value);
 
 void func_800B8514(void);
 void func_800B851C(void);

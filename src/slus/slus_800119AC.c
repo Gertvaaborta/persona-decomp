@@ -1,4 +1,5 @@
 #include "types.h"
+#include "ram.h"
 #include "slus.h"
 
 void func_800118C0(char *path, u_char mode, u_char restart) {
@@ -10,7 +11,7 @@ void func_800118C0(char *path, u_char mode, u_char restart) {
     func_8002CC20(0);
     func_80025630();
     func_80025928();
-    exec.stack_addr = 0x801FBFF0;
+    exec.stack_addr = RAM_EXEC_STACK_ADDR;
     exec.stack_size = 0;
     func_80041A08();
     func_800418F8(&exec, 1, NULL);
