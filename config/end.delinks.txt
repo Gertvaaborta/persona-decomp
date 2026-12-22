@@ -33,6 +33,8 @@ src/exe/end/end_80087CE4.c:
     .text start:0x80087CE4 end:0x80087D0C
 src/exe/end/end_80087D0C.c:
     .text start:0x80087D0C end:0x80087D34
+src/exe/end/end_80087D34.c:
+    .text start:0x80087D34 end:0x80087D70
 src/exe/end/end_800889BC.c:
     .text start:0x800889BC end:0x800889EC
 src/exe/end/end_8009588C.c:
