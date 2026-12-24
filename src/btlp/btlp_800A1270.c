@@ -1,5 +1,4 @@
 #include "types.h"
-#include "ram.h"
 #include "btlp.h"
 
 int func_800A1250(void) {
