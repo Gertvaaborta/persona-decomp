@@ -1,0 +1,25 @@
+{
+  "name": "persona-decomp",
+  "github": "https://github.com/lunavyqo/persona-decomp",
+  "compiler": "PsyQ 3.5 CC1PSX.EXE (-O2 -G0 for overlays, -O2 -G8 for SLUS_003.39)",
+  "verifyCommand": "tools/bin/psd.exe exe unit <slice.c> --verify",
+  "readFirst": "Start editing C immediately using the pre-scaffolded slice and context below (do not re-read AGENTS.md, CONTRIBUTING.md, docs/tu-map.md, or build.json unless needed for a specific rule).",
+  "rules": [
+    "Strict C89, 1TBS 4-space style; run clang-format -i on touched .c/.h files before committing.",
+    "Verify every attempt with `tools/bin/psd.exe exe unit <slice.c> --verify` (0 instruction diffs, 0 reloc diffs, retail match). Run full `tools/bin/psd.exe exe build build.json --diff` only if you edit a shared header in include/.",
+    "No inline asm, volatile stack locals, hardcoded linked-section addresses, byte-offset casts on known structs, or unmatched code in the matching build. Original disc stays local."
+  ],
+  "worktreeLinks": [
+    "asm",
+    "disk",
+    "extracted",
+    "psyq3.5",
+    "psyq3.5-gcc260",
+    "build/ida",
+    "tools/bin/psd.exe",
+    "tools/bin/psd.json"
+  ],
+  "decompilerDir": "build/ida/decompiled",
+  "prepareCommand": "tools\\bin\\psd.exe exe slice -c build.json -m {moduleShort} --start 0x{addrHexUpper} --end 0x{endHexUpper}",
+  "contextCommand": "tools\\bin\\psd.exe exe context -c build.json -m {moduleShort} --start 0x{addrHexUpper} --end 0x{endHexUpper}"
+}
