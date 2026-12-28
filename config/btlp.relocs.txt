@@ -1975,6 +1975,12 @@ from:0x800BF7B4 kind:jump to:0x800C1A78 module:btlp
 from:0x800BF7D0 kind:hi to:0x800F6E68 module:btlp
 from:0x800BF7D4 kind:lo to:0x800F6E68 module:btlp
 from:0x800BF7DC kind:jump to:0x800C19BC module:btlp
+from:0x800BFBF8 kind:hi to:0x800F6E68 module:btlp
+from:0x800BFBFC kind:lo to:0x800F6E68 module:btlp
+from:0x800BFC04 kind:jump to:0x800C19BC module:btlp
+from:0x800BFE9C kind:hi to:0x800F6E68 module:btlp
+from:0x800BFEA0 kind:lo to:0x800F6E68 module:btlp
+from:0x800BFEA8 kind:jump to:0x800C19BC module:btlp
 from:0x800C06AC kind:jump to:0x800C0428 module:btlp
 from:0x800C06CC kind:jump to:0x800C0560 module:btlp
 from:0x800C06EC kind:jump to:0x800C0428 module:btlp

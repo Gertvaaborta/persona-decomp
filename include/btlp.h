@@ -953,6 +953,8 @@ void func_800BDBFC(void);
 void func_800BF500(void);
 void func_800BF584(void);
 void func_800BF5A4(void);
+void func_800BFBF4(void);
+void func_800BFE98(void);
 void func_800C06A4(void);
 void func_800C06C4(void);
 void func_800C06E4(void);
