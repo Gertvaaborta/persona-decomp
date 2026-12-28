@@ -322,7 +322,6 @@
       "small_data": "G0",
       "sources": [
         "src/adv/adv_800697F0.c",
-        "src/adv/adv_800836C8.c",
         "src/adv/adv_800837C4.c",
         "src/adv/adv_80083CFC.c",
         "src/adv/adv_80068F48.c",

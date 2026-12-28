@@ -72,10 +72,8 @@ src/adv/adv_800810D4.c:
     .text start:0x800810D4 end:0x80081340
 src/adv/adv_800819D0.c:
     .text start:0x800819D0 end:0x80081DD8
-src/adv/adv_800836C8.c:
-    .text start:0x800836C8 end:0x80083708
 src/adv/adv_800837C4.c:
-    .text start:0x80083740 end:0x800837E4
+    .text start:0x80083690 end:0x800837E4
 src/adv/adv_80083CFC.c:
     .text start:0x80083CFC end:0x80083D80
 src/adv/adv_800845F4.c:
