@@ -158,7 +158,7 @@ src/dng/dng_8008CEA8.c:
 src/dng/dng_8008D0D8.c:
     .text start:0x8008D0D8 end:0x8008D42C
 src/dng/dng_8008D42C.c:
-    .text start:0x8008D42C end:0x8008D588
+    .text start:0x8008D42C end:0x8008D5C0
 src/dng/dng_8008F4C4.c:
     .text start:0x8008F4C4 end:0x8008F584
 src/dng/dng_800902D4.c:
