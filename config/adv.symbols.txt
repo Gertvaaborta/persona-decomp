@@ -123,6 +123,7 @@ func_8007BBBC kind:function(size=0x124) addr:0x8007BBBC
 func_8007BCE0 kind:function(size=0x10C) addr:0x8007BCE0
 func_8007BDEC kind:function(size=0x104) addr:0x8007BDEC
 func_8007BEF0 kind:function(size=0x9C) addr:0x8007BEF0
+func_8007BF8C kind:function(size=0xA8) addr:0x8007BF8C
 func_8007C034 kind:function(size=0x108) addr:0x8007C034
 func_8007C13C kind:function(size=0xA4) addr:0x8007C13C
 func_8007C1E0 kind:function(size=0x70) addr:0x8007C1E0

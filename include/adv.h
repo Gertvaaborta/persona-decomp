@@ -830,6 +830,7 @@ void func_8007CF5C(void);
 void func_80079FE0(int arg0, int arg1);
 void func_8007BDEC(u_char arg0, u_char arg1);
 void func_8007BEF0(void);
+void func_8007BF8C(u_char start, u_char count);
 int func_8008DF94(u_char arg0, u_char arg1);
 void func_800A7C1C(void);
 void func_800A7CD0(void);

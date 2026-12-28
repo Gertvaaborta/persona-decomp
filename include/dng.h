@@ -524,6 +524,7 @@ void func_800880EC(int arg0, int arg1);
 void func_8008A6A8(u_char arg0);
 void func_8008A7CC(u_char arg0, u_char arg1);
 void func_8008A9DC(void);
+void func_8008AA78(u_char start, u_char count);
 void func_80090E8C(void);
 void func_80090EEC(short arg0, short arg1);
 int func_80091FA8(u_char arg0, u_char arg1);
