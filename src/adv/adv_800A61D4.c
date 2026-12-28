@@ -40,20 +40,27 @@ void func_800A629C(short arg0) {
     }
 }
 
-/* The caller passes promoted arguments. Both indices are signed halfwords here. */
-short func_800A63A4(slot, id)
-short slot;
-short id;
-{
-    DngPartySlot *party;
+short func_800A63A4(int slot, int id) {
+    AdvUnk60 *party;
     int member;
     u_int mask;
 
-    party = &D_801F1C00[slot];
-    member = party->unk_0A;
-    mask = (u_int)D_8004B6B4[id].unk_1C >> ((member - 1) * 2);
-    if ((mask & 0x3) != 0 && D_8004B6B4[id].unk_12[1] <= party->unk_0B[0x17]) {
+    party = &D_801F1BCC[(short)slot];
+    member = party->unk_3E;
+    mask = (u_int)D_8004B6B4[(short)id].unk_1C >> ((member - 1) * 2);
+    if ((mask & 0x3) != 0 && D_8004B6B4[(short)id].unk_12[1] <= party->unk_56) {
         return 1;
     }
     return 0;
+}
+
+void func_800A6430(void) {
+    switch (D_800BD8A0) {
+    case 0:
+        func_800A6480();
+        break;
+    case 1:
+        func_800A68DC();
+        break;
+    }
 }

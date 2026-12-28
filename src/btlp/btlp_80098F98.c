@@ -11,13 +11,13 @@ void func_80098FB0(int arg0) {
 }
 
 u_int func_80098FF4(int bit) {
-    return ((u_int *)D_801F29C8)[bit / 32] & (1U << (bit % 32));
+    return D_801F29C8_U32[bit / 32] & (1U << (bit % 32));
 }
 
 void func_80099030(int bit) {
-    ((u_int *)D_801F29C8)[bit / 32] |= 1U << (bit % 32);
+    D_801F29C8_U32[bit / 32] |= 1U << (bit % 32);
 }
 
 void func_80099070(int bit) {
-    ((u_int *)D_801F29C8)[bit / 32] &= ~(1U << (bit % 32));
+    D_801F29C8_U32[bit / 32] &= ~(1U << (bit % 32));
 }

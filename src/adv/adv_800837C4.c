@@ -2,7 +2,7 @@
 #include "ram.h"
 #include "adv.h"
 
-int func_80083690(short arg0) {
+u_char func_80083690(short arg0) {
     u_char *base;
     u_char value;
 

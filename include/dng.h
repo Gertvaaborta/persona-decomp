@@ -2,6 +2,7 @@
 #define INCLUDE_DNG_H
 
 #include "types.h"
+#include "ram.h"
 #include "name.h"
 
 extern u_char D_8009A880[];
@@ -23,16 +24,9 @@ extern u_char D_8009BC28[];
 extern u_char D_8009BCF4[][10];
 extern u_short D_8009BEB8[];
 
-typedef struct DngPanel {
-    /* 0x00 */ u_char unk_00;
-    /* 0x01 */ u_char unk_01;
-    /* 0x02 */ short unk_02;
-    /* 0x04 */ short unk_04;
-    /* 0x06 */ u_char pad_06[0xA];
-} DngPanel;
-
-extern DngPanel D_8009CE54[];
+extern Unk10 D_8009CE54[];
 extern short D_800A10FC;
+/* D_8009CE94 is D_8009CE54[4]. Each store relocates to its own symbol. */
 extern u_char D_8009CE94;
 extern u_char D_8009CE95;
 extern short D_8009CE96;
@@ -40,16 +34,7 @@ extern short D_8009CE98;
 extern void *D_8009CE9C;
 extern void *D_8009CEA0;
 
-typedef struct DngUnk24 {
-    /* 0x00 */ u_char unk_00;
-    /* 0x01 */ u_char unk_01;
-    /* 0x02 */ u_char unk_02;
-    /* 0x03 */ u_char pad_03[0x11];
-    /* 0x14 */ u_int unk_14;
-    /* 0x18 */ u_char pad_18[0xC];
-} DngUnk24;
-
-extern DngUnk24 D_8009CEC4[];
+extern AdvUnk24 D_8009CEC4[];
 extern u_short D_8009CF6C;
 extern u_short D_8009CF6E;
 extern u_short D_8009CF70;
@@ -426,7 +411,7 @@ int func_80090790(short arg0);
 int func_80090844(u_char arg0);
 int func_800908C8(u_char arg0, u_char arg1);
 int func_80090904(u_char arg0);
-int func_80090988(u_char arg0, u_char arg1);
+int func_80090988(u_char slot, u_char stat);
 void func_80091918(void);
 void func_80091958(u_char arg0);
 void func_80086E5C(void);
@@ -594,7 +579,7 @@ extern u_int *D_800A1EC8;
 
 void func_800750CC(int arg0, int arg1);
 void func_80076210(void);
-void func_80076504(void *arg0, u_char arg1, int arg2, int arg3, int arg4);
+void func_80076504(u_short *arg0, u_char arg1, int arg2, int arg3, int arg4);
 void func_80075060(int arg0);
 void func_80098070(short arg0, short arg1);
 void func_800980D8(u_char *arg0, u_char *arg1, short arg2);

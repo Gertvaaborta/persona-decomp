@@ -264,7 +264,6 @@ extern UnkECBytes D_8005ED90[];
 
 extern short D_800D1EE8;
 
-void func_80026A34(int arg0, u_char *arg1);
 void func_8001203C(u_char *arg0, int arg1, void *arg2);
 void func_800B724C(struct BtlpNode *arg0);
 void func_800B7348(void *arg0);
@@ -386,7 +385,7 @@ extern BtlpUnk10 D_800D2784[];
 extern int D_800D3774[4];
 extern int D_800D3814[4];
 extern BtlUnkB8 *D_800F83A8[2];
-extern BtlUnkB8 *D_800F8494[2];
+extern BtlpNode *D_800F8494[2];
 extern int D_800D3824[];
 extern BtlUnk8 **D_800F83B0;
 
@@ -472,8 +471,6 @@ extern int D_800EB454[3];
 extern struct SlusCdFile D_800EB470;
 
 void func_80012C8C(void *arg0, char *arg1);
-void func_80026600(int arg0, void *arg1, int arg2);
-
 typedef struct BtlpEntry {
     /* 0x00 */ int unk_00;
     /* 0x04 */ short unk_04;

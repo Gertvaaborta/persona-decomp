@@ -772,7 +772,7 @@ extern CasinoCardTables D_8009FEB8;
 
 void func_80083B10(int arg0, u_char arg1, short arg2, int arg3);
 int func_80083A98(u_char arg0);
-int func_80083DD8(u_char arg0);
+int func_80083DD8(u_char card);
 int func_80083E30(u_char arg0, u_char arg1);
 void func_80083BE4(u_char arg0, int arg1);
 void func_8006B130(short arg0, short arg1, short arg2, short arg3, u_short arg4, u_short arg5,

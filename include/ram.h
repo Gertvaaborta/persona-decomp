@@ -46,6 +46,25 @@ typedef struct AdvUnk60 {
     /* 0x5F */ u_char pad_5F;
 } AdvUnk60;
 
+typedef struct Unk10 {
+    /* 0x00 */ u_char unk_00;
+    /* 0x01 */ u_char unk_01;
+    /* 0x02 */ short unk_02;
+    /* 0x04 */ short unk_04;
+    /* 0x06 */ short pad_06;
+    /* 0x08 */ void *unk_08;
+    /* 0x0C */ void *unk_0C;
+} Unk10;
+
+typedef struct AdvUnk24 {
+    /* 0x00 */ u_char unk_00;
+    /* 0x01 */ u_char unk_01;
+    /* 0x02 */ u_char unk_02;
+    /* 0x03 */ u_char pad_03[0x11];
+    /* 0x14 */ u_int unk_14;
+    /* 0x18 */ u_char pad_18[0xC];
+} AdvUnk24;
+
 typedef struct RamUnk44 {
     /* 0x00 */ int unk_00;
     /* 0x04 */ int unk_04;
@@ -202,6 +221,7 @@ typedef struct UnkRec44 {
 /* Fixed non-linked high-RAM bit array. S2D.BIN func_8009CFDC builds 0x801F29C8 via
  * lui+ori, and func_8009D00C reads it via lui+lbu (compile-time constant, not a linker reloc). */
 #define D_801F29C8 ((u_char *)0x801F29C8)
+#define D_801F29C8_U32 ((u_int *)0x801F29C8)
 
 /* Fixed high-RAM bit table accessed with lui/ori in ADV.BIN at 0x800836C8. */
 #define D_801F2A08 ((u_char *)0x801F2A08)

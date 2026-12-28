@@ -305,7 +305,6 @@ void func_8001D304(short arg0, u_char arg1, short arg2);
 void func_8001D75C(short arg0, short arg1, short arg2);
 void func_8001D964(short arg0);
 void func_80012C8C(char *dst, char *src);
-void func_80026600(int arg0, char *arg1, int arg2);
 
 void func_800674A4(int arg0, u_short arg1, int arg2);
 void func_80067504(u_short arg0, u_short arg1, short arg2);
