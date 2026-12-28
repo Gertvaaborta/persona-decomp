@@ -305,6 +305,7 @@ int func_80083690(int arg0);
 void func_800836B8(u_char *arg0, u_char *arg1);
 int func_8008394C(u_char *arg0);
 u_char func_80083980(u_char *arg0);
+u_char func_800839E4(u_char card);
 void func_8008A034(void);
 void func_8008A81C(void);
 void func_8008ED44(void);
