@@ -154,7 +154,8 @@ src/adv/adv_80095F30.c:
     .rodata start:0x800666B0 end:0x80066704
     .text start:0x80095F30 end:0x80096070
 src/adv/adv_800960F4.c:
-    .text start:0x80096070 end:0x800961B4
+    .rodata start:0x80066708 end:0x80066730
+    .text start:0x80096070 end:0x80096298
 src/adv/adv_800968B0.c:
     .text start:0x800968B0 end:0x80096AA8
 src/adv/adv_80097188.c:

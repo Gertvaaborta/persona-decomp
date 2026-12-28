@@ -164,6 +164,16 @@ from:0x8006623C kind:word to:0x80090790 add:0xA4 module:dng
 from:0x80066240 kind:word to:0x80090790 add:0xA4 module:dng
 from:0x80066244 kind:word to:0x80090790 add:0xA4 module:dng
 from:0x80066248 kind:word to:0x80090790 add:0x8C module:dng
+from:0x80066250 kind:word to:0x80090988 add:0x54 module:dng
+from:0x80066254 kind:word to:0x80090988 add:0x64 module:dng
+from:0x80066258 kind:word to:0x80090988 add:0x74 module:dng
+from:0x8006625C kind:word to:0x80090988 add:0x80 module:dng
+from:0x80066260 kind:word to:0x80090988 add:0x8C module:dng
+from:0x80066264 kind:word to:0x80090988 add:0x98 module:dng
+from:0x80066268 kind:word to:0x80090988 add:0xA4 module:dng
+from:0x8006626C kind:word to:0x80090988 add:0xB0 module:dng
+from:0x80066270 kind:word to:0x80090988 add:0xBC module:dng
+from:0x80066274 kind:word to:0x80090988 add:0xC8 module:dng
 from:0x80066278 kind:word to:0x80091620 add:0xD4 module:dng
 from:0x8006627C kind:word to:0x80091620 add:0x40 module:dng
 from:0x80066280 kind:word to:0x80091620 add:0x50 module:dng
@@ -1360,6 +1370,17 @@ from:0x80090848 kind:lo to:0x800A1154 module:dng
 from:0x80090878 kind:jump to:0x800908C8 module:dng
 from:0x80090890 kind:hi to:0x800A1154 module:dng
 from:0x80090894 kind:lo to:0x800A1154 module:dng
+from:0x800909C4 kind:hi to:0x80066250 module:dng
+from:0x800909CC kind:lo to:0x80066250 module:dng
+from:0x800909E4 kind:jump to:0x80090988 add:0xD0 module:dng
+from:0x800909F4 kind:jump to:0x80090988 add:0xD0 module:dng
+from:0x80090A00 kind:jump to:0x80090988 add:0xD0 module:dng
+from:0x80090A0C kind:jump to:0x80090988 add:0xD0 module:dng
+from:0x80090A18 kind:jump to:0x80090988 add:0xD0 module:dng
+from:0x80090A24 kind:jump to:0x80090988 add:0xD0 module:dng
+from:0x80090A30 kind:jump to:0x80090988 add:0xD0 module:dng
+from:0x80090A3C kind:jump to:0x80090988 add:0xD0 module:dng
+from:0x80090A48 kind:jump to:0x80090988 add:0xD0 module:dng
 from:0x80090A8C kind:jump to:0x80025650 module:slus
 from:0x80090A94 kind:jump to:0x8002D020 module:slus
 from:0x80090AA8 kind:jump to:0x8002D250 module:slus

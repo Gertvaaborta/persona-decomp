@@ -4,6 +4,7 @@ D_80065D14 kind:data(word[14]) addr:0x80065D14
 D_80065D74 kind:data(word[9]) addr:0x80065D74
 D_80065F78 kind:data(word[104]) addr:0x80065F78
 D_800661F8 kind:data(word[21]) addr:0x800661F8
+D_80066250 kind:data(word[10]) addr:0x80066250
 D_80066278 kind:data(word[6]) addr:0x80066278
 D_80066290 kind:data(word[7]) addr:0x80066290
 D_800662B0 kind:data(word[7]) addr:0x800662B0
