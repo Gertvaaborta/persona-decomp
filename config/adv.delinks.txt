@@ -33,7 +33,7 @@ src/adv/adv_80073514.c:
     .text start:0x80073514 end:0x800735AC
 src/adv/adv_80075EB0.c:
     .rodata start:0x80065BC8 end:0x80065BEC
-    .text start:0x80075EB0 end:0x80075F94
+    .text start:0x80075EB0 end:0x80076070
 src/adv/adv_80076AF4.c:
     .text start:0x80076AF4 end:0x80076BFC
 src/adv/adv_80076DF4.c:

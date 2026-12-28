@@ -22,13 +22,34 @@ extern u_char D_8009BC1C[];
 extern u_char D_8009BC28[];
 extern u_char D_8009BCF4[][10];
 extern u_short D_8009BEB8[];
+
+typedef struct DngPanel {
+    /* 0x00 */ u_char unk_00;
+    /* 0x01 */ u_char unk_01;
+    /* 0x02 */ short unk_02;
+    /* 0x04 */ short unk_04;
+    /* 0x06 */ u_char pad_06[0xA];
+} DngPanel;
+
+extern DngPanel D_8009CE54[];
+extern short D_800A10FC;
 extern u_char D_8009CE94;
 extern u_char D_8009CE95;
 extern short D_8009CE96;
 extern short D_8009CE98;
 extern void *D_8009CE9C;
 extern void *D_8009CEA0;
-extern u_char D_8009CEC4[];
+
+typedef struct DngUnk24 {
+    /* 0x00 */ u_char unk_00;
+    /* 0x01 */ u_char unk_01;
+    /* 0x02 */ u_char unk_02;
+    /* 0x03 */ u_char pad_03[0x11];
+    /* 0x14 */ u_int unk_14;
+    /* 0x18 */ u_char pad_18[0xC];
+} DngUnk24;
+
+extern DngUnk24 D_8009CEC4[];
 extern u_short D_8009CF6C;
 extern u_short D_8009CF6E;
 extern u_short D_8009CF70;

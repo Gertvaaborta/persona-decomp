@@ -330,6 +330,7 @@ D_8009CD20 kind:data addr:0x8009CD20
 D_8009CD68 kind:data addr:0x8009CD68
 D_8009CD69 kind:data addr:0x8009CD69
 D_8009CD6E kind:data addr:0x8009CD6E
+D_8009CE54 kind:data addr:0x8009CE54
 D_8009CE94 kind:data addr:0x8009CE94
 D_8009CE95 kind:data addr:0x8009CE95
 D_8009CE96 kind:data addr:0x8009CE96
@@ -365,6 +366,7 @@ D_800A10E0 kind:data(byte[1]) addr:0x800A10E0
 D_800A10E4 kind:data(word[1]) addr:0x800A10E4
 D_800A10F0 kind:data(byte[1]) addr:0x800A10F0
 D_800A10F4 kind:data(word[1]) addr:0x800A10F4
+D_800A10FC kind:data(short[1]) addr:0x800A10FC
 D_800A1102 kind:data addr:0x800A1102
 D_800A1108 kind:data addr:0x800A1108
 D_800A110C kind:data addr:0x800A110C

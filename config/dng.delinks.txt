@@ -122,7 +122,7 @@ src/dng/dng_800821BC.c:
     .text start:0x800821BC end:0x80082254
 src/dng/dng_80084A60.c:
     .rodata start:0x80065D74 end:0x80065D98
-    .text start:0x80084A60 end:0x80084B44
+    .text start:0x80084A60 end:0x80084C20
 src/dng/dng_80085670.c:
     .text start:0x80085670 end:0x80085760
 src/dng/dng_80085948.c:

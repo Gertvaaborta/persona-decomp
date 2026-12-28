@@ -86,7 +86,9 @@ typedef struct AdvUnk24 {
     /* 0x00 */ u_char unk_00;
     /* 0x01 */ u_char unk_01;
     /* 0x02 */ u_char unk_02;
-    /* 0x03 */ u_char pad_03[0x21];
+    /* 0x03 */ u_char pad_03[0x11];
+    /* 0x14 */ u_int unk_14;
+    /* 0x18 */ u_char pad_18[0xC];
 } AdvUnk24;
 
 extern AdvCellMap *D_800BD2E8;
@@ -231,6 +233,17 @@ u_char func_800AC498(u_char arg0);
 
 extern short D_800BD738[];
 extern int D_800B9948;
+
+typedef struct AdvPanel {
+    /* 0x00 */ u_char unk_00;
+    /* 0x01 */ u_char unk_01;
+    /* 0x02 */ short unk_02;
+    /* 0x04 */ short unk_04;
+    /* 0x06 */ u_char pad_06[0xA];
+} AdvPanel;
+
+extern AdvPanel D_800B99A4[];
+extern short D_800BD0CC;
 extern u_char D_800B99E4;
 extern u_char D_800B99E5;
 extern short D_800B99E6;
