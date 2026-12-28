@@ -33,6 +33,7 @@ func_80067F88 kind:function(size=0x5C) addr:0x80067F88
 func_80067FE4 kind:function(size=0x84) addr:0x80067FE4
 func_800681EC kind:function(size=0x5C) addr:0x800681EC
 func_80068248 kind:function(size=0x6C) addr:0x80068248
+func_800684E8 kind:function(size=0x4C) addr:0x800684E8
 func_80068818 kind:function(size=0xAC) addr:0x80068818
 func_800688C4 kind:function(size=0x64) addr:0x800688C4
 func_80068928 kind:function(size=0x30) addr:0x80068928
@@ -192,6 +193,7 @@ func_80082E5C kind:function(size=0x134) addr:0x80082E5C
 func_80082F90 kind:function(size=0x100) addr:0x80082F90
 func_80083090 kind:function(size=0x60) addr:0x80083090
 func_800830F0 kind:function(size=0xB0) addr:0x800830F0
+func_80086734 kind:function(size=0x4C) addr:0x80086734
 func_800868B0 kind:function(size=0x484) addr:0x800868B0
 func_80087020 kind:function(size=0x5C) addr:0x80087020
 func_8008C888 kind:function(size=0x44) addr:0x8008C888
@@ -595,6 +597,7 @@ D_800CEE3B kind:data(byte[1]) addr:0x800CEE3B
 D_800CEE3C kind:data(byte[1]) addr:0x800CEE3C
 D_800CEE3D kind:data(byte[1]) addr:0x800CEE3D
 D_800CEE48 kind:data(byte[1]) addr:0x800CEE48
+D_800CEFB8 kind:data(word[2]) addr:0x800CEFB8
 D_800CF390 kind:data(word[16]) addr:0x800CF390
 D_800CF3D0 kind:data(word[2]) addr:0x800CF3D0
 D_800CF3EC kind:data(word[2]) addr:0x800CF3EC
@@ -634,6 +637,7 @@ D_800D3814 kind:data addr:0x800D3814
 D_800D3824 kind:data addr:0x800D3824
 D_800DBEAC kind:data(short[402]) addr:0x800DBEAC
 D_800DC1D0 kind:data(short[253]) addr:0x800DC1D0
+D_800DC404 kind:data addr:0x800DC404
 D_800DCC00 kind:data addr:0x800DCC00
 D_800DD748 kind:data addr:0x800DD748
 D_800E2070 kind:data(word[1]) addr:0x800E2070
@@ -739,6 +743,7 @@ D_800F6ECC kind:data addr:0x800F6ECC
 D_800F6F0C kind:data(word[1]) addr:0x800F6F0C
 D_800F6F18 kind:data addr:0x800F6F18
 D_800F6F1C kind:data(word[6]) addr:0x800F6F1C
+D_800F6F58 kind:data(word[1]) addr:0x800F6F58
 D_800F710C kind:data(word[1]) addr:0x800F710C
 D_800F7134 kind:data(byte[1]) addr:0x800F7134
 D_800F7164 kind:data addr:0x800F7164
