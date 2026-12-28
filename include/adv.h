@@ -343,6 +343,7 @@ typedef struct AdvEntry60 {
 } AdvEntry60;
 
 extern int D_800BD3D8;
+extern u_char D_800BD3DC[];
 extern AdvLoadQueueEntry D_800BD42C[];
 extern AdvSeqEntry D_800BD8B8[16];
 
@@ -687,6 +688,7 @@ void func_80096AA8(void);
 void func_80096EFC(short arg0, int arg1, int arg2, short arg3, short *arg4, short *arg5);
 void func_800970A0(short arg0);
 void func_80097188(short arg0, short arg1, short arg2, short arg3);
+void func_80097230(short id);
 void func_8009732C(void);
 void func_8009754C(void);
 void func_80097998(short arg0, short arg1);

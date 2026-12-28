@@ -243,7 +243,7 @@ src/dng/dng_8009526C.c:
 src/dng/dng_800970B0.c:
     .text start:0x800970B0 end:0x800972A8
 src/dng/dng_80097988.c:
-    .text start:0x800978A0 end:0x80097A30
+    .text start:0x800978A0 end:0x80097B2C
 src/dng/dng_80098070.c:
     .text start:0x80098070 end:0x800980D8
 src/dng/dng_800987B0.c:

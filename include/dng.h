@@ -513,6 +513,7 @@ void func_800976FC(short arg0, short arg1, short arg2, short arg3, short *arg4, 
 void func_800978A0(short arg0);
 void func_80097D44(void);
 void func_80097988(short arg0, short arg1, short arg2, short arg3);
+void func_80097A30(short id);
 int func_800987B0(short arg0, short arg1, short arg2, short arg3);
 void func_80098828(short arg0, short arg1, short arg2, short arg3);
 void func_8006B9A0(void);
