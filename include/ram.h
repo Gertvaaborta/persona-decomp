@@ -203,6 +203,9 @@ typedef struct UnkRec44 {
 /* Fixed high-RAM bit table accessed with lui/ori in ADV.BIN at 0x800836C8. */
 #define D_801F2A08 ((u_char *)0x801F2A08)
 
+/* Fixed high-RAM bit table accessed via lui/ori in ADV, S2D and DNG. */
+#define D_801F2A48 ((u_char *)0x801F2A48)
+
 /* Fixed non-linked byte. DNG func_8009526C addresses 0x801F2AC4 with lui+ori. */
 #define D_801F2AC4 ((u_char *)0x801F2AC4)
 /* Fixed non-linked high-RAM base. S2D func_800858E8 keeps 0x801F2AC4 in a

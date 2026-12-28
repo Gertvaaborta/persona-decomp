@@ -553,6 +553,7 @@ int func_80092638(u_char arg0, u_char arg1, u_short arg2, u_short arg3);
 void func_800926EC(void);
 void func_8009277C(u_char arg0, u_char arg1);
 
+u_char func_8009A6FC(short arg0);
 void func_8009A734(void);
 short func_8009A800(short arg0);
 

@@ -676,6 +676,7 @@ void func_8009732C(void);
 void func_8009754C(void);
 void func_80097998(short arg0, short arg1);
 void func_80097A00(u_char *arg0, u_char *arg1, short arg2);
+u_char func_8009A0B4(short arg0);
 void func_8009A0EC(void);
 short func_8009A1B8(short arg0);
 void func_8009B49C(void);

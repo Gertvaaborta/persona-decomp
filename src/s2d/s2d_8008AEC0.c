@@ -2,6 +2,16 @@
 #include "ram.h"
 #include "s2d.h"
 
+u_char func_8008AD3C(short arg0) {
+    u_char *base;
+    u_char value;
+
+    base = D_801F2A48;
+    value = base[arg0 / 8];
+    value &= 1 << (arg0 & 7);
+    return value;
+}
+
 void func_8008AD74(void) {
     int i;
 

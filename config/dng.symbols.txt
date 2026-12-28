@@ -292,6 +292,7 @@ func_80098070 kind:function(size=0x68) addr:0x80098070
 func_800980D8 kind:function(size=0x59C) addr:0x800980D8
 func_800987B0 kind:function(size=0x78) addr:0x800987B0
 func_80098828 kind:function(size=0x80) addr:0x80098828
+func_8009A6FC kind:function(size=0x38) addr:0x8009A6FC
 func_8009A734 kind:function(size=0xCC) addr:0x8009A734
 func_8009A800 kind:function(size=0x80) addr:0x8009A800
 D_8009A880 kind:data addr:0x8009A880

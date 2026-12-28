@@ -697,6 +697,7 @@ extern u_char D_800BACA8;
 void func_8007BCB4(short arg0, u_short *arg1, u_short arg2);
 void func_8007BD48(short arg0, u_short *arg1, u_short arg2);
 void func_8007BDD4(short arg0, u_short *arg1, u_short arg2, short arg3);
+u_char func_8008AD3C(short arg0);
 void func_8008AD74(void);
 short func_8008AE40(short arg0);
 void func_8008AEC0(void);
