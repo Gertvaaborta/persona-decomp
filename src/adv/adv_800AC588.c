@@ -1,5 +1,6 @@
 #include "types.h"
 #include "ram.h"
+#include "slus.h"
 #include "adv.h"
 
 void func_800AC588(short arg0) {
@@ -31,4 +32,31 @@ void func_800AC620(int arg0) {
 void func_800AC63C(int arg0) {
     /* Fixed non-linked 0x801F2678 counter (see include/ram.h). */
     D_801F2678 -= arg0;
+}
+
+int func_800AC658(void) {
+    u_short *src;
+    u_short *dst;
+    int i;
+    int count;
+    u_short value;
+    int id;
+
+    func_80090158();
+    func_80090134();
+    i = 0;
+    count = 0;
+    /* Fixed buffers at 0x801F267C and 0x800EAE4C (see include/ram.h). */
+    src = D_801F267C;
+    dst = D_800EAE4C;
+    for (; i < 383; i++, src++) {
+        value = *src;
+        id = value & 0x1FF;
+        if (id != 0 && (D_800448CA[id].flags & 0x2000) != 0) {
+            *dst = value;
+            dst++;
+            count++;
+        }
+    }
+    return count;
 }

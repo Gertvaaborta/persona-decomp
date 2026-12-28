@@ -373,6 +373,7 @@ func_800AC5D0 kind:function(size=0x1C) addr:0x800AC5D0
 func_800AC5EC kind:function(size=0x34) addr:0x800AC5EC
 func_800AC620 kind:function(size=0x1C) addr:0x800AC620
 func_800AC63C kind:function(size=0x1C) addr:0x800AC63C
+func_800AC658 kind:function(size=0x8C) addr:0x800AC658
 func_800AC6E4 kind:function(size=0x10C) addr:0x800AC6E4
 func_800AC7F0 kind:function(size=0x50) addr:0x800AC7F0
 func_800ACA1C kind:function(size=0x64) addr:0x800ACA1C
