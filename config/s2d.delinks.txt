@@ -187,7 +187,7 @@ src/s2d/s2d_80087FAC.c:
 src/s2d/s2d_800886A0.c:
     .text start:0x800886A0 end:0x80088708
 src/s2d/s2d_80088E58.c:
-    .text start:0x80088E58 end:0x80088ED8
+    .text start:0x80088DE0 end:0x80088ED8
 src/s2d/s2d_8008AEC0.c:
     .rodata start:0x800661B8 end:0x80066240
     .text start:0x8008AD3C end:0x8008AEFC

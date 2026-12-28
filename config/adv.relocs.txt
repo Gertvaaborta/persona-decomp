@@ -1398,6 +1398,8 @@ from:0x800971F0 kind:lo to:0x800BAAEC module:adv
 from:0x80097204 kind:jump to:0x80067540 module:adv
 from:0x80097210 kind:jump to:0x80067834 module:adv
 from:0x800979E8 kind:jump to:0x80097A00 module:adv
+from:0x800980E8 kind:hi to:0x8004EC5C module:slus
+from:0x800980F0 kind:lo to:0x8004EC5C module:slus
 from:0x8009A114 kind:jump to:0x80069310 module:adv
 from:0x8009A128 kind:hi to:0x800B3AE8 module:adv
 from:0x8009A12C kind:lo to:0x800B3AE8 module:adv

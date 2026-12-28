@@ -897,6 +897,7 @@ extern u_char *D_800A08EC[5];
 extern S2dUnk10 D_800A0A70[];
 extern S2dUnk10 D_800A0AF0[];
 void func_800886A0(short arg0, short arg1);
+int func_80088DE0(short arg0, short arg1, short arg2, short arg3);
 void func_80088E58(short arg0, short arg1, short arg2, short arg3);
 void func_80088708(u_char *arg0, u_char *arg1, short arg2);
 extern int D_800B2C1C;
