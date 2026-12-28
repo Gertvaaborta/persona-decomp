@@ -26,3 +26,16 @@ void func_80076428(int arg0) {
         D_800A1EE4->unk_6E9FC.unk_0C = &D_8009AF0C[arg0];
     }
 }
+
+void func_80076504(void *arg0, u_char arg1, int arg2, int arg3, int arg4) {
+    u_short *dst;
+    int offset;
+
+    offset = ((arg3 % 3) * 15 + arg2 / 2) * 4 + 5;
+    dst = (u_short *)arg0 + offset;
+    while (arg4 > 0) {
+        *dst = D_8009AF48[arg1];
+        dst += 4;
+        arg4--;
+    }
+}

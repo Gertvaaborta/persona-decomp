@@ -29,3 +29,14 @@ void func_80090EEC(short arg0, short arg1) {
     func_8008CC94();
     D_800DC010 = 0;
 }
+
+void func_80090F74(short arg0, short arg1) {
+    D_800DC010 = 1;
+    while (func_80091070(arg0, arg1) == 0) {
+        func_80077124(arg0, arg1);
+        func_8008CC94();
+    }
+    func_80077124(arg0, arg1);
+    func_8008CC94();
+    D_800DC010 = 0;
+}

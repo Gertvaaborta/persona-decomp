@@ -37,7 +37,11 @@ int func_800770EC(int arg0, int arg1) {
     return clamped;
 }
 
-int func_80077124(u_char arg0, u_char arg1) {
+/* func_80090F74 passes promoted arguments. The callee narrows both to bytes. */
+int func_80077124(arg0, arg1)
+u_char arg0;
+u_char arg1;
+{
     int clamped;
     u_char *counter;
     int next;

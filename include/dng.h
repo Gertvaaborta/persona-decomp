@@ -182,7 +182,7 @@ void func_800767D8(u_int arg0);
 void func_80076D6C(void);
 void func_800770B4(void);
 int func_800770EC(int arg0, int arg1);
-int func_80077124(u_char arg0, u_char arg1);
+int func_80077124(int arg0, int arg1);
 
 void func_80078E48(DngUnk10 *arg0);
 void func_80078EB4(int arg0);
@@ -414,6 +414,7 @@ void func_8008702C(short arg0);
 void func_800940A4(void);
 void func_80090AD8(void);
 void func_80090E44(short arg0);
+void func_80090F74(short arg0, short arg1);
 int func_80090FFC(short arg0, short arg1);
 int func_80091070(short arg0, short arg1);
 void func_800913EC(void);
