@@ -358,6 +358,7 @@ void func_80079214(void);
 void func_800792AC(u_long *image, u_short x, u_short y, u_short clut_x, u_short clut_y);
 void func_8007921C(u_long *image);
 void func_80090A6C(void);
+void func_80090A74(short x, short y, short w, short h);
 void func_80091620(DngUnk10 *arg0);
 void func_80091708(u_char arg0, u_char arg1, u_char arg2);
 void func_800917BC(void);

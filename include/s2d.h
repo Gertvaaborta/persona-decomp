@@ -564,6 +564,7 @@ void func_8007AC28(u_char arg0);
 void func_8007AD4C(u_char arg0, u_char arg1);
 void func_8007AF5C(void);
 void func_800810CC(void);
+void func_800810D4(short x, short y, short w, short h);
 void func_80081138(void);
 void func_800814A4(short arg0);
 void func_800814EC(void);
