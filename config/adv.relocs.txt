@@ -588,6 +588,13 @@ from:0x80077530 kind:hi to:0x800B2DD2 module:adv
 from:0x80077534 kind:lo to:0x800B2DD2 module:adv
 from:0x80077540 kind:hi to:0x800B2DD2 module:adv
 from:0x80077544 kind:lo to:0x800B2DD2 module:adv
+from:0x80077710 kind:jump to:0x80067834 module:adv
+from:0x8007771C kind:jump to:0x80067834 module:adv
+from:0x80077724 kind:hi to:0x800BD100 module:adv
+from:0x80077728 kind:lo to:0x800BD100 module:adv
+from:0x80077738 kind:jump to:0x80067834 module:adv
+from:0x80077760 kind:jump to:0x8006766C module:adv
+from:0x80077788 kind:jump to:0x8006766C module:adv
 from:0x800777A0 kind:hi to:0x800BD100 module:adv
 from:0x800777A4 kind:lo to:0x800BD100 module:adv
 from:0x800777D0 kind:jump to:0x800777A0 add:0xA8 module:adv

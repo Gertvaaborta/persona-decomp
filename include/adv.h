@@ -92,7 +92,7 @@ typedef struct AdvUnk24 {
 extern AdvCellMap *D_800BD2E8;
 
 void func_8006780C(u_char arg0, u_char arg1);
-void func_80067834(u_char arg0, u_char arg1);
+void func_80067834(int arg0, int arg1);
 void func_80067888(int arg0, int arg1);
 typedef struct AdvSlot {
     /* 0x00 */ int unk_00;
@@ -520,6 +520,7 @@ void func_80077220(void);
 void func_800773F0(void);
 void func_800774D4(void);
 void func_80077558(void);
+void func_80077704(void);
 void func_800777A0(void);
 void func_80077858(void);
 void func_80077C0C(void);

@@ -433,6 +433,7 @@ void func_80085FDC(void);
 void func_8008605C(void);
 void func_80086354(void);
 void func_800865D8(void);
+void func_80086200(void);
 void func_8008629C(void);
 void func_80086700(void);
 void func_800867D8(void);
