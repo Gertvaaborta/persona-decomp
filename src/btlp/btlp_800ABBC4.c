@@ -68,3 +68,40 @@ void func_800ABD90(void) {
         D_800F83A8[i]->unk_4C->unk_CC = 0xFF;
     }
 }
+
+void func_800ABE34(void) {
+    int i;
+    int color;
+
+    func_800AF3A0(1);
+    for (i = 0; i < 2; i++) {
+        color = 0x60;
+        if (i == D_800D1EF0) {
+            color = 0xFF;
+        }
+        D_800F8494[i]->unk_4C->unk_C6 = color;
+        D_800F8494[i]->unk_4C->unk_C8 = color;
+        D_800F8494[i]->unk_4C->unk_CA = color;
+        D_800F8494[i]->unk_4C->unk_CC = 0xFF;
+    }
+}
+
+void func_800ABED8(void) {
+    int i;
+
+    for (i = 0; i < 2; i++) {
+        func_800C5E38(D_800F83A8[i], 1);
+        func_800C5E08(D_800F83A8[i], 0x100);
+        func_800C5D20(D_800F83A8[i], 4);
+    }
+}
+
+void func_800ABF44(void) {
+    int i;
+
+    for (i = 0; i < 2; i++) {
+        func_800C5E38(D_800F8494[i], 1);
+        func_800C5E08(D_800F8494[i], 0x100);
+        func_800C5D20(D_800F8494[i], 4);
+    }
+}
