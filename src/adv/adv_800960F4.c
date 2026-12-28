@@ -35,3 +35,64 @@ int func_80096130(u_char arg0) {
     }
     return found;
 }
+
+int func_800961B4(u_char slot, u_char stat) {
+    AdvUnk60 *member;
+    int result;
+
+    result = 0;
+    member = &D_801F1BCC[D_801F256C[slot]];
+    switch (stat) {
+    case 0:
+        if (member->unk_00 != member->unk_04) {
+            result = 1;
+        }
+        break;
+    case 1:
+        if (member->unk_08 != member->unk_0C) {
+            result = 1;
+        }
+        break;
+    case 2:
+        if (member->unk_04 != 999) {
+            result = 1;
+        }
+        break;
+    case 3:
+        if (member->unk_0C != 999) {
+            result = 1;
+        }
+        break;
+    case 4:
+        if (member->unk_51[0] != 99) {
+            result = 1;
+        }
+        break;
+    case 5:
+        if (member->unk_51[1] != 99) {
+            result = 1;
+        }
+        break;
+    case 6:
+        if (member->unk_51[2] != 99) {
+            result = 1;
+        }
+        break;
+    case 7:
+        if (member->unk_51[3] != 99) {
+            result = 1;
+        }
+        break;
+    case 8:
+        if (member->unk_51[4] != 99) {
+            result = 1;
+        }
+        break;
+    case 9:
+        if (member->unk_00 != 999) {
+            result = 1;
+        }
+        break;
+    }
+    return result;
+}

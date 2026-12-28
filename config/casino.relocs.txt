@@ -2606,6 +2606,7 @@ from:0x800833EC kind:hi to:0x800AAA1C module:casino
 from:0x800833F0 kind:lo to:0x800AAA1C module:casino
 from:0x80083404 kind:jump to:0x80083814 module:casino
 from:0x8008369C kind:jump to:0x80083690 add:0x20 module:casino
+from:0x80083A24 kind:jump to:0x800839E4 add:0x58 module:casino
 from:0x80083A6C kind:jump to:0x80083A44 add:0x4C module:casino
 from:0x80083A7C kind:jump to:0x80083A44 add:0x4C module:casino
 from:0x80083AA8 kind:hi to:0x8006664C module:casino

@@ -1,5 +1,6 @@
 #include "types.h"
 #include "ram.h"
+#include "slus.h"
 #include "s2d.h"
 
 void func_8009B4C8(void) {

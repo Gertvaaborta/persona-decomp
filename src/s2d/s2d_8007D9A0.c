@@ -132,3 +132,13 @@ int func_8007DA98(u_char arg0, int arg1, int arg2) {
     }
     return sum - arg2;
 }
+
+u_char func_8007DB40(short arg0) {
+    u_char *base;
+    u_char value;
+
+    base = D_801F29C8;
+    value = base[arg0 / 8];
+    value &= 1 << (arg0 & 7);
+    return value;
+}

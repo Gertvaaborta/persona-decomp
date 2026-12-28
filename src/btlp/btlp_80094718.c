@@ -2,6 +2,11 @@
 #include "ram.h"
 #include "btlp.h"
 
+void func_800946C8(int index) {
+    func_800936E0(&D_80152400, D_800F6F58 + D_800DC404[index],
+                  D_800DC404[index + 1] - D_800DC404[index]);
+}
+
 void func_80094718(void) {
     BtlUnk10 slot;
 

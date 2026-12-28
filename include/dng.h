@@ -2,6 +2,7 @@
 #define INCLUDE_DNG_H
 
 #include "types.h"
+#include "ram.h"
 #include "name.h"
 
 extern u_char D_8009A880[];
@@ -22,13 +23,18 @@ extern u_char D_8009BC1C[];
 extern u_char D_8009BC28[];
 extern u_char D_8009BCF4[][10];
 extern u_short D_8009BEB8[];
+
+extern Unk10 D_8009CE54[];
+extern short D_800A10FC;
+/* D_8009CE94 is D_8009CE54[4]. Each store relocates to its own symbol. */
 extern u_char D_8009CE94;
 extern u_char D_8009CE95;
 extern short D_8009CE96;
 extern short D_8009CE98;
 extern void *D_8009CE9C;
 extern void *D_8009CEA0;
-extern u_char D_8009CEC4[];
+
+extern AdvUnk24 D_8009CEC4[];
 extern u_short D_8009CF6C;
 extern u_short D_8009CF6E;
 extern u_short D_8009CF70;
@@ -182,7 +188,7 @@ void func_800767D8(u_int arg0);
 void func_80076D6C(void);
 void func_800770B4(void);
 int func_800770EC(int arg0, int arg1);
-int func_80077124(u_char arg0, u_char arg1);
+int func_80077124(int arg0, int arg1);
 
 void func_80078E48(DngUnk10 *arg0);
 void func_80078EB4(int arg0);
@@ -358,6 +364,7 @@ void func_80079214(void);
 void func_800792AC(u_long *image, u_short x, u_short y, u_short clut_x, u_short clut_y);
 void func_8007921C(u_long *image);
 void func_80090A6C(void);
+void func_80090A74(short x, short y, short w, short h);
 void func_80091620(DngUnk10 *arg0);
 void func_80091708(u_char arg0, u_char arg1, u_char arg2);
 void func_800917BC(void);
@@ -404,7 +411,7 @@ int func_80090790(short arg0);
 int func_80090844(u_char arg0);
 int func_800908C8(u_char arg0, u_char arg1);
 int func_80090904(u_char arg0);
-int func_80090988(u_char arg0, u_char arg1);
+int func_80090988(u_char slot, u_char stat);
 void func_80091918(void);
 void func_80091958(u_char arg0);
 void func_80086E5C(void);
@@ -414,6 +421,7 @@ void func_8008702C(short arg0);
 void func_800940A4(void);
 void func_80090AD8(void);
 void func_80090E44(short arg0);
+void func_80090F74(short arg0, short arg1);
 int func_80090FFC(short arg0, short arg1);
 int func_80091070(short arg0, short arg1);
 void func_800913EC(void);
@@ -431,6 +439,7 @@ void func_80085FDC(void);
 void func_8008605C(void);
 void func_80086354(void);
 void func_800865D8(void);
+void func_80086200(void);
 void func_8008629C(void);
 void func_80086700(void);
 void func_800867D8(void);
@@ -489,6 +498,7 @@ void func_800976FC(short arg0, short arg1, short arg2, short arg3, short *arg4, 
 void func_800978A0(short arg0);
 void func_80097D44(void);
 void func_80097988(short arg0, short arg1, short arg2, short arg3);
+void func_80097A30(short id);
 int func_800987B0(short arg0, short arg1, short arg2, short arg3);
 void func_80098828(short arg0, short arg1, short arg2, short arg3);
 void func_8006B9A0(void);
@@ -521,6 +531,7 @@ void func_800880EC(int arg0, int arg1);
 void func_8008A6A8(u_char arg0);
 void func_8008A7CC(u_char arg0, u_char arg1);
 void func_8008A9DC(void);
+void func_8008AA78(u_char start, u_char count);
 void func_80090E8C(void);
 void func_80090EEC(short arg0, short arg1);
 int func_80091FA8(u_char arg0, u_char arg1);
@@ -553,6 +564,7 @@ int func_80092638(u_char arg0, u_char arg1, u_short arg2, u_short arg3);
 void func_800926EC(void);
 void func_8009277C(u_char arg0, u_char arg1);
 
+u_char func_8009A6FC(short arg0);
 void func_8009A734(void);
 short func_8009A800(short arg0);
 
@@ -567,7 +579,7 @@ extern u_int *D_800A1EC8;
 
 void func_800750CC(int arg0, int arg1);
 void func_80076210(void);
-void func_80076504(void *arg0, u_char arg1, int arg2, int arg3, int arg4);
+void func_80076504(u_short *arg0, u_char arg1, int arg2, int arg3, int arg4);
 void func_80075060(int arg0);
 void func_80098070(short arg0, short arg1);
 void func_800980D8(u_char *arg0, u_char *arg1, short arg2);

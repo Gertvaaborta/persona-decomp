@@ -157,6 +157,8 @@ double func_8001632C(double arg0, double arg1);
 double func_80017678(double arg0);
 double func_800176B0(double arg0, double arg1);
 int func_80026864(int arg0, void *arg1, int arg2);
+void func_80026600(int arg0, void *arg1, int arg2);
+void func_80026A34(int arg0, u_char *arg1);
 void func_80012748(u_char arg0, void *arg1);
 void func_80012790(u_char arg0, void *arg1);
 void func_80012818(u_char arg0, void *arg1);

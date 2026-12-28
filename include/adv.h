@@ -2,6 +2,7 @@
 #define INCLUDE_ADV_H
 
 #include "types.h"
+#include "ram.h"
 
 typedef struct AdvUnk20 {
     /* 0x00 */ int unk_00;
@@ -82,17 +83,10 @@ typedef struct AdvCellMap {
     /* 0x30 */ u_char unk_30;
 } AdvCellMap;
 
-typedef struct AdvUnk24 {
-    /* 0x00 */ u_char unk_00;
-    /* 0x01 */ u_char unk_01;
-    /* 0x02 */ u_char unk_02;
-    /* 0x03 */ u_char pad_03[0x21];
-} AdvUnk24;
-
 extern AdvCellMap *D_800BD2E8;
 
 void func_8006780C(u_char arg0, u_char arg1);
-void func_80067834(u_char arg0, u_char arg1);
+void func_80067834(int arg0, int arg1);
 void func_80067888(int arg0, int arg1);
 typedef struct AdvSlot {
     /* 0x00 */ int unk_00;
@@ -231,6 +225,10 @@ u_char func_800AC498(u_char arg0);
 
 extern short D_800BD738[];
 extern int D_800B9948;
+
+extern Unk10 D_800B99A4[];
+extern short D_800BD0CC;
+/* D_800B99E4 is D_800B99A4[4]. Each store relocates to its own symbol. */
 extern u_char D_800B99E4;
 extern u_char D_800B99E5;
 extern short D_800B99E6;
@@ -330,6 +328,7 @@ typedef struct AdvEntry60 {
 } AdvEntry60;
 
 extern int D_800BD3D8;
+extern u_char D_800BD3DC[];
 extern AdvLoadQueueEntry D_800BD42C[];
 extern AdvSeqEntry D_800BD8B8[16];
 
@@ -453,6 +452,8 @@ void func_80067E60(void);
 void func_8006A074(void);
 void func_8008C990(short arg0, short arg1, short arg2, short arg3);
 void func_80069B48(void);
+u_char func_80083690(short arg0);
+void func_800836C8(short arg0);
 int func_80083708(short arg0);
 void func_80083740(short arg0);
 void func_80083780(short arg0);
@@ -518,6 +519,7 @@ void func_80077220(void);
 void func_800773F0(void);
 void func_800774D4(void);
 void func_80077558(void);
+void func_80077704(void);
 void func_800777A0(void);
 void func_80077858(void);
 void func_80077C0C(void);
@@ -650,6 +652,7 @@ void func_800905C4(void);
 void func_8009061C(AdvPair8 *entry, u_char count);
 u_int func_800A7124(void);
 void func_800AC5EC(u_int amount);
+int func_800AC658(void);
 void func_800AF1D8(u_char arg0);
 void func_800AF20C(void);
 void func_800AF748(void);
@@ -663,17 +666,19 @@ u_char func_80095FBC(short arg0);
 int func_8009D434(short arg0);
 int func_800960F4(u_char arg0, u_char arg1);
 int func_80096130(u_char arg0);
-int func_800961B4(u_char arg0, u_char arg1);
+int func_800961B4(u_char slot, u_char stat);
 void func_800968B0(void);
 void func_8009699C(void);
 void func_80096AA8(void);
 void func_80096EFC(short arg0, int arg1, int arg2, short arg3, short *arg4, short *arg5);
 void func_800970A0(short arg0);
 void func_80097188(short arg0, short arg1, short arg2, short arg3);
+void func_80097230(short id);
 void func_8009732C(void);
 void func_8009754C(void);
 void func_80097998(short arg0, short arg1);
 void func_80097A00(u_char *arg0, u_char *arg1, short arg2);
+u_char func_8009A0B4(short arg0);
 void func_8009A0EC(void);
 short func_8009A1B8(short arg0);
 void func_8009B49C(void);
@@ -693,6 +698,7 @@ void func_8009F120(void);
 void func_8009F914(void);
 void func_800A00D8(void);
 void func_800A0DF4(void);
+int func_800980D8(short arg0, short arg1, short arg2, short arg3);
 void func_80098150(short arg0, short arg1, short arg2, short arg3);
 int func_800A3CA8(short arg0);
 void func_800A975C(void);
@@ -752,7 +758,7 @@ int func_800B0DA0(u_char arg0);
 int func_800B0FC8(void);
 void func_800A61D4(void);
 void func_800A629C(short arg0);
-short func_800A63A4(int arg0, int arg1);
+short func_800A63A4(int slot, int id);
 void func_800A6430(void);
 void func_800A6480(void);
 void func_800A68DC(void);
@@ -824,6 +830,7 @@ void func_8007CF5C(void);
 void func_80079FE0(int arg0, int arg1);
 void func_8007BDEC(u_char arg0, u_char arg1);
 void func_8007BEF0(void);
+void func_8007BF8C(u_char start, u_char count);
 int func_8008DF94(u_char arg0, u_char arg1);
 void func_800A7C1C(void);
 void func_800A7CD0(void);

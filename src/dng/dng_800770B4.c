@@ -37,7 +37,7 @@ int func_800770EC(int arg0, int arg1) {
     return clamped;
 }
 
-int func_80077124(u_char arg0, u_char arg1) {
+int func_80077124(int arg0, int arg1) {
     int clamped;
     u_char *counter;
     int next;
@@ -45,6 +45,8 @@ int func_80077124(u_char arg0, u_char arg1) {
     /* Flag is declared and cleared first so CC1PSX -O2 allocates it ahead of the pointer. */
     clamped = 0;
     counter = D_800DC00C;
+    arg0 = (u_char)arg0;
+    arg1 = (u_char)arg1;
     next = *counter - arg0;
     if (next < arg1) {
         next = arg1;

@@ -2,6 +2,14 @@
 #include "ram.h"
 #include "dng.h"
 
+void func_80086200(void) {
+    func_80077224(2, 0);
+    func_80077224(3, 0);
+    func_80077224(D_800A1128[0x1C].unk_00 + 2, 1);
+    func_8007705C(2, 66, D_801F2ACB * 40 + 160, 72);
+    func_8007705C(3, 66, D_801F2AC8 * 40 + 160, 96);
+}
+
 void func_8008629C(void) {
     switch (D_800A1128[0x1C].unk_00) {
     case 0:
