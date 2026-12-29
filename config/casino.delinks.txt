@@ -36,7 +36,7 @@ src/casino/casino_8006B680.c:
 src/casino/casino_8006BBA0.c:
     .text start:0x8006B9C8 end:0x8006BBF4
 src/casino/casino_8006C16C.c:
-    .text start:0x8006C16C end:0x8006C1C0
+    .text start:0x8006C16C end:0x8006C234
 src/casino/casino_8006C6E8.c:
     .text start:0x8006C6E8 end:0x8006C75C
 src/casino/casino_8006CBD0.c:
@@ -185,7 +185,7 @@ src/casino/casino_80085134.c:
     .rodata start:0x800668BC end:0x800668CC
     .text start:0x80085134 end:0x800856E8
 src/casino/casino_80085B2C.c:
-    .text start:0x80085B2C end:0x80085BBC
+    .text start:0x80085B2C end:0x80085C6C
 src/casino/casino_80086438.c:
     .rodata start:0x80066928 end:0x80066968
     .text start:0x80086438 end:0x80086534
