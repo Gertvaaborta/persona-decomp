@@ -1,6 +1,31 @@
 #include "types.h"
 #include "btlp.h"
 
+void func_800ADEB0(void) {
+    int i;
+
+    for (i = 0; i < 5; i++) {
+        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != 17 &&
+            !(D_8005ED9C[i].unk_00 & 0x4000) && D_8005ED38[i].unk_B8 != 0) {
+            D_8005ED38[i].unk_B8 = 0;
+            func_800ADD08(i, 0, D_800D1F08 ? D_8005ED38[i].unk_C7 : D_8005ED38[i].unk_5D & 0xF);
+        }
+    }
+}
+
+void func_800ADFA8(void) {
+    int i;
+
+    for (i = 0; i < 5; i++) {
+        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != 17 &&
+            !(D_8005ED38[i].unk_64 & 0x4000) && D_8005ED38[i].unk_B8 == 4) {
+            D_8005ED38[i].unk_64 &= ~0x2000;
+            D_8005ED38[i].unk_B8 = 0;
+            func_800ADD08(i, 0, D_8005ED38[i].unk_C8 == 0 ? 3 : 0);
+        }
+    }
+}
+
 int func_800AE090(u_char *buf, int value, int width) {
     int i;
     int count;
