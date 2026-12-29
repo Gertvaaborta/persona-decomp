@@ -1,6 +1,21 @@
 #include "types.h"
 #include "btlp.h"
 
+BtlpNode *func_800B959C(void) {
+    BtlpNode *node;
+
+    node = func_800C19BC(D_800F6E68, 0);
+    if (D_800D1F04 < 5) {
+        node->unk_2C = -0x20000;
+        node->unk_0C += 0x140000;
+    } else {
+        node->unk_2C = 0x20000;
+        node->unk_0C += -0x140000;
+    }
+    node->unk_BC = 10;
+    return node;
+}
+
 BtlpNode *func_800B9610(void) {
     BtlpNode *node;
 
