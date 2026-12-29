@@ -341,10 +341,12 @@ extern int D_800A1498;
 extern DngLoadQueueEntry D_800A14EC[];
 extern DngSeqEntry D_800A1994[16];
 
+typedef short DngShortRow[4];
+
 extern int D_8009A980[];
 extern int D_8009A990[];
-extern short (*D_800A1490)[4];
-extern short (*D_800A1494)[4];
+extern DngShortRow *D_800A1490;
+extern DngShortRow *D_800A1494;
 
 void func_8006706C(void);
 void func_80068DDC(int index, int row, int period);

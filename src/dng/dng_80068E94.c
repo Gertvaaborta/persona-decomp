@@ -2,10 +2,11 @@
 #include "dng.h"
 
 void func_80068DDC(int index, int row, int period) {
-    short (*a)[4];
-    short (*b)[4];
+    DngShortRow *a;
+    DngShortRow *b;
 
     if (D_8009A980[index]++ == period) {
+        /* Bit 1 toggle alternates the halfword offset between 0 and -2. */
         D_8009A990[index] ^= -2;
         D_8009A980[index] = 0;
     }
