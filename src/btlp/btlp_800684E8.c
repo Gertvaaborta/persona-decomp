@@ -1,7 +1,13 @@
 #include "types.h"
 #include "slus.h"
-#include "slus.h"
 #include "btlp.h"
+
+int func_80068448(int index) {
+    if (D_8005ED81[index].unk_00 == 17 || (D_8005ED9C[index].unk_00 & 0x4000)) {
+        return 1;
+    }
+    return 0;
+}
 
 short func_8006849C(void) {
     short left;

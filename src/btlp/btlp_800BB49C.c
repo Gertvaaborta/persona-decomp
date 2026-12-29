@@ -30,3 +30,23 @@ BtlpNode *func_800BB4C4(void) {
     node->unk_D2 = 0x10;
     return node;
 }
+
+BtlpNode *func_800BB5EC(int arg0) {
+    int i;
+    BtlpNode *prev;
+    BtlpNode *node;
+
+    i = 4;
+    prev = NULL;
+    for (; i >= 0; i--) {
+        node = func_800C19BC(arg0, i * 2);
+        node->unk_4C = prev;
+        node->unk_D2 = i;
+        if (i != 0) {
+            D_800F72F6.unk_00 = D_800F72F6.unk_38 | 0x60;
+            node->unk_CD = 1;
+        }
+        prev = node;
+    }
+    return node;
+}

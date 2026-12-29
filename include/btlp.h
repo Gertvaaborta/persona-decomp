@@ -1406,6 +1406,7 @@ extern short D_800F7F10[];
 
 void func_80068790(int value);
 void func_80068818(int arg0);
+int func_80068448(int index);
 short func_8006849C(void);
 void func_800684E8(int index);
 int func_800688C4(int arg0);
