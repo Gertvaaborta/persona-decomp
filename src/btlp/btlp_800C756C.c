@@ -2,6 +2,32 @@
 #include "slus.h"
 #include "btlp.h"
 
+void func_800C7228(void) {
+    int i;
+
+    for (i = 0; i < 9; i++) {
+        D_800CEDC8[i].unk_B7 = 0;
+        if (D_800CEDC8[i].unk_3E != 0 && D_800CEDC8[i].unk_49 != 19) {
+            D_800CEDC8[i].unk_B7 = 1;
+        }
+    }
+}
+
+void func_800C7298(void) {
+    int i;
+    int marker;
+
+    i = 0;
+    marker = 17;
+    for (; i < 5; i++) {
+        D_8005ED38[i].unk_B7 = 0;
+        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != marker &&
+            !(D_8005ED9C[i].unk_00 & 0x4000) && D_8005ED81[i].unk_00 != 19) {
+            D_8005ED38[i].unk_B7 = 1;
+        }
+    }
+}
+
 int func_800C732C(void) {
     int i;
     int marker;
