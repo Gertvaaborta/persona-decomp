@@ -1,6 +1,22 @@
 #include "types.h"
 #include "dng.h"
 
+void func_80068DDC(int index, int row, int period) {
+    short (*a)[4];
+    short (*b)[4];
+
+    if (D_8009A980[index]++ == period) {
+        D_8009A990[index] ^= -2;
+        D_8009A980[index] = 0;
+    }
+    a = D_800A1490;
+    b = D_800A1494;
+    a[row][0] += D_8009A990[index];
+    a[row][1] += D_8009A990[index];
+    b[row][1] += D_8009A990[index];
+    b[row][2] += D_8009A990[index];
+}
+
 void func_80068E94(u_char *arg0) {
     int i;
     u_char byte4;

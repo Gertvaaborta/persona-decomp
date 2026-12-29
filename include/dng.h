@@ -122,7 +122,7 @@ typedef struct DngState {
     /* 0x1584 */ int unk_1584;
     /* 0x1588 */ int unk_1588;
     /* 0x158C */ int unk_158C;
-    /* 0x1590 */ u_char pad_1590[0x04];
+    /* 0x1590 */ int unk_1590;
     /* 0x1594 */ int unk_1594;
     /* 0x1598 */ u_char pad_1598[0x0C];
     /* 0x15A4 */ u_char unk_15A4;
@@ -170,6 +170,7 @@ void func_8006A24C(void);
 void func_8006A5C8(int arg0);
 void func_8006A694(int arg0);
 void func_8006BBA0(void);
+void func_8006ABE4(int direction);
 int func_8006ADE0(void);
 void func_8006A294(void);
 void func_8006B0EC(void);
@@ -340,7 +341,13 @@ extern int D_800A1498;
 extern DngLoadQueueEntry D_800A14EC[];
 extern DngSeqEntry D_800A1994[16];
 
+extern int D_8009A980[];
+extern int D_8009A990[];
+extern short (*D_800A1490)[4];
+extern short (*D_800A1494)[4];
+
 void func_8006706C(void);
+void func_80068DDC(int index, int row, int period);
 void func_80068E94(u_char *arg0);
 void func_80069D7C(void);
 void func_80069E38(void);
