@@ -2,6 +2,22 @@
 #include "slus.h"
 #include "casino.h"
 
+void func_800724F8(void) {
+    int i;
+    int next;
+
+    i = 0;
+    next = 0;
+    for (; i < 5; i++) {
+        D_800AC364[i] = 0;
+        if ((&D_800AADCC)[i] == 0) {
+            D_800B5C48[i] = (&D_800B5C81)[next++];
+            func_80083B10(i, D_800B5C48[i], func_80083A98(D_800B5C48[i]), i * 21 + 141);
+            func_80083BE4(D_800B5C48[i], i * 21 + 141);
+        }
+    }
+}
+
 void func_800725B4(void) {
     int i;
 
