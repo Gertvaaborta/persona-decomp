@@ -180,6 +180,7 @@ extern int D_800F7888[4];
 
 void func_8007DACC(void *arg0, int arg1);
 
+extern signed char D_800F6E38[];
 extern u_char D_800F6E64;
 extern u_char D_800F6E68;
 extern int D_800F6E6C;
@@ -700,6 +701,7 @@ void func_80067FE4(int arg0, u_short *arg1, u_char *arg2);
 void func_800681EC(u_char *arg0);
 void func_80068248(void);
 void func_800AA49C(void);
+void func_800AE1F0(u_char *buf, int value, int width);
 void func_800AE28C(signed char *arg0, int arg1, int arg2);
 void func_800AE368(int arg0, int arg1, int arg2);
 
