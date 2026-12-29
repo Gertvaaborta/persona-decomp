@@ -660,6 +660,8 @@ typedef struct CasinoMove10 {
     /* 0x0E */ short unk_0E;
 } CasinoMove10;
 
+extern CasinoMove10 D_800A9924;
+void func_8006C234(CasinoMove10 arg0);
 extern CasinoMove10 D_800A9934;
 void func_8006C75C(CasinoMove10 arg0);
 void func_8006C1C0(u_char *arg0, int arg1, int arg2, int arg3, int arg4, int arg5);
@@ -889,6 +891,7 @@ extern CasinoGroup D_800A2CE0[];
 extern u_char D_800A9BE0[];
 extern u_char D_800A9BED[];
 extern u_char D_800A9C07;
+extern signed char D_800A9C08;
 extern u_int D_800AA82C;
 extern u_char D_800B0ED0[];
 extern u_short D_800B0EFA;
@@ -927,6 +930,7 @@ void func_800853C8(void);
 void func_800855AC(void);
 void func_800856E8(void);
 void func_80085B2C(u_char arg0);
+void func_80085BBC(u_char flag);
 void func_80085C6C(void);
 void func_80086438(signed char arg0, u_char arg1);
 void func_800866A8(signed char arg0, u_char arg1);
