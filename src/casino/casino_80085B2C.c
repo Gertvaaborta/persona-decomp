@@ -15,3 +15,13 @@ void func_80085B2C(u_char arg0) {
     }
     func_8006D9D8(obj);
 }
+
+void func_80085BBC(u_char flag) {
+    int index;
+
+    index = D_800A9C08;
+    func_8006B51C(
+        index + 153, 1,
+        func_8002C43C(D_8009B0F4[flag == 0][index].unk_08, D_8009B0F4[flag == 0][index].unk_0A));
+    func_8006D9D8(&D_8009B0F4[flag == 0][index]);
+}

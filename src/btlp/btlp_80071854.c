@@ -1,5 +1,6 @@
 #include "types.h"
 #include "ram.h"
+#include "slus.h"
 #include "btlp.h"
 
 void func_80071854(int arg0) {
@@ -48,4 +49,25 @@ void func_800718D0(int arg0, int arg1) {
             slot->unk_4A = arg1;
         }
     }
+}
+
+void func_80071934(void) {
+    BtlpSlot *slot;
+    BtlpRec48 *rec;
+    int i;
+
+    slot = D_8005F1D4;
+    rec = &D_800EB358[D_800EB278];
+    for (i = 0; i < 9; i++, slot++) {
+        if ((rec->unk_1C >> i) & 1) {
+            slot->unk_E0 = 1;
+        }
+    }
+    func_800946C8(16);
+    while (D_80057028 != -1) {
+        func_80081CFC();
+    }
+    func_80094718();
+    func_8001EF18(1);
+    func_80083090(4, 0);
 }
