@@ -1,5 +1,16 @@
 #include "types.h"
+#include "ram.h"
 #include "s2d.h"
+
+void func_8007AFF8(u_char start, u_char count) {
+    u_char i;
+
+    /* Fixed work RAM records at 0x800FC10C (see ram.h). */
+    for (i = 0; i < count; i++) {
+        D_800FC10C[i + 56].unk_2F = ((start + i + 1) % 5) % 4 * 16;
+        D_800FC10C[i + 56].unk_30 = ((start + i + 1) % 5) / 4 * 16;
+    }
+}
 
 void func_8007B0A0(u_short *arg0, u_char arg1, u_char arg2, u_char arg3) {
     u_char i;

@@ -7,7 +7,9 @@ void func_800672FC(u_char arg0, u_char arg1) {
     D_800FC114[arg0].unk_24 = arg1;
 }
 
-void func_80067324(u_char arg0, u_char arg1) {
+/* The caller at 80076770 passes a full word. This function masks both bytes. */
+void func_80067324(arg0, arg1) u_char arg0, arg1;
+{
     RamUnk44 *entry;
 
     /* Fixed non-linked 0x800FC10C work RAM (see include/ram.h). */
