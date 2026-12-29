@@ -2,6 +2,20 @@
 #include "ram.h"
 #include "btlp.h"
 
+void func_800938AC(int arg0) {
+    BtlUnk10 slot;
+    int index;
+
+    index = arg0 + 0x100;
+    func_80093664(&D_801A1200, D_800F6F18 + D_800DC1D0[index],
+                  D_800DC1D0[index + 1] - D_800DC1D0[index]);
+    slot.unk_04 = D_801A1200;
+    slot.unk_00 = D_801A1204;
+    slot.unk_08 = D_801A1208;
+    slot.unk_0C = 1;
+    func_80082E5C(&slot, 4, 0);
+}
+
 void func_8009393C(int arg0) {
     int index;
     /* Retail keeps a 16-byte stack slot with no accesses to it. */
@@ -38,4 +52,18 @@ void func_80093A20(int arg0) {
     func_80093664(&D_80152400, D_800F6ECC + D_800DBEAC[arg0],
                   D_800DBEAC[arg0 + 1] - D_800DBEAC[arg0]);
     func_80093AEC();
+}
+
+void func_80093A78(int wait, int index) {
+    int start;
+    int size;
+
+    start = D_800F6ECC + D_800DBEAC[index];
+    size = D_800DBEAC[index + 1] - D_800DBEAC[index];
+    if (wait) {
+        func_80093664(&D_80152400, start, size);
+        D_800F6CEC = 1;
+    } else {
+        func_800936E0(&D_80152400, start, size);
+    }
 }
