@@ -1,6 +1,34 @@
 #include "types.h"
 #include "btlp.h"
 
+int func_800AE090(u_char *buf, int value, int width) {
+    int i;
+    int count;
+    signed char digit;
+
+    count = 0;
+    func_800AE28C(D_800F6E38, value, width);
+    for (i = 0; i < width; i++) {
+        digit = D_800F6E38[i];
+        switch (digit) {
+        case -1:
+            *buf = 0;
+            break;
+        case -2:
+            *buf = 0xCC;
+            count++;
+            break;
+        default:
+            *buf = digit - 0x1B;
+            count++;
+            break;
+        }
+        buf++;
+    }
+    *buf = 0xFF;
+    return count;
+}
+
 int func_800AE140(u_char *buf, int value, int width) {
     int i;
     int count;

@@ -214,6 +214,23 @@ from:0x80068500 kind:hi to:0x800F6F58 module:btlp
 from:0x80068504 kind:lo to:0x800F6F58 module:btlp
 from:0x8006850C kind:jump to:0x80026A34 module:slus
 from:0x8006851C kind:jump to:0x80026600 module:slus
+from:0x80068680 kind:hi to:0x800EB468 module:btlp
+from:0x80068684 kind:lo to:0x800EB468 module:btlp
+from:0x80068694 kind:hi to:0x800EB46C module:btlp
+from:0x80068698 kind:lo to:0x800EB46C module:btlp
+from:0x800686A8 kind:jump to:0x8007DD88 module:btlp
+from:0x800686B8 kind:hi to:0x800F7F10 add:0x8 module:btlp
+from:0x800686BC kind:lo to:0x800F7F10 add:0x8 module:btlp
+from:0x800686C0 kind:hi to:0x800EB46C module:btlp
+from:0x800686C4 kind:lo to:0x800EB46C module:btlp
+from:0x800686C8 kind:jump to:0x8001BC6C module:slus
+from:0x800686DC kind:jump to:0x8007D71C module:btlp
+from:0x800686E4 kind:jump to:0x800807EC module:btlp
+from:0x800686EC kind:jump to:0x8007B7B4 module:btlp
+from:0x800686F4 kind:jump to:0x8006D860 module:btlp
+from:0x800686FC kind:jump to:0x80081CFC module:btlp
+from:0x80068704 kind:jump to:0x8006867C add:0x2C module:btlp
+from:0x8006870C kind:jump to:0x8007D640 module:btlp
 from:0x80068724 kind:hi to:0x800EB468 module:btlp
 from:0x80068728 kind:lo to:0x800EB468 module:btlp
 from:0x8006873C kind:jump to:0x80082F90 module:btlp
@@ -1642,6 +1659,13 @@ from:0x800AD428 kind:lo to:0x800F6E14 module:btlp
 from:0x800AD43C kind:hi to:0x800F6E14 module:btlp
 from:0x800AD440 kind:lo to:0x800F6E14 module:btlp
 from:0x800AD44C kind:jump to:0x800A985C module:btlp
+from:0x800AE0A4 kind:hi to:0x800F6E38 module:btlp
+from:0x800AE0A8 kind:lo to:0x800F6E38 module:btlp
+from:0x800AE0B0 kind:jump to:0x800AE28C module:btlp
+from:0x800AE0D0 kind:hi to:0x800F6E38 module:btlp
+from:0x800AE0D8 kind:lo to:0x800F6E38 module:btlp
+from:0x800AE0F0 kind:jump to:0x800AE090 add:0x78 module:btlp
+from:0x800AE0F8 kind:jump to:0x800AE090 add:0x74 module:btlp
 from:0x800AE154 kind:hi to:0x800F6E38 module:btlp
 from:0x800AE158 kind:lo to:0x800F6E38 module:btlp
 from:0x800AE160 kind:jump to:0x800AE28C module:btlp

@@ -480,6 +480,7 @@ extern short D_800CD5B2;
 extern BtlEnt48 D_800EB374[];
 extern int D_800EB454[3];
 extern int D_800EB468;
+extern int D_800EB46C;
 extern struct SlusCdFile D_800EB470;
 
 void func_80012C8C(void *arg0, char *arg1);
@@ -1313,6 +1314,7 @@ extern BtlpUnk10Bytes D_800F7FD8[7];
 void func_800ACBF4(u_short *arg0);
 u_short *func_800ACDEC(u_short *arg0);
 u_short *func_800ACE64(u_short *arg0);
+int func_800AE090(u_char *buf, int value, int width);
 int func_800AE140(u_char *arg0, int arg1, int arg2);
 void func_800C18B4(int arg0, int arg1, int arg2, int arg3);
 int func_800C1C0C(int arg0);
@@ -1416,6 +1418,7 @@ extern u_char D_800F6CAC[];
 extern short D_800F7E24[];
 extern short D_800F7F10[];
 
+void func_8006867C(void);
 void func_80068724(void);
 void func_80068790(int value);
 void func_80068818(int arg0);

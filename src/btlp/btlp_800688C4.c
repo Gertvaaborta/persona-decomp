@@ -2,6 +2,22 @@
 #include "slus.h"
 #include "btlp.h"
 
+void func_8006867C(void) {
+    if (D_800EB468 == 1 && D_800EB46C < 0) {
+        while (func_8007DD88()) {
+            if (func_8001BC6C(D_800F7F10[4], D_800EB46C) == 0) {
+                func_8007D71C(0, 4);
+                func_800807EC();
+                func_8007B7B4(30);
+            }
+            func_8006D860();
+            func_80081CFC();
+        }
+    } else {
+        func_8007D640();
+    }
+}
+
 void func_80068724(void) {
     if (D_800EB468 != 0) {
         func_80082F90(4);
