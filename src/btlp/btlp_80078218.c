@@ -32,3 +32,24 @@ void func_80078268(void) {
         func_80081CFC();
     }
 }
+
+void func_80078314(void) {
+    while (1) {
+        func_8006D860();
+        if (func_8007DD88() == 0) {
+            func_8006DBD8();
+            break;
+        }
+        if (func_8007DD88() == 10) {
+            D_800EB934 = func_8007D734();
+            func_8007D71C(8, 4);
+            func_800807D8();
+        }
+        if (func_8007DD88() == 11) {
+            D_800EB938 = 1;
+            func_8007D71C(8, 4);
+            func_800807D8();
+        }
+        func_80081CFC();
+    }
+}

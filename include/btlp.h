@@ -128,6 +128,8 @@ extern u_int D_800CF6EC[];
 extern short D_800EB928;
 extern short D_800EB92A;
 extern short D_800EB92C;
+extern int D_800EB934;
+extern int D_800EB938;
 extern u_char D_800EB944;
 
 extern u_char D_800EB280;
@@ -195,7 +197,9 @@ typedef struct BtlpSlot {
     /* 0x4A */ u_char unk_4A;
     /* 0x4B */ u_char pad_4B[0x15];
     /* 0x60 */ struct BtlpNode *unk_60;
-    /* 0x64 */ u_char pad_64[0x88];
+    /* 0x64 */ u_char pad_64[0x7C];
+    /* 0xE0 */ u_char unk_E0;
+    /* 0xE1 */ u_char pad_E1[0x0B];
 } BtlpSlot;
 
 extern BtlpSlot D_8005F1D4[];
@@ -1063,6 +1067,7 @@ void func_800C0F50(void);
 void func_800C150C(void);
 void func_80078218(int arg0, int arg1, int arg2);
 void func_80078268(void);
+void func_80078314(void);
 void func_800785B4(void);
 short func_8007ADAC(void);
 void func_8007ADD8(void);
@@ -1123,6 +1128,7 @@ int func_8006B03C(void);
 void func_8006B078(void);
 void func_80071854(int arg0);
 void func_800718D0(int arg0, int arg1);
+void func_80071934(void);
 int func_80075648(BtlpRec48 *arg0);
 void func_8007629C(void);
 void func_800C0560(void);
