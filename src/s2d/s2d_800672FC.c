@@ -7,11 +7,13 @@ void func_800672FC(u_char arg0, u_char arg1) {
     D_800FC114[arg0].unk_24 = arg1;
 }
 
-void func_80067324(u_char arg0, u_char arg1) {
+void func_80067324(int arg0, int arg1) {
     RamUnk44 *entry;
 
     /* Fixed non-linked 0x800FC10C work RAM (see include/ram.h). */
+    arg0 &= 0xFF;
     entry = &D_800FC10C[arg0];
+    arg1 &= 0xFF;
     if (arg1 != 0) {
         entry->flags |= 0x1000;
     } else {

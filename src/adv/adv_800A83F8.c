@@ -19,3 +19,16 @@ void func_800A83F8(void) {
         i++;
     } while (i < 32);
 }
+
+void func_800A84D4(void) {
+    int i;
+    int flag;
+    short result;
+
+    func_80069310(D_800EF580, 0, 10, 5, 40);
+    for (i = 0; i < 7; i++) {
+        result = func_800A85A4(i + 32);
+        flag = result == 0;
+        func_800911CC(D_800BB2FC[i + 32], D_800EF580 + i * 40, (u_short)(flag * 0xD7), 0);
+    }
+}

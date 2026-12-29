@@ -10,7 +10,7 @@ BtlpNode *func_800B959C(void) {
         node->unk_0C += 0x140000;
     } else {
         node->unk_2C = 0x20000;
-        node->unk_0C -= 0x140000;
+        node->unk_0C += -0x140000;
     }
     node->unk_BC = 10;
     return node;

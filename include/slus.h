@@ -116,6 +116,7 @@ void func_8001901C(short arg0, short arg1);
 short func_80019AC4(int arg0, short arg1);
 void func_8001BE58(short arg0);
 void func_8001D75C(short arg0, short arg1, short arg2);
+int func_8001D7C4(short id, short channel, short *left, short *right);
 
 typedef struct SlusExec {
     /* 0x00 */ u_long pc0;
@@ -222,6 +223,7 @@ void func_8001911C(u_char arg0, u_char arg1, u_char arg2);
 void func_800191B0(u_char arg0, u_char arg1, u_char arg2);
 short func_8001966C(int arg0, short arg1, short arg2);
 void func_8001BE7C(short arg0);
+void func_8001DDD8(short arg0, short arg1, short arg2, int arg3);
 void func_8001DFD8(short arg0);
 short func_8001E430(int arg0, short arg1);
 short func_8001EBD8(int arg0, short arg1);
@@ -290,6 +292,7 @@ extern MATRIX D_8005FD94;
 
 void func_80011C38(char *path, void *dest);
 void func_80015D8C(int arg0, int arg1, int arg2);
+short func_8001BC6C(short arg0, short arg1);
 void func_8001BCB4(short arg0, short arg1, void (*fn)(int, int, short));
 void func_8001D1B0(short arg0);
 void func_80032874(int *arg0, u_long *arg1, int arg2);
