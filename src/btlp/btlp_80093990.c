@@ -39,3 +39,17 @@ void func_80093A20(int arg0) {
                   D_800DBEAC[arg0 + 1] - D_800DBEAC[arg0]);
     func_80093AEC();
 }
+
+void func_80093A78(int wait, int index) {
+    int start;
+    int size;
+
+    start = D_800F6ECC + D_800DBEAC[index];
+    size = D_800DBEAC[index + 1] - D_800DBEAC[index];
+    if (wait) {
+        func_80093664(&D_80152400, start, size);
+        D_800F6CEC = 1;
+    } else {
+        func_800936E0(&D_80152400, start, size);
+    }
+}
