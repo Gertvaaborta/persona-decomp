@@ -69,3 +69,21 @@ void func_8009AD3C(int arg0, void *arg1) {
     }
     func_8007FA80();
 }
+
+void func_8009ADF8(void) {
+    BtlpNode *node;
+    int i;
+
+    node = D_8005F1D4[0].unk_60;
+    if (D_800D1EE8 == 17 || D_800D1EE8 == 18) {
+        func_80093A20(180);
+        func_80082798(node, node->unk_04->unk_04);
+        while (node->unk_00 & 0x10000000) {
+            func_80081CFC();
+        }
+        func_80082F90(3);
+        for (i = 0; i < 60; i++) {
+            func_80081CFC();
+        }
+    }
+}

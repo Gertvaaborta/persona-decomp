@@ -299,7 +299,9 @@ typedef struct BtlUnk8 {
 } BtlUnk8;
 
 typedef struct BtlUnk90 {
-    /* 0x00 */ u_char pad_00[0x0C];
+    /* 0x00 */ u_char pad_00[4];
+    /* 0x04 */ BtlUnk8 *unk_04;
+    /* 0x08 */ u_char pad_08[4];
     /* 0x0C */ BtlUnk8 *unk_0C;
     /* 0x10 */ u_char pad_10[0x7C];
     /* 0x8C */ BtlUnk8 *unk_8C;
@@ -852,6 +854,7 @@ void func_8007F84C(void);
 void func_8007790C(int arg0, int arg1);
 void func_80077BF8(int arg0);
 void func_8009AD3C(int arg0, void *arg1);
+void func_8009ADF8(void);
 void func_800ABAAC(void);
 void func_800AD220(void);
 void func_800AD288(void);
@@ -1042,6 +1045,7 @@ void func_800AD37C(void);
 void func_800AD3DC(void);
 void func_800AD43C(void);
 void func_800BA2F0(void);
+BtlpNode *func_800BA408(void);
 void func_800BF2E8(void);
 void func_800BF310(void);
 void func_800BF5C4(void);
