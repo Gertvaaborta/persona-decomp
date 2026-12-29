@@ -472,6 +472,7 @@ extern short D_800CD5B0;
 extern short D_800CD5B2;
 extern BtlEnt48 D_800EB374[];
 extern int D_800EB454[3];
+extern int D_800EB468;
 extern struct SlusCdFile D_800EB470;
 
 void func_80012C8C(void *arg0, char *arg1);
@@ -531,7 +532,8 @@ typedef struct {
     /* 0x1C */ u_short unk_1C;
     /* 0x1E */ u_char pad_1E[0x12];
     /* 0x30 */ u_char unk_30;
-    /* 0x31 */ u_char pad_31[0x0D];
+    /* 0x31 */ u_char pad_31[0x0B];
+    /* 0x3C */ u_short unk_3C;
     /* 0x3E */ short unk_3E[4];
     /* 0x46 */ u_char pad_46[2];
 } BtlpRec48;
@@ -1404,8 +1406,10 @@ extern u_char D_800F6CAC[];
 extern short D_800F7E24[];
 extern short D_800F7F10[];
 
+void func_80068724(void);
 void func_80068790(int value);
 void func_80068818(int arg0);
+int func_800683D0(int value);
 int func_80068448(int index);
 short func_8006849C(void);
 void func_800684E8(int index);

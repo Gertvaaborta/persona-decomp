@@ -2,6 +2,13 @@
 #include "slus.h"
 #include "btlp.h"
 
+int func_800683D0(int value) {
+    if (!(D_800EB358[D_800EB278].unk_3C & 0x2) && value > 100) {
+        value = value / 100 * 100;
+    }
+    return value;
+}
+
 int func_80068448(int index) {
     if (D_8005ED81[index].unk_00 == 17 || (D_8005ED9C[index].unk_00 & 0x4000)) {
         return 1;

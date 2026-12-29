@@ -1,5 +1,15 @@
 #include "types.h"
+#include "slus.h"
 #include "btlp.h"
+
+void func_80068724(void) {
+    if (D_800EB468 != 0) {
+        func_80082F90(4);
+        func_8007B7B4(30);
+        func_8001D33C(D_800F7F10[0], 0, 1, 1);
+        func_8001DDD8(D_800F7F10[0], 0, 60, 15);
+    }
+}
 
 void func_80068790(int value) {
     int i;
