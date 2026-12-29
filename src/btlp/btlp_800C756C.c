@@ -15,13 +15,10 @@ void func_800C7228(void) {
 
 void func_800C7298(void) {
     int i;
-    int marker;
 
-    i = 0;
-    marker = 17;
-    for (; i < 5; i++) {
+    for (i = 0; i < 5; i++) {
         D_8005ED38[i].unk_B7 = 0;
-        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != marker &&
+        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != 17 &&
             !(D_8005ED9C[i].unk_00 & 0x4000) && D_8005ED81[i].unk_00 != 19) {
             D_8005ED38[i].unk_B7 = 1;
         }
@@ -30,12 +27,9 @@ void func_800C7298(void) {
 
 int func_800C732C(void) {
     int i;
-    int marker;
 
-    i = 0;
-    marker = 17;
-    for (; i < 5; i++) {
-        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != marker &&
+    for (i = 0; i < 5; i++) {
+        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != 17 &&
             !(D_8005ED9C[i].unk_00 & 0x4000)) {
             if (D_8005ED81[i].unk_00 != 18 && D_8005ED81[i].unk_00 != 19) {
                 return 1;
@@ -47,12 +41,9 @@ int func_800C732C(void) {
 
 void func_800C73C0(u_int mask) {
     int i;
-    int marker;
 
-    i = 0;
-    marker = 17;
-    for (; i < 5; i++) {
-        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != marker &&
+    for (i = 0; i < 5; i++) {
+        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != 17 &&
             !(D_8005ED9C[i].unk_00 & 0x4000)) {
             D_8005ED98[i].actor->unk_00 |= mask;
             *D_8005ED98[i].actor->unk_50 |= mask;

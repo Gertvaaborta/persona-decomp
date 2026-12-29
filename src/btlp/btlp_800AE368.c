@@ -86,6 +86,7 @@ void func_800AE1F0(u_char *buf, int value, int width) {
     int i;
     signed char digit;
 
+    /* func_800AE368 takes an integer buffer address; a pointer parameter reverses the addu operands. */
     func_800AE368((int)D_800F6E38, value, width);
     for (i = 0; i < width; i++) {
         digit = D_800F6E38[i];

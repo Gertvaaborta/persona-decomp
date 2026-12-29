@@ -52,6 +52,7 @@ BtlpNode *func_800BA408(void) {
     node->unk_D2 = 16;
     node->unk_BE = 60;
     node->unk_00 |= 3;
+    /* Keep the address in a pointer so the flag update uses the retail register order. */
     flags = &D_800F732E;
     *flags = (*flags & ~0x60) | 0x40;
     return node;

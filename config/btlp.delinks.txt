@@ -128,7 +128,7 @@ src/btlp/btlp_8008C9C8.c:
 src/btlp/btlp_80093664.c:
     .text start:0x80093664 end:0x8009372C
 src/btlp/btlp_80093990.c:
-    .text start:0x800937FC end:0x80093AEC
+    .text start:0x800938AC end:0x80093AEC
 src/btlp/btlp_80094718.c:
     .text start:0x800946C8 end:0x8009488C
 src/btlp/btlp_800953A4.c:

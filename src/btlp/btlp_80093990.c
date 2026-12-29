@@ -2,21 +2,6 @@
 #include "ram.h"
 #include "btlp.h"
 
-void func_800937FC(u_long *base, int index) {
-    u_long first;
-    u_long second;
-    u_long third;
-
-    func_80093664(base, D_800F6EC4 + D_800DC428[index], D_800DC428[index + 1] - D_800DC428[index]);
-    first = base[0];
-    second = base[1];
-    third = base[2];
-    D_800F7ACC[index].unk_04 = (void *)(first + (u_long)base);
-    D_800F7ACC[index].unk_00 = (void *)(second + (u_long)base);
-    D_800F7ACC[index].unk_08 = (void *)(third + (u_long)base);
-    D_800F7ACC[index].unk_0C = 2;
-}
-
 void func_800938AC(int arg0) {
     BtlUnk10 slot;
     int index;
