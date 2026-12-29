@@ -2,6 +2,14 @@
 #include "slus.h"
 #include "btlp.h"
 
+short func_8006849C(void) {
+    short left;
+    short right;
+
+    func_8001D7C4(D_800F7F10[0], 0, &left, &right);
+    return (left + right) / 2;
+}
+
 void func_800684E8(int index) {
     u_char loc[4];
 

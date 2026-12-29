@@ -116,6 +116,7 @@ void func_8001901C(short arg0, short arg1);
 short func_80019AC4(int arg0, short arg1);
 void func_8001BE58(short arg0);
 void func_8001D75C(short arg0, short arg1, short arg2);
+void func_8001D7C4(short arg0, short arg1, short *left, short *right);
 
 typedef struct SlusExec {
     /* 0x00 */ u_long pc0;
