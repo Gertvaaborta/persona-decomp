@@ -2,6 +2,39 @@
 #include "slus.h"
 #include "btlp.h"
 
+int func_800C732C(void) {
+    int i;
+    int marker;
+
+    i = 0;
+    marker = 17;
+    for (; i < 5; i++) {
+        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != marker &&
+            !(D_8005ED9C[i].unk_00 & 0x4000)) {
+            if (D_8005ED81[i].unk_00 != 18 && D_8005ED81[i].unk_00 != 19) {
+                return 1;
+            }
+        }
+    }
+    return 0;
+}
+
+void func_800C73C0(u_int mask) {
+    int i;
+    int marker;
+
+    i = 0;
+    marker = 17;
+    for (; i < 5; i++) {
+        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != marker &&
+            !(D_8005ED9C[i].unk_00 & 0x4000)) {
+            D_8005ED98[i].actor->unk_00 |= mask;
+            *D_8005ED98[i].actor->unk_50 |= mask;
+            *D_8005ED98[i].actor->unk_5C |= mask;
+        }
+    }
+}
+
 void func_800C7494(int arg0) {
     int i;
     int marker;

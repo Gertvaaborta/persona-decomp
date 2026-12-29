@@ -813,6 +813,8 @@ int func_8007DD88(void);
 void func_80069B08(void);
 void func_8007A8F4(BtlpBytes *arg0);
 void func_8007A944(BtlpEntry *arg0);
+int func_800C732C(void);
+void func_800C73C0(u_int mask);
 void func_800C7494(int arg0);
 int func_800C756C(int arg0);
 int func_800C75B8(int arg0);
