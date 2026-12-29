@@ -59,3 +59,32 @@ int func_800847E0(u_char arg0) {
     }
     return result;
 }
+
+void func_8008485C(u_short *dst, u_char row, u_char count) {
+    while (count != 0) {
+        func_800848E8(dst, 0, row, 0);
+        func_800848E8(dst + 14, 1, row, 0);
+        dst += 40;
+        count--;
+        row++;
+    }
+}
+
+void func_800848E8(u_short *dst, short col, short row, u_char flag) {
+    u_short *entry;
+    int color;
+    int row_index;
+    u_short digits;
+
+    entry = D_8010AE4C;
+    func_80068B08(dst, 0, 12, 1, 40);
+    /* Keep the row address separate from the byte offset for the retail addu order. */
+    row_index = row;
+    entry = (u_short *)(col * 2 + (int)(entry + row_index * 2));
+    if ((*entry & 0x1FF) && (*entry >> 9)) {
+        color = flag * 0xD7;
+        func_80085794(*entry & 0x1FF, dst, color, 0);
+        digits = func_800676FC(*entry >> 9, D_800BAEAC, 2);
+        func_80068AC8(D_800BAEAC, (short *)dst + 11, (u_short)(color + 0xC0), digits);
+    }
+}

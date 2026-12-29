@@ -557,6 +557,8 @@ void func_8007D140(void);
 short func_800676FC(u_int value, u_char *dst, int width);
 int func_80084764(u_char arg0);
 int func_800847E0(u_char arg0);
+void func_8008485C(u_short *dst, u_char row, u_char count);
+void func_800848E8(u_short *dst, short col, short row, u_char flag);
 void func_800858E8(u_char arg0);
 void func_80084A34(short arg0);
 void func_8007AC28(u_char arg0);
