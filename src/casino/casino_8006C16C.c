@@ -12,6 +12,7 @@ void func_8006C16C(CasinoTransform *arg0) {
     func_8002A3B8(&mat);
 }
 
+/* K&R u_short parameters keep the retail lhu stack loads; ANSI int parameters emit lw. */
 void func_8006C1C0(arg0, arg1, arg2, arg3, arg4, arg5) u_char *arg0;
 int arg1, arg2, arg3;
 u_short arg4, arg5;
