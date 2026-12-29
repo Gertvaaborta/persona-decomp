@@ -1,6 +1,22 @@
 #include "types.h"
 #include "btlp.h"
 
+void func_80068790(int value) {
+    int i;
+    int j;
+
+    for (i = 0; i < 4; i++) {
+        if (D_800CD120[i] == -1) {
+            break;
+        }
+    }
+    for (j = i; j > 0; j--) {
+        D_800CD120[j] = D_800CD120[j - 1];
+    }
+    D_800CD120[0] = value;
+    D_800CD120[4] = -1;
+}
+
 void func_80068818(int arg0) {
     int i;
     int j;
