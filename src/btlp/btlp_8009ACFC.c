@@ -87,3 +87,22 @@ void func_8009ADF8(void) {
         }
     }
 }
+
+void func_8009AEAC(void) {
+    BtlpNode *node;
+    int i;
+
+    node = D_8005F1D4[0].unk_60;
+    if (D_800D1EE8 == 10 || D_800D1EE8 == 11) {
+        for (i = 0; i < 120; i++) {
+            func_80081CFC();
+        }
+        func_80082798(node, node->unk_04->unk_44);
+        while ((node->unk_00 & 0x18000000) != 0x08000000) {
+            func_80081CFC();
+        }
+        for (i = 0; i < 60; i++) {
+            func_80081CFC();
+        }
+    }
+}

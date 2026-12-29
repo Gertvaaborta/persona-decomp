@@ -29,3 +29,17 @@ void func_800C18B4(int arg0, int arg1, int arg2, int arg3) {
         }
     }
 }
+
+BtlpNode *func_800C19BC(int index, int value) {
+    int pos[3];
+    BtlpNode *node;
+
+    pos[0] = D_8005ED98[index].actor->unk_08;
+    pos[1] = D_8005ED98[index].actor->unk_0C;
+    pos[2] = 0;
+    D_800D272C.unk_04 = D_800F83B0[0];
+    node = func_80082440(&D_800D272C, 2, NULL, 5, 0, pos, 29, 14);
+    node->unk_00 = 0x60000001;
+    node->unk_BE = value;
+    return node;
+}
