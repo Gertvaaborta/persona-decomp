@@ -292,6 +292,7 @@ extern MATRIX D_8005FD94;
 
 void func_80011C38(char *path, void *dest);
 void func_80015D8C(int arg0, int arg1, int arg2);
+void func_8001BAD8(short arg0, short arg1, short arg2);
 short func_8001BC6C(short arg0, short arg1);
 void func_8001BCB4(short arg0, short arg1, void (*fn)(int, int, short));
 void func_8001D1B0(short arg0);
