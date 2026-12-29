@@ -676,6 +676,7 @@ void func_80077F8C(void);
 void func_800798C8(void);
 void func_80078190(void);
 void func_80079618(void);
+void func_800796F4(void);
 void func_80079774(int arg0);
 void func_8007D710(void);
 void func_8007D774(void);
@@ -772,7 +773,7 @@ void func_8006B870(void);
 
 extern CasinoCardTables D_8009FEB8;
 
-void func_80083B10(int arg0, u_char arg1, short arg2, int arg3);
+void func_80083B10(int arg0, u_char arg1, int arg2, int arg3);
 int func_80083A98(u_char arg0);
 int func_80083DD8(u_char card);
 int func_80083E30(u_char arg0, u_char arg1);
@@ -879,6 +880,7 @@ void func_800722C8(void);
 void func_80072358(void);
 void func_8007263C(u_char arg0, CasinoGroup *arg1, int arg2, int arg3);
 void func_80072A38(u_char arg0);
+void func_800724F8(void);
 void func_800725B4(void);
 void func_80073514(int arg0, int arg1);
 void func_800735D0(int arg0, int arg1);

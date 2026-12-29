@@ -87,7 +87,7 @@ int func_80083A98(u_char arg0) {
     }
 }
 
-void func_80083B10(int arg0, u_char arg1, short arg2, int arg3) {
+void func_80083B10(int arg0, u_char arg1, int arg2, int arg3) {
     CasinoCardSet set;
     u_char groupIndex;
     CasinoGroup *group;
@@ -103,7 +103,7 @@ void func_80083B10(int arg0, u_char arg1, short arg2, int arg3) {
     group->unk_04 = arg3;
     set.unk_00 = D_8009FEB8.unk_00;
     set.unk_04 = 0;
-    set.unk_08 = D_8009FEB8.unk_08[arg2];
+    set.unk_08 = D_8009FEB8.unk_08[(short)arg2];
     set.unk_0C = 0;
     set.unk_10 = group;
     for (i = 0; i < 20; i++) {

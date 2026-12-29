@@ -63,7 +63,7 @@ void func_80076498(void) {
             changed = 1;
         }
         if (changed != 0) {
-            func_80083B10(index, next, func_80083A98(next), index * 21 + 0x8D);
+            func_80083B10(index, next, (short)func_80083A98(next), index * 21 + 0x8D);
             func_80083BE4(D_800B5C48[index], index * 21 + 0x8D);
         }
     }
