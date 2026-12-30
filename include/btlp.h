@@ -1525,4 +1525,9 @@ typedef struct BtlpBlockB4 {
     /* 0x48 */ u_char unk_48[0x6C];
 } BtlpBlockB4;
 
+int func_80077F38(void);
+void func_8008F490(void);
+void func_80093D30(int wait, int index);
+void func_800AEBB8(BtlpNode *arg0);
+
 #endif /* INCLUDE_BTLP_H */

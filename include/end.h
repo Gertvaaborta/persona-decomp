@@ -599,6 +599,56 @@ u_short func_8008CD0C(void);
 
 void func_80093950(void);
 
+extern char D_80080398[];
+extern u_char D_800ABE64;
+extern u_char D_800ABE67;
+
+typedef struct EndPackedWord {
+    u_int low_24 : 24;
+    u_int high_8 : 8;
+} EndPackedWord;
+
+int func_80083390(int arg0);
+void func_80083858(const char *arg0, int arg1, int arg2, int arg3);
+u_char func_800846C8(int arg0);
+int func_80084800(int arg0);
+int func_80086F00(void);
+void func_8008717C(u_char *arg0, int arg1, int arg2);
+void func_80087B18(u_short arg0);
+void func_80087BCC(EndPackedWord *arg0, int arg1, EndPackedWord *arg2);
+u_long func_80087C2C(u_long *arg0);
+int func_80087D70(u_char *arg0);
+int func_80087FB0(EndOTag *arg0, EndOTag *arg1);
+void func_800885A4(void);
+void func_80088934(void);
+void func_8008895C(void);
+void func_80088984(void);
+int func_80088B08(void);
+int func_80088F20(void);
+int func_80088F8C(void);
+int func_8008B1AC(int arg0, int arg1, u_char *arg2);
+void func_8008B9AC(void);
+void func_8008BD64(int arg0, int arg1, int arg2);
+void func_8008CC7C(void);
+void func_8008D3E0(void);
+void func_8008D458(int arg0, int arg1);
+int func_8008D770(void);
+int func_8008ED58(short arg0, short arg1, char arg2);
+void func_80090280(void);
+int func_8009138C(short arg0, short arg1, u_short arg2, u_short arg3);
+int func_800913C4(short arg0, short arg1, u_short *arg2, u_short *arg3);
+void func_80091564(short arg0);
+void func_80091E24(void);
+int func_80092324(void);
+int func_8009241C(short arg0);
+void func_80093948(void);
+int func_80095A74(int arg0);
+int func_80095CCC(short arg0, short arg1);
+int func_80097244(u_short arg0, short arg1, short arg2, short arg3);
+int func_80097474(void);
+int func_80099E9C(void);
+int func_80086678(void (*arg0)(int, int), int arg1, int arg2);
+
 #endif /* INCLUDE_END_H */
 int func_80084094(u_char *arg0);
 void func_80083FD0(int arg0);

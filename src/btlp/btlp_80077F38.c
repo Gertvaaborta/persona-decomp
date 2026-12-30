@@ -13,9 +13,9 @@ int func_80077F38(void) {
     p = &D_800CD910;
     value = *p - 0x200;
     *p = value;
-    /* q++ stops CC1PSX folding &D_800CD910 + 4 into a direct symbol reference. */
+    /* q += 1 stops constant folding of &D_800CD910 + 4 into a symbol reference. */
     q = &D_800CD910;
-    q++;
+    q += 1;
     *q = value;
     if (value < 0) {
         *p = 0;

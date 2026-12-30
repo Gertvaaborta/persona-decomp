@@ -5,7 +5,7 @@
 void func_80093D30(int wait, int index) {
     int start;
     int size;
-    /* Retail keeps an 8-byte stack slot with no accesses to it. */
+    /* Unused 8-byte frame is required to match the emitted prologue. */
     u_char unused[8];
 
     start = D_800F6F58 + D_800DC3F0[index];

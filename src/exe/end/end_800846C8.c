@@ -1,14 +1,8 @@
 #include "types.h"
 #include "end.h"
 
-extern char D_80080398[];
-extern u_char D_800ABE64;
-extern u_char D_800ABE66;
-extern u_char D_800ABE67;
-
 u_char func_800846C8(int arg0) {
-    /* Local pointer keeps &D_800ABE66 in one register; the volatile store
-     * forces the debug print argument to reload D_800ABE66 from memory. */
+    /* The volatile store forces the debug print argument to reload D_800ABE66. */
     u_char *level;
     u_char prev;
 

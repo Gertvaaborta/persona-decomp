@@ -1,28 +1,6 @@
 #include "types.h"
 #include "movie.h"
 
-typedef struct MovieMdecCmd {
-    /* 0x00 */ u_char pad_00[3];
-    /* 0x03 */ u_char unk_03;
-    /* 0x04 */ u_int unk_04;
-    /* 0x08 */ u_int unk_08;
-    /* 0x0C */ u_int unk_0C;
-    /* 0x10 */ u_int unk_10;
-} MovieMdecCmd;
-
-typedef union MovieFrameDims {
-    u_int word;
-    struct {
-        short unk_04;
-        short unk_06;
-    } half;
-} MovieFrameDims;
-
-typedef struct MovieFrameHeader {
-    /* 0x00 */ u_int unk_00;
-    /* 0x04 */ MovieFrameDims dims;
-} MovieFrameHeader;
-
 int func_80086404(MovieMdecCmd *arg0, MovieFrameHeader *arg1) {
     int q;
     int count;

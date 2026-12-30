@@ -404,4 +404,80 @@ void func_80090A34(void);
 
 void func_80092970(void);
 
+extern char D_8008045C[];
+
+typedef struct MoviePrimHeader {
+    /* 0x00 */ u_char pad_00[3];
+    /* 0x03 */ u_char unk_03;
+    /* 0x04 */ u_char pad_04[3];
+    /* 0x07 */ u_char unk_07;
+} MoviePrimHeader;
+
+typedef struct MovieUnk1C {
+    /* 0x00 */ u_char unk_00[3];
+    /* 0x03 */ u_char unk_03;
+    /* 0x04 */ u_char unk_04[3];
+    /* 0x07 */ u_char unk_07;
+    /* 0x08 */ u_int unk_08[4];
+    /* 0x18 */ u_int unk_18;
+} MovieUnk1C;
+
+typedef struct MovieMdecCmd {
+    /* 0x00 */ u_char pad_00[3];
+    /* 0x03 */ u_char unk_03;
+    /* 0x04 */ u_int unk_04;
+    /* 0x08 */ u_int unk_08;
+    /* 0x0C */ u_int unk_0C;
+    /* 0x10 */ u_int unk_10;
+} MovieMdecCmd;
+
+typedef union MovieFrameDims {
+    u_int word;
+    struct {
+        short unk_04;
+        short unk_06;
+    } half;
+} MovieFrameDims;
+
+typedef struct MovieFrameHeader {
+    /* 0x00 */ u_int unk_00;
+    /* 0x04 */ MovieFrameDims dims;
+} MovieFrameHeader;
+
+/* END.EXE and MOVIE.EXE share this load address: func_80088B78 and
+   func_8008B9CC denote different functions in each overlay. */
+int func_800819A4(void);
+int func_80082E24(void);
+int func_80083490(int arg0);
+u_char *func_800836A4(u_char *arg0);
+u_int func_80083BC4(void);
+int func_80084C7C(int arg0);
+void func_80085534(void);
+void func_80086174(u_char *arg0);
+void func_8008623C(u_char *arg0);
+void func_80086278(MoviePrimHeader *arg0);
+void func_800862E0(MovieUnk1C *arg0);
+int func_80086404(MovieMdecCmd *arg0, MovieFrameHeader *arg1);
+void func_800869E0(void);
+int func_80086CA4(void);
+u_char func_80086D04(void);
+char *func_80086D34(void);
+int func_80086E50(void);
+int func_80086E70(void);
+int func_80087268(void);
+int func_8008728C(void);
+int func_800872D4(int arg0);
+void func_800885E0(void);
+int func_80088EA8(u_char *arg0, u_char *arg1);
+void func_80089560(u_char *arg0, u_char *arg1, int arg2);
+int func_8008AF60(void);
+u_short func_8008B054(void);
+int func_8008B7A0(int arg0, int arg1);
+int func_8008D0AC(short arg0, short arg1, u_char arg2);
+void func_8008ECB4(short arg0);
+void func_80090A2C(void);
+int func_80092E78(short arg0, short arg1);
+int func_80095670(int arg0, int arg1);
+int func_80095824(int arg0, int *arg1);
+
 #endif /* INCLUDE_MOVIE_H */
