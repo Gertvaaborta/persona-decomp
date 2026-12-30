@@ -792,6 +792,8 @@ typedef struct AdvDcd00 {
 #define D_801F1C0B ((u_char *)0x801F1C0B)
 
 /* Fixed non-linked END work RAM and staging buffers. */
+#define D_8011521C (*(int *)0x8011521C)
+#define D_80115224 (*(int *)0x80115224)
 #define D_80180000 ((u_char *)0x80180000)
 #define D_80180004 ((void *)0x80180004)
 #define D_801C0004 ((void *)0x801C0004)
@@ -933,4 +935,17 @@ typedef struct AdvDcd00 {
 #define D_801000E8 (*(void **)0x801000E8)
 #define D_801000EC (*(void **)0x801000EC)
 
+/* Fixed work-RAM halfword written by MOVIE func_800859F0 with no linker reloc. */
+#define D_8010C624 (*(u_short *)0x8010C624)
+
+#define D_8010C61C (*(short *)0x8010C61C)
+
+#define D_8010BD88 (*(int *)0x8010BD88)
+
 #endif /* INCLUDE_RAM_H */
+/* Fixed non-linked MOVIE work RAM. func_80089D14 addresses these with
+ * lui 0x8011 plus signed offsets and no linker reloc. */
+#define D_8010BD74 (*(int *)0x8010BD74)
+#define D_8010BD78 (*(int *)0x8010BD78)
+#define D_8010BD80 (*(int *)0x8010BD80)
+#define D_8010C6F8 (*(int *)0x8010C6F8)

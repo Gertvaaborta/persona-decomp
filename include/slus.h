@@ -200,6 +200,7 @@ int func_8001527C(int fd, int offset, int origin);
 void func_80015344(int value, int offset);
 int func_80016B00(UintPair arg0, UintPair arg1);
 int func_80017628(u_int arg0, u_int arg1, u_int arg2, u_int arg3);
+int func_80025600(int arg0);
 int func_80025650(int arg0);
 int func_80029188(int arg0, void *arg1);
 int func_80026590(int arg0, u_char *arg1);

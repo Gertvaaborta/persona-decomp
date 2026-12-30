@@ -11,6 +11,54 @@
     {
       "name": "func_80068BB0 (BTLP.BIN)",
       "changes": "Bitset helper (-O2 -G8). Retail emits ori $v0, $zero, 0x1 (ASPSX 2.34; 2.56+ emits addiu) and a 1-instruction gap between lbu and or (standard GCC 2.7.2; 2.7.2.SN.1 hoists lbu to a 3-instruction gap)."
+    },
+    {
+      "name": "func_80083BC4 (MOVIE.EXE)",
+      "changes": "Epilogue scheduling of srl after an indirect call (-O2 -G8). Retail places srl $v0, $v0, 31 before lw $ra; the gcc260 profile keeps that order, while the default profile schedules lw $ra ahead of the shift."
+    },
+    {
+      "name": "func_80086404 (MOVIE.EXE)",
+      "changes": "Signed division by 2 after a 16-bit multiply (-O2 -G8). Retail emits mflo $v0 then addiu $v0, $v0, 1; GCC 2.6.0 matches, GCC 2.7.2 allocates the mflo result to $a2."
+    },
+    {
+      "name": "func_80087268 (MOVIE.EXE)",
+      "changes": "Sony SDK call-and-return-1 wrapper (-O2 -G8). GCC 2.6.0 emits ori $v0, $zero, 0x1 before the epilogue, then lw $ra with addiu $sp in its delay slot, jr $ra and nop; GCC 2.7.2 schedules ori into lw $ra's delay slot and addiu $sp into jr $ra's delay slot."
+    },
+    {
+      "name": "func_8008728C (MOVIE.EXE)",
+      "changes": "Sony SDK wrapper (-O2 -G8). GCC 2.6.0 emits sltiu before the epilogue and leaves a nop after jr $ra; GCC 2.7.2 emits sltiu after lw $ra and fills jr's delay slot with addiu $sp."
+    },
+    {
+      "name": "func_80088EA8 (MOVIE.EXE)",
+      "changes": "String-compare wrapper (-O2 -G8). Retail emits sltiu $v0, $v0, 0x1 before lw $ra and nop in the jr delay slot (GCC 2.6.0 / Sony SDK); GCC 2.7.2 emits lw $ra before sltiu and puts addiu $sp in the jr delay slot."
+    },
+    {
+      "name": "func_80088F20 (END.EXE)",
+      "changes": "Call-and-return wrapper (-O2 -G8). Retail emits ori $v0, $zero, 0x1 before lw $ra and leaves jr $ra followed by nop (GCC 2.6.0); GCC 2.7.2 schedules lw $ra first and fills the jr delay slot with addiu $sp."
+    },
+    {
+      "name": "func_8008AB60 (END.EXE)",
+      "changes": "Call-and-compare wrapper (-O2 -G8). Retail emits sltiu $v0, $v0, 0x1 before lw $ra and leaves jr $ra followed by nop (GCC 2.6.0); GCC 2.7.2 schedules lw $ra first and fills the jr delay slot with addiu $sp."
+    },
+    {
+      "name": "func_8008AC7C (MOVIE.EXE)",
+      "changes": "Load-delay scheduling for lw $v0 followed by nor (-O2 -G8). Retail keeps a nop between the load and nor; the gcc260 profile emits that sequence, while the default profile schedules nor into the load delay slot."
+    },
+    {
+      "name": "func_8008D0AC (MOVIE.EXE)",
+      "changes": "Address computation (-O2 -G8). GCC 2.6.0 allocates the scaled index to $s0 and emits addu $at, $at, $v0 for the D_8010BD8C table; GCC 2.7.2 allocates the loaded base to $s0 and emits addu $at, $v1, $at."
+    },
+    {
+      "name": "func_8009183C (END.EXE)",
+      "changes": "Branch delay slot scheduling (-O2 -G8). GCC 2.6.0 fills the beq delay slot with sll $v0, $a1, 2 and restores $sp before jr; GCC 2.7.2 inserts a nop after beq and puts the $sp restore in the jr delay slot."
+    },
+    {
+      "name": "func_800918C8 (END.EXE)",
+      "changes": "Short-returning call wrapper (-O2 -G8). GCC 2.6.0 emits sll/sra sign extension before lw $ra, addiu $sp, jr $ra and nop; GCC 2.7.2.SN.1 fills lw $ra's delay slot with sra and jr $ra's delay slot with addiu $sp."
+    },
+    {
+      "name": "func_800918FC (END.EXE)",
+      "changes": "Short-returning wrapper (-O2 -G8). Retail emits sra $v0, $v0, 16 before lw $ra and addiu $sp before jr $ra with a nop delay slot (GCC 2.6.0); GCC 2.7.2 moves sra after lw $ra to fill its load delay slot and puts addiu $sp in the jr $ra delay slot. build.json selects the gcc260 profile for this source."
     }
   ]
 }
