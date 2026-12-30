@@ -3,7 +3,8 @@
 .data start:0x8009A240 end:0x800ADEE0 kind:data align:4
 .sdata start:0x800ADEE0 end:0x800ADEE8 kind:data align:4
 .sbss start:0x800ADEE8 end:0x800AE000 kind:bss align:4
-.bss start:0x800D5F6C end:0x80110000 kind:bss align:4
+.bss start:0x800D5F6C end:0x80116000 kind:bss align:4
+
 src/exe/end/end_80080EF8.c:
     .rodata start:0x80080028 end:0x80080058
     .text start:0x80080EF8 end:0x800822DC
@@ -23,5 +24,229 @@ src/exe/end/end_800832A8.c:
     .text start:0x800832A8 end:0x80083330
 src/exe/end/end_80083330.c:
     .text start:0x80083330 end:0x80083370
+src/exe/end/end_80083390.c:
+    .text start:0x80083390 end:0x800833B4
+src/exe/end/end_80083858.c:
+    .text start:0x80083858 end:0x80083894
+src/exe/end/end_80083F50.c:
+    .text start:0x80083F50 end:0x80083F80
+src/exe/end/end_80084094.c:
+    .text start:0x80084094 end:0x800840C4
+src/exe/end/end_800846C8.c:
+    .text start:0x800846C8 end:0x80084734
+src/exe/end/end_800847F0.c:
+    .text start:0x800847F0 end:0x80084800
+src/exe/end/end_80084800.c:
+    .text start:0x80084800 end:0x8008485C
+src/exe/end/end_80084B84.c:
+    .text start:0x80084B84 end:0x80084BE8
+src/exe/end/end_80085684.c:
+    .text start:0x80085684 end:0x800856C8
+src/exe/end/end_800856F0.c:
+    .text start:0x800856F0 end:0x80085748
+src/exe/end/end_80085D68.c:
+    .text start:0x80085D68 end:0x80085D80
+src/exe/end/end_80086570.c:
+    .text start:0x80086570 end:0x80086598
+src/exe/end/end_80086598.c:
+    .text start:0x80086598 end:0x800865AC
+src/exe/end/end_800865AC.c:
+    .text start:0x800865AC end:0x800865FC
+src/exe/end/end_800865FC.c:
+    .text start:0x800865FC end:0x80086648
+src/exe/end/end_80086648.c:
+    .text start:0x80086648 end:0x80086678
+src/exe/end/end_80086678.c:
+    .text start:0x80086678 end:0x8008669C
+src/exe/end/end_80086F00.c:
+    .text start:0x80086F00 end:0x80086F34
+src/exe/end/end_8008717C.c:
+    .text start:0x8008717C end:0x800871A8
+src/exe/end/end_800871B8.c:
+    .text start:0x800871B8 end:0x800871EC
+src/exe/end/end_80087B18.c:
+    .text start:0x80087B18 end:0x80087B58
+src/exe/end/end_80087B58.c:
+    .text start:0x80087B58 end:0x80087B74
+src/exe/end/end_80087BCC.c:
+    .text start:0x80087BCC end:0x80087C08
+src/exe/end/end_80087C08.c:
+    .text start:0x80087C08 end:0x80087C2C
+src/exe/end/end_80087C2C.c:
+    .text start:0x80087C2C end:0x80087C44
+src/exe/end/end_80087C6C.c:
+    .text start:0x80087C6C end:0x80087C94
+src/exe/end/end_80087C94.c:
+    .text start:0x80087C94 end:0x80087CA8
+src/exe/end/end_80087CA8.c:
+    .text start:0x80087CA8 end:0x80087CBC
+src/exe/end/end_80087CBC.c:
+    .text start:0x80087CBC end:0x80087CD0
+src/exe/end/end_80087CD0.c:
+    .text start:0x80087CD0 end:0x80087CE4
+src/exe/end/end_80087CF8.c:
+    .text start:0x80087CF8 end:0x80087D0C
+src/exe/end/end_80087D48.c:
+    .text start:0x80087D48 end:0x80087D5C
+src/exe/end/end_80087D5C.c:
+    .text start:0x80087D5C end:0x80087D70
+src/exe/end/end_80087D70.c:
+    .text start:0x80087D70 end:0x80087D84
+src/exe/end/end_80087D98.c:
+    .text start:0x80087D98 end:0x80087DAC
+src/exe/end/end_80087DAC.c:
+    .text start:0x80087DAC end:0x80087DC0
+src/exe/end/end_80087DD4.c:
+    .text start:0x80087DD4 end:0x80087DE8
+src/exe/end/end_80087DE8.c:
+    .text start:0x80087DE8 end:0x80087E08
+src/exe/end/end_80087E28.c:
+    .text start:0x80087E28 end:0x80087E48
+src/exe/end/end_80087E48.c:
+    .text start:0x80087E48 end:0x80087E68
+src/exe/end/end_80087E68.c:
+    .text start:0x80087E68 end:0x80087E7C
+src/exe/end/end_80087E7C.c:
+    .text start:0x80087E7C end:0x80087E98
+src/exe/end/end_80087F4C.c:
+    .text start:0x80087F4C end:0x80087FB0
+src/exe/end/end_80087FB0.c:
+    .text start:0x80087FB0 end:0x80087FE8
+src/exe/end/end_80088478.c:
+    .text start:0x80088478 end:0x80088488
+src/exe/end/end_800885A4.c:
+    .text start:0x800885A4 end:0x800885F0
+src/exe/end/end_80088764.c:
+    .text start:0x80088764 end:0x80088784
+src/exe/end/end_80088784.c:
+    .text start:0x80088784 end:0x8008879C
+src/exe/end/end_80088874.c:
+    .text start:0x80088874 end:0x800888A4
+src/exe/end/end_80088934.c:
+    .text start:0x80088934 end:0x8008895C
+src/exe/end/end_8008895C.c:
+    .text start:0x8008895C end:0x80088984
+src/exe/end/end_80088984.c:
+    .text start:0x80088984 end:0x800889AC
+src/exe/end/end_800889CC.c:
+    .text start:0x800889CC end:0x800889DC
+src/exe/end/end_800889DC.c:
+    .text start:0x800889DC end:0x800889EC
+src/exe/end/end_800889EC.c:
+    .text start:0x800889EC end:0x800889FC
+src/exe/end/end_80088A68.c:
+    .text start:0x80088A68 end:0x80088A88
+src/exe/end/end_80088B08.c:
+    .text start:0x80088B08 end:0x80088B28
+src/exe/end/end_80088F20.c:
+    .text start:0x80088F20 end:0x80088F44
+src/exe/end/end_80088F8C.c:
+    .text start:0x80088F8C end:0x80088FAC
+src/exe/end/end_8008A298.c:
+    .text start:0x8008A298 end:0x8008A2E8
+src/exe/end/end_8008A830.c:
+    .text start:0x8008A830 end:0x8008A880
+src/exe/end/end_8008AB60.c:
+    .text start:0x8008AB60 end:0x8008AB84
+src/exe/end/end_8008B1AC.c:
+    .text start:0x8008B1AC end:0x8008B218
+src/exe/end/end_8008B9AC.c:
+    .text start:0x8008B9AC end:0x8008B9CC
+src/exe/end/end_8008BABC.c:
+    .text start:0x8008BABC end:0x8008BB1C
+src/exe/end/end_8008BD64.c:
+    .text start:0x8008BD64 end:0x8008BD84
+src/exe/end/end_8008C6F4.c:
+    .text start:0x8008C6F4 end:0x8008C728
+src/exe/end/end_8008CC18.c:
+    .text start:0x8008CC18 end:0x8008CC48
+src/exe/end/end_8008CC7C.c:
+    .text start:0x8008CC7C end:0x8008CCAC
+src/exe/end/end_8008CD0C.c:
+    .text start:0x8008CD0C end:0x8008CD1C
+src/exe/end/end_8008CD1C.c:
+    .text start:0x8008CD1C end:0x8008CD34
+src/exe/end/end_8008D29C.c:
+    .text start:0x8008D29C end:0x8008D2C8
+src/exe/end/end_8008D3E0.c:
+    .text start:0x8008D3E0 end:0x8008D458
+src/exe/end/end_8008D458.c:
+    .text start:0x8008D458 end:0x8008D484
+src/exe/end/end_8008D484.c:
+    .text start:0x8008D484 end:0x8008D4B0
+src/exe/end/end_8008D758.c:
+    .text start:0x8008D758 end:0x8008D770
+src/exe/end/end_8008D770.c:
+    .text start:0x8008D770 end:0x8008D780
+src/exe/end/end_8008E240.c:
+    .text start:0x8008E240 end:0x8008E2B8
+src/exe/end/end_8008ECE0.c:
+    .text start:0x8008ECE0 end:0x8008ED58
+src/exe/end/end_8008ED58.c:
+    .text start:0x8008ED58 end:0x8008EDD0
+src/exe/end/end_8008FAEC.c:
+    .text start:0x8008FAEC end:0x8008FB48
+src/exe/end/end_80090280.c:
+    .text start:0x80090280 end:0x800902C0
+src/exe/end/end_800903B0.c:
+    .text start:0x800903B0 end:0x800903E8
+src/exe/end/end_8009041C.c:
+    .text start:0x8009041C end:0x80090450
+src/exe/end/end_8009138C.c:
+    .text start:0x8009138C end:0x800913C4
+src/exe/end/end_800913C4.c:
+    .text start:0x800913C4 end:0x800913F8
+src/exe/end/end_80091564.c:
+    .text start:0x80091564 end:0x8009158C
+src/exe/end/end_8009183C.c:
+    .text start:0x8009183C end:0x80091894
+src/exe/end/end_800918C8.c:
+    .text start:0x800918C8 end:0x800918FC
+src/exe/end/end_800918FC.c:
+    .text start:0x800918FC end:0x80091930
+src/exe/end/end_80091E24.c:
+    .text start:0x80091E24 end:0x80091E34
+src/exe/end/end_80091E34.c:
+    .text start:0x80091E34 end:0x80091E48
+src/exe/end/end_800922F4.c:
+    .text start:0x800922F4 end:0x80092304
+src/exe/end/end_80092324.c:
+    .text start:0x80092324 end:0x80092344
+src/exe/end/end_8009241C.c:
+    .text start:0x8009241C end:0x8009245C
+src/exe/end/end_80093948.c:
+    .text start:0x80093948 end:0x80093950
+src/exe/end/end_80093950.c:
+    .text start:0x80093950 end:0x80093958
 src/exe/end/end_8009588C.c:
     .text start:0x8009588C end:0x80095894
+src/exe/end/end_80095A08.c:
+    .text start:0x80095A08 end:0x80095A74
+src/exe/end/end_80095A74.c:
+    .text start:0x80095A74 end:0x80095AC4
+src/exe/end/end_80095AC4.c:
+    .text start:0x80095AC4 end:0x80095B14
+src/exe/end/end_80095CCC.c:
+    .text start:0x80095CCC end:0x80095D20
+src/exe/end/end_8009706C.c:
+    .text start:0x8009706C end:0x800970D8
+src/exe/end/end_80097244.c:
+    .text start:0x80097244 end:0x80097298
+src/exe/end/end_80097474.c:
+    .text start:0x80097474 end:0x80097494
+src/exe/end/end_800986E0.c:
+    .text start:0x800986E0 end:0x8009871C
+src/exe/end/end_8009871C.c:
+    .text start:0x8009871C end:0x80098740
+src/exe/end/end_800987DC.c:
+    .text start:0x800987DC end:0x80098834
+src/exe/end/end_80098834.c:
+    .text start:0x80098834 end:0x80098888
+src/exe/end/end_800990E4.c:
+    .text start:0x800990E4 end:0x8009915C
+src/exe/end/end_80099CE8.c:
+    .text start:0x80099CE8 end:0x80099D48
+src/exe/end/end_80099D84.c:
+    .text start:0x80099D84 end:0x80099DB8
+src/exe/end/end_80099E9C.c:
+    .text start:0x80099E9C end:0x80099EAC

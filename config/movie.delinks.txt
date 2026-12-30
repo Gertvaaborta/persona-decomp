@@ -3,7 +3,8 @@
 .data start:0x80096A90 end:0x800A9E7C kind:data align:4
 .sdata start:0x800A9E7C end:0x800A9E80 kind:data align:4
 .sbss start:0x800A9E80 end:0x800AA000 kind:bss align:4
-.bss start:0x800D1EA0 end:0x801004D8 kind:bss align:4
+.bss start:0x800D1EA0 end:0x8010C634 kind:bss align:4
+
 src/exe/movie/movie_80080E3C.c:
     .text start:0x80080E3C end:0x80080F04
 src/exe/movie/movie_800814B4.c:
@@ -16,3 +17,223 @@ src/exe/movie/movie_800818DC.c:
     .text start:0x800818DC end:0x80081964
 src/exe/movie/movie_80081964.c:
     .text start:0x80081964 end:0x80081984
+src/exe/movie/movie_800819A4.c:
+    .text start:0x800819A4 end:0x800819C4
+src/exe/movie/movie_80081E8C.c:
+    .text start:0x80081E8C end:0x80081EC8
+src/exe/movie/movie_80082554.c:
+    .text start:0x80082554 end:0x80082584
+src/exe/movie/movie_80082584.c:
+    .text start:0x80082584 end:0x800825B4
+src/exe/movie/movie_800825B4.c:
+    .text start:0x800825B4 end:0x80082604
+src/exe/movie/movie_80082E14.c:
+    .text start:0x80082E14 end:0x80082E24
+src/exe/movie/movie_80082E24.c:
+    .text start:0x80082E24 end:0x80082E34
+src/exe/movie/movie_80082E34.c:
+    .text start:0x80082E34 end:0x80082E90
+src/exe/movie/movie_800831B8.c:
+    .text start:0x800831B8 end:0x8008321C
+src/exe/movie/movie_80083430.c:
+    .text start:0x80083430 end:0x80083490
+src/exe/movie/movie_80083490.c:
+    .text start:0x80083490 end:0x80083504
+src/exe/movie/movie_800836A4.c:
+    .text start:0x800836A4 end:0x800836DC
+src/exe/movie/movie_80083B8C.c:
+    .text start:0x80083B8C end:0x80083BC4
+src/exe/movie/movie_80083BC4.c:
+    .text start:0x80083BC4 end:0x80083BF8
+src/exe/movie/movie_80083CB8.c:
+    .text start:0x80083CB8 end:0x80083CFC
+src/exe/movie/movie_80083D24.c:
+    .text start:0x80083D24 end:0x80083D7C
+src/exe/movie/movie_8008439C.c:
+    .text start:0x8008439C end:0x800843B4
+src/exe/movie/movie_80084BA4.c:
+    .text start:0x80084BA4 end:0x80084BCC
+src/exe/movie/movie_80084BCC.c:
+    .text start:0x80084BCC end:0x80084BE0
+src/exe/movie/movie_80084BE0.c:
+    .text start:0x80084BE0 end:0x80084C30
+src/exe/movie/movie_80084C30.c:
+    .text start:0x80084C30 end:0x80084C7C
+src/exe/movie/movie_80084C7C.c:
+    .text start:0x80084C7C end:0x80084CAC
+src/exe/movie/movie_80085534.c:
+    .text start:0x80085534 end:0x80085568
+src/exe/movie/movie_800857EC.c:
+    .text start:0x800857EC end:0x80085820
+src/exe/movie/movie_800859F0.c:
+    .text start:0x800859F0 end:0x80085A68
+src/exe/movie/movie_80085FD0.c:
+    .text start:0x80085FD0 end:0x80086010
+src/exe/movie/movie_8008602C.c:
+    .text start:0x8008602C end:0x80086048
+src/exe/movie/movie_800860C0.c:
+    .text start:0x800860C0 end:0x800860E4
+src/exe/movie/movie_800860E4.c:
+    .text start:0x800860E4 end:0x800860FC
+src/exe/movie/movie_800860FC.c:
+    .text start:0x800860FC end:0x80086124
+src/exe/movie/movie_80086124.c:
+    .text start:0x80086124 end:0x8008614C
+src/exe/movie/movie_8008614C.c:
+    .text start:0x8008614C end:0x80086160
+src/exe/movie/movie_80086160.c:
+    .text start:0x80086160 end:0x80086174
+src/exe/movie/movie_80086174.c:
+    .text start:0x80086174 end:0x80086188
+src/exe/movie/movie_80086188.c:
+    .text start:0x80086188 end:0x8008619C
+src/exe/movie/movie_8008619C.c:
+    .text start:0x8008619C end:0x800861B0
+src/exe/movie/movie_800861B0.c:
+    .text start:0x800861B0 end:0x800861C4
+src/exe/movie/movie_800861C4.c:
+    .text start:0x800861C4 end:0x800861D8
+src/exe/movie/movie_80086214.c:
+    .text start:0x80086214 end:0x80086228
+src/exe/movie/movie_80086228.c:
+    .text start:0x80086228 end:0x8008623C
+src/exe/movie/movie_8008623C.c:
+    .text start:0x8008623C end:0x80086250
+src/exe/movie/movie_80086250.c:
+    .text start:0x80086250 end:0x80086264
+src/exe/movie/movie_80086264.c:
+    .text start:0x80086264 end:0x80086278
+src/exe/movie/movie_80086278.c:
+    .text start:0x80086278 end:0x8008628C
+src/exe/movie/movie_8008628C.c:
+    .text start:0x8008628C end:0x800862A0
+src/exe/movie/movie_800862A0.c:
+    .text start:0x800862A0 end:0x800862C0
+src/exe/movie/movie_800862E0.c:
+    .text start:0x800862E0 end:0x80086300
+src/exe/movie/movie_80086300.c:
+    .text start:0x80086300 end:0x80086320
+src/exe/movie/movie_80086320.c:
+    .text start:0x80086320 end:0x80086334
+src/exe/movie/movie_80086404.c:
+    .text start:0x80086404 end:0x80086468
+src/exe/movie/movie_800866CC.c:
+    .text start:0x800866CC end:0x800866DC
+src/exe/movie/movie_80086930.c:
+    .text start:0x80086930 end:0x80086940
+src/exe/movie/movie_800869E0.c:
+    .text start:0x800869E0 end:0x80086A2C
+src/exe/movie/movie_80086AAC.c:
+    .text start:0x80086AAC end:0x80086ACC
+src/exe/movie/movie_80086CA4.c:
+    .text start:0x80086CA4 end:0x80086CCC
+src/exe/movie/movie_80086D04.c:
+    .text start:0x80086D04 end:0x80086D14
+src/exe/movie/movie_80086D14.c:
+    .text start:0x80086D14 end:0x80086D24
+src/exe/movie/movie_80086D24.c:
+    .text start:0x80086D24 end:0x80086D34
+src/exe/movie/movie_80086D34.c:
+    .text start:0x80086D34 end:0x80086D44
+src/exe/movie/movie_80086DD0.c:
+    .text start:0x80086DD0 end:0x80086DE8
+src/exe/movie/movie_80086E1C.c:
+    .text start:0x80086E1C end:0x80086E50
+src/exe/movie/movie_80086E50.c:
+    .text start:0x80086E50 end:0x80086E70
+src/exe/movie/movie_80086E70.c:
+    .text start:0x80086E70 end:0x80086E90
+src/exe/movie/movie_80086E90.c:
+    .text start:0x80086E90 end:0x80086EA8
+src/exe/movie/movie_80087268.c:
+    .text start:0x80087268 end:0x8008728C
+src/exe/movie/movie_8008728C.c:
+    .text start:0x8008728C end:0x800872B0
+src/exe/movie/movie_800872D4.c:
+    .text start:0x800872D4 end:0x800872F4
+src/exe/movie/movie_800885E0.c:
+    .text start:0x800885E0 end:0x80088630
+src/exe/movie/movie_80088B78.c:
+    .text start:0x80088B78 end:0x80088BC8
+src/exe/movie/movie_80088EA8.c:
+    .text start:0x80088EA8 end:0x80088ECC
+src/exe/movie/movie_80089560.c:
+    .text start:0x80089560 end:0x80089594
+src/exe/movie/movie_80089594.c:
+    .text start:0x80089594 end:0x800895F8
+src/exe/movie/movie_80089C48.c:
+    .text start:0x80089C48 end:0x80089C60
+src/exe/movie/movie_80089D14.c:
+    .text start:0x80089D14 end:0x80089D74
+src/exe/movie/movie_80089FA8.c:
+    .text start:0x80089FA8 end:0x80089FE8
+src/exe/movie/movie_8008AA3C.c:
+    .text start:0x8008AA3C end:0x8008AA70
+src/exe/movie/movie_8008AC7C.c:
+    .text start:0x8008AC7C end:0x8008ACAC
+src/exe/movie/movie_8008AF60.c:
+    .text start:0x8008AF60 end:0x8008AF90
+src/exe/movie/movie_8008B054.c:
+    .text start:0x8008B054 end:0x8008B064
+src/exe/movie/movie_8008B728.c:
+    .text start:0x8008B728 end:0x8008B7A0
+src/exe/movie/movie_8008B7A0.c:
+    .text start:0x8008B7A0 end:0x8008B7CC
+src/exe/movie/movie_8008B7CC.c:
+    .text start:0x8008B7CC end:0x8008B7F8
+src/exe/movie/movie_8008B7F8.c:
+    .text start:0x8008B7F8 end:0x8008B848
+src/exe/movie/movie_8008BA74.c:
+    .text start:0x8008BA74 end:0x8008BAA0
+src/exe/movie/movie_8008BAB8.c:
+    .text start:0x8008BAB8 end:0x8008BAC8
+src/exe/movie/movie_8008BC58.c:
+    .text start:0x8008BC58 end:0x8008BC88
+src/exe/movie/movie_8008C230.c:
+    .text start:0x8008C230 end:0x8008C264
+src/exe/movie/movie_8008C298.c:
+    .text start:0x8008C298 end:0x8008C2D0
+src/exe/movie/movie_8008CB6C.c:
+    .text start:0x8008CB6C end:0x8008CB98
+src/exe/movie/movie_8008D0AC.c:
+    .text start:0x8008D0AC end:0x8008D124
+src/exe/movie/movie_8008E958.c:
+    .text start:0x8008E958 end:0x8008E9B4
+src/exe/movie/movie_8008ECB4.c:
+    .text start:0x8008ECB4 end:0x8008ECDC
+src/exe/movie/movie_8008ECDC.c:
+    .text start:0x8008ECDC end:0x8008ED08
+src/exe/movie/movie_8008EEE4.c:
+    .text start:0x8008EEE4 end:0x8008EEF8
+src/exe/movie/movie_8008EEF8.c:
+    .text start:0x8008EEF8 end:0x8008EF08
+src/exe/movie/movie_8008EF18.c:
+    .text start:0x8008EF18 end:0x8008EF2C
+src/exe/movie/movie_8008F3D8.c:
+    .text start:0x8008F3D8 end:0x8008F3E8
+src/exe/movie/movie_8008F408.c:
+    .text start:0x8008F408 end:0x8008F428
+src/exe/movie/movie_80090A2C.c:
+    .text start:0x80090A2C end:0x80090A34
+src/exe/movie/movie_80090A34.c:
+    .text start:0x80090A34 end:0x80090A3C
+src/exe/movie/movie_80092970.c:
+    .text start:0x80092970 end:0x80092978
+src/exe/movie/movie_80092D3C.c:
+    .text start:0x80092D3C end:0x80092DB0
+src/exe/movie/movie_80092E78.c:
+    .text start:0x80092E78 end:0x80092ECC
+src/exe/movie/movie_800940F8.c:
+    .text start:0x800940F8 end:0x80094150
+src/exe/movie/movie_800942D4.c:
+    .text start:0x800942D4 end:0x80094328
+src/exe/movie/movie_80095670.c:
+    .text start:0x80095670 end:0x800956D8
+src/exe/movie/movie_800957C4.c:
+    .text start:0x800957C4 end:0x80095800
+src/exe/movie/movie_80095824.c:
+    .text start:0x80095824 end:0x80095878
+src/exe/movie/movie_80095A90.c:
+    .text start:0x80095A90 end:0x80095B08
+src/exe/movie/movie_800966C0.c:
+    .text start:0x800966C0 end:0x800966D0
