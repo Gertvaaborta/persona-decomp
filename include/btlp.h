@@ -1445,6 +1445,8 @@ extern int D_800CD120[5];
 extern BtlpUnkEC *D_800CEDC8;
 extern BtlpNode *D_800F6F1C[];
 extern u_char D_800F6CAC[];
+extern u_char D_800F6CBC[];
+extern u_char D_800F6CC4[];
 extern short D_800F7E24[];
 extern short D_800F7F10[];
 
