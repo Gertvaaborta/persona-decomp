@@ -46,7 +46,7 @@ void func_800C73C0(u_int mask) {
         if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != 17 &&
             !(D_8005ED9C[i].unk_00 & 0x4000)) {
             D_8005ED98[i].actor->unk_00 |= mask;
-            *D_8005ED98[i].actor->unk_50 |= mask;
+            D_8005ED98[i].actor->unk_50->unk_00 |= mask;
             *D_8005ED98[i].actor->unk_5C |= mask;
         }
     }
@@ -64,7 +64,7 @@ void func_800C7494(int arg0) {
         if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != marker &&
             !(D_8005ED9C[i].unk_00 & 0x4000)) {
             D_8005ED98[i].actor->unk_00 &= mask;
-            *D_8005ED98[i].actor->unk_50 &= mask;
+            D_8005ED98[i].actor->unk_50->unk_00 &= mask;
             *D_8005ED98[i].actor->unk_5C &= mask;
         }
     }
