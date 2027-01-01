@@ -1163,6 +1163,15 @@ typedef struct BtlpLoadSlot {
 
 extern short D_800F852C[];
 extern BtlpLoadSlot D_800F7A48[];
+extern u_char D_800D0675;
+extern u_char D_800D0676;
+extern u_char D_800D2710;
+extern u_char D_800F84F0;
+
+void func_800B2A30(BtlpNode *node);
+void func_800B2B20(BtlpNode *node);
+void func_800B2B9C(BtlpNode *node);
+void func_800B2F88(BtlpNode *node);
 void func_800B7200(void *arg0);
 void func_80078C9C(void);
 void func_80078EB4(int arg0);
