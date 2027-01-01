@@ -858,8 +858,8 @@ D_800F6F0C kind:data(word[1]) addr:0x800F6F0C
 D_800F6F18 kind:data addr:0x800F6F18
 D_800F6F1C kind:data(word[6]) addr:0x800F6F1C
 D_800F6F58 kind:data(word[1]) addr:0x800F6F58
-D_800F70F0 kind:data addr:0x800F70F0
 D_800F710C kind:data(word[1]) addr:0x800F710C
+D_800F70F0 kind:data addr:0x800F70F0
 D_800F7134 kind:data(byte[1]) addr:0x800F7134
 D_800F7164 kind:data addr:0x800F7164
 D_800F71C8 kind:data(word[1]) addr:0x800F71C8
